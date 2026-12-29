@@ -1,0 +1,89 @@
+# Development workflow
+
+The working agreement: how a piece of work starts, how it is built, tested,
+documented and released. It follows Song Notation Tool and QLC+ Swiss Knife.
+The plan and the decisions in force are in `WORKPLAN.md`.
+
+## Roles
+
+- **giopas decides** scope, order, release timing and anything that changes
+  how the app behaves. Decisions go into `WORKPLAN.md` with the date.
+- **Claude builds and checks**: code, tests, documentation, and it says
+  plainly what it could not verify.
+- **giopas pushes.** Claude commits locally and gives the exact commands.
+- **giopas tests on real devices.** Each check stays on the list in
+  `WORKPLAN.md` until he reports back.
+
+## The goal
+
+A person who is not a lawyer understands their own case and can check every
+rule behind it. A wrong figure is worse than a missing feature.
+
+## Starting a piece of work
+
+1. Run `python3 tools/ground_truth.py` and correct `WORKPLAN.md` where the
+   two disagree.
+2. Read `WORKPLAN.md`, then `CHANGELOG.md` and `ROADMAP.md`.
+3. Run `npm test` before changing anything.
+4. If the request is open, ask a few multiple-choice questions first.
+5. Branch: `feat/vX.Y.Z`, `fix/vX.Y.Z` or `chore/<name>`.
+6. Build in small steps with tests, and write each step into `WORKPLAN.md`.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `src/engine.js` | The rules. Pure functions, no access to the page. |
+| `src/ui.js`, `src/page.html` | The page. |
+| `src/i18n.json` | Italian sentence, then English and French. |
+| `sources.json` | Each rule's source and its state. |
+| `build.mjs` | Joins everything into `dist/index.html`. |
+| `tests/` | Rules, golden cases, translations, browser. |
+
+## Engineering rules
+
+1. **No rule without a source.** A rule goes into `sources.json`. States:
+   `L` legal text, `U` official source, `S` secondary source, `D` to be
+   confirmed. `D` is shown to the reader; it is never hidden.
+2. **The two laws stay apart.** No rule of one country is reused for the
+   other because it looks the same.
+3. **Same input, same output.** No dates or network in the engine.
+4. **Nothing leaves the page.** No requests, analytics or remote fonts.
+   Private mode writes nothing.
+5. **Loaded data is not trusted.** Every profile goes through `clean()`.
+6. **All three languages in the same commit.**
+7. **No dependencies** in the app. Playwright is for tests only.
+8. The version lives in `package.json`, and nowhere else. `config.checked`
+   is the date the sources were last read.
+
+## Testing
+
+- `npm test` runs the rules, the golden cases and the translations.
+- `npm run build && python3 tests/test_browser.py` runs the page in Chromium.
+- `tests/golden/cases.json` holds approved results. Change it only on
+  purpose, with `node tools/make-golden.mjs`, and read every changed figure.
+- A bug found in use gets a test that reproduces it.
+- Test families are invented.
+
+## Git and releases
+
+- Conventional Commits, one logical change each. Never `git add -A` blindly.
+- Never commit real names, real amounts, exported profiles, transcripts,
+  personal paths or AI working folders.
+- To release: bump the version in `package.json`, move `[Unreleased]` to
+  `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in
+  `ROADMAP.md`, run every test, retake the pictures with
+  `python3 tools/shots.py`, update `WORKPLAN.md`, then:
+
+  ```
+  git status --short                      # must print nothing
+  git checkout main && git merge --ff-only feat/vX.Y.Z && git tag vX.Y.Z && git push origin main vX.Y.Z
+  ```
+
+- The release workflow tests, builds and publishes. If a test fails, nothing
+  is released.
+
+## Writing style
+
+Plain sentences, sentence case, no marketing words, no dashes as
+connectors. The README presents the app and carries no "what's new".
