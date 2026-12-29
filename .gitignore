@@ -1,0 +1,19 @@
+# local-only working notes, never committed
+.claude/
+claude/
+Claude outputs/
+scratch/
+archive/
+*.local.*
+
+# exported profiles: they hold real family and money data
+profilo-*.json
+
+# build output (npm run build; the release workflow attaches it)
+dist/
+node_modules/
+__pycache__/
+.venv/
+
+.DS_Store
+*.swp
