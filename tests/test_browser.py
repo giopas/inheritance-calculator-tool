@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""The page as a person uses it, in Chromium, from dist/index.html.
+
+    npm run build && python3 tests/test_browser.py
+
+Needs Playwright (dev only). CHROME=/path/to/chrome uses an installed browser.
+Covers the start screen, profiles, private mode, export and import, a hostile
+profile file, and a long random walk in every language that fails if any
+sentence has no translation.
+"""
+import json, os, pathlib, random, tempfile, unittest
+from playwright.sync_api import sync_playwright
+
+URL = (pathlib.Path(__file__).resolve().parent.parent / "dist/index.html").as_uri()
+STEPS = ["kids", "dk", "par", "gra", "sib", "half", "ds"]
+
+
+class Page(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch(executable_path=os.environ.get("CHROME"), args=["--no-sandbox"])
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close(); cls.pw.stop()
+
+    def open(self, locale="it-IT"):
+        self.errors, self.net = [], []
+        ctx = self.browser.new_context(viewport={"width": 390, "height": 844}, locale=locale, accept_downloads=True)
+        self.addCleanup(ctx.close)
+        pg = ctx.new_page()
+        pg.on("pageerror", lambda e: self.errors.append(str(e)))
+        pg.on("request", lambda q: self.net.append(q.url) if q.url.startswith("http") else None)
+        pg.goto(URL)
+        return pg
+
+    def new(self, pg, name="Prova", law="IT"):
+        pg.click(f"#p{law}"); pg.fill("#pname", name); pg.click("#pnew")
+
+    def test_country_first_then_profile_saved(self):
+        pg = self.open()
+        pg.click("#pnew"); self.assertIn("Paese", pg.inner_text("#warn"))
+        self.new(pg, law="LU"); self.assertEqual(pg.get_attribute("#jLU", "aria-pressed"), "true")
+        pg.click("#p-kids"); pg.fill("#home", "300000"); pg.reload()
+        self.assertTrue(pg.is_visible("#start"))
+        pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#home"), "300.000")
+        self.assertEqual((self.errors, self.net), ([], []))
+
+    def test_private_mode_writes_nothing(self):
+        pg = self.open(); pg.click("#pIT"); pg.click("#ppriv"); pg.fill("#home", "777"); pg.click("#p-kids")
+        self.assertEqual(pg.evaluate("JSON.stringify(localStorage)"), "{}")
+
+    def test_export_import(self):
+        pg = self.open(); self.new(pg); pg.fill("#home", "5000"); pg.click("#back")
+        with pg.expect_download() as d: pg.click("#plist [data-a=exp]")
+        f = pathlib.Path(tempfile.mkdtemp()) / "p.json"; d.value.save_as(f)
+        pg.set_input_files("#pfile", str(f)); pg.wait_for_function("document.querySelectorAll('.pf').length===2")
+        self.assertEqual(json.loads(f.read_text())["s"]["home"], 5000)
+
+    def test_hostile_file_is_cleaned(self):
+        f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
+        f.write_text(json.dumps({"app": "eredita", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>'}}))
+        pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); pg.click("#plist [data-a=open]")
+        self.assertEqual(pg.locator("img").count(), 0); self.assertEqual(self.errors, [])
+
+    def test_report_leaves_the_profile_name_out(self):
+        pg = self.open(); self.new(pg, "SegretoNome"); pg.fill("#rmsg", "prova"); pg.click("#rinc")
+        self.assertNotIn("SegretoNome", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
+
+    def walk(self, lang):
+        random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
+        self.new(pg)
+        for i in range(5): pg.click(f"#c{i}")
+        pg.click("#cx")
+        for _ in range(120):
+            pg.click(random.choice(["#jIT", "#jLU"])); pg.select_option("#part", index=random.randrange(3))
+            for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
+            if random.random() < .3: pg.click("#rel")
+            if random.random() < .4: pg.click("#hasW")
+            if random.random() < .3: pg.click("#addD")
+            n = pg.locator("[data-w]").count()
+            if n and random.random() < .5: pg.locator("[data-w]").nth(random.randrange(n)).click()
+            if pg.is_visible("#opt"): pg.select_option("#opt", index=random.randrange(2))
+            if random.random() < .3: pg.fill("#home", random.choice(["0", "300000"]))
+            if pg.is_visible("#act"): pg.click("#act")
+        for a in ("IT", "LU"):
+            for b in ("IT", "LU"):
+                for c in ("", "IT"): pg.select_option("#resi", a); pg.select_option("#naz", b); pg.select_option("#sc", c)
+        pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy"); pg.click("#copy")
+        pg.click("#back"); pg.click("[data-a=ren]"); pg.click("[data-a=rs]"); pg.click("[data-a=del]")
+        pg.click("#ppriv"); pg.click("#back"); pg.click("#back")
+        self.assertEqual(pg.evaluate("[...__miss]"), []); self.assertEqual(self.errors, [])
+        self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 390)
+
+    def test_every_sentence_in_english(self): self.walk("en")
+    def test_every_sentence_in_french(self): self.walk("fr")
+
+
+if __name__ == "__main__":
+    unittest.main()

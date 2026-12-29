@@ -1,0 +1,27 @@
+// Invented families, each solved under both laws. The approved results are in golden/cases.json.
+import {calc,tax,BASE} from './helpers.mjs';
+const est={home:300000,mov:200000};
+export const CASES={
+ 'spouse and one child':{...est,part:'spouse',kids:1},
+ 'spouse and two children':{...est,part:'spouse',kids:2},
+ 'spouse and four children, child share':{...est,part:'spouse',kids:4,opt:'part'},
+ 'spouse, two parents, one sibling':{...est,part:'spouse',par:2,sib:1},
+ 'spouse alone':{...est,part:'spouse'},
+ 'partner and one child':{...est,part:'p3',kids:1},
+ 'three children, one died leaving two':{...est,kids:2,dk:[2]},
+ 'one parent and three siblings':{...est,par:1,sib:3},
+ 'siblings and half-siblings':{...est,sib:2,half:1},
+ 'nephews only':{...est,ds:[2,1]},
+ 'nobody':{...est},
+ 'debts above assets, old gift':{home:100000,deb:200000,kids:2,dons:[{to:'T',val:90000,mode:'ord',imm:false}]},
+ 'gift to one child':{...est,part:'spouse',kids:2,dons:[{to:'F1',val:150000,mode:'ord',imm:true}]},
+ 'gift on top of the share':{...est,kids:2,dons:[{to:'F1',val:400000,mode:'pre',imm:false}]},
+ 'everything to a friend':{...est,part:'spouse',kids:2,hasW:true,will:{T:100}},
+ 'half to a charity':{...est,kids:3,hasW:true,will:{E:50}},
+ 'home to the spouse, cash to the children':{home:250000,mov:250000,part:'spouse',kids:2,hasW:true,aH:'C',will:{F1:50,F2:50}},
+ 'three million to a sibling':{mov:3e6,sib:2,hasW:true,will:{S1:100}},
+ 'property abroad':{home:200000,imm:300000,est:300000,part:'none',sib:1}
+};
+const r=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>Math.abs(v)>.005).map(([k,v])=>[k,Math.round(v*100)/100]));
+export function run(k,J){const s={...BASE,mov:0,...CASES[k]},c=calc(s,J),t=tax(s,J,c,c.est);
+ return{reserved:r(c.R),disposable:Math.round(c.disp*100)/100,receives:r(c.est),short:r(c.les),afterClaim:r(c.fin),tax:Math.round((t.th+t.td+t.imm)*100)/100}}
