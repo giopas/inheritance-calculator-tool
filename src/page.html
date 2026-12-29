@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Calcolatore eredità e legittima</title>
+<meta name="claude:search" content="Calcolatore interattivo in italiano di successioni: si descrive la famiglia, il patrimonio, l'eventuale testamento e le donazioni, e la pagina calcola quote di legge, legittima, quota disponibile, lesioni e imposte. Diritto italiano e diritto lussemburghese separati, con albero genealogico vivo. All'avvio si sceglie il Paese e si crea un profilo con nome, salvato solo nel browser, oppure si usa la modalità privata. Include casi pronti e una verifica dell'episodio del podcast Grano. Simulatore di eredità, testamento o donazione, réserve héréditaire.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170a16);--ink:light-dark(#241022,#f6e9f2);--mute:light-dark(#6d5569,#bfa5b9);--deep:light-dark(#3b1236,#2b0d28);--soft:light-dark(#f8e6ef,#2a1427);--line:light-dark(#dcc6d5,#4d2f48);--hot:light-dark(#c9320f,#ff7d5c);--fill:light-dark(#3b1236,#e3a9cd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:64px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px}p{margin:.5em 0;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}.soft{background:var(--soft)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+input[type=text],select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px;font-size:16px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--hot);flex:none;margin:0}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.btn{border:1px solid var(--ink);background:none;border-radius:8px;padding:8px 14px;font-weight:600}
+small,.s{font-size:14px;color:var(--mute)}a{color:var(--hot)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{overflow-wrap:break-word}body.avvio{background:var(--deep);padding:0}body.avvio>:not(#start):not(style):not(script){display:none!important}body:not(.avvio) #start{display:none}
+</style></head><body class="avvio">
+
+<style>
+#start{min-height:100vh;background:var(--deep);color:#fff;padding:clamp(28px,6vw,72px) max(5vw,16px) 60px}#start>div{max-width:760px;margin:auto}
+#start h1{font-size:clamp(34px,7vw,52px)}#start h2{font-size:24px;margin:34px 0 10px}#start .s{color:#f0d3e4}
+.pay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pay button{border:2px solid #ffffff80;background:none;color:#fff;border-radius:12px;padding:22px 12px;font:400 clamp(20px,5vw,28px)/1.1 "Young Serif",serif}.pay [aria-pressed=true]{background:#ff7d5c;border-color:#ff7d5c;color:#2b0d28}
+.go{border:0;border-radius:8px;background:#f8d3e6;color:#3b1236;font-weight:700;padding:10px 18px}.gh{border:1px solid #ffffff80;border-radius:8px;background:none;color:#fff;font-weight:600;padding:8px 14px}
+.nm{display:flex;flex-wrap:wrap;gap:10px}.nm input{flex:1 1 200px;background:#fff!important;color:#241022!important}
+.pf{border-top:1px solid #ffffff40;padding:14px 0}.pf b{font-size:18px;overflow-wrap:anywhere}.pf .nm{margin-top:8px}
+.lg{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px -10px}.who .lg{margin-bottom:0}.lg button{border:0;border-radius:8px;background:none;color:#fff;padding:8px 10px;font-weight:600}.lg [aria-pressed=true]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px;text-decoration-color:#ff7d5c}
+#warn{color:#ffd0c2;font-weight:600;min-height:1.5em}#start textarea{width:100%;height:110px;border-radius:8px;padding:10px;font-size:16px;background:#fff;color:#241022}
+.who{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-bottom:18px;font-size:15px}.who span{overflow-wrap:anywhere}
+</style>
+<section id="start"><div>
+ <div class="lg" role="group" aria-label="Lingua"><button type="button" data-raw data-lang="it" lang="it">Italiano</button><button type="button" data-raw data-lang="en" lang="en">English</button><button type="button" data-raw data-lang="fr" lang="fr">Français</button></div>
+ <h1>Chi eredita, e quanto</h1>
+ <h2>Di quale Paese vuoi usare la legge?</h2>
+ <div class="pay" role="group" aria-label="Paese"><button type="button" id="pIT" aria-pressed="false">Italia</button><button type="button" id="pLU" aria-pressed="false">Lussemburgo</button></div>
+ <p class="s">Di norma conta il Paese dell'ultima residenza abituale. Potrai cambiare in ogni momento.</p>
+ <h2>Nuovo profilo</h2>
+ <div class="nm"><input type="text" id="pname" maxlength="40" placeholder="Nome del profilo" aria-label="Nome del profilo" autocomplete="off"><button type="button" class="go" id="pnew">Crea e salva qui</button></div>
+ <p class="s">I dati restano solo in questo browser, su questo dispositivo. Non vengono inviati a nessuno.</p>
+ <button type="button" class="gh" id="ppriv">Usa in modalità privata</button>
+ <p class="s">In modalità privata i dati non vengono salvati: chiudendo la pagina spariscono.</p>
+ <p id="warn" role="status"></p>
+ <div id="plist"></div>
+ <h2>Hai ricevuto un profilo?</h2>
+ <label class="s" for="pfile">Apri il file .json esportato da un altro dispositivo</label>
+ <input type="file" id="pfile" accept=".json,application/json" style="display:block;margin-top:8px;width:100%;min-height:44px">
+ <div id="pout"></div>
+</div></section>
+
+<style>
+header{background:var(--deep);color:#fff}
+header h1{font-size:clamp(32px,5vw,52px);text-wrap:balance}
+.top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end}
+.sw{display:flex;border:1px solid #ffffff80;border-radius:10px;overflow:hidden}
+.sw button{border:0;background:none;color:#fff;padding:10px 18px;font-weight:600}.sw [aria-pressed=true]{background:#fff;color:#3b1236}
+#tree{display:block;width:100%;margin-top:22px}
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;border-top:1px solid #ffffff40;padding-top:14px}
+.key b{display:block;font:400 clamp(19px,3.4vw,34px)/1.1 "Young Serif",serif}.key span{font-size:14px;color:#f0d3e4}
+</style>
+<header class="band"><div class="in">
+ <div class="who"><span id="who"></span><button type="button" class="gh" id="back">Profili e Paese</button><div class="lg" role="group" aria-label="Lingua"><button type="button" data-raw data-lang="it" lang="it">Italiano</button><button type="button" data-raw data-lang="en" lang="en">English</button><button type="button" data-raw data-lang="fr" lang="fr">Français</button></div></div>
+ <div class="top"><h1>Chi eredita, e quanto</h1>
+ <div class="sw" role="group" aria-label="Diritto applicato"><button id="jIT">Diritto italiano</button><button id="jLU">Lussemburghese</button></div></div>
+ <svg id="tree" role="img" aria-label="Albero della famiglia con le quote"></svg>
+ <div class="key" id="key"></div>
+</div></header>
+
+<style>
+.cols{display:grid;gap:40px}@media(min-width:900px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Serif",serif;padding:0;margin-bottom:8px}
+.r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.r>label,.r>span{flex:1}.r>input[type=text],.r>select{flex:0 0 46%}
+.st{display:flex;align-items:center;gap:4px}.st button{width:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:20px}.st output{width:28px;text-align:center;font-weight:700}
+.ck{display:flex;gap:10px;align-items:center;padding:10px 0;min-height:44px}
+.don{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.don .w{grid-column:1/-1}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}.pre button{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:6px 12px;font-size:15px}
+.msg{padding:12px 14px;border-radius:8px;background:var(--soft);margin:12px 0}.bad{background:var(--hot);color:light-dark(#fff,#170a16)}
+.p{padding:14px 0;border-top:1px solid var(--line)}.p .h{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.p .h b:last-child{font:400 22px/1 "Young Serif",serif;white-space:nowrap}
+.bar{position:relative;height:16px;background:var(--soft);border-radius:3px;margin:8px 0}.bar i{position:absolute;inset:0 auto 0 0;border-radius:3px;background:var(--fill)}.bar i.d{background:repeating-linear-gradient(45deg,var(--fill) 0 3px,transparent 3px 7px)}.bar u{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--hot)}
+#why li{margin:8px 0}#why{padding-left:20px;max-width:72ch}
+.tot b{flex:none}.tot{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+</style>
+<main class="band"><div class="in cols">
+<form id="f" onsubmit="return false">
+ <p class="s">Compila i campi o parti da un caso pronto.</p>
+ <fieldset><legend>Casi dell'episodio</legend><p class="s">Le situazioni discusse in “Grano”, già compilate. Le cifre in parte sono di esempio.</p><div class="pre" id="cb"></div><div id="cn"></div></fieldset>
+ <fieldset><legend>La famiglia</legend>
+  <div class="r"><label for="part">Accanto al defunto</label><select id="part"></select></div>
+  <div id="fam"></div>
+  <label class="ck" id="minR"><input type="checkbox" id="minor"> C'è un figlio minorenne</label>
+  <label class="ck"><input type="checkbox" id="rel"> Esistono altri parenti (zii, cugini…)</label>
+  <p class="s">Figli adottivi e nati fuori dal matrimonio contano come gli altri. Un figlio premorto si indica solo se ha lasciato discendenti: subentrano loro.</p>
+ </fieldset>
+ <fieldset><legend>Il patrimonio</legend>
+  <div class="r" id="regR"><label for="reg">Regime dei beni</label><select id="reg"></select></div>
+  <div class="r"><label for="home">Casa familiare (€)</label><input type="text" inputmode="numeric" id="home"></div>
+  <div class="r"><label for="imm">Altri immobili (€)</label><input type="text" inputmode="numeric" id="imm"></div>
+  <div class="r"><label for="mov">Denaro, titoli, altro (€)</label><input type="text" inputmode="numeric" id="mov"></div>
+  <div class="r"><label for="deb">Debiti (€)</label><input type="text" inputmode="numeric" id="deb"></div>
+  <div id="oIT"><div class="r"><label for="chome">Valore catastale casa <small>(vuoto = mercato)</small></label><input type="text" inputmode="numeric" id="chome"></div>
+  <div class="r"><label for="cimm">Valore catastale altri immobili</label><input type="text" inputmode="numeric" id="cimm"></div>
+  <label class="ck"><input type="checkbox" id="pc"> Un erede ha i requisiti prima casa</label></div>
+  <div id="oLU"><div class="r"><label for="est">Di cui immobili fuori dal Lussemburgo (€)</label><input type="text" inputmode="numeric" id="est"></div></div>
+  <div class="r" id="ageR"><label for="age">Età del coniuge superstite</label><input type="text" inputmode="numeric" id="age"></div>
+  <div class="r" id="optR"><label for="opt">Opzione del coniuge</label><select id="opt"><option value="usu">Usufrutto della casa (predefinito)</option><option value="part">Quota di figlio, minimo 1/4</option></select></div>
+ </fieldset>
+ <fieldset><legend>Le donazioni già fatte</legend>
+  <p class="s">Dalla più vecchia alla più recente. Immobili e beni al valore di mercato alla data del decesso; in Italia il denaro al valore nominale.</p>
+  <div id="dons"></div><button type="button" class="btn" id="addD">Aggiungi donazione</button>
+ </fieldset>
+ <fieldset><legend>Il testamento</legend>
+  <label class="ck"><input type="checkbox" id="hasW"> C'è un testamento</label>
+  <div id="will"></div>
+ </fieldset>
+ <button type="button" class="btn" id="reset">Azzera tutto</button>
+</form>
+<section aria-live="polite">
+ <h2 id="rT"></h2><div id="alerts"></div>
+ <label class="ck" id="actR"><input type="checkbox" id="act"> Mostra il risultato se i legittimari agiscono in riduzione</label>
+ <p class="s">Barra piena: eredità. Tratteggio: donazioni già ricevute. Tacca: quota riservata.</p>
+ <div id="res"></div>
+ <h3 style="margin-top:26px">Imposte stimate</h3><div id="tax"></div>
+ <h3 style="margin-top:26px">Perché questo risultato</h3><ol id="why"></ol>
+ <button type="button" class="btn" id="copy">Copia riepilogo</button>
+</section>
+</div></main>
+
+<style>
+.two{display:grid;gap:28px;margin-top:20px}@media(min-width:760px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.seg{display:flex;height:54px;border-radius:4px;overflow:hidden;margin:6px 0 4px;gap:2px}.seg i{font-style:normal;font-size:13px;font-weight:600;color:light-dark(#fff,#170a16);background:var(--fill);padding:6px;overflow:hidden;white-space:nowrap}.seg i.q{background:var(--hot)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border-top:1px solid var(--line);padding:12px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) ": ";font-weight:600}}
+</style>
+<section class="band soft"><div class="in"><h2>La stessa famiglia sotto le due leggi</h2><p>Quote senza testamento e senza donazioni, e parte di cui si può disporre liberamente.</p><div class="two" id="cmp"></div></div></section>
+
+<style>
+#pod h3{margin:30px 0 8px}.pv{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}.pv>span{font:400 18px/1.4 "Young Serif",serif}.pv.x>span{color:var(--hot)}.pv p{margin:4px 0 0}
+.pre [aria-pressed=true]{background:var(--fill);color:light-dark(#fff,#170a16)}
+</style>
+<section class="band"><div class="in"><h2>L'episodio regge sui numeri, ma tre punti vanno corretti</h2><p>Le affermazioni sul diritto italiano, riassunte dal minuto indicato e confrontate con codice e fonti.</p><div id="pod"></div><p class="s">Non verificati: statistiche sui testamenti, gettito, confronti con altri Paesi e costi notarili. I minuti vengono da una trascrizione automatica e sono indicativi.</p></div></section>
+
+<section class="band soft"><div class="in"><h2 id="tdT"></h2><table class="stack" style="margin-top:18px"><thead><tr><th>Aspetto</th><th>Testamento</th><th>Donazione</th></tr></thead><tbody id="td"></tbody></table></div></section>
+
+<section class="band"><div class="in"><h2>Quale delle due leggi si applica?</h2>
+<p>Lo decide il Regolamento UE 650/2012: di norma conta l'ultima residenza abituale, non la cittadinanza né dove si trovano i beni.</p>
+<div class="two"><div>
+<div class="r"><label for="resi">Residenza abituale al decesso</label><select id="resi"><option value="IT">Italia</option><option value="LU" selected>Lussemburgo</option></select></div>
+<div class="r"><label for="naz">Cittadinanza</label><select id="naz"><option value="IT">Italiana</option><option value="LU">Cittadinanza lussemburghese</option><option value="B">Entrambe</option></select></div>
+<div class="r"><label for="sc">Scelta scritta nel testamento</label><select id="sc"><option value="">Nessuna</option><option value="IT">Legge italiana</option><option value="LU">Legge lussemburghese</option></select></div>
+</div><div id="lex"></div></div></div></section>
+
+<section class="band soft"><div class="in"><h2>Limiti</h2>
+<p>È una stima orientativa, non un parere legale. Prima di firmare un atto serve un notaio.</p>
+<ul id="lim" style="max-width:72ch;padding-left:20px"></ul></div></section>
+
+<style>
+#srcs .pv{grid-template-columns:minmax(0,1fr) auto}.tag{font:600 13px/1.4 "Instrument Sans",sans-serif!important;white-space:nowrap;padding-top:4px}
+.rep{max-width:680px;display:grid;gap:12px}.rep textarea{width:100%;min-height:110px;font:inherit;font-size:16px;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+</style>
+<section class="band"><div class="in"><h2>Fonti e stato delle verifiche</h2><p>Ogni regola ha la sua fonte. Quelle da confermare sono in evidenza.</p><div id="srcs"></div><p class="s" id="srcd"></p></div></section>
+
+<section class="band soft"><div class="in"><h2>Segnala un errore</h2><div class="rep">
+<p>Se una regola, un calcolo o una traduzione non torna, scrivilo qui. Nulla viene inviato: copi il testo e lo mandi tu.</p>
+<select id="rtype" aria-label="Tipo di errore"><option>Regola di legge</option><option>Calcolo</option><option>Imposta</option><option>Traduzione</option><option>Fonte</option><option>Altro</option></select>
+<textarea id="rmsg" placeholder="Cosa non torna, e quale fonte lo dimostra?" aria-label="Descrizione dell'errore"></textarea>
+<label class="ck"><input type="checkbox" id="rinc"> Includi i dati del caso (cifre e famiglia, senza il nome del profilo)</label>
+<div><button type="button" class="btn" id="rcopy">Copia segnalazione</button> <a id="rgh" hidden href="#">Apri una segnalazione su GitHub</a></div>
+<p id="rst" role="status"></p><textarea id="rout" hidden readonly aria-label="Testo della segnalazione"></textarea>
+</div></div></section>
+
+<style>#dock{position:fixed;inset:auto 0 0 0;background:var(--deep);color:#fff;padding:8px max(5vw,16px);display:flex;gap:14px;align-items:center;justify-content:space-between;font-size:14px;z-index:5}#dock a{color:#fff;font-weight:700;flex:none;padding:10px 0}</style>
+<div id="dock"><span id="dk"></span><a href="#rT" id="go">Vedi risultato</a></div>
+
+<script id="engine">
+/*ENGINE*/</script>
+<script>{
+/*DATA*/
+/*UI*/}</script>
+<style>/*FONTS*/</style>
+</body></html>
