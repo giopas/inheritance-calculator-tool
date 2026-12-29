@@ -1,0 +1,42 @@
+name: release
+
+# On a version tag: test, build the one HTML file and publish the release,
+# titled and written by tools/release_notes.py from that version's section
+# of CHANGELOG.md. If a test fails, nothing is released.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  tests:
+    uses: ./.github/workflows/tests.yml
+    permissions:
+      contents: read
+
+  publish:
+    needs: tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: The tag and package.json agree
+        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
+      - name: Build
+        run: |
+          npm run build
+          mkdir files
+          cp dist/index.html "files/chi-eredita-$GITHUB_REF_NAME.html"
+          cd files && sha256sum *.html > SHA256SUMS && cat SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="$(python3 tools/release_notes.py "$GITHUB_REF_NAME" --out notes.md)"
+          gh release create "$GITHUB_REF_NAME" files/* --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes-file notes.md --latest
