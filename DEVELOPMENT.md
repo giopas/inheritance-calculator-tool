@@ -45,7 +45,7 @@ rule behind it. A wrong figure is worse than a missing feature.
 1. **No rule without a source.** A rule goes into `sources.json`. States:
    `L` legal text, `U` official source, `S` secondary source, `D` to be
    confirmed. `D` is shown to the reader; it is never hidden.
-2. **The two laws stay apart.** No rule of one country is reused for the
+2. **The four laws stay apart.** No rule of one country is reused for the
    other because it looks the same.
 3. **Same input, same output.** No dates or network in the engine.
 4. **Nothing leaves the page.** No requests, analytics or remote fonts.
@@ -62,6 +62,8 @@ rule behind it. A wrong figure is worse than a missing feature.
 - `npm run build && python3 tests/test_browser.py` runs the page in Chromium.
 - `tests/golden/cases.json` holds approved results. Change it only on
   purpose, with `node tools/make-golden.mjs`, and read every changed figure.
+- `python3 tools/check_links.py` opens every source address. Run it before a
+  release; it needs the network, so the tests leave it out.
 - A bug found in use gets a test that reproduces it.
 - Test families are invented.
 

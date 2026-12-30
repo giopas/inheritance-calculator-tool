@@ -7,6 +7,37 @@ Versions follow semver (MAJOR.MINOR.PATCH).
 
 ## [Unreleased]
 
+## [0.5.0] — 2026-12-30 — France, and England and Wales
+
+The app covered two countries. A family with ties to France or England could
+not see its own case, and nobody could open the app without being sent it.
+
+### Added
+
+- **French law**: shares with and without children, the spouse's choice
+  between the life interest and a quarter, children from another union, the
+  reserved share, gifts, and inheritance and gift tax with the 15 year rule.
+- **The law of England and Wales**: the intestacy rules with the first
+  £322,000 to the spouse, no reserved share, claims for reasonable provision,
+  inheritance tax with both thresholds, the 7 year rule and the charity rate.
+  Amounts are in pounds.
+- The comparison shows the same family under four laws.
+- "Which law applies" covers four countries and more than one nationality,
+  and explains that the United Kingdom does not apply the EU regulation.
+- A public web address, updated on every release.
+- A link to open an issue from the error report.
+- `tools/check_links.py` opens every source address.
+
+### Changed
+
+- The golden cases run under four laws, with four new families. No Italian or
+  Luxembourg result changed.
+- The EU succession regulation is now read from the legal text.
+
+### Fixed
+
+- The tests workflow names the branches it runs on.
+
 ## [0.4.0] — 2026-12-29 — Three languages and open sources
 
 The app was in Italian only, and a reader had no way to see which rules had
