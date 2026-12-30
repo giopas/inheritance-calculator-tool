@@ -39,7 +39,7 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 ## Is it safe?
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.1, found nothing dangerous in the app.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.2, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
 - **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported.
 
@@ -66,6 +66,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **"?" buttons** explain the difficult words, with examples.
 - **Whose child each one is.** Of both, only of the person who died, or only of the surviving spouse or partner, by birth or by adoption.
 - **Single items, company shares and life insurance.** Leave a car or a painting to one person, split a home between several, or name a town or the State in the will.
+- **Other currencies.** Enter any amount in dollars, pounds, old lire or another currency, with the exchange rate and its date. The app shows both amounts. It looks up no rate.
 - **Two deaths in a row.** See what each child has after both parents.
 - **The use of a home for life (Italy, Luxembourg, France).** Enter the age of the person who uses it, and the app works out what the use and the bare ownership (nuda proprietà) are worth.
 - **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.

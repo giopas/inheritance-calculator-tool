@@ -165,6 +165,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Enfants du conjoint seulement : impôts | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Source officielle |
 | Enfants adoptés | [myLIFE; Guichet.lu](https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/) | Source secondaire |
 | Loi applicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
+| Taux fixes des monnaies remplacées par l'euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Texte de loi |
 | Le Danemark et l'Irlande ne participent pas au règlement | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Source officielle |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |

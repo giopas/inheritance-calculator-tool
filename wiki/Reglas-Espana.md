@@ -457,6 +457,7 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 | Regla | Dónde | Estado de la comprobación |
 | --- | --- | --- |
 | Ley aplicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texto legal |
+| Tipos fijos de las monedas sustituidas por el euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Texto legal |
 | Dinamarca e Irlanda no participan en el Reglamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fuente oficial |
 | Reino Unido: edificios, terrenos y todo lo demás | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fuente oficial |
 | Irlanda está fuera del Reglamento de la UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fuente oficial |

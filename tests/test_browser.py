@@ -128,6 +128,28 @@ class Page(unittest.TestCase):
             self.assertEqual("already made a gift to the spouse" in pg.inner_text("#alerts") + pg.inner_text("#res"), there, law)
         self.assertEqual(self.errors, [])
 
+    def test_an_amount_in_another_currency(self):
+        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#p-kids"); pg.click("#addD"); pg.click("#addD")
+        # lire: the rate is fixed by law, 1,936.27 for one euro
+        pg.click("[data-fx=dv1]"); pg.select_option("#fxc", "ITL"); pg.fill("#fxv", "100.000.000"); self.assertEqual(pg.input_value("#dv1"), "51,646"); self.assertEqual(pg.locator("#fxp").count(), 0)
+        # dollars: either rate can be typed, with a comma or a point
+        pg.click("[data-fx=mov]"); pg.select_option("#fxc", "USD"); pg.fill("#fxv", "500000"); pg.fill("#fxp", "1,25"); self.assertEqual((pg.input_value("#mov"), pg.input_value("#fxq")), ("400,000", "0.8"))
+        pg.fill("#fxq", "0.5"); self.assertEqual((pg.input_value("#mov"), pg.input_value("#fxp")), ("250,000", "2")); pg.fill("#fxd", "2015-03-12"); pg.click(".fx .btn:not(.cu)")
+        self.assertIn("500,000 USD · 1 € = 2 USD (12 March 2015)", pg.inner_text("#estR"))
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.evaluate("document.getElementById('paper').textContent"); self.assertIn("250,000\u00a0€ (500,000 USD", t); self.assertIn("51,646\u00a0€ (100,000,000 ITL", t)
+        # deleting the first gift keeps the entry with its own gift, also after a reload
+        pg.click("[data-del='0']"); pg.reload(); pg.click("#plist [data-a=open]"); self.assertIn("100,000,000 ITL", pg.inner_text("#dons")); self.assertIn("500,000 USD", pg.inner_text("#estR"))
+        # typed over by hand: the old entry goes away
+        pg.fill("#mov", "300000"); self.assertNotIn("USD", pg.inner_text("#estR"))
+        for lang in ("it", "fr", "de", "es", "pt"):
+            pg.click(f"header [data-lang={lang}]"); pg.click("[data-fx=deb]"); pg.select_option("#fxc", "CHF"); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), pg.evaluate("innerWidth")); pg.click(".fx .btn:not(.cu)")
+        self.assertEqual(self.errors, [])
+
+    def test_english_law_with_amounts_in_euros_asks_for_a_rate(self):
+        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#mov", "600000"); self.assertFalse(pg.is_visible("#gp"))
+        pg.check("#nGB"); pg.select_option("#sc", "GB"); self.assertIn("type the exchange rate", pg.inner_text("#alerts")); pg.click("#gbB"); pg.fill("#gp", "0.8")
+        self.assertIn("402,500", pg.inner_text("#gpS")); self.assertIn("501,250", pg.inner_text("#res")); self.assertEqual(self.errors, [])
+
     def test_the_value_of_the_use_for_life_comes_from_the_age(self):
         pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#addP"); pg.fill("#pv0", "200000"); self.assertFalse(pg.is_visible("#pa0"))
         pg.check("#pn0"); pg.fill("#pa0", "70"); self.assertIn("120,000", pg.inner_text("#uv")); self.assertIn("120,000", pg.inner_text("#res"))
@@ -135,7 +157,7 @@ class Page(unittest.TestCase):
 
     def test_hostile_file_is_cleaned(self):
         f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
-        f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>', "aS": {'"><img>': 50}, "nat": ['"><img>'], "sc": '"><img>', "res": '"><img>', "own2": '<img>', "px": {'"><img>': {"d": True, "p": '<img>'}}, "two": True, "items": [{"k": '"><img>', "v": '<img>', "to": '"><img>', "sp": {'"><img>': 5}, "w": '"><img>'}], "ins": [{"to": '"><img>', "val": '<img>', "prem": '<img>'}], "props": [{"v": 1000, "n": True, "a": '"><img>', "to": "*", "sp": {'"><img>': 5}}]}}))
+        f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>', "aS": {'"><img>': 50}, "nat": ['"><img>'], "sc": '"><img>', "res": '"><img>', "own2": '<img>', "px": {'"><img>': {"d": True, "p": '<img>'}}, "two": True, "fx": {"mov": {"c": '"><img>', "v": 1, "p": 1}, "home": {"c": "USD", "v": '<img>', "p": 2, "d": '"><img>', "m": '<img>'}}, "gp": '<img>', "gd": '"><img>', "items": [{"k": '"><img>', "v": '<img>', "to": '"><img>', "sp": {'"><img>': 5}, "w": '"><img>'}], "ins": [{"to": '"><img>', "val": '<img>', "prem": '<img>'}], "props": [{"v": 1000, "n": True, "a": '"><img>', "to": "*", "sp": {'"><img>': 5}}]}}))
         pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); pg.click("#plist [data-a=open]")
         self.assertEqual(pg.locator("img").count(), 0); self.assertEqual(self.errors, [])
 

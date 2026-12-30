@@ -110,6 +110,7 @@ The same explanations open in the app with the “?” buttons.
 | Rule | Where | State of the check |
 | --- | --- | --- |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Fixed rates of the currencies replaced by the euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Legal text |
 | Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Spouse and children, no will | [Succession Act 1965, s. 67](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html) | Legal text |

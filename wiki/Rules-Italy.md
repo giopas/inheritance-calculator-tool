@@ -167,6 +167,7 @@ The same explanations open in the app with the “?” buttons.
 | Children of the spouse alone: tax | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Secondary source |
 | Adopted children | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Legal text |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Fixed rates of the currencies replaced by the euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Legal text |
 | Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
 | Italy taxes only what is in Italy when the person lived abroad | [D.Lgs. 346/1990, art. 2](https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/) | Secondary source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |

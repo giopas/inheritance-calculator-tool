@@ -115,6 +115,7 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 | Regra | Onde | Estado da verificação |
 | --- | --- | --- |
 | Lei aplicável | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texto legal |
+| Taxas fixas das moedas substituídas pelo euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Texto legal |
 | A Dinamarca e a Irlanda não participam no Regulamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fonte oficial |
 | Reino Unido: edifícios, terrenos e tudo o resto | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte oficial |
 | A Irlanda está fora do Regulamento da UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte oficial |

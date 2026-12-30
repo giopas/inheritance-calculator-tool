@@ -105,6 +105,7 @@ The same explanations open in the app with the “?” buttons.
 | Rule | Where | State of the check |
 | --- | --- | --- |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Fixed rates of the currencies replaced by the euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Legal text |
 | Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
 | Order of heirs | [Administration of Estates Act 1925, s. 46](https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46) | Legal text |
 | £322,000 to the spouse | [HMRC TSEM7828; Fixed Net Sum Order 2023](https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem7828) | Official source |

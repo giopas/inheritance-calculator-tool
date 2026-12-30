@@ -167,6 +167,7 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Figli solo del coniuge: imposte | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Fonte secondaria |
 | Figli adottivi | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Testo di legge |
 | Legge applicabile | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
+| Tassi fissi delle monete sostituite dall'euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Testo di legge |
 | Danimarca e Irlanda non partecipano al Regolamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fonte ufficiale |
 | L'Italia tassa solo i beni in Italia se la persona viveva all'estero | [D.Lgs. 346/1990, art. 2](https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/) | Fonte secondaria |
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |

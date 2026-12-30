@@ -44,6 +44,7 @@
 {"J": "LU", "t": "Children of the spouse alone: tax", "ref": "Guichet.lu (toute autre personne)", "url": "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html", "k": "U"},
 {"J": "LU", "t": "Adopted children", "ref": "myLIFE; Guichet.lu", "url": "https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/", "k": "S"},
 {"J": "*", "t": "Applicable law", "ref": "Reg. (EU) 650/2012, art. 20-22, 34", "k": "L", "url": "https://www.legislation.gov.uk/eur/2012/650/chapter/III", "by": ["IT", "LU", "FR", "DE", "ES", "PT"]},
+{"J": "*", "t": "Fixed rates of the currencies replaced by the euro", "ref": "Reg. (EC) 2866/98, art. 1", "k": "L", "url": "https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng", "by": ["IT", "LU", "FR", "DE", "ES", "PT", "IE"]},
 {"J": "*", "t": "Denmark and Ireland do not take part in the Regulation", "ref": "European e-Justice Portal, Succession", "k": "U", "url": "https://e-justice.europa.eu/166/EN/succession", "by": ["IT", "LU", "FR", "DE", "ES", "PT"]},
 {"J": "DE", "t": "The extra quarter of the spouse belongs to inheritance law", "ref": "CJEU, C-558/16 (Mahnkopf)", "k": "S", "url": "https://www.iww.de/ee/gesetzliche-und-gewillkuerte-erbfolge/gesetzliches-ehegattenerbrecht-gehoert-1371-abs1-bgb-zum-gueter-oder-zum-erbrecht-das-machtwort-des-eugh-f114137"},
 {"J": "IT", "t": "Italy taxes only what is in Italy when the person lived abroad", "ref": "D.Lgs. 346/1990, art. 2", "k": "S", "url": "https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/"},

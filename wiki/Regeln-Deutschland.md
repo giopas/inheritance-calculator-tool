@@ -128,6 +128,7 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 | Regel | Wo | Stand der Prüfung |
 | --- | --- | --- |
 | Anwendbares Recht | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Gesetzestext |
+| Feste Kurse der durch den Euro ersetzten Währungen | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Gesetzestext |
 | Dänemark und Irland nehmen an der Verordnung nicht teil | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Amtliche Quelle |
 | Das zusätzliche Viertel des Ehegatten gehört zum Erbrecht | [CJEU, C-558/16 (Mahnkopf)](https://www.iww.de/ee/gesetzliche-und-gewillkuerte-erbfolge/gesetzliches-ehegattenerbrecht-gehoert-1371-abs1-bgb-zum-gueter-oder-zum-erbrecht-das-machtwort-des-eugh-f114137) | Zweitquelle |
 | Vereinigtes Königreich: Gebäude, Land und alles andere | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Amtliche Quelle |

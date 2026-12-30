@@ -152,6 +152,7 @@ The same explanations open in the app with the “?” buttons.
 | Gifts to the spouse and the share set by law | [Code civil, art. 758-6; CMS Francis Lefebvre](https://cms.law/fr/fra/news-information/l-imputation-des-liberalites-recues-par-le-conjoint-survivant) | Secondary source |
 | How much the spouse can take in ownership | [Code civil, art. 758-5; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/la-liquidation-des-droits-en-propriete) | Secondary source |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Fixed rates of the currencies replaced by the euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Legal text |
 | Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
 | Shares with children | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Official source |
 | Shares without children | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Official source |

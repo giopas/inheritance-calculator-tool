@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.4.2] — 2026-12-30 — Other currencies, and a correction for France
+
+You can enter any amount in another currency. This version also corrects the spouse's share in France after a gift.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
 ### Corrected
 
 - **France, gifts already made to the husband or wife.** When there is no will and the spouse chooses to own a share, the app now takes the gift off that share, as the law says. Until version 0.4.1 it did not, so the spouse's part was too high. Example: €300,000 left, two children, and an earlier gift of €100,000 to the spouse. The spouse now gets nothing more instead of €75,000.
@@ -13,6 +19,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **France and Luxembourg.** A warning appears where a gift to the spouse can still make the spouse's part too high.
 - **Luxembourg, gifts sold before the death.** The form now says which value to enter: the one on the day of the sale or, if something else was bought with the money, what that is worth on the date of death.
 - **Luxembourg, marriage contracts.** The app now says precisely which children can object when everything goes to the survivor: those one spouse already had on the wedding day.
+
+### New in the form
+
+- **Other currencies.** Press € (or £) next to any amount. Choose the currency, type the amount, the exchange rate and its date. The app converts it and shows both, on the page and in the printed copy. You can type the rate either way round.
+- **Old currencies.** For lire, francs, marks, pesetas and the other currencies replaced by the euro, the rate is already there, because the law fixed it.
+- **No rate is looked up.** The app still contacts no other site: you type the rate.
+- **English law chosen by someone who lives in the euro area.** English law gives the spouse the first £322,000. Type the rate, and the app now shows the result. Before, it showed none.
+
+### Good to know
+
+- For Luxembourg, the app now cites the Civil Code itself for four more rules.
+- As before every release, a security check looked at the app and found nothing dangerous.
+- Made with AI, and not checked by an inheritance expert. A first idea, not legal advice, and no guarantee. Comments and corrections are welcome.
 
 ## [0.4.1] — 2026-12-30 — How each tax is worked out, and more cases
 

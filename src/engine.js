@@ -55,7 +55,8 @@ function legal(P,J,opt,net,mix,s={},small=false){
   if(!n&&!g.sp.length&&P.some(p=>p.kind==='half'))w.push('Half-siblings have the same rights as the others.')
  }else if(J==='GB'){
   const full=g.si.filter(p=>p.kind!=='half'),half=g.si.filter(p=>p.kind==='half');
-  if(n&&g.sp.length){const c=net>LEGACY?(LEGACY+(net-LEGACY)/2)/net:1;sh.C=c;if(c<1)spread(sh,g.ch,1-c);w.push(c<1?'The spouse gets the personal belongings, the first £322,000 and half of the rest; the children get the other half (AEA 1925, s. 46).':'Up to £322,000 everything goes to the spouse, even if there are children (AEA 1925, s. 46).')}
+  if(n&&g.sp.length){const LG=s.lg||LEGACY,c=net>LG?(LG+(net-LG)/2)/net:1; // lg: the same sum in euros, at the rate the person typed
+   sh.C=c;if(c<1)spread(sh,g.ch,1-c);w.push(c<1?'The spouse gets the personal belongings, the first £322,000 and half of the rest; the children get the other half (AEA 1925, s. 46).':'Up to £322,000 everything goes to the spouse, even if there are children (AEA 1925, s. 46).')}
   else if(g.sp.length){sh.C=1;w.push('With no children, everything goes to the spouse. Parents and siblings do not inherit (AEA 1925, s. 46).')}
   else if(n){spread(sh,g.ch,1);w.push('Everything to the children in equal shares (AEA 1925, s. 46).')}
   else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything goes to the parents. Siblings do not inherit (AEA 1925, s. 46).')}
@@ -321,7 +322,7 @@ function tax(s,J,c,amt){
 // 'ZZ' is any country the app does not cover: as residence (s.res), as nationality or as the law chosen. Then deciding() says 'ZZ' and no share is shown
 const deciding=s=>{const at=s.res||s.J;return!SEPARATE(at)&&s.sc&&(s.nat||[]).includes(s.sc)?s.sc:at},lawOf=s=>{const x=deciding(s);return x==='ZZ'?s.J:x};
 function under(s){const J=s.J,H=lawOf(s);if(H===J)return{H,S:s};const f=w=>partOf(s,J,w),k=f(s.wh);
- return{H,S:{...s,J:H,frz:true,part:(H==='IT'||H==='DE')&&s.part==='coh'?'p3':s.part,home:s.home*k,chome:s.chome*k,imm:0,cimm:0,mov:s.mov*f(s.wm),deb:s.deb*f(s.wd),props:propsOf(s,J).map(x=>({...x,v:x.v*f(x.w),cad:x.cad*f(x.w),n:false})),items:itemsOf(s).map(x=>({...x,v:x.v*f(x.w)}))}}}
+ return{H,S:{...s,J:H,frz:true,lg:H==='GB'&&s.gp>0?LEGACY/s.gp:0,part:(H==='IT'||H==='DE')&&s.part==='coh'?'p3':s.part,home:s.home*k,chome:s.chome*k,imm:0,cimm:0,mov:s.mov*f(s.wm),deb:s.deb*f(s.wd),props:propsOf(s,J).map(x=>({...x,v:x.v*f(x.w),cad:x.cad*f(x.w),n:false})),items:itemsOf(s).map(x=>({...x,v:x.v*f(x.w)}))}}}
 // the tax of the country of residence on shares set by another law. t.K: the estate as the tax sees it. The value of a use for life given by the other law is not counted: t.nouse
 function taxFor(s,H,c,A){const J=s.J;if(H===J){const t=tax(s,J,c,A);t.K=c;return t}
  const k=calc(s,J),K={...k,est:c.est,parts:c.parts,restN:c.restN,hf:c.hf,sh:c.sh,disp:c.disp,usu:0,life:null,use:null},t=tax(s,J,K,A);t.K=K;t.nouse=!!(c.usu||c.life||c.use||c.rights.some(r=>r.v));

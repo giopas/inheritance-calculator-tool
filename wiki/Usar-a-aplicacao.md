@@ -31,6 +31,7 @@ Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. 
 - Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
 - “Adicionar um bem concreto”: um carro, um quadro ou quotas de uma empresa, cada um com o seu herdeiro. “Adicionar uma apólice”: um seguro de vida, com a pessoa indicada. Em geral fica fora da herança.
 - “O falecido tinha só a nua-propriedade: outra pessoa tem o uso vitalício” (só Itália, Luxemburgo e França): assinale-o por baixo de um imóvel. A aplicação pede a idade dessa pessoa e calcula o valor.
+- Um valor noutra moeda: carregue no sinal € ou £ ao lado do valor. Escolha a moeda e escreva o valor, a taxa de câmbio e a data dela. Para as moedas substituídas pelo euro, como o escudo, a taxa já lá está.
 - “Doações já feitas”: as doações importantes do passado. Muitas vezes contam como um adiantamento.
 - “O testamento”: marque “Há um testamento” para experimentar um. Indique quem recebe cada imóvel e divida o resto em percentagem. Ao lado de cada pessoa protegida lê o mínimo que a lei lhe reserva. Pode escrever menos: um testamento assim continua válido até alguém reclamar. A aplicação marca então a percentagem a vermelho e diz quanto falta. “Respeitar as partes protegidas” corrige as percentagens. Uma casa pode ir para “Várias pessoas”, cada uma com uma percentagem. “Estado, município ou outra entidade pública” é uma entrada à parte.
 - “Se o sobrevivente morrer mais tarde”: escreva o que o sobrevivente já tem, e o resultado mostra também o que cada filho tem depois das duas mortes.
