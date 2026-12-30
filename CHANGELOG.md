@@ -9,6 +9,16 @@ Versions follow semver (MAJOR.MINOR.PATCH).
 
 ## [Unreleased]
 
+### What is better
+
+- **You can check more of the rules yourself.** Twenty rules that were marked
+  "To be confirmed" now have a page you can open. Two are left: the 2027
+  budget laws of Italy and France, which are not final yet.
+- **Cash gifts in Italy.** We checked how they count: at the amount given, with
+  nothing added for inflation. The app already did this, so no result changes.
+- **Cash given to buy a home, in Italy.** The app now tells you that it
+  normally counts as the home, so you should enter what the home is worth.
+
 ## [0.1.0] — 2026-12-30 — First version
 
 When someone dies, who gets what? The answer changes a lot from one country

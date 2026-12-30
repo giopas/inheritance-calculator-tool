@@ -6,32 +6,34 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- v0.1.0 (30 December 2026) is on `main`: the first release. The tag
-  `v0.1.0` publishes the release and the app.
-- The release and web address workflows have not run on GitHub yet.
+- Released: v0.1.0 (30 December 2026), the first release. Checked the same
+  day: every workflow passed, the file in the release is the one this code
+  builds, the app opens at its address, and the wiki matches `wiki/`.
+- 0.2.0 is in progress on `feat/v0.2.0`. No result has changed.
 - Before the first release the drafts were numbered 0.1 to 0.5. They were
   never published; the numbers in old commits mean nothing.
 
 ## What is left
 
-For v0.1.0, giopas: push `main` and the tag (see "Git and releases" in
-`DEVELOPMENT.md`), then look at the release page and the web address.
+For 0.2.0, still "to be confirmed" (`D`):
 
-For 0.2.0, sources marked "to be confirmed":
+- The French budget law for 2027: adopted on 18 December 2026, before the
+  Conseil constitutionnel (2026-919 DC) when read on 30 December.
+- The Italian budget law for 2027: approved on 29 December 2026, not yet in
+  the Gazzetta Ufficiale when read. Read its final text on inheritance rates.
 
-- Every French and English source with no link in `sources.json`. The rules
-  were read during research; the address of the page was not kept.
-- Donated cash under Italian law: the app counts it at face value. The page
-  cited for art. 556 says it is revalued with the ISTAT index (Cass.
-  13003/2018). Read arts. 747 to 751 and the ruling, then decide.
-- Luxembourg art. 1527: the ruling TAL-2024-06186 is no longer at its old
-  address. Find it again or cite another source.
-- The French budget law for 2027: adopted on 18 December 2026, not yet
-  promulgated when read.
-- Italian mortgage and cadastral taxes (d.lgs. 347/1990).
-- The unmarried partner's right to stay in the home (L. 76/2016).
-- The final text of the 2027 Italian budget law, on inheritance rates.
-- Luxembourg collation and order of reduction (arts. 843, 920 to 930).
+For 0.2.0, sources with a link that should become legal text (`L`):
+
+- The French articles. Legifrance shows a check for robots, so Claude read
+  the rules on public and notaries' pages instead. giopas can open them in a
+  browser.
+- Luxembourg arts. 843, 920 to 930 and 1527. Legilux does not allow automatic
+  reading. The rules were read in a guide by lawyers and in a ruling of the
+  Cour de cassation (161/2020), which replaces TAL-2024-06186.
+- Italian mortgage and cadastral taxes: read on a notary's site.
+- In France, gifts count at their value when the estate is divided
+  (justice.fr).
+  The app asks for the value on the date of death. Decide whether to say so.
 - Luxembourg art. 1094 was read in the 2018 consolidated code: check the
   current one.
 - A legal reader for each country, and for the French and English terms.
@@ -46,6 +48,7 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | Italy, donated cash: face value stays, both for the protected share and for the advance on a share. Art. 751, Cass. 12919/2012 and 26486/2019. The page that said otherwise quotes Cass. 13003/2018, which could not be found. Proposed by Claude, giopas to confirm. |
 | 29 Dec 2026 | Italian and Luxembourg law are handled separately. |
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
 | 29 Dec 2026 | Usable by chosen people without publishing it. |

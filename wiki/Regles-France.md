@@ -32,17 +32,17 @@ Ce qu'un testament ne peut pas retirer aux proches, et ce qu'on peut laisser à 
 
 | Famille | Protégé | Libre | La règle |
 | --- | --- | --- | --- |
-| Conjoint et un enfant | Enfants : 1/2 | 1/2 | Part protégée des enfants (réserve héréditaire) : 1/2 (art. 913). Le conjoint n'a pas de part protégée. |
-| Conjoint et deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. |
-| Conjoint et trois enfants | Enfants : 3/4 | 1/4 | Part protégée des enfants (réserve héréditaire) : 3/4 (art. 913). Le conjoint n'a pas de part protégée. |
-| Conjoint, sans enfants, deux parents | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
-| Conjoint, sans enfants, un parent | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
-| Conjoint, sans enfants, un frère ou une sœur | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
-| Conjoint seul | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
-| Un enfant | Enfants : 1/2 | 1/2 | Part protégée des enfants (réserve héréditaire) : 1/2 (art. 913). Le conjoint n'a pas de part protégée. |
-| Deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. |
-| Trois enfants | Enfants : 3/4 | 1/4 | Part protégée des enfants (réserve héréditaire) : 3/4 (art. 913). Le conjoint n'a pas de part protégée. |
-| Partenaire non marié et deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. |
+| Conjoint et un enfant | Enfants : 1/2 | 1/2 | Part protégée des enfants (réserve héréditaire) : 1/2 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Conjoint et deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Conjoint et trois enfants | Enfants : 3/4 | 1/4 | Part protégée des enfants (réserve héréditaire) : 3/4 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Conjoint, sans enfants, deux parents | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Conjoint, sans enfants, un parent | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Conjoint, sans enfants, un frère ou une sœur | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Conjoint seul | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Un enfant | Enfants : 1/2 | 1/2 | Part protégée des enfants (réserve héréditaire) : 1/2 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Trois enfants | Enfants : 3/4 | 1/4 | Part protégée des enfants (réserve héréditaire) : 3/4 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Partenaire non marié et deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
 | Partenaire non marié et un frère ou une sœur | rien | tout | Sans enfants ni petits-enfants, personne n'a de part protégée : un testament peut tout laisser à n'importe qui, même en écartant conjoint et parents. |
 | Deux parents, un frère ou une sœur | rien | tout | Sans enfants ni petits-enfants, personne n'a de part protégée : un testament peut tout laisser à n'importe qui, même en écartant conjoint et parents. |
 | Personne | rien | tout | Sans enfants ni petits-enfants, personne n'a de part protégée : un testament peut tout laisser à n'importe qui, même en écartant conjoint et parents. |
@@ -125,18 +125,19 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
 | Parts avec enfants | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Source officielle |
 | Parts sans enfants | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Source officielle |
-| Part protégée des enfants et du conjoint | Code civil, art. 913 et 914-1 | À confirmer |
-| Ce que les époux peuvent se laisser | Code civil, art. 1094-1 | À confirmer |
-| Donations comme avance, et qui rend en premier | Code civil, art. 843 et 920-923 | À confirmer |
-| Délai pour demander la part protégée | Code civil, art. 921 | À confirmer |
-| Logement : droits du conjoint | Code civil, art. 763 et 764 | À confirmer |
-| Partenaire de Pacs | Code civil, art. 515-6 et 763 | À confirmer |
-| Immeubles en indivision | Code civil, art. 815-5-1 | À confirmer |
+| Part protégée des enfants et du conjoint | [Service Public, F2529; Code civil, art. 913 et 914-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) | Source officielle |
+| Ce que les époux peuvent se laisser | [Justice.fr; Code civil, art. 1094-1](https://www.justice.fr/fiche/faire-donation-dernier-vivant) | Source officielle |
+| Donations comme avance sur la part | [Justice.fr; Code civil, art. 843](https://www.justice.fr/fiche/rapport-civil-succession) | Source officielle |
+| Qui rend en premier si une part protégée n'est pas respectée | [Notaires; Code civil, art. 923 et 926](https://ten.notaires.fr/articles/action-reduction-comment-heritier-reservataire-peut-il-contester-liberalite-excessive-1682.htm) | Source secondaire |
+| Délai pour demander la part protégée | [Notaires de France; Code civil, art. 921](https://www.notaires.fr/fr/faq/mon-pere-donne-la-totalite-de-son-patrimoine-mes-freres-et-soeurs-au-jour-de-son-deces-il-ne-reste-plus-rien-puis-je-exiger-ma-part-reservataire-et-ai-je-un-delai-pour-le-faire) | Source secondaire |
+| Logement : droits du conjoint | [Notaires de France; Code civil, art. 763 et 764](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Source secondaire |
+| Partenaire de Pacs | [Notaires de France; Code civil, art. 515-6 et 763](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Source secondaire |
+| Immeubles en indivision | [Notaires de France; Code civil, art. 815-5-1](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/vendre-un-bien-indivis-en-cas-de-desaccord-des-indivisaires) | Source secondaire |
 | Droits de succession : seuils et taux | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
 | Droits de donation : seuils et taux | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Source officielle |
-| Valeur de l'usage à vie, selon l'âge | CGI, art. 669 | À confirmer |
+| Valeur de l'usage à vie, selon l'âge | [BOFiP; CGI, art. 669](https://bofip.impots.gouv.fr/bofip/2323-PGP.html/identifiant=BOI-ENR-DMTG-10-40-10-50-20131223) | Source officielle |
 | Abattement de 20 % sur le logement | [BOFiP; CGI, art. 764 bis](https://bofip.impots.gouv.fr/export/pdf/2627) | Source officielle |
-| Biens en France et loi étrangère | Code civil, art. 913 | À confirmer |
+| Biens en France et loi étrangère | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Source secondaire |
 | Budget 2027 : droits de succession inchangés | Loi de finances pour 2027 | À confirmer |
-| Impôt de ceux qui prennent la place d'un parent | CGI, art. 779 | À confirmer |
-| Royaume-Uni : immeubles et autres biens | Common law | À confirmer |
+| Impôt de ceux qui prennent la place d'un parent | [BOFiP; CGI, art. 779](https://bofip.impots.gouv.fr/bofip/3369-PGP.html/identifiant=BOI-ENR-DMTG-10-50-20-20230524) | Source officielle |
+| Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |

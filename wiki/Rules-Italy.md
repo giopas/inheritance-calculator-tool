@@ -87,14 +87,16 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | What is counted: assets, debts and gifts | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Legal text |
 | Market value of property | [Cassazione 26011/2026](https://brocardi.it/notizie-giuridiche/successione-puoi-chiedere-quota-alta-tuoi-fratelli-valutando-case/7518.html) | Secondary source |
 | Who gives back first when a protected share is too small | [Codice civile, artt. 553-559](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art555.html) | Legal text |
-| Gifts as an advance on the share (collazione) | [Codice civile, art. 737](https://leggeinchiaro.it/articolo-556-codice-civile/) | Secondary source |
+| Gifts as an advance on the share (collazione) | [Codice civile, art. 737](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art737.html) | Legal text |
+| Donated cash counts at face value | [Codice civile, art. 751; Cass. 12919/2012 e 26486/2019](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art751.html) | Legal text |
+| Cash given to buy a home | [Codice civile, art. 747; Cass. 18541/2014](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art747.html) | Legal text |
 | Spouse's right to live in the home | [Codice civile, art. 540](https://www.unipa.it/dipartimenti/di.gi./specializzazioni/professionilegali/.content/documenti/540.pdf) | Secondary source |
 | Heirs under 18 | [Codice civile, artt. 320 e 471](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-v/sezione-i/art471.html) | Legal text |
 | Buying a home that was a gift | [L. 182/2025, art. 44](https://www.dirittobancario.it/art/sulla-riforma-dellazione-di-restituzione-verso-i-terzi-acquirenti-di-immobili-donati/) | Secondary source |
 | Rates and tax-free amounts | [D.lgs. 346/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/novita-fiscali-2027-successioni-donazioni-registro/) | Secondary source |
 | Exemption for non-profits | [D.lgs. 346/1990, art. 3](https://temi.camera.it/leg19/post/particolari-regimi-di-esenzione-dall-imposta-di-successione-e-donazione.html) | Official source |
-| Mortgage and cadastral taxes | D.lgs. 347/1990 | To be confirmed |
-| Unmarried partner's rights over the home | L. 76/2016 | To be confirmed |
+| Mortgage and cadastral taxes | [D.lgs. 347/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/imposte-donazioni-successioni/) | Secondary source |
+| Unmarried partner's rights over the home | [L. 76/2016, art. 1, commi 42-43](https://www.esteri.it/mae/resource/doc/2016/09/legge_20052016_n76.pdf) | Legal text |
 | Final text of the 2027 Italian budget law | 29.12.2026 | To be confirmed |
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
-| United Kingdom: buildings, land and everything else | Common law | To be confirmed |
+| United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |

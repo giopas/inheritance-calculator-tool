@@ -32,17 +32,17 @@ What a will cannot take away from close family, and what can be left to anyone.
 
 | Family | Protected | Free to leave | The rule |
 | --- | --- | --- | --- |
-| Spouse and one child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. |
-| Spouse and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. |
-| Spouse and three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. |
-| Spouse, no children, both parents | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
-| Spouse, no children, one parent | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
-| Spouse, no children, one brother or sister | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
-| Spouse only | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
-| One child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. |
-| Two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. |
-| Three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. |
-| Unmarried partner and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. |
+| Spouse and one child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Spouse and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Spouse and three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Spouse, no children, both parents | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Spouse, no children, one parent | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Spouse, no children, one brother or sister | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Spouse only | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| One child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
+| Unmarried partner and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) |
 | Unmarried partner and one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
 | Both parents, one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
 | Nobody | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
@@ -125,18 +125,19 @@ As a part of the full value, by age of the person who has the use.
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | Shares with children | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Official source |
 | Shares without children | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Official source |
-| Protected share of children and spouse | Code civil, art. 913 et 914-1 | To be confirmed |
-| What spouses can leave each other | Code civil, art. 1094-1 | To be confirmed |
-| Gifts as an advance, and who gives back first | Code civil, art. 843 et 920-923 | To be confirmed |
-| Time limit to ask for the protected share | Code civil, art. 921 | To be confirmed |
-| Home: rights of the spouse | Code civil, art. 763 et 764 | To be confirmed |
-| Pacs partner | Code civil, art. 515-6 et 763 | To be confirmed |
-| Jointly owned property | Code civil, art. 815-5-1 | To be confirmed |
+| Protected share of children and spouse | [Service Public, F2529; Code civil, art. 913 et 914-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) | Official source |
+| What spouses can leave each other | [Justice.fr; Code civil, art. 1094-1](https://www.justice.fr/fiche/faire-donation-dernier-vivant) | Official source |
+| Gifts as an advance on the share | [Justice.fr; Code civil, art. 843](https://www.justice.fr/fiche/rapport-civil-succession) | Official source |
+| Who gives back first when a protected share is too small | [Notaires; Code civil, art. 923 et 926](https://ten.notaires.fr/articles/action-reduction-comment-heritier-reservataire-peut-il-contester-liberalite-excessive-1682.htm) | Secondary source |
+| Time limit to ask for the protected share | [Notaires de France; Code civil, art. 921](https://www.notaires.fr/fr/faq/mon-pere-donne-la-totalite-de-son-patrimoine-mes-freres-et-soeurs-au-jour-de-son-deces-il-ne-reste-plus-rien-puis-je-exiger-ma-part-reservataire-et-ai-je-un-delai-pour-le-faire) | Secondary source |
+| Home: rights of the spouse | [Notaires de France; Code civil, art. 763 et 764](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Secondary source |
+| Pacs partner | [Notaires de France; Code civil, art. 515-6 et 763](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Secondary source |
+| Jointly owned property | [Notaires de France; Code civil, art. 815-5-1](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/vendre-un-bien-indivis-en-cas-de-desaccord-des-indivisaires) | Secondary source |
 | Inheritance tax: thresholds and rates | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
 | Gift tax: thresholds and rates | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Official source |
-| Value of the use for life, by age | CGI, art. 669 | To be confirmed |
+| Value of the use for life, by age | [BOFiP; CGI, art. 669](https://bofip.impots.gouv.fr/bofip/2323-PGP.html/identifiant=BOI-ENR-DMTG-10-40-10-50-20131223) | Official source |
 | 20% reduction on the home | [BOFiP; CGI, art. 764 bis](https://bofip.impots.gouv.fr/export/pdf/2627) | Official source |
-| Assets in France and foreign law | Code civil, art. 913 | To be confirmed |
+| Assets in France and foreign law | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Secondary source |
 | 2027 budget: inheritance tax unchanged | Loi de finances pour 2027 | To be confirmed |
-| Tax for those who take a parent's place | CGI, art. 779 | To be confirmed |
-| United Kingdom: buildings, land and everything else | Common law | To be confirmed |
+| Tax for those who take a parent's place | [BOFiP; CGI, art. 779](https://bofip.impots.gouv.fr/bofip/3369-PGP.html/identifiant=BOI-ENR-DMTG-10-50-20-20230524) | Official source |
+| United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |

@@ -83,12 +83,13 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 | --- | --- | --- |
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | Order of heirs | [Administration of Estates Act 1925, s. 46](https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46) | Legal text |
-| £322,000 to the spouse | Fixed Net Sum Order 2023 | To be confirmed |
+| £322,000 to the spouse | [HMRC TSEM7828; Fixed Net Sum Order 2023](https://www.gov.uk/hmrc-internal-manuals/trusts-settlements-and-estates-manual/tsem7828) | Official source |
 | Who can ask a court for a fair part | [Inheritance Act 1975; HMRC IHTM35232](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm35232) | Official source |
-| Inheritance tax: thresholds and rates | Inheritance Tax Act 1984, ss. 7, 8A and 8D | To be confirmed |
-| Extra threshold for the home | [GOV.UK](https://www.gov.uk/guidance/check-if-you-can-get-an-additional-inheritance-tax-threshold) | Official source |
+| Inheritance tax: thresholds and rates | [Inheritance Tax Act 1984, Sch. 1](https://www.legislation.gov.uk/ukpga/1984/51/schedule/1) | Legal text |
+| Unused threshold of the spouse who died first | [Inheritance Tax Act 1984, s. 8A](https://www.legislation.gov.uk/ukpga/1984/51/section/8A) | Legal text |
+| Extra threshold for the home | [Inheritance Tax Act 1984, s. 8D; GOV.UK](https://www.gov.uk/guidance/check-if-you-can-get-an-additional-inheritance-tax-threshold) | Official source |
 | Gifts and the 7 year rule | [GOV.UK](https://www.gov.uk/inheritance-tax/gifts) | Official source |
-| 36% rate when a tenth goes to charity | Inheritance Tax Act 1984, Sch. 1A | To be confirmed |
-| Residence and assets abroad | Inheritance Tax Act 1984, s. 6A | To be confirmed |
-| Form of the will | Wills Act 1837, ss. 9 and 15 | To be confirmed |
-| United Kingdom: buildings, land and everything else | Common law | To be confirmed |
+| 36% rate when a tenth goes to charity | [Inheritance Tax Act 1984, Sch. 1A](https://www.legislation.gov.uk/ukpga/1984/51/schedule/1A) | Legal text |
+| Residence and assets abroad | [Inheritance Tax Act 1984, s. 6A](https://www.legislation.gov.uk/ukpga/1984/51/section/6A) | Legal text |
+| Form of the will | [Wills Act 1837, ss. 9 and 15](https://legislation.gov.uk/ukpga/Will4and1Vict/7/26/data.html) | Legal text |
+| United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |

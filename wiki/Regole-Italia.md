@@ -87,14 +87,16 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 | Che cosa si conta: patrimonio, debiti e donazioni | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Testo di legge |
 | Valore di mercato degli immobili | [Cassazione 26011/2026](https://brocardi.it/notizie-giuridiche/successione-puoi-chiedere-quota-alta-tuoi-fratelli-valutando-case/7518.html) | Fonte secondaria |
 | Chi restituisce per primo se una quota protetta non è rispettata | [Codice civile, artt. 553-559](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art555.html) | Testo di legge |
-| Donazioni come anticipo sulla quota (collazione) | [Codice civile, art. 737](https://leggeinchiaro.it/articolo-556-codice-civile/) | Fonte secondaria |
+| Donazioni come anticipo sulla quota (collazione) | [Codice civile, art. 737](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art737.html) | Testo di legge |
+| Il denaro donato conta al valore nominale | [Codice civile, art. 751; Cass. 12919/2012 e 26486/2019](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art751.html) | Testo di legge |
+| Denaro dato per comprare una casa | [Codice civile, art. 747; Cass. 18541/2014](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art747.html) | Testo di legge |
 | Diritto di abitazione del coniuge | [Codice civile, art. 540](https://www.unipa.it/dipartimenti/di.gi./specializzazioni/professionilegali/.content/documenti/540.pdf) | Fonte secondaria |
 | Eredi minorenni | [Codice civile, artt. 320 e 471](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-v/sezione-i/art471.html) | Testo di legge |
 | Comprare una casa che era stata donata | [L. 182/2025, art. 44](https://www.dirittobancario.it/art/sulla-riforma-dellazione-di-restituzione-verso-i-terzi-acquirenti-di-immobili-donati/) | Fonte secondaria |
 | Aliquote e soglie esenti | [D.lgs. 346/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/novita-fiscali-2027-successioni-donazioni-registro/) | Fonte secondaria |
 | Esenzione per enti non profit | [D.lgs. 346/1990, art. 3](https://temi.camera.it/leg19/post/particolari-regimi-di-esenzione-dall-imposta-di-successione-e-donazione.html) | Fonte ufficiale |
-| Imposte ipotecaria e catastale | D.lgs. 347/1990 | Da confermare |
-| Diritti del convivente sulla casa | L. 76/2016 | Da confermare |
+| Imposte ipotecaria e catastale | [D.lgs. 347/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/imposte-donazioni-successioni/) | Fonte secondaria |
+| Diritti del convivente sulla casa | [L. 76/2016, art. 1, commi 42-43](https://www.esteri.it/mae/resource/doc/2016/09/legge_20052016_n76.pdf) | Testo di legge |
 | Testo finale della manovra 2027 | 29.12.2026 | Da confermare |
 | Legge applicabile | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
-| Regno Unito: immobili e altri beni | Common law | Da confermare |
+| Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |
