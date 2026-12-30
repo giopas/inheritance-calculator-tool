@@ -36,7 +36,7 @@ Sources with a link that should become legal text (`L`):
 Whose child each one is:
 
 - Luxembourg, tax of a child of the spouse who was not adopted: 15%, as "any other person" on Guichet.lu, which does not name the case. Same for gifts (14.4%).
-- Gifts to a surviving spouse, when the law divides the estate. France: art. 758-6 takes them off the spouse's share, and the app still adds them. To correct in v0.4.2, together with the two amounts of art. 758-5. Luxembourg: ruling 161/2020 says that a spouse who received gifts cannot claim the share of art. 767-1 too, in a case with children of an earlier marriage and a contract that gave everything to the survivor. Whether this holds in every case has to be read. Until then a warning appears.
+- Gifts to a surviving spouse, when the law divides the estate. France, spouse who chooses to own a share: corrected in v0.4.2 (arts. 758-5 and 758-6): a quarter of the estate plus the advances, minus the gift, and never more than what is left once the protected shares are safe. Checked against the examples of gdroit.fr, AUREP and the 121st Congress of notaries. One gdroit.fr page takes the gift off the second amount instead (60,000 where the app gives 30,000): a reader should look at it. Not calculated: the same rule for the use for life and for a will that covers only part; a warning appears. Luxembourg: ruling 161/2020 says that a spouse who received gifts cannot claim the share of art. 767-1 too, in a case with children of an earlier marriage and a contract that gave everything to the survivor. Whether this holds in every case has to be read. Until then a warning appears.
 - Luxembourg, art. 1098 of the Civil Code: repealed by the law of 26 April 1979 (text sent by giopas), so it limits nothing.
 - Italy: the 6% for the spouse's child rests on affinity through marriage. For a civil union, whether affinity exists is debated: the app uses 6% there too.
 - Italy, adoption in special cases (art. 44 of Law 184/1983): the effect on the adopter's relatives has changed over time. The app says nothing about it.
@@ -93,6 +93,7 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | Order of the next versions: v0.4.2 currencies, v0.4.3 the phone app, which can check for a new version, v0.4.4 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will. Decided by giopas. |
 | 30 Dec 2026 | "Which law applies?" feeds the result: shares by the law chosen in the will, taxes by the country of habitual residence. Another country can be entered; then no shares are shown. Decided by giopas. |
 | 30 Dec 2026 | The value of the use for life is worked out from the age, asked only when it is needed. Decided by giopas. |
 | 30 Dec 2026 | Company shares are divided and taxed at full value; the app explains the relief and does not calculate it. Decided by giopas. |

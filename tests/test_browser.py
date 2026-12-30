@@ -125,7 +125,6 @@ class Page(unittest.TestCase):
         pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "50000"); pg.select_option("#opt", "part") if pg.is_visible("#opt") else None
         for law, there in (("IT", False), ("FR", True), ("LU", True)):
             pg.click(f"#j{law}"); pg.click("header [data-lang=en]"); pg.select_option("#dt0", "C")
-            if pg.is_visible("#opt"): pg.select_option("#opt", "part")
             self.assertEqual("already made a gift to the spouse" in pg.inner_text("#alerts") + pg.inner_text("#res"), there, law)
         self.assertEqual(self.errors, [])
 

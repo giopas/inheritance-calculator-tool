@@ -149,7 +149,8 @@ The same explanations open in the app with the “?” buttons.
 
 | Rule | Where | State of the check |
 | --- | --- | --- |
-| Gifts to the spouse and the share set by law | [Code civil, art. 758-5 et 758-6; CMS Francis Lefebvre](https://cms.law/fr/fra/news-information/l-imputation-des-liberalites-recues-par-le-conjoint-survivant) | Secondary source |
+| Gifts to the spouse and the share set by law | [Code civil, art. 758-6; CMS Francis Lefebvre](https://cms.law/fr/fra/news-information/l-imputation-des-liberalites-recues-par-le-conjoint-survivant) | Secondary source |
+| How much the spouse can take in ownership | [Code civil, art. 758-5; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/la-liquidation-des-droits-en-propriete) | Secondary source |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
 | Shares with children | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Official source |

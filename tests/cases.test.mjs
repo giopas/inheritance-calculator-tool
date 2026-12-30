@@ -47,3 +47,8 @@ test('two deaths in a row',()=>{const go=(o,J)=>{const r=run({two:true,...o},J);
  is(go({part:'spouse',kids:1,home:4e5,mov:6e5,hasW:true,will:{C:100}},'GB').tax,0);is(go({part:'spouse',kids:1,mov:1e6,hasW:true,will:{C:100}},'GB').tax,(1e6-65e4)*.4);is(go({part:'spouse',kids:1,mov:1e6,hasW:true,will:{F1:32.5,C:67.5}},'GB').tax,(675e3-325e3)*.4);
  // Ireland: a child has one tax-free amount for both parents
  is(go({part:'spouse',kids:1,mov:9e5},'IE').tax,(9e5-42e4)*.33);assert.equal(go({kids:1,mov:1e5},'IT'),null);assert.equal(go({part:'spouse',mov:1e5},'IT').heirs,false)});
+
+test('France: a gift to the spouse is taken off the quarter (arts. 758-5, 758-6)',()=>{const g=(to,val,mode='ord')=>({to,val,mode,imm:false,y:5}),r=(mov,...dons)=>calc({...structuredClone(BASE),J:'FR',part:'spouse',kids:2,opt:'part',mov,dons},'FR').est;
+ for(const[x,C,F1]of[[r(3e5),75e3,112500],[r(3e5,g('C',1e5)),0,15e4],[r(3e5,g('C',6e4)),3e4,135e3],[r(3e5,g('C',3e5)),0,15e4],[r(2e5,g('F1',1e5)),75e3,12500],
+  // never from the protected shares: 360,000 counts, 240,000 is protected, 60,000 is left
+  [r(3e5,g('C',6e4,'pre')),6e4,12e4],[r(3e5,g('T',3e5)),0,15e4],[r(1e5,g('F1',2e5),g('F2',2e5)),1e5,0]]){assert.ok(Math.abs(x.C-C)<1,x.C+' '+C);assert.ok(Math.abs(x.F1-F1)<1,x.F1+' '+F1)}});

@@ -8,7 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Corrected
 
-- **France and Luxembourg, gifts to the spouse.** A warning now appears when the person had already made a gift to the husband or wife and there is no will: the spouse's part can be shown too high.
+- **France, gifts already made to the husband or wife.** When there is no will and the spouse chooses to own a share, the app now takes the gift off that share, as the law says. Until version 0.4.1 it did not, so the spouse's part was too high. Example: €300,000 left, two children, and an earlier gift of €100,000 to the spouse. The spouse now gets nothing more instead of €75,000.
+- **France, large gifts and the spouse's share.** The spouse now never takes from the part the law protects for the children.
+- **France and Luxembourg.** A warning appears where a gift to the spouse can still make the spouse's part too high.
 - **Luxembourg, gifts sold before the death.** The form now says which value to enter: the one on the day of the sale or, if something else was bought with the money, what that is worth on the date of death.
 - **Luxembourg, marriage contracts.** The app now says precisely which children can object when everything goes to the survivor: those one spouse already had on the wedding day.
 

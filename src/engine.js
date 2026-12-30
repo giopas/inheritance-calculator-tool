@@ -152,11 +152,18 @@ function calc(s,J){
  }else{
   // collation / rapport: only when the law divides the estate
   const kidsOnly=J==='IE'||J==='DE'||J==='ES';let co=Object.keys(lg.sh).filter(i=>kidsOnly?/child/.test(by[i].kind):J!=='GB'&&(CIVIL(J)||n>0));const c=i=>dons.filter(d=>d.to===i&&d.mode==='ord'&&!(CIVIL(J)&&i==='C')&&!(J==='IE'&&by[i].kind!=='child')).reduce((a,d)=>a+d.val,0);
+  // France: the spouse's part of ownership is worked out on the estate plus the advances, gifts to the spouse included. Those gifts are
+  // then taken off (art. 758-6), and the spouse takes no more than what is left once the protected shares are safe (art. 758-5)
+  const ord=i=>dons.filter(d=>d.to===i&&d.mode==='ord').reduce((a,d)=>a+d.val,0),q=J==='FR'&&lg.sh.C;let spC=null;
+  if(q>0&&q<1){const g=ord('C'),full=q*(net+co.reduce((a,i)=>a+ord(i),0)),room=Math.max(0,net-Object.keys(R).reduce((a,i)=>a+(i==='C'?0:Math.max(0,R[i]-ord(i))),0));spC=Math.min(Math.max(0,full-g),room,net);
+   if(g)why.push('What the spouse already received as a gift is taken off what they inherit by law, unless the deceased said otherwise (art. 758-6).');
+   if(room<full-g-1)why.push('The spouse takes less than the share set by law, because the children\'s protected shares come first (art. 758-5).');co=co.filter(i=>i!=='C');est.C=spC}
   const any=co.some(c);
-  if(any){const pool=kidsOnly?net*co.reduce((a,i)=>a+lg.sh[i],0):net;if(kidsOnly)for(const i in lg.sh)if(!co.includes(i))est[i]=net*lg.sh[i];
+  if(any){const pool=spC!==null?net-spC:kidsOnly?net*co.reduce((a,i)=>a+lg.sh[i],0):net;if(kidsOnly)for(const i in lg.sh)if(!co.includes(i))est[i]=net*lg.sh[i];
    why.push(J==='DE'?'A gift that set a child up in life, or that the giver said should be evened out, counts as an advance among the children. It does not change what the spouse gets (§ 2050 BGB).':J==='PT'?'Gifts to children count as an advance on their share, unless the giver said otherwise (art. 2104 Civil Code).':J==='ES'?(s.cl||'CC')==='CC'?'Gifts to children count as an advance on their share, unless the giver said otherwise (art. 1035 Civil Code).':'Gifts to children count as an advance on their share, unless the giver said otherwise.':J==='IE'?'A gift that set a child up for life counts as an advance on that child\'s share, unless the deceased said otherwise. It changes how the children divide their part, not what the spouse gets (Succession Act 1965, s. 63).':J==='IT'?'Gifts to children and spouse count as an advance on their share, unless the deceased said otherwise (collazione, art. 737 Civil Code).':J==='FR'?'Gifts to heirs count as an advance on their share, except those made "hors part successorale" (rapport, art. 843).':'Gifts to heirs count as an advance on their share, unless made "par préciput" (rapport, art. 843).');
    for(;;){const S=pool+co.reduce((a,i)=>a+c(i),0),t=co.reduce((a,i)=>a+lg.sh[i],0),bad=co.filter(i=>lg.sh[i]/t*S-c(i)<-1e-6);if(!bad.length||bad.length===co.length){co.forEach(i=>est[i]=Math.max(0,lg.sh[i]/t*S-c(i)));break}co=co.filter(i=>!bad.includes(i));why.push('Anyone who already received more than their share takes nothing further: they are assumed to keep the gift.')}
-  }else for(const i in lg.sh)est[i]=net*lg.sh[i]}
+  }else if(spC!==null)for(const i of co)est[i]=(net-spC)*lg.sh[i]/(1-q);
+  else for(const i in lg.sh)est[i]=net*lg.sh[i]}
  why.push(rs.why);
  if(ASK(s,J)==='time')why.unshift('What the couple bought during the marriage counts for half: the other half already belongs to the spouse. What the deceased owned before the wedding, inherited or received as a gift counts in full.');
  if(ASK(s,J)==='all')why.unshift('The couple shared everything: half counts, the other half already belongs to the spouse.');
