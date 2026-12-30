@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### A video
+
+- **The app in two minutes.** [A short video](https://giopas.github.io/inheritance-calculator-tool/video/) shows how the app works, from choosing the country to the taxes. It is in English, with captions. The families in it are invented and the voice is made by a computer. It is made again with every version.
+
 ## [0.4.5.1] — 2026-12-30 — A name for each gift
 
 You can give a name to each gift, go back to the first page or share the app from the result, and the part “If the survivor dies later” is simpler.

@@ -29,7 +29,7 @@ test('security: the GitHub workflows use fixed versions and the least access',()
   assert.match(t,/^permissions:\n  contents: read\n/m,f);assert.doesNotMatch(t,/pull_request_target|workflow_run|write-all|secrets\./,f);
   assert.doesNotMatch(t,/\$\{\{\s*github\.(?:event|head_ref|ref_name)/,f);for(const m of t.matchAll(/pip install (\S+)/g))assert.match(m[1],/==\d/,f);
   for(const m of t.matchAll(/^ +([a-z-]+): write/gm))write.push(f+' '+m[1])}
- assert.deepEqual(write.sort(),['pages.yml id-token','pages.yml pages','release.yml contents','wiki.yml contents'])});
+ assert.deepEqual(write.sort(),['pages.yml id-token','pages.yml pages','release.yml contents','release.yml contents','wiki.yml contents'])});
 test('security: no password, key, private address or personal folder in the repository',()=>{let files;try{files=execFileSync('git',['ls-files','-co','--exclude-standard'],{cwd,encoding:'utf8',stdio:['ignore','pipe','ignore']}).split('\n').filter(Boolean)}catch{return}
  const bad=new RegExp(['gh[pousr]_[A-Za-z0-9]{20}','github_pat'+'_','sk-'+'ant-','AKIA[0-9A-Z]{16}','BEGIN [A-Z ]*PRIVATE'+' KEY','/Users'+'/[a-z]','[A-Z]:\\\\Users'+'\\\\','[\\w.+-]+@(?:gmail|icloud|hotmail|outlook|yahoo|proton|libero)\\.'].join('|'),'i');
  for(const f of files){assert.doesNotMatch(f,/\.(?:env|pem|key|p12)$|^profil[eo]-.*\.json$|\.local\./,f);if(/\.(png|woff2)$/.test(f))continue;let t;try{t=read(f)}catch{continue}const m=t.match(bad);assert.equal(m&&f+': '+m[0].slice(0,12),null)}});

@@ -39,7 +39,8 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
 | `build.mjs` | Joins everything. `dist/` is what the web address serves: the page, `sw.js`, the manifest and the icons. `build/inheritance-calculator-tool.html` is the single file in each release, with none of these. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
-| `tests/` | Rules, golden cases, translations, browser. |
+| `tests/` | Rules, golden cases, translations, browser, video. |
+| `video/` | The presentation video: `script.toml` has all the words, `take_pictures.py` takes the pictures, `make_video.py` makes the video, `page/` is the page that plays it. |
 
 ## Engineering rules
 
@@ -108,7 +109,7 @@ Known and accepted: saved families are not encrypted in the browser, and any oth
 
 - Conventional Commits, one logical change each. Never `git add -A` blindly.
 - Never commit real names, real amounts, exported profiles, transcripts, personal paths or AI working folders.
-- To release: bump the version in `package.json`, move `[Unreleased]` to `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in `ROADMAP.md`, run every test and the security check, retake the pictures with `python3 tools/shots.py`, update `WORKPLAN.md`, then:
+- To release: bump the version in `package.json`, move `[Unreleased]` to `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in `ROADMAP.md`, run every test and the security check, retake the pictures with `python3 tools/shots.py`, reread and remake the video (see "The video"), update `WORKPLAN.md`, then:
 
   ```
   git status --short
@@ -117,6 +118,22 @@ Known and accepted: saved families are not encrypted in the browser, and any oth
 
 - **Every hand-over is a complete release.** Before giopas pushes, Claude does all the steps above in the working copy, shows the release note, says what is missing from the version, and gives one block of commands that covers the merge, the tag and the push. The tag publishes the release and the app. giopas can still push a branch alone, and decides when to release.
 - The release workflow tests, builds and publishes. If a test fails, nothing is released.
+
+## The video
+
+A two-minute video presents the app. The README links to it, `.../video/` plays it, and each release has the file. The video itself is never committed: GitHub makes it again for every version tag.
+
+At every new version, before the hand-over:
+
+1. Change the version in `package.json`. From then on `npm test`, and so every commit, fails until the video has been reread.
+2. Run `npm run video`. It builds the app, takes the pictures again and reads from the app the facts the video says, such as the shares and the taxes of the examples. It names each fact that has changed.
+3. Open `video/output/all-scenes.png` and reread every scene next to `video/script.toml` and the changelog of the version. The check knows only the facts listed in the script: a new feature worth a mention, a button with a new name or a clumsy sentence needs a reader.
+4. Correct `video/script.toml`. If a fact changed on purpose, correct its check in `video/take_pictures.py` too.
+5. Write the new version in `reread_for`, run `npm run video` again and watch the result in `video/output/`. Say in the hand-over what changed in the video, or that nothing did.
+
+The tests on GitHub read the same facts from the app (`python3 video/take_pictures.py --check`), so a version where the video says something the app no longer shows is not published. If the video cannot be made, for example because the voice service does not answer, the app and the release are published all the same with the last video, and the failed job can be run again.
+
+It needs Playwright, Pillow, edge-tts and ffmpeg, none of them part of the app. The voice is Microsoft's "Andrew": the text of `script.toml` is sent there, and nothing else. The pictures use only the example families, in private mode. The video says, as the app does, that it is made with AI, a rough estimate and not legal advice, and that no inheritance expert has checked the rules.
 
 ## The wiki
 

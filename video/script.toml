@@ -1,0 +1,118 @@
+# The words of the video. Change them here, then run: npm run video
+#
+# say      what the voice reads, also shown as captions
+# title, sub, points   what is written on the screen
+# pictures taken by take_pictures.py, which also knows how to retake them
+# checks   facts said in the scene, read again from the app every time.
+#          The video is not made if one of them has changed.
+#
+# reread_for: the version of the app these words were last reread for.
+# At every new version, reread each scene against the new pictures and the
+# changelog, correct what changed, then write the new version here.
+# npm test fails until it is the version in package.json.
+
+reread_for = "0.4.5.1"
+voice = "en-US-AndrewNeural"      # the voice of the earlier videos
+rate = "+0%"
+
+[spoken]                          # written one way, said another
+"AI" = "A I"
+
+[[scene]]
+kicker = "A FIRST IDEA, IN PLAIN WORDS"
+title = "When someone dies, who gets what?"
+sub = "A free page that answers in a few minutes."
+pictures = ["result", "start"]
+points = ["Free, with no adverts and no account", "Works on a phone or a computer"]
+say = "When someone dies, who gets what? The Inheritance Calculator Tool gives you a first idea in a few minutes, in plain words."
+checks = ["free"]
+
+[[scene]]
+kicker = "1 · THE COUNTRY"
+title = "Eight countries"
+sub = "Choose where the person normally lived."
+pictures = ["countries"]
+points = ["Not where they died, and not where the heirs live", "For Spain you choose the region too"]
+say = "First, choose the country where the person normally lived: Italy, Luxembourg, France, Germany, Spain, Portugal, England and Wales, or Ireland."
+checks = ["countries"]
+
+[[scene]]
+kicker = "2 · THE FAMILY"
+title = "Describe the family"
+sub = "The people, the home, the savings and the debts."
+pictures = ["examples", "family", "estate"]
+points = ["Seventeen invented families to start from", "Add past gifts and the will, if there is one"]
+say = "Then describe the family, the home, the savings and the debts. Or start from one of seventeen invented families, and change it to match yours."
+checks = ["examples"]
+
+[[scene]]
+kicker = "3 · WHO GETS WHAT"
+title = "The spouse does not always take everything"
+sub = "Married, no children, two siblings, no will, in Italy."
+pictures = ["result", "shares"]
+points = ["Two thirds to the spouse, one third to the siblings", "Below each result, the rule and its source"]
+say = "Take a married person with no children, in Italy. Many people think the spouse takes everything. With no will, a third goes to the brothers and sisters."
+checks = ["italy_siblings"]
+
+[[scene]]
+kicker = "4 · THE SAME FAMILY, EIGHT LAWS"
+title = "Cross a border and it changes"
+sub = "One view compares the same family in every country."
+pictures = ["compare"]
+points = ["Shares set by law, when there is no will", "The part you can leave to anyone"]
+say = "The same family, under eight laws. In Germany the siblings get a quarter. In the other six countries, the spouse comes first."
+checks = ["germany_siblings", "other_six"]
+
+[[scene]]
+kicker = "5 · THE WILL"
+title = "Does the will leave someone out?"
+sub = "Two children, €400,000, and all of it left to one of them."
+pictures = ["will_result", "will_alert"]
+points = ["In Italy, Child 2 can still claim €133,333", "The will stays valid: Child 2 must ask a court"]
+say = "Here, a will leaves everything to one of two children. The app warns you: in Italy, the other child can still claim a third."
+checks = ["left_out_child"]
+
+[[scene]]
+kicker = "6 · THE TAXES"
+title = "Taxes, step by step"
+sub = "Roughly how much each person would pay, and why."
+pictures = ["tax_steps"]
+points = ["What they receive, less the tax-free amount", "Then the rate, and where it is written"]
+say = "You also see roughly how much tax each person would pay, worked out step by step."
+checks = ["tax_italy"]
+
+[[scene]]
+kicker = "7 · A HOUSE ABROAD"
+title = "A house in another country"
+sub = "Someone who lived in Italy leaves a sister a house in France."
+pictures = ["abroad"]
+points = ["Tax in France: about €103,000", "Italy takes off €12,500, its own tax on that house"]
+say = "And a house in another country? You see the tax there, and what the country of residence takes off for it. For accounts and shares abroad, there is no figure."
+checks = ["abroad"]
+
+[[scene]]
+kicker = "8 · YOUR DATA"
+title = "What you enter stays with you"
+sub = "Nothing you enter leaves your browser."
+pictures = ["private", "paper"]
+points = ["Private mode saves nothing", "A clean copy to print, or to save as a PDF"]
+say = "Nothing you enter leaves your browser, and in private mode nothing is saved. When you are ready, print a clean copy to take to a notary."
+checks = ["private"]
+
+[[scene]]
+kicker = "PLEASE READ THIS FIRST"
+title = "A rough estimate, not legal advice"
+sub = "It is made with AI, and AI makes mistakes."
+pictures = ["about"]
+points = ["No inheritance expert has checked it so far", "There is no guarantee: ask a notary or a lawyer"]
+say = "Please remember: it is made with AI, and it is a rough estimate, not legal advice. So far, no inheritance expert has checked the rules of any country. Before you act, ask a notary or a lawyer."
+checks = ["notes"]
+
+[[scene]]
+kicker = "YOUR TURN"
+title = "Try it with an invented family"
+sub = "In English, Italian, French, German, Spanish and Portuguese."
+pictures = ["start"]
+points = ["giopas.github.io/inheritance-calculator-tool", "Found a mistake? The page helps you report it"]
+say = "Open it on your phone or your computer, in six languages. If you find a mistake, tell us: comments and corrections are welcome."
+checks = ["languages"]

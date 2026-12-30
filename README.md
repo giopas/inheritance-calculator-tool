@@ -1,8 +1,18 @@
+<p align="center"><img src="src/icons/icon-192.png" width="128" height="128" alt="Logo of the Inheritance Calculator Tool: a small family tree"></p>
+
 # Inheritance Calculator Tool
 
 When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for Italy, Luxembourg, France, Germany, Spain, Portugal, England and Wales, and Ireland.
 
 **Open it: https://giopas.github.io/inheritance-calculator-tool/**
+
+## See it in two minutes
+
+[![Watch the two-minute video: when someone dies, who gets what?](screenshots/video-poster.png)](https://giopas.github.io/inheritance-calculator-tool/video/)
+
+The picture opens a page that plays the video, in English with captions. To keep a copy or send it on: [the video](https://github.com/giopas/inheritance-calculator-tool/releases/latest/download/Inheritance_Calculator_Tool.mp4) (about 15 MB, made for a phone) or [the slides as a PDF](https://github.com/giopas/inheritance-calculator-tool/releases/latest/download/Inheritance_Calculator_Tool.pdf). Both are made again with every version.
+
+## What it is
 
 ![A family tree with each person's share](screenshots/02-family.png)
 

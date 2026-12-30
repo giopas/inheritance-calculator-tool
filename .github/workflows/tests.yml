@@ -37,3 +37,5 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: The page in a browser, in every language
         run: python tests/test_browser.py --parallel
+      - name: The video says what the app shows
+        run: python video/take_pictures.py --check

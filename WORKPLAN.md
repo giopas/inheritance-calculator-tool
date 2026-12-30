@@ -110,6 +110,7 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 31 Dec 2026 | A two-minute video in English presents the app: linked from the README, played at `.../video/`, attached to each release. Its words and pictures are reread at every version, and the tests stop a release that forgets it. The README shows the logo. Decided by giopas; the page and the tests by Claude, as in his other projects. |
 | 30 Dec 2026 | v0.4.4: all twelve points of the layout and working-method review. The start page follows the look, the menus replace the buttons for country and language at every width, and the chosen look is kept like the language, only next to saved families. The points by giopas, the details by Claude, giopas to confirm. |
 | 30 Dec 2026 | v0.4.5: only homes and land are taxed in a second country, not accounts or shares. The profile code has an optional password. The printed copy has page numbers. People, homes and items can have a name typed by the person: it goes into the printed copy, the file and the code, never into the shared link or a report. No button shares a result: only the PDF, or the family with a password, so “Copy summary” is gone. Private mode is the first choice, and a private family can be saved as a profile. Decided by giopas. |
 | 30 Dec 2026 | v0.4.5.1: gifts can have a name. “If the survivor dies later” counts only what comes from this estate, because what the survivor already owns is another calculation. Decided by giopas. The taxes of the second death are left out for the same reason: by Claude, giopas to confirm. |

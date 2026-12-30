@@ -3,11 +3,13 @@ name: pages
 # The app at https://<owner>.github.io/<repo>/, published on every version
 # tag. Needs the repository's Settings > Pages > Source set to
 # "GitHub Actions" (once). If a test fails, nothing is published.
+# The page that plays the presentation video is at .../video/. If the video
+# cannot be made, the app is published all the same, with the last video.
 
 on:
   push:
     tags: ["v*"]
-  workflow_dispatch:   # by hand: pick a tag
+  workflow_dispatch:   # by hand: pick a tag, or main
 
 permissions:
   contents: read
@@ -20,8 +22,12 @@ jobs:
   tests:
     uses: ./.github/workflows/tests.yml
 
+  video:
+    uses: ./.github/workflows/video.yml
+
   build:
-    needs: tests
+    needs: [tests, video]
+    if: ${{ !cancelled() && needs.tests.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -35,6 +41,28 @@ jobs:
         with:
           node-version: "22"
       - run: npm run build
+      - if: needs.video.result == 'success'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: video
+          path: made
+      - name: The page that plays the video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p made dist/video
+          [ -f made/Inheritance_Calculator_Tool.mp4 ] || for t in $(gh release list --repo "$GITHUB_REPOSITORY" --limit 10 --json tagName -q '.[].tagName'); do
+            gh release download "$t" --repo "$GITHUB_REPOSITORY" -p 'Inheritance_Calculator_Tool.*' -D made --clobber && break
+          done
+          if [ -f made/Inheritance_Calculator_Tool.mp4 ]; then
+            cp made/Inheritance_Calculator_Tool.mp4 dist/video/video.mp4
+            cp made/Inheritance_Calculator_Tool.pdf dist/video/slides.pdf
+            cp screenshots/video-poster.png dist/video/share.png
+            cp video/page/index.html dist/video/index.html
+            if [ -f made/poster.jpg ]; then cp made/poster.jpg dist/video/; else cp screenshots/video-poster.png dist/video/poster.jpg; fi
+          else
+            rmdir dist/video; echo "::warning::There is no video yet: the page that plays it is left out."
+          fi
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
@@ -42,6 +70,7 @@ jobs:
 
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}   # also when the video failed
     runs-on: ubuntu-24.04
     permissions:
       pages: write

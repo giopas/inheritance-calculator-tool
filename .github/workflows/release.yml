@@ -2,7 +2,8 @@ name: release
 
 # On a version tag: test, build the one HTML file and publish the release,
 # titled and written by tools/release_notes.py from that version's section
-# of CHANGELOG.md. If a test fails, nothing is released.
+# of CHANGELOG.md. If a test fails, nothing is released. The presentation video
+# is attached afterwards: a problem with it does not touch the release.
 
 on:
   push:
@@ -42,3 +43,35 @@ jobs:
         run: |
           TITLE="$(python3 tools/release_notes.py "$GITHUB_REF_NAME" --out notes.md)"
           gh release create "$GITHUB_REF_NAME" files/* --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes-file notes.md --latest
+
+  video:
+    needs: tests
+    uses: ./.github/workflows/video.yml
+
+  attach:
+    needs: [publish, video]
+    if: ${{ !cancelled() && needs.publish.result == 'success' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write   # to add the video to the release
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - id: made
+        if: needs.video.result == 'success'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: video
+          path: made
+      - name: Add the video and the slides to the release
+        run: |
+          mkdir -p made
+          if [ ! -f made/Inheritance_Calculator_Tool.mp4 ]; then
+            # the links in the README always point to the newest release, so it borrows the video of the one before
+            for t in $(gh release list --repo "$GITHUB_REPOSITORY" --limit 10 --json tagName -q '.[].tagName'); do
+              gh release download "$t" --repo "$GITHUB_REPOSITORY" -p 'Inheritance_Calculator_Tool.*' -D made --clobber && break
+            done
+            echo "::warning::The video of this version could not be made: the last one is used. Run the failed jobs again."
+          fi
+          gh release upload "$GITHUB_REF_NAME" made/Inheritance_Calculator_Tool.mp4 made/Inheritance_Calculator_Tool.pdf --repo "$GITHUB_REPOSITORY" --clobber
