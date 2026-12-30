@@ -466,7 +466,7 @@ class Page(unittest.TestCase):
         box = lambda x: pg.locator(x).first.bounding_box(); self.assertLess(box("#paper .chart")["y"], box("#paper .note")["y"]); self.assertGreater(box("#paper .chart")["height"], 120); self.assertEqual(self.errors, [])
 
     def test_the_paper_copy_lists_only_the_sources_of_the_country_and_region(self):
-        src = json.loads((pathlib.Path(URL[7:]).parent.parent / "sources.json").read_text())
+        src = json.loads((pathlib.Path(__file__).resolve().parent.parent / "sources.json").read_text())
         pg = self.open("en"); self.new(pg)
         def urls(): pg.evaluate("dispatchEvent(new Event('beforeprint'))"); return set(pg.locator("#paper .url").all_text_contents())
         for law in LAWS:
