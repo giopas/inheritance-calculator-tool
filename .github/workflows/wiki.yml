@@ -1,0 +1,49 @@
+name: wiki
+
+# wiki/ in this repository is the wiki. When it changes on main, this copies
+# it to GitHub's wiki, which is a separate git repository. One way and total:
+# a page edited or added on the wiki itself is overwritten. The wiki must
+# exist first: Settings > General > Features > Wikis, then save one page.
+# Same method as Song Notation Tool.
+
+on:
+  push:
+    branches: [main]
+    paths: ["wiki/**", ".github/workflows/wiki.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wiki
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: The pages match the rules
+        run: npm test
+      - name: Get the wiki
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" wiki-repo || {
+            echo "::error::There is no wiki yet. Open the Wiki tab, save a first page, then run this workflow again."; exit 1; }
+      - name: Copy the pages and publish
+        run: |
+          find wiki-repo -maxdepth 1 -name '*.md' -delete
+          cp wiki/*.md wiki-repo/
+          cd wiki-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "The wiki is already up to date."; exit 0; }
+          git commit -m "Update from ${GITHUB_SHA::7}"
+          git push

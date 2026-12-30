@@ -25,7 +25,7 @@
 {"J": "LU", "t": "Gifts as an advance, and who gives back first", "ref": "Code civil, art. 843 et 920-930", "k": "D"},
 {"J": "*", "t": "Applicable law", "ref": "Reg. (EU) 650/2012, art. 21-22", "k": "L", "url": "https://www.legislation.gov.uk/eur/2012/650/chapter/III"},
 {"J": "FR", "t": "Shares with children", "ref": "Service Public, F36739; Code civil, art. 757", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36739", "k": "U", "a": ["757"]},
-{"J": "FR", "t": "Shares without children", "ref": "Service Public, F1272; Code civil, art. 757-1", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1272", "k": "U"},
+{"J": "FR", "t": "Shares without children", "ref": "Service Public, F1272; Code civil, art. 757-1", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1272", "k": "U", "a": ["757-1", "757-2"]},
 {"J": "FR", "t": "Protected share of children and spouse", "ref": "Code civil, art. 913 et 914-1", "k": "D"},
 {"J": "FR", "t": "What spouses can leave each other", "ref": "Code civil, art. 1094-1", "k": "D"},
 {"J": "FR", "t": "Gifts as an advance, and who gives back first", "ref": "Code civil, art. 843 et 920-923", "k": "D"},

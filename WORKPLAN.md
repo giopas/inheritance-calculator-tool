@@ -51,6 +51,7 @@ Checks waiting for giopas:
 | 29 Dec 2026 | Usable by chosen people without publishing it. |
 | 29 Dec 2026 | English and French added; sources and error reports in the app. |
 | 30 Dec 2026 | The app is a small public service. It says that it is made with AI, that there is no guarantee, and invites cases and new countries. |
+| 30 Dec 2026 | The wiki lives in `wiki/`, is up to date at every commit, and is published from `main`. |
 | 30 Dec 2026 | The first release is v0.1.0. |
 | 30 Dec 2026 | Everything people read is in plain language: the app in its three languages, the release notes and the documents. |
 | 30 Dec 2026 | No reference to the podcast. The app has example families instead. |

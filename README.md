@@ -39,6 +39,12 @@ It is inspired by
 project that explains how public money is spent in Italy and shows the source
 of every number. No code or data comes from it.
 
+## Learn more
+
+The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a
+guide to the app in English, Italian and French, the rules of each country in
+tables, and the legal words explained simply.
+
 ## You can help
 
 - **Report a mistake.** A wrong rule, figure or translation.

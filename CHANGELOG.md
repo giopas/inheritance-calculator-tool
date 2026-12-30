@@ -44,6 +44,10 @@ few minutes, in plain words.
 - **Start from an example.** Twelve ready-made families, such as a married
   couple with two children, an unmarried couple, or a couple with no children
   and a father-in-law.
+- **Read the rules.** The
+  [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) shows them
+  in tables, country by country, with a guide to the app and simple
+  definitions.
 
 ### Your data stays with you
 

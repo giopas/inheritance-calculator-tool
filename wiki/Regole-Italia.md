@@ -1,0 +1,100 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Regole sull'eredità: Italia
+
+> Un'idea approssimativa, non un parere legale. Fatto con l'intelligenza artificiale, non controllato da un avvocato o un notaio.
+
+Questa pagina è ricavata dal codice dell'app, quindi mostra sempre le regole che l'app usa.
+
+## Chi eredita senza testamento
+
+| Famiglia | Chi riceve che cosa | La regola |
+| --- | --- | --- |
+| Coniuge e un figlio | Coniuge: 1/2<br>Figli: 1/2 | Coniuge e un figlio dividono a metà (art. 581 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano. |
+| Coniuge e due figli | Coniuge: 1/3<br>Figli: 2/3 | Al coniuge va 1/3, ai figli in parti uguali i 2/3 (art. 581 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano. |
+| Coniuge e tre figli | Coniuge: 1/3<br>Figli: 2/3 | Al coniuge va 1/3, ai figli in parti uguali i 2/3 (art. 581 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano. |
+| Coniuge, senza figli, due genitori | Coniuge: 2/3<br>Genitori o nonni: 1/3 | Al coniuge vanno 2/3. Il resto va a genitori (o nonni) e fratelli, con almeno 1/4 dell'eredità ai genitori (art. 582 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-ii/art582.html) |
+| Coniuge, senza figli, un genitore | Coniuge: 2/3<br>Genitori o nonni: 1/3 | Al coniuge vanno 2/3. Il resto va a genitori (o nonni) e fratelli, con almeno 1/4 dell'eredità ai genitori (art. 582 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-ii/art582.html) |
+| Coniuge, senza figli, un fratello o una sorella | Coniuge: 2/3<br>Fratelli: 1/3 | Al coniuge vanno 2/3. Il resto va a genitori (o nonni) e fratelli, con almeno 1/4 dell'eredità ai genitori (art. 582 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-ii/art582.html) |
+| Solo il coniuge | Coniuge: tutto | Senza figli, genitori, nonni né fratelli, va tutto al coniuge (art. 583 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/) |
+| Un figlio | Figli: tutto | Senza coniuge, tutto ai figli in parti uguali (art. 566 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano. |
+| Due figli | Figli: tutto | Senza coniuge, tutto ai figli in parti uguali (art. 566 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano. |
+| Tre figli | Figli: tutto | Senza coniuge, tutto ai figli in parti uguali (art. 566 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano. |
+| Convivente e due figli | Figli: tutto | Senza coniuge, tutto ai figli in parti uguali (art. 566 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Se ci sono figli, genitori e fratelli non ereditano.<br>Il convivente non eredita per legge, solo per testamento. Se la casa era del defunto può restarci per un periodo limitato (L. 76/2016). |
+| Convivente e un fratello o una sorella | Fratelli: tutto | Va tutto ai fratelli (art. 570 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>Il convivente non eredita per legge, solo per testamento. Se la casa era del defunto può restarci per un periodo limitato (L. 76/2016). |
+| Due genitori, un fratello o una sorella | Genitori o nonni: 2/3<br>Fratelli: 1/3 | Genitori e fratelli dividono in parti uguali, ma ai genitori va almeno la metà (art. 571 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/) |
+| Un fratello e uno con un solo genitore in comune | Fratelli: tutto | Va tutto ai fratelli (art. 570 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/)<br>I fratelli con un solo genitore in comune ricevono la metà degli altri (artt. 570 e 571 c.c.). [↗](https://miolegale.it/successione-quote-ereditarie/) |
+| Nessuno | – | Nessun parente può ereditare: va tutto allo Stato (art. 586 c.c.). |
+
+## Che cosa la legge protegge
+
+Ciò che un testamento non può togliere ai familiari stretti, e ciò che si può lasciare a chiunque.
+
+| Famiglia | Protetto | Libero | La regola |
+| --- | --- | --- | --- |
+| Coniuge e un figlio | Coniuge: 1/3<br>Figli: 1/3 | 1/3 | Quote protette (legittima): 1/3 al coniuge, 1/3 al figlio. L'altro 1/3 è libero (art. 542 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Coniuge e due figli | Coniuge: 1/4<br>Figli: 1/2 | 1/4 | Quote protette (legittima): 1/4 al coniuge, 1/2 ai figli insieme. L'altro 1/4 è libero (art. 542 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Coniuge e tre figli | Coniuge: 1/4<br>Figli: 1/2 | 1/4 | Quote protette (legittima): 1/4 al coniuge, 1/2 ai figli insieme. L'altro 1/4 è libero (art. 542 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Coniuge, senza figli, due genitori | Coniuge: 1/2<br>Genitori o nonni: 1/4 | 1/4 | Quote protette (legittima): 1/2 al coniuge, 1/4 ai genitori o ai nonni. L'altro 1/4 è libero (art. 544 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Coniuge, senza figli, un genitore | Coniuge: 1/2<br>Genitori o nonni: 1/4 | 1/4 | Quote protette (legittima): 1/2 al coniuge, 1/4 ai genitori o ai nonni. L'altro 1/4 è libero (art. 544 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Coniuge, senza figli, un fratello o una sorella | Coniuge: 1/2 | 1/2 | Quota protetta (legittima) del coniuge: 1/2 (art. 540 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Solo il coniuge | Coniuge: 1/2 | 1/2 | Quota protetta (legittima) del coniuge: 1/2 (art. 540 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Un figlio | Figli: 1/2 | 1/2 | Quota protetta (legittima) del figlio unico: 1/2 (art. 537 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Due figli | Figli: 2/3 | 1/3 | Quota protetta (legittima) dei figli: 2/3 insieme. L'altro 1/3 è libero (art. 537 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Tre figli | Figli: 2/3 | 1/3 | Quota protetta (legittima) dei figli: 2/3 insieme. L'altro 1/3 è libero (art. 537 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Convivente e due figli | Figli: 2/3 | 1/3 | Quota protetta (legittima) dei figli: 2/3 insieme. L'altro 1/3 è libero (art. 537 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Convivente e un fratello o una sorella | niente | tutto | Qui nessuno ha una quota protetta: con un testamento si può lasciare tutto a chiunque. I fratelli non sono mai protetti. |
+| Due genitori, un fratello o una sorella | Genitori o nonni: 1/3 | 2/3 | Quota protetta (legittima) dei genitori o dei nonni: 1/3 (art. 538 c.c.). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) |
+| Nessuno | niente | tutto | Qui nessuno ha una quota protetta: con un testamento si può lasciare tutto a chiunque. I fratelli non sono mai protetti. |
+
+## Imposte
+
+Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono state donazioni prima.
+
+| Chi riceve | 100.000 € | 300.000 € | 1.000.000 € | 2.000.000 € |
+| --- | --- | --- | --- | --- |
+| Coniuge | 0 € | 0 € | 0 € | 40.000 € |
+| Figlio | 0 € | 0 € | 0 € | 40.000 € |
+| Fratello o sorella | 0 € | 12.000 € | 54.000 € | 114.000 € |
+| Amico, per testamento | 8.000 € | 24.000 € | 80.000 € | 160.000 € |
+
+## Testamento o donazione
+
+| Tema | Testamento | Donazione |
+| --- | --- | --- |
+| Quando ha effetto | Solo alla morte. Si può sempre cambiare o annullare. | Subito, e di regola non si torna indietro. |
+| Forma | Scritto a mano, datato e firmato (olografo), oppure fatto dal notaio (pubblico, segreto). | Dal notaio, con due testimoni, salvo i doni di poco valore. |
+| Quota protetta (legittima) | Va rispettata. Se non lo è, il testamento vale finché nessuno va dal giudice. | Contano anche le donazioni: donare in vita non aggira la quota protetta. |
+| Imposte | Coniuge, figli e genitori: 4% oltre 1 milione di euro a testa. Fratelli: 6% oltre 100.000 €. Altri parenti: 6%. Tutti gli altri: 8%. | Stesse aliquote e stesse soglie esenti. Donazioni ed eredità hanno ciascuna la propria soglia. |
+| Casa | Imposte ipotecaria 2% e catastale 1%, o 200 € ciascuna con prima casa. | Stesse imposte. Dal 18 dicembre 2025 chi compra una casa ricevuta in dono da altri non rischia più di doverla restituire: l'erede protetto può chiedere solo denaro. |
+| Accordi tra eredi in anticipo | Vietati (patti successori, art. 458 c.c.). | Un'eccezione: l'accordo per passare l'azienda di famiglia (patto di famiglia). |
+
+## Che cosa l'app non calcola
+
+- La casa e gli altri immobili si possono lasciare a una persona solo in blocco, non uno per uno. Uso a vita lasciato per testamento, trust e assicurazioni vita non sono calcolati.
+- Un ente benefico è contato come esente da imposte. Vale solo per gli enti riconosciuti.
+- Non sono calcolati: la soglia esente di 1,5 milioni per eredi con disabilità grave, i titoli di Stato esenti e le agevolazioni per le imprese.
+- Il coniuge separato a cui il giudice ha dato la colpa della separazione (addebito) non eredita: scegli "Nessuno". Può avere solo un assegno, se già riceveva gli alimenti.
+- Le donazioni fatte in vita sono trattate come anticipo solo se non c'è un testamento.
+- Dal 2027 le regole fiscali passano in una nuova legge, con le stesse aliquote e soglie esenti. Resta da controllare il testo finale della legge di bilancio 2027.
+
+## Fonti
+
+| Regola | Dove | Stato |
+| --- | --- | --- |
+| Quote senza testamento | [Codice civile, artt. 565-586](https://miolegale.it/successione-quote-ereditarie/) | Fonte secondaria |
+| Coniuge con genitori o fratelli | [Codice civile, art. 582](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-ii/art582.html) | Testo di legge |
+| Quote protette e quota libera | [Codice civile, artt. 536-544](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art542.html) | Testo di legge |
+| Che cosa si conta: patrimonio, debiti e donazioni | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Testo di legge |
+| Valore di mercato degli immobili | [Cassazione 26011/2026](https://brocardi.it/notizie-giuridiche/successione-puoi-chiedere-quota-alta-tuoi-fratelli-valutando-case/7518.html) | Fonte secondaria |
+| Chi restituisce per primo se una quota protetta non è rispettata | [Codice civile, artt. 553-559](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art555.html) | Testo di legge |
+| Donazioni come anticipo sulla quota (collazione) | [Codice civile, art. 737](https://leggeinchiaro.it/articolo-556-codice-civile/) | Fonte secondaria |
+| Diritto di abitazione del coniuge | [Codice civile, art. 540](https://www.unipa.it/dipartimenti/di.gi./specializzazioni/professionilegali/.content/documenti/540.pdf) | Fonte secondaria |
+| Eredi minorenni | [Codice civile, artt. 320 e 471](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-v/sezione-i/art471.html) | Testo di legge |
+| Comprare una casa che era stata donata | [L. 182/2025, art. 44](https://www.dirittobancario.it/art/sulla-riforma-dellazione-di-restituzione-verso-i-terzi-acquirenti-di-immobili-donati/) | Fonte secondaria |
+| Aliquote e soglie esenti | [D.lgs. 346/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/novita-fiscali-2027-successioni-donazioni-registro/) | Fonte secondaria |
+| Esenzione per enti non profit | [D.lgs. 346/1990, art. 3](https://temi.camera.it/leg19/post/particolari-regimi-di-esenzione-dall-imposta-di-successione-e-donazione.html) | Fonte ufficiale |
+| Imposte ipotecaria e catastale | D.lgs. 347/1990 | Da confermare |
+| Diritti del convivente sulla casa | L. 76/2016 | Da confermare |
+| Testo finale della manovra 2027 | 29.12.2026 | Da confermare |
+| Legge applicabile | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
+| Regno Unito: immobili e altri beni | Common law | Da confermare |

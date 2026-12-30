@@ -98,7 +98,7 @@ class Page(unittest.TestCase):
             pg = self.open(lang); self.assertIn(ai if lang != "en" else "Made with AI", pg.inner_text("#start"))
             self.new(pg); pg.click(f"header [data-lang={lang}]"); t = pg.inner_text("#about")
             self.assertIn(ai, t); self.assertIn(resp, t)
-            self.assertEqual(pg.locator("#about a:visible").count(), 3)
+            self.assertEqual(pg.locator("#about a:visible").count(), 4)
 
     def test_choice_of_law_needs_the_nationality(self):
         pg = self.open(); self.new(pg); pg.select_option("#resi", "FR"); pg.select_option("#sc", "GB")

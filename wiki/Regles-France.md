@@ -1,0 +1,142 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Règles de succession: France
+
+> Une idée approximative, pas un avis juridique. Fait avec l'intelligence artificielle, non vérifié par un avocat ou un notaire.
+
+Cette page est tirée du code de l'application : elle montre donc toujours les règles utilisées.
+
+## Qui hérite sans testament
+
+| Famille | Qui reçoit quoi | La règle |
+| --- | --- | --- |
+| Conjoint et un enfant | Le conjoint garde l'usage de toute la succession à vie.<br>Enfants : tout | Le conjoint garde l'usage de toute la succession à vie (usufruit) ; les enfants en sont propriétaires (nue-propriété, art. 757). Il peut choisir à la place 1/4 en propriété. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Conjoint et deux enfants | Le conjoint garde l'usage de toute la succession à vie.<br>Enfants : tout | Le conjoint garde l'usage de toute la succession à vie (usufruit) ; les enfants en sont propriétaires (nue-propriété, art. 757). Il peut choisir à la place 1/4 en propriété. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Conjoint et trois enfants | Le conjoint garde l'usage de toute la succession à vie.<br>Enfants : tout | Le conjoint garde l'usage de toute la succession à vie (usufruit) ; les enfants en sont propriétaires (nue-propriété, art. 757). Il peut choisir à la place 1/4 en propriété. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Conjoint et deux enfants, dont un d'avant | Conjoint : 1/4<br>Enfants : 3/4 | Il y a des enfants d'une autre union : le conjoint reçoit 1/4 en propriété et ne peut pas choisir l'usage à vie (art. 757). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Conjoint, sans enfants, deux parents | Conjoint : 1/2<br>Parents ou grands-parents : 1/2 | Sans enfants, 1/4 à chaque parent vivant et le reste au conjoint (art. 757-1). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Conjoint, sans enfants, un parent | Conjoint : 3/4<br>Parents ou grands-parents : 1/4 | Sans enfants, 1/4 à chaque parent vivant et le reste au conjoint (art. 757-1). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Conjoint, sans enfants, un frère ou une sœur | Conjoint : tout | Sans enfants ni parents, tout va au conjoint, qui passe avant les frères et sœurs (art. 757-2). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Conjoint seul | Conjoint : tout | Sans enfants ni parents, tout va au conjoint, qui passe avant les frères et sœurs (art. 757-2). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Un enfant | Enfants : tout | Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Deux enfants | Enfants : tout | Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Trois enfants | Enfants : tout | Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas. |
+| Partenaire non marié et deux enfants | Enfants : tout | Les enfants héritent à parts égales. Les parents et les frères et sœurs n'héritent pas.<br>Le partenaire n'hérite pas de par la loi, même enregistré : seulement par testament. |
+| Partenaire non marié et un frère ou une sœur | Frères et sœurs : tout | Tout va aux frères et sœurs ou, s'ils sont décédés, à leurs enfants.<br>Le partenaire n'hérite pas de par la loi, même enregistré : seulement par testament. |
+| Deux parents, un frère ou une sœur | Parents ou grands-parents : 1/2<br>Frères et sœurs : 1/2 | 1/4 à chaque parent vivant, le reste aux frères et sœurs. |
+| Un frère et un demi-frère | Frères et sœurs : tout | Tout va aux frères et sœurs ou, s'ils sont décédés, à leurs enfants.<br>Les demi-frères et demi-sœurs ont les mêmes droits que les autres. |
+| Personne | – | Aucun héritier : la succession va à l'État. |
+
+## Ce que la loi protège
+
+Ce qu'un testament ne peut pas retirer aux proches, et ce qu'on peut laisser à n'importe qui.
+
+| Famille | Protégé | Libre | La règle |
+| --- | --- | --- | --- |
+| Conjoint et un enfant | Enfants : 1/2 | 1/2 | Part protégée des enfants (réserve héréditaire) : 1/2 (art. 913). Le conjoint n'a pas de part protégée. |
+| Conjoint et deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. |
+| Conjoint et trois enfants | Enfants : 3/4 | 1/4 | Part protégée des enfants (réserve héréditaire) : 3/4 (art. 913). Le conjoint n'a pas de part protégée. |
+| Conjoint, sans enfants, deux parents | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
+| Conjoint, sans enfants, un parent | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
+| Conjoint, sans enfants, un frère ou une sœur | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
+| Conjoint seul | Conjoint : 1/4 | 3/4 | Sans enfants ni petits-enfants, la part protégée du conjoint est de 1/4 (art. 914-1). Les parents et les frères et sœurs n'en ont pas. |
+| Un enfant | Enfants : 1/2 | 1/2 | Part protégée des enfants (réserve héréditaire) : 1/2 (art. 913). Le conjoint n'a pas de part protégée. |
+| Deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. |
+| Trois enfants | Enfants : 3/4 | 1/4 | Part protégée des enfants (réserve héréditaire) : 3/4 (art. 913). Le conjoint n'a pas de part protégée. |
+| Partenaire non marié et deux enfants | Enfants : 2/3 | 1/3 | Part protégée des enfants (réserve héréditaire) : 2/3 (art. 913). Le conjoint n'a pas de part protégée. |
+| Partenaire non marié et un frère ou une sœur | rien | tout | Sans enfants ni petits-enfants, personne n'a de part protégée : un testament peut tout laisser à n'importe qui, même en écartant conjoint et parents. |
+| Deux parents, un frère ou une sœur | rien | tout | Sans enfants ni petits-enfants, personne n'a de part protégée : un testament peut tout laisser à n'importe qui, même en écartant conjoint et parents. |
+| Personne | rien | tout | Sans enfants ni petits-enfants, personne n'a de part protégée : un testament peut tout laisser à n'importe qui, même en écartant conjoint et parents. |
+
+## Impôts
+
+Impôt si une seule personne reçoit toute la succession, en argent, sans donation auparavant.
+
+| Qui reçoit | 100 000 € | 300 000 € | 1 000 000 € | 2 000 000 € |
+| --- | --- | --- | --- | --- |
+| Conjoint | 0 € | 0 € | 0 € | 0 € |
+| Enfant | 0 € | 38 194 € | 212 962 € | 617 394 € |
+| Frère ou sœur | 35 388 € | 125 388 € | 440 388 € | 890 388 € |
+| Ami, par testament | 59 044 € | 179 044 € | 599 044 € | 1 199 044 € |
+
+### Tranches de l'impôt
+
+Les tranches s'appliquent à ce qui reste après le seuil exonéré.
+
+**Enfants et parents**
+
+| Valeur | Taux |
+| --- | --- |
+| Jusqu'à 8 072 € | 5% |
+| Jusqu'à 12 109 € | 10% |
+| Jusqu'à 15 932 € | 15% |
+| Jusqu'à 552 324 € | 20% |
+| Jusqu'à 902 838 € | 30% |
+| Jusqu'à 1 805 677 € | 40% |
+| Au-delà de 1 805 677 € | 45% |
+
+**Frères et sœurs**
+
+| Valeur | Taux |
+| --- | --- |
+| Jusqu'à 24 430 € | 35% |
+| Au-delà de 24 430 € | 45% |
+
+### Valeur de l'usage à vie
+
+En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
+
+| Âge | Valeur |
+| --- | --- |
+| 18–20 | 90% |
+| 21–30 | 80% |
+| 31–40 | 70% |
+| 41–50 | 60% |
+| 51–60 | 50% |
+| 61–70 | 40% |
+| 71–80 | 30% |
+| 81–90 | 20% |
+| 91+ | 10% |
+
+## Testament ou donation
+
+| Sujet | Testament | Donation |
+| --- | --- | --- |
+| Prise d'effet | Seulement au décès. On peut toujours le modifier ou l'annuler. | Immédiatement, et en règle générale on ne revient pas en arrière. |
+| Forme | Écrit à la main (olographe), ou fait chez le notaire (authentique, mystique). | Chez le notaire. L'argent et les biens meubles peuvent simplement être remis (don manuel), mais il faut les déclarer. |
+| Part protégée | Protège les enfants et petits-enfants et, s'il n'y en a pas, le conjoint. | Les donations comptent aussi : donner de son vivant ne contourne pas la part protégée. |
+| Impôts | Zéro pour le conjoint et le partenaire de Pacs. Enfants : 100 000 € exonérés chacun, puis de 5 à 45 %. Frères et sœurs : 15 932 €, puis 35 et 45 %. Tiers : 60 %. | Mêmes taux. Les abattements se renouvellent tous les 15 ans : 100 000 € par enfant, 80 724 € pour le conjoint ou partenaire de Pacs. |
+| Logement | 20 % de moins sur la valeur taxable si le conjoint, le partenaire de Pacs ou un enfant mineur y habite aussi. | Donner le logement en gardant son usage à vie (donation de la nue-propriété) réduit la valeur taxée, selon l'âge. |
+| Protection du conjoint | Un testament peut laisser au conjoint l'une de ces trois choses : la part libre en propriété plus l'usage du reste à vie ; 1/4 en propriété et l'usage de 3/4 ; ou l'usage de tout. | La même chose peut se faire chez le notaire par une donation entre époux qui prend effet au décès (donation au dernier vivant). |
+
+## Ce que l'application ne calcule pas
+
+- Le logement et les autres immeubles se laissent chacun en bloc à une personne. Les contrats de mariage où tout est commun, les sociétés et l'assurance-vie ne sont pas gérés.
+- Sans enfants ni parents, la moitié des biens reçus des parents par succession ou donation revient aux frères et sœurs (art. 757-3) : ce n'est pas calculé.
+- Si un seul parent est vivant et qu'il n'y a pas de frères et sœurs, les grands-parents de l'autre branche peuvent avoir la moitié : ce n'est pas calculé.
+- Pour les neveux et nièces qui héritent par la loi, on utilise l'abattement du frère ou de la sœur, partagé entre eux.
+- Les héritiers handicapés et les frères et sœurs vivant ensemble ont des règles plus favorables, non calculées.
+- Les droits de donation ne tiennent pas compte des exonérations spéciales sur l'argent, qui changent en 2027.
+- Les autres parents paient 55 % jusqu'au quatrième degré (les cousins germains, par exemple), comme ici, et 60 % s'ils sont plus éloignés.
+
+## Sources
+
+| Règle | Où | État |
+| --- | --- | --- |
+| Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
+| Parts avec enfants | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Source officielle |
+| Parts sans enfants | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Source officielle |
+| Part protégée des enfants et du conjoint | Code civil, art. 913 et 914-1 | À confirmer |
+| Ce que les époux peuvent se laisser | Code civil, art. 1094-1 | À confirmer |
+| Donations comme avance, et qui rend en premier | Code civil, art. 843 et 920-923 | À confirmer |
+| Délai pour demander la part protégée | Code civil, art. 921 | À confirmer |
+| Logement : droits du conjoint | Code civil, art. 763 et 764 | À confirmer |
+| Partenaire de Pacs | Code civil, art. 515-6 et 763 | À confirmer |
+| Immeubles en indivision | Code civil, art. 815-5-1 | À confirmer |
+| Droits de succession : seuils et taux | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
+| Droits de donation : seuils et taux | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Source officielle |
+| Valeur de l'usage à vie, selon l'âge | CGI, art. 669 | À confirmer |
+| Abattement de 20 % sur le logement | [BOFiP; CGI, art. 764 bis](https://bofip.impots.gouv.fr/export/pdf/2627) | Source officielle |
+| Biens en France et loi étrangère | Code civil, art. 913 | À confirmer |
+| Budget 2027 : droits de succession inchangés | Loi de finances pour 2027 | À confirmer |
+| Impôt de ceux qui prennent la place d'un parent | CGI, art. 779 | À confirmer |
+| Royaume-Uni : immeubles et autres biens | Common law | À confirmer |

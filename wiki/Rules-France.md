@@ -1,0 +1,142 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Inheritance rules: France
+
+> A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.
+
+This page is made from the app's own code, so it always shows the rules the app uses.
+
+## Who inherits without a will
+
+| Family | Who gets what | The rule |
+| --- | --- | --- |
+| Spouse and one child | The spouse can use the whole estate for life.<br>Children: everything | The spouse can use the whole estate for life (usufruit); the children own it (nue-propriété, art. 757). The spouse can choose to own 1/4 instead. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse and two children | The spouse can use the whole estate for life.<br>Children: everything | The spouse can use the whole estate for life (usufruit); the children own it (nue-propriété, art. 757). The spouse can choose to own 1/4 instead. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse and three children | The spouse can use the whole estate for life.<br>Children: everything | The spouse can use the whole estate for life (usufruit); the children own it (nue-propriété, art. 757). The spouse can choose to own 1/4 instead. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse and two children, one from before | Spouse: 1/4<br>Children: 3/4 | There are children from another relationship: the spouse gets 1/4 to own, and cannot choose the use for life instead (art. 757). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse, no children, both parents | Spouse: 1/2<br>Parents or grandparents: 1/2 | With no children, 1/4 to each living parent and the rest to the spouse (art. 757-1). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Spouse, no children, one parent | Spouse: 3/4<br>Parents or grandparents: 1/4 | With no children, 1/4 to each living parent and the rest to the spouse (art. 757-1). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Spouse, no children, one brother or sister | Spouse: everything | With no children or parents, everything goes to the spouse, who comes before the siblings (art. 757-2). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| Spouse only | Spouse: everything | With no children or parents, everything goes to the spouse, who comes before the siblings (art. 757-2). [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) |
+| One child | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit. |
+| Two children | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit. |
+| Three children | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit. |
+| Unmarried partner and two children | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit.<br>A partner does not inherit by law, even if registered: only under a will. |
+| Unmarried partner and one brother or sister | Siblings: everything | Everything goes to the siblings or, if they have died, to their children.<br>A partner does not inherit by law, even if registered: only under a will. |
+| Both parents, one brother or sister | Parents or grandparents: 1/2<br>Siblings: 1/2 | 1/4 to each living parent, the rest to the siblings. |
+| Brother or sister and a half-sibling | Siblings: everything | Everything goes to the siblings or, if they have died, to their children.<br>Half-siblings have the same rights as the others. |
+| Nobody | – | No heir: the estate goes to the State. |
+
+## What the law protects
+
+What a will cannot take away from close family, and what can be left to anyone.
+
+| Family | Protected | Free to leave | The rule |
+| --- | --- | --- | --- |
+| Spouse and one child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. |
+| Spouse and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. |
+| Spouse and three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. |
+| Spouse, no children, both parents | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
+| Spouse, no children, one parent | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
+| Spouse, no children, one brother or sister | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
+| Spouse only | Spouse: 1/4 | 3/4 | With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none. |
+| One child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. |
+| Two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. |
+| Three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. |
+| Unmarried partner and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. |
+| Unmarried partner and one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Both parents, one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Nobody | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+
+## Tax
+
+Tax if one person receives the whole estate, in cash, and there were no gifts before.
+
+| Who receives | €100,000 | €300,000 | €1,000,000 | €2,000,000 |
+| --- | --- | --- | --- | --- |
+| Spouse | €0 | €0 | €0 | €0 |
+| Child | €0 | €38,194 | €212,962 | €617,394 |
+| Brother or sister | €35,388 | €125,388 | €440,388 | €890,388 |
+| Friend, by will | €59,044 | €179,044 | €599,044 | €1,199,044 |
+
+### Tax bands
+
+The bands apply to what is left after the tax-free amount.
+
+**Children and parents**
+
+| Value | Rate |
+| --- | --- |
+| Up to €8,072 | 5% |
+| Up to €12,109 | 10% |
+| Up to €15,932 | 15% |
+| Up to €552,324 | 20% |
+| Up to €902,838 | 30% |
+| Up to €1,805,677 | 40% |
+| Above €1,805,677 | 45% |
+
+**Brothers and sisters**
+
+| Value | Rate |
+| --- | --- |
+| Up to €24,430 | 35% |
+| Above €24,430 | 45% |
+
+### Value of the use for life
+
+As a part of the full value, by age of the person who has the use.
+
+| Age | Value |
+| --- | --- |
+| 18–20 | 90% |
+| 21–30 | 80% |
+| 31–40 | 70% |
+| 41–50 | 60% |
+| 51–60 | 50% |
+| 61–70 | 40% |
+| 71–80 | 30% |
+| 81–90 | 20% |
+| 91+ | 10% |
+
+## Will or gift
+
+| Topic | Will | Gift |
+| --- | --- | --- |
+| When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
+| Form | Written by hand (olographe), or made with a notary (authentique, mystique). | Signed at a notary's. Cash and movable things can simply be handed over (don manuel), but must be declared. |
+| Protected share | Protects children and grandchildren and, if there are none, the spouse. | Gifts count too: giving things away in one's lifetime does not get around the protected share. |
+| Tax | Zero for a spouse or Pacs partner. Children: €100,000 tax-free each, then 5 to 45%. Siblings: €15,932, then 35 and 45%. Unrelated people: 60%. | Same rates. The tax-free amounts renew every 15 years: €100,000 per child, €80,724 for a spouse or Pacs partner. |
+| Home | 20% off the taxable value if the spouse, Pacs partner or a minor child also lives there. | Giving away the home while keeping its use for life (donation de la nue-propriété) lowers the taxed value, depending on age. |
+| Protecting the spouse | A will can leave the spouse one of three things: the free share outright plus the use of the rest for life; 1/4 outright and the use of 3/4; or the use of everything. | The same can be done at a notary's with a gift between spouses that takes effect on death (donation au dernier vivant). |
+
+## What the app leaves out
+
+- The home and the other property can each go to one person as a whole. Marriage contracts where everything is shared, companies and life insurance are not handled.
+- With no children or parents, half of the assets inherited or received from the parents goes back to the siblings (art. 757-3): this is not calculated.
+- If only one parent is alive and there are no siblings, grandparents on the other side may get half: this is not calculated.
+- For nephews and nieces who inherit by law, the sibling's tax-free amount is used, divided among them.
+- Heirs with a disability and siblings who lived together have more favourable rules, which are not calculated.
+- Gift tax does not include the special exemptions for cash, which change in 2027.
+- Other relatives pay 55% up to the fourth degree (first cousins, for example), as here, and 60% if more distant.
+
+## Sources
+
+| Rule | Where | State of the check |
+| --- | --- | --- |
+| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Shares with children | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Official source |
+| Shares without children | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Official source |
+| Protected share of children and spouse | Code civil, art. 913 et 914-1 | To be confirmed |
+| What spouses can leave each other | Code civil, art. 1094-1 | To be confirmed |
+| Gifts as an advance, and who gives back first | Code civil, art. 843 et 920-923 | To be confirmed |
+| Time limit to ask for the protected share | Code civil, art. 921 | To be confirmed |
+| Home: rights of the spouse | Code civil, art. 763 et 764 | To be confirmed |
+| Pacs partner | Code civil, art. 515-6 et 763 | To be confirmed |
+| Jointly owned property | Code civil, art. 815-5-1 | To be confirmed |
+| Inheritance tax: thresholds and rates | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
+| Gift tax: thresholds and rates | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Official source |
+| Value of the use for life, by age | CGI, art. 669 | To be confirmed |
+| 20% reduction on the home | [BOFiP; CGI, art. 764 bis](https://bofip.impots.gouv.fr/export/pdf/2627) | Official source |
+| Assets in France and foreign law | Code civil, art. 913 | To be confirmed |
+| 2027 budget: inheritance tax unchanged | Loi de finances pour 2027 | To be confirmed |
+| Tax for those who take a parent's place | CGI, art. 779 | To be confirmed |
+| United Kingdom: buildings, land and everything else | Common law | To be confirmed |

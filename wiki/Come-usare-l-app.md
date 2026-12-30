@@ -1,0 +1,61 @@
+# Come usare l'app
+
+[English](How-to-use-the-app) · [Français](Utiliser-l-application)
+
+L'app è una pagina web. Non c'è niente da installare e non serve registrarsi.
+Ciò che scrivi non viene inviato a nessuno.
+
+> Fatta con l'intelligenza artificiale. Dà un'idea approssimativa, non un
+> parere legale. Prima di agire, chiedi a un notaio o a un avvocato.
+
+## 1. Scegli il Paese
+
+Scegli il Paese di cui vuoi usare la legge. Di norma è quello in cui la persona
+viveva per ultimo. La pagina passa alla lingua di quella legge. Puoi cambiare
+lingua in alto.
+
+## 2. Salva la famiglia, oppure no
+
+- Scrivi un nome e premi “Crea e salva qui”. La famiglia resta in questo
+  browser, su questo dispositivo.
+- Oppure premi “Usa in modalità privata”. Niente viene salvato, e tutto
+  sparisce quando chiudi la pagina.
+
+## 3. Descrivi la famiglia
+
+Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo:
+
+- “La famiglia”: il partner, i figli, i genitori, i fratelli.
+- “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano
+  cifre approssimative.
+- “Le donazioni già fatte”: le donazioni importanti del passato. In alcuni
+  Paesi contano come anticipo.
+- “Il testamento”: spunta “C'è un testamento” per provarne uno.
+
+## 4. Leggi il risultato
+
+- L'**albero** in alto mostra la quota di ciascuno.
+- Ogni **barra** mostra quanto riceve una persona. La tacca segna la parte che
+  la legge protegge.
+- “Imposte stimate” dà un'idea delle imposte di ciascuno.
+- “Perché questo risultato” indica la regola, con un link quando c'è.
+- Se qualcuno riceve meno di quanto la legge protegge, lo dice un riquadro
+  rosso.
+
+Più in basso trovi “La stessa famiglia sotto quattro leggi” e “Quale legge si
+applica?”.
+
+## 5. Sposta una famiglia su un altro dispositivo
+
+1. Premi “Profili e Paese”.
+2. Premi “Esporta” accanto alla famiglia. Ottieni un file.
+3. Sull'altro dispositivo apri l'app e scegli quel file sotto “Hai ricevuto un
+   profilo?”.
+
+Chiunque apra il file può leggerlo.
+
+## Se qualcosa non torna
+
+In fondo all'app c'è “Segnala un errore o proponi qualcosa”. Oppure
+[scrivi su GitHub](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose),
+anche in italiano. La pagina è pubblica: non scrivere mai nomi o importi veri.

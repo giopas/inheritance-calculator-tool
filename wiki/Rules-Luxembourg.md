@@ -1,0 +1,137 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Inheritance rules: Luxembourg
+
+> A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.
+
+This page is made from the app's own code, so it always shows the rules the app uses.
+
+## Who inherits without a will
+
+| Family | Who gets what | The rule |
+| --- | --- | --- |
+| Spouse and one child | The spouse can use the shared home for life.<br>Children: everything | The spouse can use the shared home and its furniture for life (usufruct); the children own them (art. 767-1). This applies by itself if the spouse makes no choice within 3 months and 40 days. [↗](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse and two children | The spouse can use the shared home for life.<br>Children: everything | The spouse can use the shared home and its furniture for life (usufruct); the children own them (art. 767-1). This applies by itself if the spouse makes no choice within 3 months and 40 days. [↗](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse and three children | The spouse can use the shared home for life.<br>Children: everything | The spouse can use the shared home and its furniture for life (usufruct); the children own them (art. 767-1). This applies by itself if the spouse makes no choice within 3 months and 40 days. [↗](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html)<br>The children inherit in equal parts. Parents and siblings do not inherit. |
+| Spouse, no children, both parents | Spouse: everything | With no children, the spouse inherits everything, ahead of parents and siblings. |
+| Spouse, no children, one parent | Spouse: everything | With no children, the spouse inherits everything, ahead of parents and siblings. |
+| Spouse, no children, one brother or sister | Spouse: everything | With no children, the spouse inherits everything, ahead of parents and siblings. |
+| Spouse only | Spouse: everything | With no children, the spouse inherits everything, ahead of parents and siblings. |
+| One child | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit. |
+| Two children | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit. |
+| Three children | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit. |
+| Unmarried partner and two children | Children: everything | The children inherit in equal parts. Parents and siblings do not inherit.<br>A partner does not inherit by law, even if registered: only under a will. |
+| Unmarried partner and one brother or sister | Siblings: everything | Everything goes to the siblings or, if they have died, to their children.<br>A partner does not inherit by law, even if registered: only under a will. |
+| Both parents, one brother or sister | Parents or grandparents: 1/2<br>Siblings: 1/2 | 1/4 to each living parent, the rest to the siblings. |
+| Brother or sister and a half-sibling | Siblings: everything | Everything goes to the siblings or, if they have died, to their children. |
+| Nobody | – | No heir: the estate goes to the State. |
+
+## What the law protects
+
+What a will cannot take away from close family, and what can be left to anyone.
+
+| Family | Protected | Free to leave | The rule |
+| --- | --- | --- | --- |
+| Spouse and one child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Spouse and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Spouse and three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Spouse, no children, both parents | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Spouse, no children, one parent | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Spouse, no children, one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Spouse only | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| One child | Children: 1/2 | 1/2 | Children's réserve héréditaire: 1/2 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Three children | Children: 3/4 | 1/4 | Children's réserve héréditaire: 3/4 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Unmarried partner and two children | Children: 2/3 | 1/3 | Children's réserve héréditaire: 2/3 (art. 913). The spouse has no reserved share. [↗](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) |
+| Unmarried partner and one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Both parents, one brother or sister | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+| Nobody | nothing | everything | With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents. |
+
+## Tax
+
+Tax if one person receives the whole estate, in cash, and there were no gifts before.
+
+| Who receives | €100,000 | €300,000 | €1,000,000 | €2,000,000 |
+| --- | --- | --- | --- | --- |
+| Spouse | €0 | €0 | €0 | €0 |
+| Child | €0 | €0 | €0 | €0 |
+| Brother or sister | €9,600 | €39,600 | €162,000 | €384,000 |
+| Friend, by will | €24,000 | €99,000 | €405,000 | €960,000 |
+
+### Surcharge
+
+The tax goes up by this much, depending on the amount received.
+
+| Value | Surcharge |
+| --- | --- |
+| Up to €10,000 | +0% |
+| Up to €20,000 | +10% |
+| Up to €30,000 | +20% |
+| Up to €40,000 | +30% |
+| Up to €50,000 | +40% |
+| Up to €75,000 | +50% |
+| Up to €100,000 | +60% |
+| Up to €150,000 | +70% |
+| Up to €200,000 | +80% |
+| Up to €250,000 | +90% |
+| Up to €380,000 | +120% |
+| Up to €500,000 | +130% |
+| Up to €620,000 | +140% |
+| Up to €750,000 | +150% |
+| Up to €870,000 | +160% |
+| Up to €1,000,000 | +170% |
+| Up to €1,250,000 | +180% |
+| Up to €1,500,000 | +190% |
+| Up to €1,750,000 | +200% |
+| Above €1,750,000 | +220% |
+
+### Value of the use for life
+
+As a part of the full value, by age of the person who has the use.
+
+| Age | Value |
+| --- | --- |
+| 18–19 | 90% |
+| 20–29 | 80% |
+| 30–39 | 70% |
+| 40–49 | 60% |
+| 50–59 | 50% |
+| 60–69 | 40% |
+| 70–79 | 30% |
+| 80–89 | 20% |
+| 90+ | 10% |
+
+## Will or gift
+
+| Topic | Will | Gift |
+| --- | --- | --- |
+| When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
+| Form | Written by hand (olographe), or made with a notary (authentique, mystique). | Signed at a notary's. Courts also accept movable things simply handed over (don manuel). |
+| Protected share | Protects only children and grandchildren. The spouse can be left out. | Gifts count towards the protected share, as in Italy. |
+| Tax | Nothing for children and parents on the share the law gives them, nor for a spouse or a partner of 3 years. On anything more, children pay 2.5% or 5% plus a surcharge. | Paid straight away: 1.8% to children (2.4% if on top of their share), 4.8% to a spouse, 6% to siblings, 14.4% to unrelated people. |
+| Home | No tax between parents and children on the share set by law. | 1% more to register the new owner (transcription). In Luxembourg City a surcharge of half the tax may apply, but not for single-family houses, among others. |
+| Protecting the spouse | A will can leave the spouse the free share outright, plus the use of the rest for life. | Another way: a marriage contract where everything is shared and goes to the survivor (communauté universelle). |
+
+## What the app leaves out
+
+- The home and the other property can each go to one person as a whole. Marriage contracts where everything goes to the survivor, companies and life insurance are not handled.
+- Children from another relationship can object if the marriage contract gives the spouse more than the law allows between spouses (art. 1527).
+- The value of the use for life depends on age, using the scale for registration tax. It is only a rough guide.
+- All half-siblings are assumed to share the same parent with the deceased.
+- Property outside Luxembourg is not taxed here, but usually is in the country where it is located.
+- Luxembourg City's surcharge on gifts is not included.
+
+## Sources
+
+| Rule | Where | State of the check |
+| --- | --- | --- |
+| Shares without a will and the spouse's choice | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html) | Official source |
+| Protected share of the children | [Guichet.lu; Code civil, art. 913](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) | Official source |
+| Order of heirs and advance agreements | [e-Justice](https://e-justice.europa.eu/pdf-export/2369_fr) | Official source |
+| What spouses can leave each other, and half-siblings | [Code civil, art. 1094](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
+| Inheritance tax: base rates | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Official source |
+| Inheritance tax: surcharges | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
+| Gift tax and value of the use for life | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
+| Children from another relationship and marriage contracts | Code civil, art. 1527; Trib. Luxembourg, TAL-2024-06186 | To be confirmed |
+| Gifts as an advance, and who gives back first | Code civil, art. 843 et 920-930 | To be confirmed |
+| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| United Kingdom: buildings, land and everything else | Common law | To be confirmed |

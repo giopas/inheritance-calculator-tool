@@ -1,0 +1,100 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Example families
+
+The ready-made families in the app, and what each person receives under the four laws. The amounts are invented.
+
+## Married, two children
+
+The most common family. Switch country at the top and see how much the spouse's part changes.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse: use of everything for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 |
+
+## Unmarried couple with children
+
+Without a will everything goes to the children and nothing to the partner. Tick “There is a will” and choose “Maximum to” the partner to see how much can be left.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 £250,000<br>Child 2 £250,000 |
+
+## Married, no children, one father-in-law
+
+The father of the person who died is the father-in-law of the surviving spouse. In Italy and France the two of them share the estate. In Luxembourg and England the spouse takes everything. The surviving spouse's own parents never inherit.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Spouse or civil union partner €333,333<br>Parent 1 €166,667 | Spouse €500,000 | Spouse €375,000<br>Parent 1 €125,000 | Spouse or civil partner £500,000 |
+
+## Married, no children, two siblings
+
+Many people think the spouse takes everything. In Italy a third goes to the siblings, unless a will says otherwise. In the other three countries the spouse comes first.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Spouse or civil union partner €333,333<br>Sibling 1 €83,333<br>Sibling 2 €83,333 | Spouse €500,000 | Spouse €500,000 | Spouse or civil partner £500,000 |
+
+## Unmarried couple, no children
+
+Without a will the partner gets nothing: everything goes to the parents and siblings of the person who died. Try a will that leaves the partner as much as possible.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Parent 1 €166,667<br>Parent 2 €166,667<br>Sibling 1 €166,667 | Parent 1 €125,000<br>Parent 2 €125,000<br>Sibling 1 €250,000 | Parent 1 €125,000<br>Parent 2 €125,000<br>Sibling 1 €250,000 | Parent 1 £250,000<br>Parent 2 £250,000 |
+
+## Widowed parent, three children
+
+The three children share equally. The home then belongs to all three together, which can make selling it hard.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 £150,000<br>Child 2 £150,000<br>Child 3 £150,000 |
+
+## A child has already died
+
+One child is alive. The other has died, leaving two children: they take their parent's place and split that half.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 £200,000<br>Grandchild A1 £100,000<br>Grandchild A2 £100,000 |
+
+## Remarried, children from before
+
+The new spouse and the children of the first relationship inherit together. In France the spouse then gets a quarter and cannot choose to use the whole estate for life.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €125,000<br>Child 1 €187,500<br>Child 2 €187,500 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 |
+
+## A gift to one child only
+
+Child 1 received 100,000 five years earlier. In Italy, Luxembourg and France it counts as an advance, so Child 1 now gets less. In England it does not count.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Spouse or civil union partner €200,000<br>Child 1 €100,000<br>Child 2 €200,000 | Spouse: use of the home for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 |
+
+## Home to the spouse, cash to the children
+
+With this will the home has one owner and is not shared with children under 18. It works if the cash is enough for the children's protected share, where there is one.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Spouse or civil union partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse or civil partner £250,000<br>Child 1 £125,000<br>Child 2 £125,000 |
+
+## A will that leaves out a child
+
+Everything is left to Child 1. In Italy, Luxembourg and France Child 2 can still claim a protected share. In England there is none, but Child 2 can ask a court for a fair part.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Child 1 €400,000 | Child 1 €400,000 | Child 1 €400,000 | Child 1 £400,000 |
+
+## Two properties, two children
+
+One home each, and the cash makes up the difference. No property is shared, so each child can sell without asking the other.
+
+| Italy | Luxembourg | France | England and Wales |
+| --- | --- | --- | --- |
+| Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 £300,000<br>Child 2 £300,000 |

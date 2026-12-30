@@ -6,6 +6,7 @@
   "description": "Inheritance calculator for Italy, Luxembourg, France, and England and Wales",
   "scripts": {
     "build": "node build.mjs",
+    "wiki": "node tools/make-wiki.mjs",
     "test": "node --test \"tests/*.test.mjs\""
   },
   "config": {

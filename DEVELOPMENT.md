@@ -38,6 +38,7 @@ rule behind it. A wrong figure is worse than a missing feature.
 | `src/i18n.json` | English sentence, then Italian and French. |
 | `sources.json` | Each rule's source and its state. |
 | `build.mjs` | Joins everything into `dist/index.html`. |
+| `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
 | `tests/` | Rules, golden cases, translations, browser. |
 
 ## Engineering rules
@@ -88,6 +89,23 @@ rule behind it. A wrong figure is worse than a missing feature.
 
 - The release workflow tests, builds and publishes. If a test fails, nothing
   is released.
+
+## The wiki
+
+`wiki/` in this repository is the wiki. GitHub keeps wikis in a separate git
+repository, so `.github/workflows/wiki.yml` copies the folder there whenever it
+changes on `main`. A change made on the wiki itself is overwritten.
+
+It is up to date at every commit, in three ways:
+
+- The pages with rules, examples and sources are made from the app's own code
+  by `npm run wiki`. The commit hook in `.githooks` runs it. Turn it on once per
+  clone: `git config core.hooksPath .githooks`.
+- `npm test` fails if one of those pages does not match the code, if a link
+  between pages leads nowhere, or if a guide names a button the app does not
+  have.
+- The guides, definitions and feedback pages are written by hand. A commit that
+  changes how the app works also changes them, in all three languages.
 
 ## Plain language
 

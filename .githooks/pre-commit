@@ -1,0 +1,5 @@
+#!/bin/sh
+# Keeps the wiki in step with the rules on every commit.
+# Turn it on once per clone:  git config core.hooksPath .githooks
+command -v node >/dev/null || { echo "Node.js is missing: the wiki was not refreshed. npm test will check it."; exit 0; }
+node tools/make-wiki.mjs && git add wiki
