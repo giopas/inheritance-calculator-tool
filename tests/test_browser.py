@@ -404,11 +404,12 @@ class Page(unittest.TestCase):
         bad = '"><img src=x onerror="window.bad=1"><script>window.bad=1</script>'
         f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
         s = {k: bad for k in ("J", "part", "kids", "home", "age", "reg", "opt", "aH", "aI", "ex", "prev", "act", "pc", "ca", "cl", "wh", "wm", "wd", "hx")}
-        s.update(dons=[{"to": "F1", "val": bad, "mode": bad, "y": bad, "a": bad, "nuda": True}, {"to": bad, "val": 1}], will={bad: 50, "__proto__": 5}, hasW=True, kids=2, props=[{"v": bad, "cad": bad, "w": bad, "to": bad}, bad])
+        s.update(dons=[{"to": "F1", "val": bad, "mode": bad, "y": bad, "a": bad, "nuda": True}, {"to": bad, "val": 1}], will={bad: 50, "__proto__": 5}, hasW=True, kids=2, props=[{"v": bad, "cad": bad, "w": bad, "to": bad, "ds": bad, "ow": bad, "tp": bad}, bad], nm={"home": bad, "F1": bad, "t0": bad}, items=[{"v": 5, "k": "ob", "to": "F1", "nm": bad, "ds": bad, "ow": bad, "tp": bad}], how=bad, htp=bad, hd=bad, sb={"F1": bad, bad: "ch", "C": "ch"})
         f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": bad, "s": s}))
         pg = self.open("en"); before = pg.locator("script").count(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf")
         pg.click("#plist [data-a=ren]"); pg.click("#plist [data-a=rs]"); self.again(pg)
         for law in reversed(LAWS): pg.select_option("#law", law)
+        pg.evaluate("window.print=()=>0"); pg.locator("#draft [data-dp]").last.click(); self.assertIn("<img", pg.text_content("#paper")); self.assertEqual(pg.locator("#paper img").count(), 0)
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.wait_for_timeout(100)
         self.assertEqual((pg.locator("img").count(), pg.locator("script").count(), pg.evaluate("window.bad ?? null")), (0, before, None)); self.assertEqual(self.errors, [])
 
@@ -521,6 +522,35 @@ class Page(unittest.TestCase):
         pg = self.open("de"); self.new(pg, law="DE"); pg.select_option("#part", "spouse"); pg.set_viewport_size({"width": 340, "height": 700}); pg.wait_for_timeout(100)
         self.assertIn("Zugewinngemeinschaft", pg.inner_text("#regR .full")); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 340)
 
+    def will(self, law="IT", lang="it-IT"):  # a couple, two children, a home and two single things in a will
+        pg = self.open(lang); self.new(pg, law=law); pg.evaluate("window.print=()=>dispatchEvent(new Event('beforeprint'))"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.fill("#mov", "300000"); pg.check("#hasW")
+        for i, (v, n, d, to) in enumerate((("5000", "Vaso", "azzurro, in salotto", "T"), ("2000", "Anello", "", "F2"))): pg.click("#addI"); pg.fill(f"#iv{i}", v); pg.fill(f"#im{i}", n); pg.fill(f"#is{i}", d); pg.select_option(f"#it{i}", to)
+        pg.select_option("#aH", "F1"); [pg.fill(f'[data-p="{i}"]', n) for i, n in (("C", "60"), ("F1", "10"), ("F2", "30"))]; return pg
+
+    def test_the_list_and_the_draft_will(self):
+        pg = self.will(); t = pg.inner_text("#draft")
+        for x in ("Vaso", "azzurro, in salotto", "607.000", "Lascio a ______ (Figlio 2), mio figlio / mia figlia", "Anello", "Nomino eredi di tutto il resto", "copialo tutto a mano", "Luogo e data"): self.assertIn(x, t)
+        self.assertEqual(pg.locator("#draft .x2").count(), 0)  # one language: the official one is the one on the screen
+        pg.evaluate("document.getElementById('nmD').open=true"); pg.fill("#nm-F2", "Anna"); self.assertIn("Lascio a Anna, mio figlio / mia figlia", pg.inner_text("#draft"))
+        pg.select_option("#sb-F2", "ch"); self.assertIn("Se Anna muore prima di me, prendono il suo posto i suoi figli", pg.inner_text("#draft"))
+        pg.reload(); self.again(pg); self.assertEqual((pg.input_value("#sb-F2"), pg.input_value("#is0")), ("ch", "azzurro, in salotto")); self.assertIn("Se Anna muore", pg.inner_text("#draft")); self.assertEqual(self.errors, [])
+
+    def test_the_draft_in_two_languages_and_on_paper(self):
+        pg = self.will("DE", "fr"); head = pg.inner_text("#draft .hd"); self.assertIn("Deutsch", head); self.assertIn("Français", head); t = pg.inner_text("#draft .x2"); self.assertIn("Als Erben für alles Übrige", t); self.assertIn("Je lègue à", t)
+        pg.click("[data-dp=draft]"); self.assertIn("Cette page ne fait pas partie du testament", pg.text_content("#paper")); last = pg.text_content("#paper .pg"); self.assertIn("Ich widerrufe", last); self.assertNotIn("Je ", last); self.assertNotIn("Inheritance", last)
+        pg.evaluate("dispatchEvent(new Event('afterprint'))"); pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertEqual(pg.locator("#paper .pg").count(), 0)  # the ordinary copy comes back
+        pg.evaluate("dispatchEvent(new Event('afterprint'))"); pg.click("[data-dp=list]"); self.assertIn("Vaso", pg.text_content("#paper")); self.assertEqual(pg.locator("#paper .dw").count(), 0); self.assertEqual(self.errors, [])
+
+    def test_a_shared_home_in_england_asks_how_it_is_shared(self):
+        pg = self.will("GB", "en"); pg.select_option("#how", "dk"); self.assertIn("Not calculated", pg.inner_text("#rT")); self.assertIn("cannot write the draft", pg.inner_text("#draft"))
+        pg.select_option("#how", "jt"); self.assertIn("The other owner", pg.inner_text("#draft")); self.assertIn("left out of the shares", pg.inner_text("#alerts")); self.assertNotIn("my home", pg.inner_text("#draft .dw"))
+        pg.select_option("#how", "tc"); self.assertIn("only my part of my home", pg.inner_text("#draft .dw")); self.assertIn("two witnesses", pg.inner_text("#draft .dw")); self.assertEqual(self.errors, [])
+
+    def test_a_suggested_change_respects_the_protected_shares(self):
+        pg = self.open("en"); self.new(pg); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#home", "100000"); pg.fill("#mov", "100000"); pg.click("#draft [data-dw]"); self.assertTrue(pg.is_checked("#hasW"))
+        for i, to in enumerate(("T", "F1")): pg.click("#addI"); pg.fill(f"#iv{i}", "60000"); pg.select_option(f"#it{i}", to)
+        pg.select_option("#aH", "F1"); self.assertTrue(pg.locator("#draft .low").count()); b = pg.locator("#draft [data-mv]"); self.assertTrue(b.count()); b.first.click(); self.assertEqual(pg.locator("#draft [data-mv], #draft table .low").count(), 0); self.assertEqual(self.errors, [])
+
     def walk(self, lang, part=1):  # in two halves, so that they run side by side
         random.seed(3 + part); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
@@ -550,9 +580,11 @@ class Page(unittest.TestCase):
             if pg.locator("#px input").count() and random.random() < .3: x = pg.locator("#px input").nth(random.randrange(pg.locator("#px input").count())); x.click() if x.get_attribute("type") == "checkbox" else x.fill("20000")
             if pg.locator("[data-z]").count() and random.random() < .5: pg.locator("[data-z]").nth(random.randrange(pg.locator("[data-z]").count())).fill("40")
             if pg.is_visible("#ca"): pg.select_option("#ca", index=random.randrange(20)); pg.select_option("#cl", index=random.randrange(8))
-            for x in ("#reg", "#wh", "#wm", "#wd", "#pw0", "#pt0", "#liv", "#aH", "#wuh", "#ik0", "#iw0", "#it0", "#lt0"):
+            for x in ("#reg", "#wh", "#wm", "#wd", "#pw0", "#pt0", "#liv", "#aH", "#wuh", "#ik0", "#iw0", "#it0", "#lt0", "#how", "#htp", "#po0", "#px0", "#io0", "#ix0", "#sb-C", "#sb-F1"):
                 if pg.is_visible(x) and random.random() < .5: pg.select_option(x, index=random.randrange(pg.locator(x + " option").count()))
             if random.random() < .3: pg.locator(".tip:visible").nth(random.randrange(pg.locator(".tip:visible").count())).click()
+            if pg.locator("#draft [data-mv]").count() and random.random() < .3: pg.locator("#draft [data-mv]").first.click()
+            if random.random() < .2 and pg.locator("#draft [data-dp]").count(): pg.evaluate("window.print=()=>0"); pg.locator("#draft [data-dp]").last.click(); pg.evaluate("dispatchEvent(new Event('afterprint'))")
             if random.random() < .2 and pg.locator("#dm0").count(): pg.select_option("#dm0", index=random.randrange(pg.locator("#dm0 option").count()))
             if random.random() < .3: pg.evaluate("dispatchEvent(new Event('beforeprint'))")
             for x in ("#act", "#tnrb", "#wusu", "#two", "#lo0", "#dc0"):

@@ -400,6 +400,83 @@ Every heir is counted as aged 21 or over and with little property of their own, 
 | Home | In many regions 95% or more of the value is tax-free for close family, if they keep it for some years. | The rules for giving a home change from region to region. Ask before signing. |
 | Protecting the spouse | The law often gives the spouse the use of part of the estate for life, not ownership. A will can add the free share. | Spouses can give each other property, but the gift can count towards the protected shares. |
 
+## Good to know about wills
+
+### Civil Code (most of Spain)
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (art. 688). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- After the death, a will written by hand must be taken to a notary within 5 years (art. 689). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- A person from another country can write this will in their own language (art. 688). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- If a child was forgotten and not left out on purpose, the naming of the heirs can fall (art. 814). The draft names the children who get nothing. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- For the protected share, what counts is the value on the day of the death, not today's (art. 818). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- If someone you name dies before you and the will says nothing, their children do not take their place: what you left them goes with the rest (arts. 766, 888). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- If you sell or give away something, its line in the will has no effect, even if it comes back to you (art. 869). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- If you leave someone a thing that you and your spouse own together, that person may receive money instead of the thing (art. 1380). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- A mortgage on a home you leave to someone is paid by the heirs, unless the will says otherwise (art. 867). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Two people cannot make one will together (art. 669). Each needs their own. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+
+### Catalonia
+
+- A will made without a notary is valid only if you write all of it by hand, with the place and the date, and sign it (art. 421-17). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- After the death, a will written by hand must be taken to a notary within 4 years (art. 421-19). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- A will that names no heir is not valid here, with few exceptions (arts. 422-1, 423-1). Say who gets everything else. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- For the protected share, what counts is the value on the day of the death, not today's (art. 451-5). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- If someone you name for one thing dies before you, it goes to the others named for it, or stays with the heir (art. 462-3). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- If you sell or give away something, its line in the will has no effect. If it was taken from you, for example by the State, what you received for it can take its place (art. 427-37). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- If a thing belongs to several people, only your part passes (art. 427-24). The draft says so. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+- After a divorce, what you left to your former spouse has no effect (art. 422-13). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+
+### Aragon
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (art. 408). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- Naming a child anywhere in the will is enough to show that you did not forget them (arts. 503-508). [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- If someone you name dies before you and the will says nothing, their children take their place only if that person descends from you, or was your brother or sister (art. 336). [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- If you leave someone a thing that you and your spouse own together, that person may receive money instead of the thing (art. 238). [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- If you sell something before the death: we did not find the rule on its line in the will.
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+
+### Navarre
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (leyes 190, 191). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- After the death, a will written by hand must be taken to a notary within 5 years (leyes 190, 191). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- Your children must be named in the will, at least for the symbolic protected share, unless they receive something else (leyes 267-269). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- If someone you name dies before you and the will says nothing: we did not read the whole rule here, so say in the will what should happen.
+- If you sell or give away something, its line in the will has no effect. If it was taken from you, for example by the State, what you received for it can take its place (ley 252). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+
+### Basque Country
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (Código Civil, art. 688). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- After the death, a will written by hand must be taken to a notary within 5 years (Código Civil, art. 689). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- If someone you name dies before you and the will says nothing: we did not read the whole rule here, so say in the will what should happen.
+- If you sell something before the death: we did not find the rule on its line in the will.
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+
+### Galicia
+
+- We could not confirm that a will written by hand is valid under these rules: this information is missing. Make it with a notary.
+- For the protected share, what counts is the value on the day of the death, not today's (art. 244). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563)
+- If a thing belongs to several people, only your part passes (arts. 205-207). The draft says so. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563)
+- If someone you name dies before you and the will says nothing: we did not read the whole rule here, so say in the will what should happen.
+- If you sell something before the death: we did not find the rule on its line in the will.
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+
+### Mallorca and Menorca
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (art. 52; Código Civil, art. 688). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001)
+- A will that names no heir is not valid here, with few exceptions (arts. 14, 65). Say who gets everything else. [↗](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001)
+- If someone you name dies before you and the will says nothing: we did not read the whole rule here, so say in the will what should happen.
+- If you sell something before the death: we did not find the rule on its line in the will.
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+
+### Ibiza and Formentera
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (Código Civil, art. 688). A printed page with your signature is not valid. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- If someone you name dies before you and the will says nothing: we did not read the whole rule here, so say in the will what should happen.
+- If you sell something before the death: we did not find the rule on its line in the will.
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+
 ## What the app leaves out
 
 - The seven sets of rules on family land and assets that go back to the family they came from (troncalidad) are not calculated.
@@ -442,6 +519,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -509,3 +588,11 @@ The same explanations open in the app with the “?” buttons.
 | Civil Code: single items, shares, dying together | [Código Civil, arts. 33, 393, 746, 765, 821, 869, 882](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Legal text |
 | Property in this country of someone who lived abroad | [Ley 29/1987, artículo 7 y disposición adicional segunda](https://www.hacienda.gob.es/DocLeyes/onlinelt/c06.01.1987.12.18.ley.29.sucesiones_te_23157.htm) | Legal text |
 | Tax paid abroad and how it is taken off | [Ley 29/1987, artículo 23](https://www.hacienda.gob.es/DocLeyes/onlinelt/c06.01.1987.12.18.ley.29.sucesiones_te_23157.htm) | Legal text |
+| Draft will: the rules together | [Código Civil, arts. 660, 668, 669, 687-695, 764-774, 814-847, 861-891, 912, 982-986, 1056, 1079, 1379, 1380](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Legal text |
+| Draft will: form | [Código Civil, arts. 688, 689](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Legal text |
+| Draft will: the rules together | [Ley 10/2008, arts. 421-1 a 427-40, 451-5 a 451-23, 462-1, 462-3](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533) | Legal text |
+| Draft will: the rules together | [Decreto Legislativo 1/2011, arts. 238, 267, 334-336, 408-417, 465-508](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007) | Legal text |
+| Draft will: the rules together | [Ley 1/1973, leyes 188-199, 215-221, 242-252, 267-269, 300, 312, 313](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330) | Legal text |
+| Draft will: the rules together | [Ley 5/2015, arts. 19-24, 48-58, 127-145](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8273) | Legal text |
+| Draft will: the rules together | [Ley 2/2006, arts. 183-189, 205-207, 243-251](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563) | Legal text |
+| Draft will: the rules together | [Decreto Legislativo 79/1990, arts. 14-24, 42-52, 65, 69, 81](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001) | Legal text |

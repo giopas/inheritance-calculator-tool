@@ -68,10 +68,23 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 | Home | The extra threshold shrinks if the estate is above £2 million. | If you go on living there without paying a market rent, it is still taxed as part of the estate. |
 | Protecting the spouse | Thresholds not used by the first spouse pass to the second. | Gifts between spouses resident in the United Kingdom are exempt. |
 
+## Good to know about wills
+
+- You can print the draft and sign it in front of two witnesses who are present together. Then they sign it in front of you (Wills Act 1837, s. 9). [↗](https://legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9)
+- Do not choose as a witness anyone named in the will, or their husband, wife or civil partner: they would lose what you leave them (Wills Act 1837, s. 15). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15)
+- A home owned as joint tenants goes to the other owner, whatever the will says. A home owned as tenants in common goes by will, for your part (GOV.UK). [↗](https://www.gov.uk/joint-property-ownership)
+- If someone you name dies before you and the will says nothing, their children normally take their place only if that person descends from you (Wills Act 1837, s. 33). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/33)
+- If something no longer belongs to you at the death, its line in the will normally has no effect (HMRC, IHTM12083). [↗](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12083)
+- Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (AEA 1925, s. 35). [↗](https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/35)
+- Children and other people close to you can still ask a court for a fair part (Inheritance Act 1975, s. 1). [↗](https://www.legislation.gov.uk/ukpga/1975/63/section/1)
+- If you marry later, the will is cancelled, unless it was made with that marriage in mind (Wills Act 1837, s. 18). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18)
+- After a divorce, what you left to your former spouse has no effect (Wills Act 1837, s. 18A). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A)
+- A change made by hand after signing counts only if it is signed and witnessed again (Wills Act 1837, s. 21). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21)
+
 ## What the app leaves out
 
 - This covers England and Wales. Scotland and Northern Ireland have different rules.
-- If two people own a home as "joint tenants", it passes straight to the other owner: leave it out.
+- If two people own a home as "joint tenants", it passes straight to the other owner: say so under “Who owned it”, and the app leaves it out.
 - Personal belongings go to the spouse on top of the £322,000: here they are part of the total.
 - Exemptions for small gifts, such as the £3,000 a year, are not calculated.
 - Businesses, farmland, trusts and pensions have their own rules, not calculated here. Pensions become taxable from April 2027.
@@ -91,6 +104,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -133,3 +148,14 @@ The same explanations open in the app with the “?” buttons.
 | Property in this country of someone who lived abroad | [GOV.UK, when someone living outside the UK dies](https://gov.uk/inheritance-tax/when-someone-living-outside-the-uk-dies) | Official source |
 | Tax paid abroad and how it is taken off | [HMRC IHTM27185, Inheritance Tax Act 1984, s. 159](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm27185) | Official source |
 | Treaty against paying inheritance tax twice | [List of the treaties of the United Kingdom, HMRC IHTM27161](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm27161) | Official source |
+| Draft will: form | [Wills Act 1837, s. 9](https://legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9) | Legal text |
+| Draft will: witnesses | [Wills Act 1837, s. 15](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15) | Legal text |
+| Draft will: a named person dies first | [Wills Act 1837, s. 33](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/33) | Legal text |
+| Draft will: things no longer owned | [HMRC, IHTM12083](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12083) | Official source |
+| Draft will: mortgage | [Administration of Estates Act 1925, s. 35](https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/35) | Legal text |
+| Draft will: what the family can ask a court | [Inheritance (Provision for Family and Dependants) Act 1975, s. 1](https://www.legislation.gov.uk/ukpga/1975/63/section/1) | Legal text |
+| Draft will: marriage cancels it | [Wills Act 1837, s. 18](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18) | Legal text |
+| Draft will: divorce | [Wills Act 1837, s. 18A](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A) | Legal text |
+| Draft will: changes after signing | [Wills Act 1837, s. 21](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21) | Legal text |
+| Draft will: homes owned by two people | [GOV.UK](https://www.gov.uk/joint-property-ownership) | Official source |
+| Draft will: what to write | [GOV.UK, Making a will](https://www.gov.uk/make-will/writing-your-will) | Official source |

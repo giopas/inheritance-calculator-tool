@@ -68,10 +68,22 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | Home | Exempt for someone who already lived there and has no other home, under strict conditions. | Exempt only for a relative who depends on the giver, under strict conditions. |
 | Protecting the spouse | A spouse who lived in the home can ask to receive it as part of their share (Succession Act 1965, s. 56). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/56/revised/en/html) | Gifts between spouses are exempt from gift tax and stamp duty. |
 
+## Good to know about wills
+
+- You can print the draft and sign it in front of two witnesses who are present together. Then they sign it in front of you (Succession Act 1965, s. 78). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/78/revised/en/html)
+- Do not choose as a witness anyone named in the will, or their husband, wife or civil partner: they would lose what you leave them (Succession Act 1965, s. 82). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/82/revised/en/html)
+- A home owned as joint tenants goes to the other owner, whatever the will says. A home owned as tenants in common goes by will, for your part (EU e-Justice). [↗](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en)
+- A thing left to your spouse takes the place of the share the law gives them, unless the will says it is on top (Succession Act 1965, s. 114). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/114/revised/en/html)
+- If a child of yours who has children dies before you, what you left them goes into that child's own estate, not straight to their children. For anyone else it goes with the rest (Succession Act 1965, ss. 91, 98). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/98/revised/en/html)
+- If something no longer belongs to you at the death, its line in the will normally has no effect (The Irish Times, 26.11.2023). [↗](https://www.irishtimes.com/your-money/2023/11/26/house-we-were-to-inherit-was-sold-before-the-owner-died)
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+- Children and other people close to you can still ask a court for a fair part (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html)
+- If you marry later, the will is cancelled, unless it was made with that marriage in mind (Succession Act 1965, s. 85). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/85/revised/en/html)
+
 ## What the app leaves out
 
 - This covers the Republic of Ireland. Northern Ireland has different rules.
-- If two people own a home as "joint tenants", it passes straight to the other owner: leave it out.
+- If two people own a home as "joint tenants", it passes straight to the other owner: say so under “Who owned it”, and the app leaves it out.
 - The tax-free amounts are those in force since 7 October 2026. Older gifts are taxed here as if they were made today.
 - Gifts with the same number of years before the death are taken as made in the same calendar year, so they share one €3,000. Not calculated: reliefs for farms and businesses, and stamp duty on gifts of property. Also left out: a parent pays nothing if the child had received a taxed gift from them in the last five years.
 - Grandchildren under 18 whose parent has died have the same tax-free amount as a child (€420,000): here they are counted as adults (€44,000).
@@ -96,6 +108,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -160,3 +174,12 @@ The same explanations open in the app with the “?” buttons.
 | Property in this country of someone who lived abroad | [CATCA 2003, s. 11](https://www.irishstatutebook.ie/2003/en/act/pub/0001/sec0011.html) | Legal text |
 | Tax paid abroad and how it is taken off | [Revenue, unilateral relief](https://www.revenue.ie/en/gains-gifts-and-inheritance/credits-you-can-claim-against-cat/unilateral-relief.aspx) | Official source |
 | Treaty against paying inheritance tax twice | [Ireland and the United Kingdom, Revenue](https://www.revenue.ie/en/gains-gifts-and-inheritance/credits-you-can-claim-against-cat/double-taxation-relief-uk.aspx) | Official source |
+| Draft will: form | [Succession Act 1965, s. 78](https://revisedacts.lawreform.ie/eli/1965/act/27/section/78/revised/en/html) | Legal text |
+| Draft will: witnesses | [Succession Act 1965, s. 82](https://revisedacts.lawreform.ie/eli/1965/act/27/section/82/revised/en/html) | Legal text |
+| Draft will: a named person dies first | [Succession Act 1965, s. 98](https://revisedacts.lawreform.ie/eli/1965/act/27/section/98/revised/en/html) | Legal text |
+| Draft will: things no longer owned | [The Irish Times, 26.11.2023](https://www.irishtimes.com/your-money/2023/11/26/house-we-were-to-inherit-was-sold-before-the-owner-died) | Secondary source |
+| Draft will: what the family can ask a court | [Succession Act 1965, s. 117](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) | Legal text |
+| Draft will: marriage cancels it | [Succession Act 1965, s. 85](https://revisedacts.lawreform.ie/eli/1965/act/27/section/85/revised/en/html) | Legal text |
+| Draft will: homes owned by two people | [EU e-Justice portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
+| Draft will: things left to the spouse | [Succession Act 1965, s. 114](https://revisedacts.lawreform.ie/eli/1965/act/27/section/114/revised/en/html) | Legal text |
+| Draft will: a printed will | [legalguide.ie](https://legalguide.ie/wills/) | Secondary source |

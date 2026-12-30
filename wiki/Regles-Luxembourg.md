@@ -111,6 +111,17 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Logement | Aucun impôt entre parents et enfants sur la part fixée par la loi. | 1 % de plus pour enregistrer le nouveau propriétaire (transcription). À Luxembourg-Ville peut s'ajouter la moitié de l'impôt, mais pas pour les maisons unifamiliales, entre autres. |
 | Protection du conjoint | Un testament peut laisser au conjoint la part libre en propriété, plus l'usage du reste à vie. | Autre voie : un contrat de mariage où tout est commun et va au survivant (communauté universelle). |
 
+## Bon à savoir sur les testaments
+
+- Un testament fait sans notaire n'est valable que si vous l'écrivez entièrement à la main, le datez et le signez à la fin (art. 970). Une page imprimée portant votre signature n'est pas valable. [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Un bien laissé à un héritier protégé compte sur la part libre, sauf si le testament dit autre chose. Le brouillon dit qu'il compte d'abord sur la part protégée, comme le fait l'application (art. 843). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Pour la part protégée, c'est la valeur au jour du décès qui compte, pas celle d'aujourd'hui (art. 922). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Si une personne nommée décède avant vous et que le testament ne dit rien, ses enfants ne prennent pas sa place : ce que vous lui laissiez va avec le reste (art. 1039). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Si vous vendez ou donnez un bien, la ligne du testament qui le concerne n'a pas d'effet, même s'il vous revient ensuite (art. 1038). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Si vous laissez à quelqu'un un bien commun à vous et à votre conjoint, cette personne peut recevoir de l'argent à la place du bien (art. 1423). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- En principe, la personne qui reçoit un logement avec un emprunt garanti dessus le reprend aussi, ou ne peut pas demander qu'il soit d'abord remboursé (art. 1020). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Deux personnes ne peuvent pas faire un seul testament ensemble (art. 968). Chacune a besoin du sien. [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+
 ## Ce que l'application ne calcule pas
 
 - Un enfant adopté par adoption simple est compté et taxé comme les autres. C'est exact s'il est l'enfant du conjoint ou s'il a été adopté avant 16 ans. Sinon il paie plus : 9 % sur la part légale et 15 % sur le reste, avant la majoration.
@@ -137,6 +148,8 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 - **Argent, titres, autres**: Tout ce qui n'est pas un bâtiment ou un terrain. Exemples : comptes en banque, actions, fonds, une voiture, des bijoux, une part de société.
 - **Biens particuliers**: Quelque chose qui mérite sa propre ligne, parce qu'un testament le laisse à une personne ou parce qu'il est taxé autrement. Exemples : un tableau pour une nièce, une voiture, des parts de la société familiale, des titres d'État. Ne les comptez pas de nouveau avec l'argent et les placements.
 - **Un logement pour plusieurs personnes**: Un testament peut laisser un bien à plusieurs personnes et dire quelle part chacune reçoit. Si le bien n'est plus là le jour du décès, cette partie du testament n'a normalement pas d'effet. Exemple : la moitié du logement à un fils, 30 % à une fille, 20 % à un ami.
+- **En plus, ou dans la part**: Une personne peut recevoir un bien et aussi une part du reste. Exemple : Anna et Marco partagent le reste à moitié, et Anna reçoit aussi un appartement qui vaut 100 000. Le reste vaut 200 000. En plus : Anna reçoit l'appartement et 100 000, Marco 100 000. Dans la part : les deux partagent 300 000, donc Anna reçoit l'appartement et 50 000, Marco 150 000.
+- **Si quelqu'un décède avant**: Une personne nommée dans le testament peut décéder avant celle qui l'a écrit. La loi de chaque pays donne alors une réponse différente, sauf si le testament dit ce qui doit se passer. Exemple : « Si ma sœur décède avant moi, ses enfants prennent sa place ».
 - **Assurance-vie**: L'argent versé par un assureur quand quelqu'un meurt. Si le contrat désigne une personne, l'argent lui revient directement et n'est pas partagé avec la succession. S'il ne désigne personne, saisissez-le sous « Argent, titres, autres ». Un contrat en faveur d'une association ou d'un organisme public n'est pas traité. Exemple : le contrat désigne le partenaire, qui reçoit 100 000 même sans testament.
 - **Quand le survivant meurt aussi**: Le conjoint ou partenaire hérite maintenant et laisse plus tard les mêmes biens. L'application montre où va ensuite cette part : selon la loi, à ses propres enfants. Un enfant seulement du premier décédé n'en reçoit rien. Exemple : le père laisse 400 000 à sa femme et à deux enfants. En Italie, chacun reçoit 133 333. Quand la mère meurt aussi, ses 133 333 vont aux enfants, donc chacun a 200 000 en tout. Ce qu'elle possédait déjà n'est pas compté, ni les impôts du second décès : c'est un autre calcul.
 - **Dettes**: Ce que le défunt devait encore. On le retire avant de partager la succession. Exemples : le reste d'un crédit immobilier, un prêt personnel, des impôts impayés.
@@ -181,3 +194,4 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Assurance-vie : question ouverte | [Entreprises magazine](https://www.entreprisesmagazine.com/fr/articles/planification-patrimoniale-loi-successorale-et-assurance-vie-tour-d-horizon) | Source secondaire |
 | Impôt pour les communes et organismes publics | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Source officielle |
 | Biens immobiliers situés dans ce pays d'une personne qui vivait à l'étranger | [guichet.lu, droit de mutation par décès](https://guichet.public.lu/en/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Source officielle |
+| Brouillon du testament : l'ensemble des règles | [Code civil, art. 843, 844, 898, 913-927, 968-976, 1001-1003, 1010-1024, 1038-1045, 1075-1080, 1401, 1405, 1423](https://legilux.public.lu/eli/etat/leg/code/civil/20261201) | Texte de loi |

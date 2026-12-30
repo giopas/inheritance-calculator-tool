@@ -82,6 +82,16 @@ The whole amount left after the tax-free part pays the rate of its band.
 | Home | Tax-free for a spouse or child who lives there for ten years. For children, only up to 200 square metres (§ 13 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | A home given to the spouse during life is tax-free (§ 13 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) |
 | Protecting the spouse | Spouses can name each other as heir. The children can still ask for their protected share in money. | In the default regime, what the spouse gained during the marriage is evened out tax-free (§ 5 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__5.html) |
 
+## Good to know about wills
+
+- A will made without a notary is valid only if you write all of it by hand and sign it. Write the place and the date too (§ 2247 BGB). A printed page with your signature is not valid. [↗](https://www.gesetze-im-internet.de/bgb/__2247.html)
+- Whoever gets a single thing does not own it at once: they ask the heirs for it (§ 2174 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2174.html)
+- The draft says whether a thing is on top of a share or a part of it, because the amounts change (§§ 2048, 2150 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2150.html)
+- For the protected share, what counts is the value on the day of the death, not today's (§ 2311 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2311.html)
+- If someone you name dies before you and the will says nothing, their children normally take their place only if that person descends from you (§§ 2069, 2160 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2069.html)
+- If something no longer belongs to you at the death, its line in the will normally has no effect (§ 2169 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2169.html)
+- Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (§ 2165 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2165.html)
+
 ## What the app leaves out
 
 - Household goods and the wedding presents, which go to the spouse on top, are not taken out of the estate.
@@ -114,6 +124,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -202,3 +214,12 @@ The same explanations open in the app with the “?” buttons.
 | Property in this country of someone who lived abroad | [ErbStG, § 16(2)](https://www.gesetze-im-internet.de/erbstg_1974/__16.html) | Legal text |
 | Property in this country of someone who lived abroad | [ErbStG, § 17(3)](https://www.gesetze-im-internet.de/erbstg_1974/__17.html) | Legal text |
 | Tax paid abroad and how it is taken off | [ErbStG, § 21](https://www.gesetze-im-internet.de/erbstg_1974/__21.html) | Legal text |
+| Draft will: form | [BGB, § 2247](https://www.gesetze-im-internet.de/bgb/__2247.html) | Legal text |
+| Draft will: claim for a single thing | [BGB, § 2174](https://www.gesetze-im-internet.de/bgb/__2174.html) | Legal text |
+| Draft will: on top of the share, or part of it | [BGB, § 2150](https://www.gesetze-im-internet.de/bgb/__2150.html) | Legal text |
+| Draft will: value on the day of the death | [BGB, § 2311](https://www.gesetze-im-internet.de/bgb/__2311.html) | Legal text |
+| Draft will: a named person dies first | [BGB, § 2069](https://www.gesetze-im-internet.de/bgb/__2069.html) | Legal text |
+| Draft will: things no longer owned | [BGB, § 2169](https://www.gesetze-im-internet.de/bgb/__2169.html) | Legal text |
+| Draft will: mortgage | [BGB, § 2165](https://www.gesetze-im-internet.de/bgb/__2165.html) | Legal text |
+| Draft will: on top of the share, or part of it | [BGB, § 2048](https://www.gesetze-im-internet.de/bgb/__2048.html) | Legal text |
+| Draft will: a named person dies first | [BGB, § 2160](https://www.gesetze-im-internet.de/bgb/__2160.html) | Legal text |

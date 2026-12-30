@@ -35,6 +35,9 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - Un importe en otra moneda: pulsa el signo € o £ junto al importe. Elige la moneda y escribe el importe, el tipo de cambio y su fecha. Para las monedas sustituidas por el euro, como la peseta, el tipo ya está puesto.
 - “Donaciones ya hechas”: las donaciones importantes del pasado. A menudo cuentan como un anticipo. Si un padre o una madre pagó una vivienda comprada a nombre de un hijo, añádela como donación a ese hijo y marca “Una vivienda comprada a nombre de esta persona: el precio lo pagó la persona fallecida”. En Italia cuenta, aunque no se reparte.
 - “El testamento”: marca “Hay testamento” para probar uno. Indica quién recibe cada inmueble y reparte el resto por porcentajes. Junto a cada persona protegida lees el mínimo que la ley le reserva. Puedes escribir menos: un testamento así sigue siendo válido hasta que alguien reclame. La aplicación marca entonces el porcentaje en rojo y dice cuánto falta. “Respetar las partes protegidas” corrige los porcentajes. Una vivienda puede ir a “Varias personas”, cada una con un porcentaje. “Estado, municipio u otra entidad pública” es una entrada aparte.
+- Debajo de la vivienda, de cada inmueble y de cada bien concreto: “De quién era” dice si era solo de la persona fallecida. En Inglaterra y Gales y en Irlanda importa mucho para una vivienda: si es de joint tenants va al otro propietario, diga lo que diga el testamento. “Unas palabras para reconocerlo” distingue un cuadro de otro.
+- En el testamento, debajo de cada cosa que se deja a quien recibe también una cuota del resto: “¿Y su cuota del resto?” pregunta si se suma a esa cuota o forma parte de ella. El **?** tiene un ejemplo con cifras.
+- “Si una persona nombrada muere antes que quien hace el testamento”: elige, para cada persona nombrada en el testamento, quién ocupa su lugar.
 - “Si el superviviente muere después”: el resultado muestra adónde va después la parte que recibe el superviviente, y lo que tiene cada hijo en total. Lo que el superviviente ya tiene no se cuenta: es otro cálculo, que se hace con una familia nueva.
 
 ## 4. Lee el resultado
@@ -49,7 +52,23 @@ Más abajo puedes ver “La misma familia con ocho leyes”. En el teléfono, �
 
 “¿Qué ley se aplica?”, al principio del formulario, abre unas preguntas que cambian el resultado. Cuando hayas respondido, pulsa “Seguir con la familia y los importes”. Indica el país de residencia habitual, las nacionalidades y la ley elegida en el testamento, si la hay. Las partes siguen entonces la ley elegida, y los impuestos el país de residencia habitual. Si es la ley de un país que la aplicación no conoce, lo dice y no muestra partes.
 
-## 5. Imprime el resultado o guárdalo en PDF
+## 5. Haz una lista y un borrador de testamento
+
+Si piensas en tu propio testamento, la persona fallecida del formulario eres tú. Introduce la familia y después todo lo que tienes, hasta cosas concretas como unos pendientes o un cuadro. Algo sin precio puede quedarse sin valor: está en el testamento y cuenta como cero. Después pulsa “Ver la lista y el borrador del testamento” debajo del testamento.
+
+1. “Lo que hay” es la lista de lo que tienes, con quién recibe cada cosa. “Imprimir la lista” la imprime sola.
+2. “Lo que recibe cada persona” suma para cada persona las cosas concretas y todo lo demás, junto a la parte que protege la ley. Si alguien recibe demasiado poco, la aplicación dice cuánto falta. Si basta con dar una cosa a otra persona, un botón lo hace.
+3. “Lo que hay que resolver antes” enumera lo que no está claro o falta.
+4. “El borrador del testamento” está escrito en el idioma oficial del país cuya ley reparte la herencia. Si usas la aplicación en otro idioma, ves los dos, uno al lado del otro. Una línea indica lo que la aplicación no sabe, como una fecha de nacimiento. Si has rellenado “Nombres de las personas (opcional)”, el borrador usa esos nombres.
+5. “Lo que conviene saber sobre los testamentos” reúne las reglas de ese país, cada una con su fuente.
+
+“Imprimir el borrador, o guardarlo en PDF” da primero las notas y después el texto del testamento en una página aparte.
+
+**El borrador no es un testamento.** En Italia, Luxemburgo, Francia, Alemania y España, un testamento hecho sin notario solo vale si lo copias todo a mano y lo firmas. Para Galicia no hemos podido confirmar ni siquiera esto. En Portugal hace falta siempre un notario. En Inglaterra y Gales y en Irlanda puedes imprimirlo y firmarlo ante dos testigos. La aplicación dice cuál es tu caso. Antes, haz que lo lea un notario o un abogado.
+
+El borrador no trata quién cuida de los hijos menores, condiciones, funeral, cuentas digitales ni animales, y es para una sola persona.
+
+## 6. Imprime el resultado o guárdalo en PDF
 
 Pulsa “Imprimir o guardar como PDF” debajo del resultado. Obtienes una copia clara para llevar al notario, con el gráfico y las cifras principales arriba: lo que has escrito, el resultado, los impuestos, las reglas y solo las fuentes del país elegido. Para España, solo las de la comunidad elegida.
 
@@ -59,7 +78,7 @@ Las páginas van numeradas, por ejemplo 1 / 4, con Chrome y Edge. Firefox y Safa
 
 Al pie de la copia están la fecha, la versión de la aplicación y su dirección, con el aviso de que está hecha con IA y no es asesoramiento jurídico.
 
-## 6. Pasa una familia a otro dispositivo
+## 7. Pasa una familia a otro dispositivo
 
 1. Pulsa “Perfiles y país”.
 2. Pulsa “Exportar” junto a la familia. Obtienes un archivo.
@@ -69,7 +88,7 @@ Cualquiera que abra el archivo puede leerlo.
 
 También puedes enviarla como texto. Pulsa “Copiar como código” junto a la familia y después “Crear y copiar el código”. En el otro dispositivo, pégalo en “¿Alguien te ha enviado un perfil?” y pulsa “Cargar el perfil”. Antes puedes elegir una contraseña: el código solo se abre con ella. La aplicación no la guarda, así que si se olvida nadie puede abrir el código. No envíes las dos cosas juntas. Sin contraseña, cualquiera que tenga el código puede leerlo.
 
-## 7. Instálala y úsala sin internet
+## 8. Instálala y úsala sin internet
 
 Abre la [aplicación](https://giopas.github.io/inheritance-calculator-tool/) una vez con conexión. A partir de entonces también se abre sin internet. Estos pasos están también al final de la primera página:
 
@@ -83,7 +102,7 @@ Cuando sale una nueva versión, aparece un mensaje la próxima vez que abres la 
 
 Cuando hay conexión, el navegador pregunta a la dirección de la aplicación si hay una nueva versión. Nada de lo que has escrito se envía.
 
-## 8. Da a conocer la aplicación
+## 9. Da a conocer la aplicación
 
 Pulsa “Compartir la aplicación”, en la primera página o junto al resultado. El teléfono pregunta cómo enviarla, por ejemplo con WhatsApp. Se envían el enlace y una breve descripción en tu idioma, y nada de lo que has introducido.
 

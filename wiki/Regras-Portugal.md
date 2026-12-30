@@ -68,6 +68,17 @@ Imposto se uma só pessoa receber toda a herança, em dinheiro, e não houve doa
 | Casa | O cônjuge pode pedir para ficar na casa de família quando se faz a partilha (art. 2103-A Código Civil). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis) | Quem doa pode ficar com o uso vitalício. |
 | Proteger o cônjuge | O cônjuge já tem uma parte protegida. Um testamento pode acrescentar a parte livre. | Aqui as doações ao cônjuge contam na parte livre. Os juristas não estão de acordo neste ponto. |
 
+## O que convém saber sobre testamentos
+
+- Um testamento escrito em casa não vale por si só. Um notário escreve-o, ou aprova o que levar (arts. 2204-2206). Use o rascunho como notas para essa reunião. [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Para a parte protegida conta o valor no dia da morte, não o de hoje (art. 2162). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Se uma pessoa nomeada morrer antes de si e o testamento nada disser, os filhos dela tomam o seu lugar, seja quem for essa pessoa (arts. 2041, 2317). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Se vender ou oferecer alguma coisa, a linha do testamento que lhe respeita não tem efeito, mesmo que volte a ser sua (art. 2316). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Se deixar a alguém uma coisa que é sua e do seu cônjuge em comum, essa pessoa pode receber dinheiro em vez da coisa (art. 1685). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Quem paga o empréstimo de uma casa deixada a uma pessoa: não lemos aqui a regra. Diga-o no testamento.
+- Duas pessoas não podem fazer um só testamento em conjunto (art. 2181). Cada uma precisa do seu. [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Depois de um divórcio, o que tinha deixado ao ex-cônjuge não tem efeito (art. 2317). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+
 ## O que a aplicação deixa de fora
 
 - Só os bens situados em Portugal são aí tributados. Para casas e terrenos noutro lugar, escolha o país. Deixe de fora contas e ações no estrangeiro para ver o imposto português.
@@ -100,6 +111,8 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 - **Dinheiro, investimentos, outros**: Tudo o que não é edifício nem terreno. Exemplos: contas bancárias, ações, fundos, um carro, joias, uma quota numa empresa.
 - **Bens concretos**: Algo que merece a sua própria linha, porque um testamento o deixa a uma pessoa ou porque é tributado de outra forma. Exemplos: um quadro para uma sobrinha, um carro, participações na empresa da família, títulos do Estado. Não os conte outra vez no dinheiro e investimentos.
 - **Uma casa para várias pessoas**: Um testamento pode deixar uma coisa a várias pessoas e dizer quanto cabe a cada uma. Se a coisa já não existir no dia da morte, em regra essa parte do testamento não tem efeito. Exemplo: metade da casa a um filho, 30% a uma filha, 20% a um amigo.
+- **A mais, ou como parte da quota**: Uma pessoa pode receber uma coisa e também uma quota do resto. Exemplo: Anna e Marco dividem o resto a meias, e Anna recebe também um apartamento que vale 100.000. O resto vale 200.000. A mais: Anna recebe o apartamento e 100.000, Marco 100.000. Parte da quota: os dois dividem 300.000, por isso Anna recebe o apartamento e 50.000, Marco 150.000.
+- **Se alguém morrer antes**: Uma pessoa nomeada no testamento pode morrer antes de quem o escreveu. Então a lei de cada país dá uma resposta diferente, salvo se o testamento disser o que deve acontecer. Exemplo: «Se a minha irmã morrer antes de mim, os filhos dela tomam o seu lugar».
 - **Seguro de vida**: Dinheiro que uma seguradora paga quando alguém morre. Se a apólice indica uma pessoa, o dinheiro vai diretamente para ela e não se divide com a herança. Se não indica ninguém, coloque-a em “Dinheiro, investimentos, outros”. Uma apólice a favor de uma instituição de solidariedade ou entidade pública não é tratada. Exemplo: a apólice indica o parceiro, que recebe 100 000 mesmo sem testamento.
 - **Quando morre também o sobrevivente**: O cônjuge ou parceiro herda agora e mais tarde deixa os mesmos bens. A aplicação mostra para onde vai depois essa parte: por lei, para os seus próprios filhos. Um filho só de quem morreu primeiro não recebe nada dela. Exemplo: o pai deixa 400 000 à mulher e a dois filhos. Em Itália cada um recebe 133 333. Quando morre também a mãe, os seus 133 333 vão para os filhos, por isso cada um tem 200 000 no total. O que ela já tinha não é contado, nem os impostos da segunda morte: é outro cálculo.
 - **Dívidas**: O que o falecido ainda devia. É descontado antes de dividir a herança. Exemplos: o que falta de um crédito à habitação, um empréstimo pessoal, impostos por pagar.
@@ -135,3 +148,4 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 | Seguro de vida e parte protegida | [STJ, 17.6.2014, 930/11.4T2AVR.C1.S1](https://jurisprudencia.pt/acordao/127977/) | Texto legal |
 | Estado e autarquias locais: sem imposto | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Texto legal |
 | Código Civil: bens concretos, partes, mortes simultâneas | [Código Civil, artigos 68.º, 1403.º, 2030.º, 2174.º, 2254.º, 2316.º](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis) | Texto legal |
+| Rascunho do testamento: as regras em conjunto | [Código Civil, arts. 1685, 2030, 2039-2041, 2131, 2162-2174, 2181, 2204-2208, 2251-2317](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis) | Texto legal |

@@ -133,14 +133,18 @@ const owners=(to,sp,by)=>{if(to!=='*')return[[by[to]?to:'',1]];const L=Object.en
 // single items that are not buildings: 'co' company shares, 'car' a registered vehicle, 'gov' government bonds, 'ob' anything else. In Italy cars and government bonds are not counted for the tax
 const itemsOf=s=>(s.items||[]).filter(x=>x.v>0),UNTAXED=['car','gov'],PUB=['char','pub'];
 // a property of which the deceased had only the bare ownership (n), while someone aged x.a uses it for life: Italy, France and Luxembourg have a table for its value
-const TABLED=J=>J==='IT'||CIVIL(J),propsOf=(s,J)=>[...(s.imm>0?[{v:s.imm,cad:s.cimm,w:s.wi,to:s.aI}]:[]),...(s.props||[])].filter(x=>x.v>0).map(x=>x.n&&TABLED(J)?{...x,v:x.v*(1-USU(J,x.a||0)),cad:(x.cad||x.v)*(1-USU(J,x.a||0))}:x);
+// a home owned as "joint tenants" (England and Wales, Ireland) goes to the other owner, whatever the will says: it is not part of what is divided. at: the country of the property
+const JOINT=(J,at)=>SEPARATE(J)&&(!at||at===J||SEPARATE(at));
+// where a thing left to someone can count as a part of their share of everything else (tp 'in'), and not on top of it. Only where the rule was read
+const PARTIN=s=>s.J==='IT'||s.J==='LU'||s.J==='DE'||s.J==='ES'&&(s.cl||'CC')==='CC';
+const TABLED=J=>J==='IT'||CIVIL(J),propsOf=(s,J)=>[...(s.imm>0?[{v:s.imm,cad:s.cimm,w:s.wi,to:s.aI}]:[]),...(s.props||[])].filter(x=>x.v>0&&!(x.ow==='jt'&&JOINT(J,x.at))).map(x=>x.n&&TABLED(J)?{...x,v:x.v*(1-USU(J,x.a||0)),cad:(x.cad||x.v)*(1-USU(J,x.a||0))}:x);
 // a name typed by the person takes the place of the ready-made label. It is an object, so that it is never translated; the page escapes it
 const named=(s,l)=>s.nm?l.map(p=>s.nm[p.id]?{...p,was:p.label,label:{n:s.nm[p.id]},sh:{n:s.nm[p.id]}}:p):l;
 // the value the taxes use, J being the country of residence. A property in another country (x.at) has no cadastral value here, and Luxembourg and Portugal leave it out
 const cadOf=(x,J)=>x.at&&x.at!==J?(['LU','PT'].includes(J)?0:x.v):J==='LU'?x.v:x.cad||x.v;
 function calc(s,J){
  const mix=mixed(s),P=people(s,J),all=[...P,...named(s,[{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'},{id:'M',kind:'pub',label:'State, town or other public body'}])],by=Object.fromEntries(all.map(p=>[p.id,p]));
- const f=w=>partOf(s,J,w),k=f(s.wh),home=s.home*k,ho=owners(s.aH,s.aS,by),pr=propsOf(s,J).flatMap(x=>owners(x.to,x.sp,by).map(([to,q])=>({v:x.v*f(x.w)*q,cad:cadOf(x,s.tj||J)*f(x.w)*q,to,...(x.at&&x.at!==(s.tj||J)?{at:x.at,ca:x.ca,cf:(['IT','PT'].includes(x.at)&&x.cad||x.v)*f(x.w)*q}:{})}))),it=itemsOf(s).flatMap(x=>owners(x.to,x.sp,by).map(([to,q])=>({v:x.v*f(x.w)*q,k:x.k,to}))),imm=pr.reduce((a,x)=>a+x.v,0),mov=s.mov*f(s.wm)+it.reduce((a,x)=>a+x.v,0),deb=s.deb*f(s.wd);
+ const f=w=>partOf(s,J,w),k=f(s.wh),home=s.how==='jt'&&JOINT(J)?0:s.home*k,ho=owners(s.aH,s.aS,by),pr=propsOf(s,J).flatMap(x=>owners(x.to,x.sp,by).map(([to,q])=>({v:x.v*f(x.w)*q,cad:cadOf(x,s.tj||J)*f(x.w)*q,to,...(x.at&&x.at!==(s.tj||J)?{at:x.at,ca:x.ca,cf:(['IT','PT'].includes(x.at)&&x.cad||x.v)*f(x.w)*q}:{})}))),it=itemsOf(s).flatMap(x=>owners(x.to,x.sp,by).map(([to,q])=>({v:x.v*f(x.w)*q,k:x.k,to}))),imm=pr.reduce((a,x)=>a+x.v,0),mov=s.mov*f(s.wm)+it.reduce((a,x)=>a+x.v,0),deb=s.deb*f(s.wd);
  const net=Math.max(0,home+imm+mov-deb),dons=s.dons.filter(d=>by[d.to]&&d.val>0).map(d=>({...d,...(J==='IT'&&d.nuda&&d.rev&&s.part==='spouse'?{val:d.val*(1-USU('IT',s.age)),val0:d.val}:{rev:false}),mode:d.mode==='cnt'&&J!=='DE'||J==='PT'&&d.to==='C'?'pre':d.mode,on:J!=='ES'||countES(s.cl||'CC',d,by[d.to].kind)})),D=dons.reduce((a,d)=>a+(d.on?d.val:0),0),M=SEPARATE(J)||J==='DE'?net:net+D; // in England and Ireland gifts do not count towards a protected share
  // Germany: a spouse left nothing at all by the will loses the extra quarter
  const small=J==='DE'&&s.part==='spouse'&&s.hasW&&!s.frz&&regOf(s,J)==='com'&&!(s.will.C>0)&&![...pr,...it].some(x=>x.to==='C')&&!ho.some(x=>x[0]==='C')&&Object.keys(s.will).reduce((a,i)=>a+(by[i]?+s.will[i]||0:0),0)>99.99;
@@ -148,11 +152,16 @@ function calc(s,J){
  const grp=rs.grp||0;sumR=Math.max(sumR,grp);const disp=J==='DE'?Math.max(0,M-Object.values(R).reduce((a,b)=>a+b,0)):M*(1-sumR),est={},why=[...lg.why],parts={};let restN=net;all.forEach(p=>est[p.id]=0);
  const g=groups(P),n=stirps(g.ch);let scaled=false,sumW=0,hf=0;
  const isRes=i=>i in R,free=d=>d.mode==='imp'||((CIVIL(J)||J==='PT'||J==='ES')&&d.mode==='pre'),desc=i=>/^(child|gchild)$/.test(by[i].kind);
+ // things that count as a part of the share of the person who gets them
+ const inn={},over={},within=s.hasW&&PARTIN({J,cl:s.cl})?[[s.htp==='in'?s.aH:'',home],...propsOf(s,J).map(x=>[x.tp==='in'?x.to:'',x.v*f(x.w)]),...itemsOf(s).map(x=>[x.tp==='in'?x.to:'',x.v*f(x.w)])].filter(([i,v])=>by[i]&&s.will[i]>0&&v>0):[];let pool=0;
  if(s.hasW){const W={};for(const i in s.will)if(by[i]&&s.will[i]>0){W[i]=s.will[i]/100;sumW+=W[i]}
   hf=home>0?ho.reduce((a,x)=>a+(x[0]?x[1]:0),0):0;const as=home*hf+[...pr,...it].reduce((a,x)=>a+(x.to?x.v:0),0),af=as?Math.min(1,net/as):1;
   const give=(i,k,v,cad=0)=>{if(i){est[i]+=v*af;const p=parts[i]=parts[i]||{h:0,i:0,c:0,m:0,x:0,a:0};p[k]+=v*af;p.a+=v*af;p.c+=cad*af;return p}};if(home>0)for(const[i,q]of ho)give(i,'h',home*q);for(const x of pr)give(x.to,'i',x.v,x.cad);for(const x of it){const p=give(x.to,'m',x.v);if(p&&UNTAXED.includes(x.k))p.x+=x.v*af}restN=Math.max(0,net-as*af);
-  const f=sumW>1.0001?(scaled=true,1/sumW):1;for(const i in W)est[i]+=restN*W[i]*f;
-  const rest=1-Math.min(1,sumW);if(rest>1e-6)for(const i in lg.sh)est[i]+=restN*rest*lg.sh[i];
+  const f=sumW>1.0001?(scaled=true,1/sumW):1;for(const[i,v]of within)inn[i]=(inn[i]||0)+v*af;pool=restN+Object.values(inn).reduce((a,b)=>a+b,0);
+  // worth more than the share they count in: the will has to be changed. Until then they are counted on top, and the page says so
+  for(const i in inn){const d=inn[i]-pool*W[i]*f;if(d>1)over[i]=d}if(Object.keys(over).length){pool=restN;for(const i in inn)delete inn[i]}
+  for(const i in W)est[i]+=Math.max(0,pool*W[i]*f-(inn[i]||0));
+  const rest=1-Math.min(1,sumW);if(rest>1e-6)for(const i in lg.sh)est[i]+=pool*rest*lg.sh[i];
   if(rest<=1e-4||!restN)why.length=0;if(as)why.unshift('What is left to one person is taken out first; the percentages apply to what remains.');why.unshift(rest>1e-4&&restN?'The will covers only part of the estate: the rest follows the law.':'The will decides who gets what.');
  }else{
   // collation / rapport: only when the law divides the estate
@@ -232,7 +241,7 @@ function calc(s,J){
  if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('Children receive their part at 18, or earlier if they marry. Until then it is looked after for them by trustees.');
  // life insurance goes straight to the person named in the policy: it is outside the estate and does not change any share
  const ins={};for(const x of s.ins||[])if(by[x.to]&&!PUB.includes(by[x.to].kind)&&x.val>0){const p=ins[x.to]=ins[x.to]||{v:0,y:0,o:0};p.v+=x.val;if(x.o70)p.o+=Math.min(x.val,x.prem||0);else p.y+=x.val}
- return{P:all,by,net,use,life,ins,hf,it,all:ASK(s,J)==='every'?{v:Math.max(0,s.home+propsOf(s,J).reduce((a,x)=>a+x.v,0)+s.mov+itemsOf(s).reduce((a,x)=>a+x.v,0)-s.deb),open:mix}:null,grp,short,miss,lost:net-Object.values(est).reduce((a,b)=>a+b,0),pr,cl:s.cl||'CC',usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k,gross:s.home+propsOf(s,J).reduce((a,x)=>a+x.v,0)}}
+ return{P:all,by,net,inn,over,pool,use,life,ins,hf,it,all:ASK(s,J)==='every'?{v:Math.max(0,s.home+propsOf(s,J).reduce((a,x)=>a+x.v,0)+s.mov+itemsOf(s).reduce((a,x)=>a+x.v,0)-s.deb),open:mix}:null,grp,short,miss,lost:net-Object.values(est).reduce((a,b)=>a+b,0),pr,cl:s.cl||'CC',usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k,gross:s.home+propsOf(s,J).reduce((a,x)=>a+x.v,0)}}
 const MAJ=[[10e3,0],[20e3,1],[30e3,2],[40e3,3],[50e3,4],[75e3,5],[100e3,6],[150e3,7],[200e3,8],[250e3,9],[380e3,12],[500e3,13],[620e3,14],[750e3,15],[870e3,16],[1e6,17],[125e4,18],[15e5,19],[175e4,20],[Infinity,22]];
 const maj=v=>MAJ.find(m=>v<=m[0])[1]/10;
 const DIR=['child','gchild','parent','grand'];
@@ -359,16 +368,16 @@ function sourceOf(x,J,S){const n=(x.match(/(?:artt?\.|arts?\.|s\.|§§?|law)\s(\
  const L=S.filter(z=>z.J===J&&z.a&&(!z.c||x.includes(z.c))).sort((a,b)=>(b.c||'').length-(a.c||'').length),by=k=>L.find(z=>z.a.includes(k))||(/^\d+$/.test(k)?L.find(z=>z.a.some(r=>{const m=r.match(/^(\d+)-(\d+)$/);return m&&+m[1]<=+k&&+k<=+m[2]})):undefined);
  return by(n)||by(n.split('-')[0])}
 // the smallest percentage of the will that respects each protected share, after gifts and the properties left to one person. Germany: the spouse is left something, so the larger protected share applies
-function minWill(s,J){const c=calc({...s,hasW:true,will:J==='DE'?{E:99.999,C:.001}:{E:100}},J),up=v=>Math.ceil(v/c.restN*1e4-1e-6)/100,w={};if(!(c.restN>0))return{w,grp:0};
- for(const i in c.R)w[i]=c.miss[i]?up(c.miss[i]):0;
+function minWill(s,J){const c=calc({...s,hasW:true,will:J==='DE'?{E:99.999,C:.001}:{E:100}},J),now=calc({...s,hasW:true},J),up=v=>Math.ceil(v/now.pool*1e4-1e-6)/100,w={},inn=i=>now.inn[i]||0;if(!(c.restN>0))return{w,grp:0};
+ for(const i in c.R)w[i]=c.miss[i]?up(c.miss[i]+inn(i)):0;
  // Germany: a spouse left nothing has a smaller protected share, and the children a larger one: show what is enough in both cases
- if(J==='DE'&&s.part==='spouse'){const z=calc({...s,hasW:true,will:{E:100}},J);for(const i in z.miss)if(i!=='C')w[i]=Math.max(w[i],up(z.miss[i]))}
- const g=c.P.filter(p=>/^(child|gchild)$/.test(p.kind)).reduce((a,p)=>a+(c.miss[p.id]||0),0);return{w,grp:c.grp&&c.short?up(g+c.short):0}}
+ if(J==='DE'&&s.part==='spouse'){const z=calc({...s,hasW:true,will:{E:100}},J);for(const i in z.miss)if(i!=='C')w[i]=Math.max(w[i],up(z.miss[i]+inn(i)))}
+ const g=c.P.filter(p=>/^(child|gchild)$/.test(p.kind)).reduce((a,p)=>a+(c.miss[p.id]||0)+inn(p.id),0);return{w,grp:c.grp&&c.short?up(g+c.short):0}}
 // the will closest to the one written that leaves nobody short; null when the properties left to one person make it impossible
 function mend(s,J,n=0){const c=calc({...s,hasW:true},J);if(!Object.keys(c.les).length||!(c.restN>0))return null;const w={};
- for(const i in c.fin){const x=c.parts[i],v=(c.fin[i]-(x?x.a:0))/c.restN*100;if(v<-.01)return null;if(v>.004)w[i]=c.les[i]?Math.ceil(v*100-1e-6)/100:Math.round(v*100)/100}
+ for(const i in c.fin){const x=c.parts[i],v=(c.fin[i]-(x?x.a:0)+(c.inn[i]||0))/c.pool*100;if(v<-.01)return null;if(v>.004)w[i]=c.les[i]?Math.ceil(v*100-1e-6)/100:Math.round(v*100)/100}
  const big=Object.keys(w).filter(i=>!c.les[i]).sort((a,b)=>w[b]-w[a])[0];if(big)w[big]=Math.max(0,Math.round((w[big]+100-Object.values(w).reduce((a,b)=>a+b,0))*100)/100);
- const t={...s,hasW:true,will:w};return!Object.keys(calc(t,J).les).length?w:n<4?mend(t,J,n+1):null} // again, because in Germany a spouse who is left something is protected more
+ const t={...s,hasW:true,will:w};const k=calc(t,J);return!Object.keys(k.les).length&&!Object.keys(k.over).length?w:n<4?mend(t,J,n+1):null} // again, because in Germany a spouse who is left something is protected more
 function maxTo(s,J,X){ // percentages that give X as much as the reserve allows. Germany: the spouse is left something, so the larger protected share applies
  const c=calc({...s,aH:'',aI:'',props:(s.props||[]).map(x=>({...x,to:''})),items:(s.items||[]).map(x=>({...x,to:''})),hasW:true,will:J==='DE'&&X!=='C'?{[X]:99.999,C:.001}:{[X]:100}},J),w={};let t=0;if(!c.net)return{[X]:100};
  for(const i in c.les)if(i!==X){const p=Math.min(100-t,Math.ceil(c.les[i]/c.net*1e4)/100);w[i]=p;t+=p}

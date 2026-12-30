@@ -108,6 +108,16 @@ As a part of the full value, by age of the person who has the use.
 | Home | 20% off the taxable value if the spouse, Pacs partner or a minor child also lives there. | Giving away the home while keeping its use for life (donation de la nue-propriété) lowers the taxed value, depending on age. |
 | Protecting the spouse | A will can leave the spouse one of three things: the free share outright plus the use of the rest for life; 1/4 outright and the use of 3/4; or the use of everything. | The same can be done at a notary's with a gift between spouses that takes effect on death (donation au dernier vivant). |
 
+## Good to know about wills
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (art. 970). A printed page with your signature is not valid. [↗](https://www.service-public.gouv.fr/particuliers/vosdroits/F3164)
+- How a thing left to a child counts towards the protected share: we did not read the French rule. The app counts it towards the protected share first.
+- For the protected share, what counts is the value on the day of the death, not today's (art. 922). [↗](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/masse-de-calcul-de-la-quotite-disponible-et-de-la-reserve)
+- If someone you name dies before you and the will says nothing, their children do not take their place: what you left them goes with the rest (art. 1039). [↗](https://gdroit.fr/clausier/successions-et-liberalites/legs-universel/)
+- If you sell or give away something, its line in the will has no effect, even if it comes back to you (art. 1038). [↗](https://www.toutsurmesfinances.com/patrimoine/a/legs-succession-la-vente-d-un-bien-immobilier-annule-sa-transmission)
+- If you leave someone a thing that you and your spouse own together, that person may receive money instead of the thing (art. 1423). [↗](https://gdroit.fr/droit-de-la-famille/regime-legal-le-legs-de-biens-communs-1423-c-civ/)
+- Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (art. 1020). [↗](https://gdroit.fr/clausier/successions-et-liberalites/legs-particulier/)
+
 ## What the app leaves out
 
 - A child adopted by simple adoption (adoption simple) is taxed here like the others. That is right in some cases only, for example for the spouse's child or someone looked after for at least 5 years as a minor. Otherwise the tax can be as high as for unrelated people.
@@ -136,6 +146,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -202,3 +214,9 @@ The same explanations open in the app with the “?” buttons.
 | Treaty against paying inheritance tax twice | [France and Spain, 1963, arts. 30 and 36, BOI-INT-CVB-ESP-20](https://bofip.impots.gouv.fr/doctrine/BOI-INT-CVB-ESP-20) | Official source |
 | Treaty against paying inheritance tax twice | [France and Germany, 2006, arts. 5 and 11](https://dserver.bundestag.de/btd/16/053/1605388.pdf) | Legal text |
 | Treaty against paying inheritance tax twice | [France and the United Kingdom, 1963, arts. IV and VI](https://treaties.fcdo.gov.uk/data/Library2/pdf/1965-TS0022.pdf) | Legal text |
+| Draft will: form | [Service-public, F3164; Code civil, art. 970](https://www.service-public.gouv.fr/particuliers/vosdroits/F3164) | Official source |
+| Draft will: single things | [Code civil, art. 1010-1045, 926, 927](https://gdroit.fr/clausier/successions-et-liberalites/legs-particulier/) | Secondary source |
+| Draft will: a named person dies first | [Code civil, art. 1003, 1039](https://gdroit.fr/clausier/successions-et-liberalites/legs-universel/) | Secondary source |
+| Draft will: things no longer owned | [Code civil, art. 1038; CA Paris, 26.11.2014](https://www.toutsurmesfinances.com/patrimoine/a/legs-succession-la-vente-d-un-bien-immobilier-annule-sa-transmission) | Secondary source |
+| Draft will: things a couple owns together | [Code civil, art. 1423; Cass. 1re civ., 16.5.2000, 98-11.977 and 97-20.839](https://gdroit.fr/droit-de-la-famille/regime-legal-le-legs-de-biens-communs-1423-c-civ/) | Secondary source |
+| Draft will: value on the day of the death | [Code civil, art. 922; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/masse-de-calcul-de-la-quotite-disponible-et-de-la-reserve) | Secondary source |

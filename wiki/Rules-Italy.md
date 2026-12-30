@@ -96,6 +96,17 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 | Advance agreements between heirs | Not allowed (patti successori, art. 458 Civil Code). | One exception: an agreement to pass on a family business (patto di famiglia). |
 | Use for life | You can leave the use of a property to one person and the bare ownership to others. If this goes beyond the free share, the protected heirs choose together: carry out the will as it is, or give up the free share and keep their protected share in full (art. 550 Civil Code). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | You can give the bare ownership of a property and keep the use for life (art. 796 Civil Code). When you die the use ends, with no tax to pay on it. [↗](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) |
 
+## Good to know about wills
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (artt. 602, 606). A printed page with your signature is not valid. [↗](https://brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-iv/sezione-i/art602.html)
+- For the protected share, what counts is the value on the day of the death, not today's (art. 556). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html)
+- If someone you name dies before you and the will says nothing, their children take their place only if that person was your child, your brother or your sister (artt. 467, 468). [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_I.asp)
+- If you sell or give away something, its line in the will has no effect, even if it comes back to you (art. 686). [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
+- If a thing belongs to several people, only your part passes (art. 652). The draft says so. [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-v/sezione-iii/art652.html)
+- A mortgage on a home you leave to someone is paid by the heirs, unless the will says otherwise (art. 668). [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
+- Two people cannot make one will together (art. 589). Each needs their own. [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
+- If a first child arrives, or becomes known, after the will, the law cancels the will, unless it had provided for this (art. 687). [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
+
 ## What the app leaves out
 
 - For a home bought in someone else's name, the app takes it that the deceased paid the whole price, or half when the couple paid. If only a part was paid, the courts disagree on whether the home or the money counts (Cassazione 10759/2019 and 16329/2024). The use for life paid for the spouse can be a gift to the spouse too: this is not counted.
@@ -124,6 +135,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -201,3 +214,9 @@ The same explanations open in the app with the “?” buttons.
 | Property in this country of someone who lived abroad | [D.Lgs. 346/1990, art. 2, casi pratici](https://leggeinchiaro.it/territorialita-imposta-successione-residente-estero-casi-pratici-art-2-dlgs-346-1990/) | Secondary source |
 | Tax paid abroad and how it is taken off | [D.Lgs. 346/1990, art. 26](https://brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-iii/art26.html) | Legal text |
 | Treaty against paying inheritance tax twice | [Italy and the United Kingdom, 1966, arts. IV, VI and VII](https://treaties.fcdo.gov.uk/data/Library2/pdf/1968-TS0044.pdf) | Legal text |
+| Draft will: form | [Codice civile, art. 602](https://brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-iv/sezione-i/art602.html) | Legal text |
+| Draft will: single things | [Codice civile, artt. 588, 589, 601-606, 649-677, 686-689](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp) | Secondary source |
+| Draft will: taking someone's place | [Codice civile, artt. 467, 468](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_I.asp) | Secondary source |
+| Draft will: things owned in part | [Codice civile, art. 652](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-v/sezione-iii/art652.html) | Legal text |
+| Draft will: value on the day of the death | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Legal text |
+| Draft will: dividing things among the heirs | [Codice civile, artt. 733-735, 763](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_IV.asp) | Secondary source |

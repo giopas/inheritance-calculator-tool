@@ -111,6 +111,17 @@ As a part of the full value, by age of the person who has the use.
 | Home | No tax between parents and children on the share set by law. | 1% more to register the new owner (transcription). In Luxembourg City a surcharge of half the tax may apply, but not for single-family houses, among others. |
 | Protecting the spouse | A will can leave the spouse the free share outright, plus the use of the rest for life. | Another way: a marriage contract where everything is shared and goes to the survivor (communauté universelle). |
 
+## Good to know about wills
+
+- A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end (art. 970). A printed page with your signature is not valid. [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- A thing left to a protected heir counts on the free share, unless the will says otherwise. The draft says that it counts towards the protected share first, as the app does (art. 843). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- For the protected share, what counts is the value on the day of the death, not today's (art. 922). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- If someone you name dies before you and the will says nothing, their children do not take their place: what you left them goes with the rest (art. 1039). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- If you sell or give away something, its line in the will has no effect, even if it comes back to you (art. 1038). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- If you leave someone a thing that you and your spouse own together, that person may receive money instead of the thing (art. 1423). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (art. 1020). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+- Two people cannot make one will together (art. 968). Each needs their own. [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
+
 ## What the app leaves out
 
 - A child adopted by simple adoption (adoption simple) is counted and taxed like the others. That is right if they are the spouse's child or were adopted before the age of 16. Otherwise they pay more: 9% on the share set by law and 15% on the rest, before the surcharge.
@@ -137,6 +148,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -181,3 +194,4 @@ The same explanations open in the app with the “?” buttons.
 | Life insurance: open question | [Entreprises magazine](https://www.entreprisesmagazine.com/fr/articles/planification-patrimoniale-loi-successorale-et-assurance-vie-tour-d-horizon) | Secondary source |
 | Tax for towns and public bodies | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
 | Property in this country of someone who lived abroad | [guichet.lu, droit de mutation par décès](https://guichet.public.lu/en/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Official source |
+| Draft will: the rules together | [Code civil, art. 843, 844, 898, 913-927, 968-976, 1001-1003, 1010-1024, 1038-1045, 1075-1080, 1401, 1405, 1423](https://legilux.public.lu/eli/etat/leg/code/civil/20261201) | Legal text |

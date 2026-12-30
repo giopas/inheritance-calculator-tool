@@ -5,9 +5,9 @@ Every rule in the app names its source. The last check was on 2026-12-30.
 
 | State | What it means | How many |
 | --- | --- | --- |
-| Legal text | Read in the law itself | 180 |
-| Official source | Read on a public body's page | 71 |
-| Secondary source | Read in an article or on a professional's site | 71 |
+| Legal text | Read in the law itself | 216 |
+| Official source | Read on a public body's page | 76 |
+| Secondary source | Read in an article or on a professional's site | 81 |
 | To be confirmed | Read during research, but the page still has to be found again or checked | 3 |
 
 ## Still to be confirmed

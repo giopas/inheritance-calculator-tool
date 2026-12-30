@@ -82,6 +82,16 @@ Der ganze Betrag nach Abzug des Freibetrags wird mit dem Satz seiner Stufe beste
 | Heim | Steuerfrei für Ehegatten oder Kind, die zehn Jahre dort wohnen. Für Kinder nur bis 200 Quadratmeter (§ 13 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | Ein Familienheim, das zu Lebzeiten an den Ehegatten geht, ist steuerfrei (§ 13 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) |
 | Den Ehegatten schützen | Ehegatten können sich gegenseitig als Erben einsetzen. Die Kinder können trotzdem ihren Pflichtteil in Geld verlangen. | Im gesetzlichen Güterstand wird der Zugewinn während der Ehe steuerfrei ausgeglichen (§ 5 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__5.html) |
 
+## Gut zu wissen über Testamente
+
+- Ein Testament ohne Notar gilt nur, wenn Sie alles von Hand schreiben und unterschreiben. Schreiben Sie auch Ort und Datum dazu (§ 2247 BGB). Eine gedruckte Seite mit Ihrer Unterschrift gilt nicht. [↗](https://www.gesetze-im-internet.de/bgb/__2247.html)
+- Wer einen einzelnen Gegenstand bekommt, ist nicht sofort Eigentümer: Die Person verlangt ihn von den Erben (§ 2174 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2174.html)
+- Der Entwurf sagt, ob ein Gegenstand zu einem Anteil hinzukommt oder dazugehört, denn davon hängen die Beträge ab (§§ 2048, 2150 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2150.html)
+- Für den Pflichtteil zählt der Wert am Todestag, nicht der heutige (§ 2311 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2311.html)
+- Stirbt eine genannte Person vor Ihnen und das Testament sagt nichts dazu, treten ihre Kinder in der Regel nur an ihre Stelle, wenn sie von Ihnen abstammt (§§ 2069, 2160 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2069.html)
+- Gehört Ihnen etwas beim Tod nicht mehr, hat die Zeile dazu im Testament in der Regel keine Wirkung (§ 2169 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2169.html)
+- Wer ein Heim mit Hypothek bekommt, übernimmt in der Regel auch sie oder kann nicht verlangen, dass sie vorher abbezahlt wird (§ 2165 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2165.html)
+
 ## Was die App nicht berücksichtigt
 
 - Haushaltsgegenstände und Hochzeitsgeschenke, die der Ehegatte zusätzlich bekommt, werden nicht vom Nachlass abgezogen.
@@ -114,6 +124,8 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 - **Geld, Anlagen, Übriges**: Alles, was kein Gebäude oder Grundstück ist. Beispiele: Bankkonten, Aktien, Fonds, ein Auto, Schmuck, ein Anteil an einer Firma.
 - **Einzelne Gegenstände**: Etwas, das eine eigene Zeile verdient, weil ein Testament es einer Person hinterlässt oder weil es anders besteuert wird. Beispiele: ein Gemälde für eine Nichte, ein Auto, Anteile am Familienunternehmen, Staatsanleihen. Zählen Sie sie nicht noch einmal bei Geld und Anlagen.
 - **Ein Heim für mehrere Personen**: Ein Testament kann eine Sache mehreren Personen hinterlassen und sagen, wie viel jede bekommt. Ist die Sache am Todestag nicht mehr da, hat dieser Teil des Testaments in der Regel keine Wirkung. Beispiel: die Hälfte des Heims an einen Sohn, 30 % an eine Tochter, 20 % an einen Freund.
+- **Zusätzlich oder als Teil des Anteils**: Jemand kann einen Gegenstand und dazu einen Anteil am Rest bekommen. Beispiel: Anna und Marco teilen den Rest zur Hälfte, und Anna bekommt auch eine Wohnung im Wert von 100.000. Der Rest ist 200.000 wert. Zusätzlich: Anna bekommt die Wohnung und 100.000, Marco 100.000. Als Teil des Anteils: Beide teilen 300.000, also bekommt Anna die Wohnung und 50.000, Marco 150.000.
+- **Wenn jemand vorher stirbt**: Eine im Testament genannte Person kann vor der Person sterben, die es geschrieben hat. Dann gibt das Gesetz jedes Landes eine andere Antwort, es sei denn, das Testament sagt, was geschehen soll. Beispiel: „Stirbt meine Schwester vor mir, treten ihre Kinder an ihre Stelle“.
 - **Lebensversicherung**: Geld, das ein Versicherer zahlt, wenn jemand stirbt. Nennt die Police eine Person, geht das Geld direkt an sie und wird nicht mit dem Nachlass geteilt. Nennt sie niemanden, tragen Sie sie unter „Geld, Anlagen, Übriges“ ein. Eine Police zugunsten einer Hilfsorganisation oder öffentlichen Stelle wird nicht behandelt. Beispiel: Die Police nennt den Partner, der auch ohne Testament 100.000 erhält.
 - **Wenn auch der Überlebende stirbt**: Der Ehegatte oder Partner erbt jetzt und hinterlässt dasselbe Vermögen später. Die App zeigt, wohin dieser Teil danach geht: nach dem Gesetz an die eigenen Kinder dieser Person. Ein Kind nur der zuerst verstorbenen Person bekommt daraus nichts. Beispiel: Der Vater hinterlässt 400.000 seiner Frau und zwei Kindern. In Italien erhält jeder 133.333. Stirbt auch die Mutter, gehen ihre 133.333 an die Kinder, jedes hat dann insgesamt 200.000. Was ihr schon gehörte, wird nicht gezählt, auch nicht die Steuern beim zweiten Todesfall: Das ist eine eigene Berechnung.
 - **Schulden**: Was die verstorbene Person noch schuldete. Es wird abgezogen, bevor der Nachlass geteilt wird. Beispiele: der Rest eines Hauskredits, ein Privatkredit, offene Steuern.
@@ -202,3 +214,12 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 | Immobilien in diesem Land von jemandem, der im Ausland lebte | [ErbStG, § 16(2)](https://www.gesetze-im-internet.de/erbstg_1974/__16.html) | Gesetzestext |
 | Immobilien in diesem Land von jemandem, der im Ausland lebte | [ErbStG, § 17(3)](https://www.gesetze-im-internet.de/erbstg_1974/__17.html) | Gesetzestext |
 | Im Ausland gezahlte Steuer und wie sie angerechnet wird | [ErbStG, § 21](https://www.gesetze-im-internet.de/erbstg_1974/__21.html) | Gesetzestext |
+| Testamentsentwurf: Form | [BGB, § 2247](https://www.gesetze-im-internet.de/bgb/__2247.html) | Gesetzestext |
+| Testamentsentwurf: Anspruch auf einen Gegenstand | [BGB, § 2174](https://www.gesetze-im-internet.de/bgb/__2174.html) | Gesetzestext |
+| Testamentsentwurf: zusätzlich zum Anteil oder Teil davon | [BGB, § 2150](https://www.gesetze-im-internet.de/bgb/__2150.html) | Gesetzestext |
+| Testamentsentwurf: Wert am Todestag | [BGB, § 2311](https://www.gesetze-im-internet.de/bgb/__2311.html) | Gesetzestext |
+| Testamentsentwurf: Eine genannte Person stirbt vorher | [BGB, § 2069](https://www.gesetze-im-internet.de/bgb/__2069.html) | Gesetzestext |
+| Testamentsentwurf: nicht mehr vorhandene Gegenstände | [BGB, § 2169](https://www.gesetze-im-internet.de/bgb/__2169.html) | Gesetzestext |
+| Testamentsentwurf: Hypothek | [BGB, § 2165](https://www.gesetze-im-internet.de/bgb/__2165.html) | Gesetzestext |
+| Testamentsentwurf: zusätzlich zum Anteil oder Teil davon | [BGB, § 2048](https://www.gesetze-im-internet.de/bgb/__2048.html) | Gesetzestext |
+| Testamentsentwurf: Eine genannte Person stirbt vorher | [BGB, § 2160](https://www.gesetze-im-internet.de/bgb/__2160.html) | Gesetzestext |

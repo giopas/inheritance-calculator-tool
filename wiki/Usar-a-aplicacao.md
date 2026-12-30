@@ -35,6 +35,9 @@ Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o 
 - Um valor noutra moeda: carregue no sinal € ou £ ao lado do valor. Escolha a moeda e escreva o valor, a taxa de câmbio e a data dela. Para as moedas substituídas pelo euro, como o escudo, a taxa já lá está.
 - “Doações já feitas”: as doações importantes do passado. Muitas vezes contam como um adiantamento. Se um dos pais pagou uma casa comprada em nome de um filho, acrescente-a como doação a esse filho e assinale “Uma casa comprada em nome desta pessoa: o preço foi pago pelo falecido”. Em Itália conta, mesmo que não se divida.
 - “O testamento”: marque “Há um testamento” para experimentar um. Indique quem recebe cada imóvel e divida o resto em percentagem. Ao lado de cada pessoa protegida lê o mínimo que a lei lhe reserva. Pode escrever menos: um testamento assim continua válido até alguém reclamar. A aplicação marca então a percentagem a vermelho e diz quanto falta. “Respeitar as partes protegidas” corrige as percentagens. Uma casa pode ir para “Várias pessoas”, cada uma com uma percentagem. “Estado, município ou outra entidade pública” é uma entrada à parte.
+- Por baixo da casa, de cada imóvel e de cada bem concreto: “De quem era” diz se era só do falecido. Em Inglaterra e no País de Gales, e na Irlanda, isto importa muito para uma casa: se for de joint tenants vai para o outro proprietário, diga o testamento o que disser. “Algumas palavras para o reconhecer” distingue um quadro de outro.
+- No testamento, por baixo de cada coisa deixada a quem recebe também uma quota do resto: “E a sua quota do resto?” pergunta se acresce a essa quota ou faz parte dela. O **?** tem um exemplo com valores.
+- “Se uma pessoa nomeada morrer antes de quem faz o testamento”: escolha, para cada pessoa nomeada no testamento, quem toma o seu lugar.
 - “Se o sobrevivente morrer mais tarde”: o resultado mostra para onde vai depois a parte que o sobrevivente recebe, e o que cada filho tem no total. O que o sobrevivente já tem não é contado: é outro cálculo, a fazer com uma nova família.
 
 ## 4. Leia o resultado
@@ -49,7 +52,23 @@ Mais abaixo pode comparar “A mesma família segundo oito leis”. No telefone,
 
 “Que lei se aplica?”, no início do formulário, abre algumas perguntas que mudam o resultado. Depois de responder, carregue em “Continuar com a família e os valores”. Indique o país de residência habitual, as nacionalidades e a lei escolhida no testamento, se houver. As partes seguem então a lei escolhida, e os impostos o país de residência habitual. Se for a lei de um país que a aplicação não conhece, ela di-lo e não mostra partes.
 
-## 5. Imprima o resultado ou guarde-o em PDF
+## 5. Faça uma lista e um rascunho de testamento
+
+Se pensa no seu próprio testamento, o falecido no formulário é você. Introduza a família e depois tudo o que tem, até coisas concretas como uns brincos ou um quadro. Algo sem preço pode ficar sem valor: está no testamento e conta como zero. Depois carregue em “Ver a lista e o rascunho do testamento” por baixo do testamento.
+
+1. “O que existe” é a lista do que tem, com quem recebe cada coisa. “Imprimir a lista” imprime-a sozinha.
+2. “O que cada um recebe” soma para cada pessoa as coisas concretas e tudo o resto, ao lado da parte que a lei protege. Se alguém recebe de menos, a aplicação diz quanto falta. Se bastar dar uma coisa a outra pessoa, um botão fá-lo.
+3. “A resolver primeiro” enumera o que não está claro ou falta.
+4. “O rascunho do testamento” está escrito na língua oficial do país cuja lei divide a herança. Se usar a aplicação noutra língua, vê as duas, lado a lado. Uma linha indica o que a aplicação não sabe, como uma data de nascimento. Se preencheu “Nomes das pessoas (opcional)”, o rascunho usa esses nomes.
+5. “O que convém saber sobre testamentos” reúne as regras desse país, cada uma com a sua fonte.
+
+“Imprimir o rascunho, ou guardá-lo em PDF” dá primeiro as notas e depois o texto do testamento numa página à parte.
+
+**O rascunho não é um testamento.** Em Itália, no Luxemburgo, em França, na Alemanha e em Espanha, um testamento feito sem notário só vale se o copiar todo à mão e o assinar. Para a Galiza nem isto conseguimos confirmar. Em Portugal é sempre preciso um notário. Em Inglaterra e no País de Gales, e na Irlanda, pode imprimi-lo e assiná-lo perante duas testemunhas. A aplicação diz qual é o seu caso. Antes, peça a um notário ou a um advogado que o leia.
+
+O rascunho não trata de quem cuida dos filhos menores, condições, funeral, contas digitais nem animais, e é para uma só pessoa.
+
+## 6. Imprima o resultado ou guarde-o em PDF
 
 Carregue em “Imprimir ou guardar como PDF” por baixo do resultado. Obtém uma cópia limpa para levar ao notário, com o gráfico e os números principais em cima: o que escreveu, o resultado, os impostos, as regras e só as fontes do país escolhido.
 
@@ -59,7 +78,7 @@ As páginas são numeradas, por exemplo 1 / 4, com o Chrome e o Edge. O Firefox 
 
 No fim da cópia estão a data, a versão da aplicação e o seu endereço, com o aviso de que é feita com IA e não é aconselhamento jurídico.
 
-## 6. Passe uma família para outro dispositivo
+## 7. Passe uma família para outro dispositivo
 
 1. Carregue em “Perfis e país”.
 2. Carregue em “Exportar” ao lado da família. Obtém um ficheiro.
@@ -69,7 +88,7 @@ Quem abrir o ficheiro pode lê-lo.
 
 Também a pode enviar como texto. Carregue em “Copiar como código” ao lado da família e depois em “Criar e copiar o código”. No outro dispositivo, cole-o em “Alguém lhe enviou um perfil?” e carregue em “Carregar o perfil”. Antes pode escolher uma palavra-passe: o código só abre com ela. A aplicação não a guarda, por isso, se for esquecida, ninguém pode abrir o código. Não envie os dois juntos. Sem palavra-passe, qualquer pessoa que tenha o código pode lê-lo.
 
-## 7. Instale-a e use-a sem internet
+## 8. Instale-a e use-a sem internet
 
 Abra a [aplicação](https://giopas.github.io/inheritance-calculator-tool/) uma vez com ligação. A partir daí também abre sem internet. Estes passos estão também no fim da primeira página:
 
@@ -83,7 +102,7 @@ Quando sai uma nova versão, aparece uma mensagem na próxima vez que abrir a ap
 
 Quando há ligação, o navegador pergunta ao endereço da aplicação se há uma nova versão. Nada do que escreveu é enviado.
 
-## 8. Dê a conhecer a aplicação
+## 9. Dê a conhecer a aplicação
 
 Carregue em “Partilhar a aplicação”, na primeira página ou ao lado do resultado. O telemóvel pergunta como a enviar, por exemplo com o WhatsApp. São enviados o link e uma breve descrição na sua língua, e nada do que introduziu.
 

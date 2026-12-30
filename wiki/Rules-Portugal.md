@@ -68,6 +68,17 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | Home | The spouse can ask to stay in the family home when the estate is divided (art. 2103-A Civil Code). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis) | The giver can keep the use for life. |
 | Protecting the spouse | The spouse already has a protected share. A will can add the free share. | Here gifts to the spouse count on the part free to leave. Legal writers disagree on this point. |
 
+## Good to know about wills
+
+- A will written at home is not valid on its own. A notary writes it, or approves the one you bring (arts. 2204-2206). Use the draft as notes for that meeting. [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- For the protected share, what counts is the value on the day of the death, not today's (art. 2162). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- If someone you name dies before you and the will says nothing, their children take their place, whoever that person is (arts. 2041, 2317). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- If you sell or give away something, its line in the will has no effect, even if it comes back to you (art. 2316). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- If you leave someone a thing that you and your spouse own together, that person may receive money instead of the thing (art. 1685). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
+- Two people cannot make one will together (art. 2181). Each needs their own. [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+- After a divorce, what you left to your former spouse has no effect (art. 2317). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
+
 ## What the app leaves out
 
 - Only assets located in Portugal are taxed there. For homes and land elsewhere, choose the country. Leave out accounts and shares abroad to see the Portuguese tax.
@@ -100,6 +111,8 @@ The same explanations open in the app with the “?” buttons.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
 - **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **On top, or part of the share**: Someone can receive one thing and also a share of the rest. Example: Anna and Marco share the rest in halves, and Anna also gets a flat worth 100,000. The rest is worth 200,000. On top: Anna gets the flat and 100,000, Marco 100,000. Part of the share: the two of them divide 300,000, so Anna gets the flat and 50,000, Marco 150,000.
+- **If someone dies first**: A person named in the will can die before the one who wrote it. Then the law of each country gives a different answer, unless the will says what should happen. Example: “If my sister dies before me, her children take her place”.
 - **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
 - **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later. The app shows where that part goes next: by law, to their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children. In Italy each receives 133,333. When the mother dies too, her 133,333 goes to the children, so each has 200,000 in all. What she owned already is not counted, nor are the taxes of the second death: that is another calculation.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -135,3 +148,4 @@ The same explanations open in the app with the “?” buttons.
 | Life insurance and the protected share | [STJ, 17.6.2014, 930/11.4T2AVR.C1.S1](https://jurisprudencia.pt/acordao/127977/) | Legal text |
 | State and local authorities: no tax | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Legal text |
 | Civil Code: single items, shares, dying together | [Código Civil, artigos 68.º, 1403.º, 2030.º, 2174.º, 2254.º, 2316.º](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis) | Legal text |
+| Draft will: the rules together | [Código Civil, arts. 1685, 2030, 2039-2041, 2131, 2162-2174, 2181, 2204-2208, 2251-2317](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis) | Legal text |

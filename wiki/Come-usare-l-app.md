@@ -35,6 +35,9 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - Un importo in un'altra valuta: premi il simbolo € o £ accanto all'importo. Scegli la valuta e scrivi l'importo, il tasso di cambio e la sua data. Per le monete sostituite dall'euro, come la lira, il tasso c'è già.
 - “Le donazioni già fatte”: le donazioni importanti del passato. In alcuni Paesi contano come anticipo. In Italia, se la casa è stata donata tenendosi il diritto di abitarci, spunta “Solo la nuda proprietà: il donante si è tenuto l'usufrutto a vita”. Se un genitore ha pagato una casa comprata a nome di un figlio, aggiungila come donazione a quel figlio e spunta “Una casa comprata a nome di questa persona: il prezzo l'ha pagato il defunto”. In Italia conta, anche se non si divide.
 - “Il testamento”: spunta “C'è un testamento” per provarne uno. Indica a chi va ogni immobile e dividi il resto in percentuale. Accanto a ogni persona protetta leggi il minimo che la legge le riserva. Puoi scrivere meno: un testamento così resta valido finché qualcuno non chiede la sua parte. L'app segna in rosso la percentuale e dice quanto manca. “Rispetta le quote protette” corregge le percentuali. Una casa può andare a “Più persone”, ognuna con una percentuale. “Stato, comune o altro ente pubblico” è una voce a parte.
+- Sotto la casa, ogni immobile e ogni singolo bene: “Di chi era” dice se apparteneva solo al defunto. In Inghilterra e Galles e in Irlanda conta molto per una casa: se è posseduta come joint tenants va all'altro proprietario, qualunque cosa dica il testamento. “Qualche parola per riconoscerlo” distingue un quadro da un altro.
+- Nel testamento, sotto ogni bene lasciato a chi riceve anche una quota del resto: “E la sua quota del resto?” chiede se si aggiunge a quella quota o ne fa parte. Il **?** ha un esempio con le cifre.
+- “Se una persona nominata muore prima di chi fa il testamento”: scegli, per ogni persona nominata nel testamento, chi prende il suo posto.
 - “Se poi muore chi è rimasto”: il risultato mostra dove va poi la parte ricevuta da chi resta, e quanto ha ogni figlio in tutto. Ciò che chi resta possiede già non è contato: è un altro calcolo, da fare con una nuova famiglia.
 
 ## 4. Leggi il risultato
@@ -49,7 +52,23 @@ Più in basso trovi “La stessa famiglia con otto leggi”. Sul telefono, “To
 
 “Quale legge si applica?”, all'inizio del modulo, apre alcune domande che cambiano il risultato. Quando hai risposto, premi “Continua con la famiglia e gli importi”. Inserisci il Paese di residenza abituale, le cittadinanze e la legge scelta nel testamento, se c'è. Le quote seguono allora la legge scelta, le imposte il Paese di residenza abituale. Se la legge è quella di un Paese che l'app non conosce, l'app lo dice e non mostra quote.
 
-## 5. Stampa il risultato o salvalo in PDF
+## 5. Fai un elenco e una bozza di testamento
+
+Se pensi al tuo testamento, “il defunto” nel modulo sei tu. Inserisci la famiglia, poi tutto ciò che possiedi, fino ai singoli oggetti come degli orecchini o un quadro. Una cosa senza prezzo può restare senza valore: è nel testamento e conta come zero. Poi premi “Vedi l'elenco e la bozza del testamento” sotto il testamento.
+
+1. “Che cosa c'è” è l'elenco di ciò che possiedi, con chi riceve ogni cosa. “Stampa l'elenco” lo stampa da solo.
+2. “Che cosa riceve ciascuno” somma per ogni persona i singoli beni e tutto il resto, accanto alla quota che la legge protegge. Se qualcuno riceve troppo poco, l'app dice quanto manca. Se basta dare una cosa a un'altra persona per rimediare, un pulsante lo fa.
+3. “Da sistemare prima” elenca ciò che non è chiaro o che manca.
+4. “La bozza del testamento” è scritta nella lingua ufficiale del Paese la cui legge divide l'eredità. Se usi l'app in un'altra lingua, le vedi tutte e due, una accanto all'altra. Una riga vuota indica ciò che l'app non sa, come una data di nascita. Se hai scritto i “Nomi delle persone (facoltativo)”, la bozza usa quei nomi.
+5. “Che cosa sapere sui testamenti” raccoglie le regole di quel Paese, ognuna con la sua fonte.
+
+“Stampa la bozza, o salvala in PDF” dà prima gli appunti, poi il testo del testamento su una pagina a parte.
+
+**La bozza non è un testamento.** In Italia, Lussemburgo, Francia, Germania e Spagna un testamento fatto senza notaio vale solo se lo copi tutto a mano e lo firmi. Per la Galizia non abbiamo potuto confermare nemmeno questo. In Portogallo serve sempre un notaio. In Inghilterra e Galles e in Irlanda puoi stamparlo e firmarlo davanti a due testimoni. L'app dice qual è il tuo caso. Prima fallo leggere a un notaio o a un avvocato.
+
+La bozza non comprende chi si occupa dei figli minorenni, condizioni, funerale, account digitali e animali, e vale per una sola persona.
+
+## 6. Stampa il risultato o salvalo in PDF
 
 Premi “Stampa o salva in PDF” sotto il risultato. Ottieni una copia pulita da portare al notaio, con il grafico e le cifre principali in cima: ciò che hai inserito, il risultato, le imposte, le regole e le fonti del solo Paese scelto. Per la Spagna, solo quelle della regione scelta.
 
@@ -59,7 +78,7 @@ Le pagine sono numerate, per esempio 1 / 4, con Chrome ed Edge. Firefox e Safari
 
 A piè di pagina trovi la data, la versione dell'app e il suo indirizzo, e il promemoria che è fatta con l'intelligenza artificiale e non è un parere legale.
 
-## 6. Sposta una famiglia su un altro dispositivo
+## 7. Sposta una famiglia su un altro dispositivo
 
 1. Premi “Profili e Paese”.
 2. Premi “Esporta” accanto alla famiglia. Ottieni un file.
@@ -69,7 +88,7 @@ Chiunque apra il file può leggerlo.
 
 Puoi anche inviarla come testo. Premi “Copia come codice” accanto alla famiglia, poi “Crea e copia il codice”. Sull'altro dispositivo incollalo sotto “Hai ricevuto un profilo?” e premi “Carica il profilo”. Prima puoi scegliere una password: il codice si apre solo con quella. L'app non la conserva, quindi se viene dimenticata nessuno può aprire il codice. Non inviarli insieme. Senza password, chiunque abbia il codice può leggerlo.
 
-## 7. Installala e usala senza internet
+## 8. Installala e usala senza internet
 
 Apri l'[app](https://giopas.github.io/inheritance-calculator-tool/) una volta con la connessione. Da quel momento si apre anche senza internet. Trovi questi passaggi anche in fondo alla prima pagina:
 
@@ -83,7 +102,7 @@ Quando esce una nuova versione, un messaggio appare la volta dopo che apri l'app
 
 Quando c'è connessione, il browser chiede all'indirizzo dell'app se è uscita una nuova versione. Niente di ciò che hai inserito viene inviato.
 
-## 8. Fai conoscere l'app
+## 9. Fai conoscere l'app
 
 Premi “Condividi l'app”, nella prima pagina o accanto al risultato. Il telefono chiede come inviarla, per esempio con WhatsApp. Si inviano il link e una breve descrizione nella tua lingua, e nulla di quello che hai inserito.
 

@@ -35,6 +35,9 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - Ein Betrag in einer anderen Währung: Drücken Sie das Zeichen € oder £ neben dem Betrag. Wählen Sie die Währung und geben Sie den Betrag, den Wechselkurs und sein Datum ein. Bei Währungen, die der Euro ersetzt hat, wie der D-Mark, ist der Kurs schon da.
 - “Frühere Schenkungen”: größere Schenkungen aus der Vergangenheit. Sie können den Pflichtteil erhöhen oder als Vorschuss zählen. Hat ein Elternteil ein Haus bezahlt, das auf den Namen eines Kindes gekauft wurde, tragen Sie es als Schenkung an dieses Kind ein und kreuzen Sie “Ein Haus, gekauft auf den Namen dieser Person: Den Preis zahlte die verstorbene Person” an. In Italien zählt es, obwohl es nicht geteilt wird.
 - “Das Testament”: Kreuzen Sie “Es gibt ein Testament” an, um eines auszuprobieren. Geben Sie an, wer jede Immobilie bekommt, und teilen Sie den Rest in Prozent auf. Neben jeder geschützten Person steht, was ihr mindestens zusteht. Sie können weniger eintragen: Ein solches Testament bleibt gültig, bis jemand seinen Teil verlangt. Die App markiert den Prozentsatz dann rot und sagt, wie viel fehlt. “Pflichtteile einhalten” korrigiert die Prozentsätze. Ein Haus kann an “Mehrere Personen” gehen, jeweils mit einem Prozentsatz. “Staat, Gemeinde oder andere öffentliche Stelle” ist ein eigener Eintrag.
+- Unter dem Heim, jeder Immobilie und jedem einzelnen Gegenstand: “Wem es gehörte” sagt, ob es nur der verstorbenen Person gehörte. In England und Wales und in Irland ist das bei einem Heim sehr wichtig: Gehört es joint tenants, geht es an den anderen Eigentümer, egal was im Testament steht. “Ein paar Worte, um es zu erkennen” unterscheidet ein Bild vom anderen.
+- Im Testament, unter jedem Gegenstand für jemanden, der auch einen Anteil am Rest bekommt: “Und der Anteil am Rest?” fragt, ob er zu diesem Anteil hinzukommt oder dazugehört. Das **?** hat ein Beispiel mit Zahlen.
+- “Wenn eine genannte Person vor der stirbt, die das Testament macht”: Wählen Sie für jede im Testament genannte Person, wer an ihre Stelle tritt.
 - “Wenn der Überlebende später stirbt”: Das Ergebnis zeigt, wohin der Teil des Überlebenden danach geht und was jedes Kind insgesamt hat. Was der Überlebende schon besitzt, wird nicht gezählt: Das ist eine eigene Berechnung mit einer neuen Familie.
 
 ## 4. Das Ergebnis lesen
@@ -49,7 +52,23 @@ Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen”. Auf de
 
 “Welches Recht gilt?” oben im Formular öffnet einige Fragen, die das Ergebnis ändern. Drücken Sie danach “Weiter mit Familie und Beträgen”. Geben Sie das Land des gewöhnlichen Aufenthalts, die Staatsangehörigkeiten und das im Testament gewählte Recht ein, falls es eines gibt. Die Anteile folgen dann dem gewählten Recht, die Steuern dem Land des gewöhnlichen Aufenthalts. Kennt die App das Recht eines Landes nicht, sagt sie es und zeigt keine Anteile.
 
-## 5. Drucken oder als PDF speichern
+## 5. Eine Liste und einen Testamentsentwurf machen
+
+Wenn Sie an Ihr eigenes Testament denken, sind Sie selbst die verstorbene Person im Formular. Geben Sie die Familie ein und dann alles, was Ihnen gehört, bis hin zu einzelnen Dingen wie Ohrringen oder einem Bild. Etwas ohne Preis kann ohne Wert bleiben: Es steht im Testament und zählt als null. Drücken Sie dann “Liste und Testamentsentwurf ansehen” unter dem Testament.
+
+1. “Was da ist” ist die Liste dessen, was Ihnen gehört, und wer es bekommt. “Liste drucken” druckt sie allein.
+2. “Was jeder bekommt” zählt für jede Person die einzelnen Dinge und alles Übrige zusammen, neben dem Pflichtteil. Bekommt jemand zu wenig, sagt die App, wie viel fehlt. Reicht es, einen Gegenstand jemand anderem zu geben, macht das eine Schaltfläche.
+3. “Zuerst zu klären” nennt, was unklar ist oder fehlt.
+4. “Der Entwurf des Testaments” ist in der Amtssprache des Landes geschrieben, dessen Recht den Nachlass verteilt. Benutzen Sie die App in einer anderen Sprache, sehen Sie beide nebeneinander. Ein Strich steht für das, was die App nicht weiß, etwa ein Geburtsdatum. Haben Sie “Namen der Personen (optional)” ausgefüllt, verwendet der Entwurf diese Namen.
+5. “Gut zu wissen über Testamente” enthält die Regeln dieses Landes, jede mit ihrer Quelle.
+
+“Entwurf drucken oder als PDF speichern” gibt Ihnen zuerst die Notizen und dann den Text des Testaments auf einer eigenen Seite.
+
+**Der Entwurf ist kein Testament.** In Italien, Luxemburg, Frankreich, Deutschland und Spanien gilt ein Testament ohne Notar nur, wenn Sie es ganz von Hand abschreiben und unterschreiben. Für Galicien konnten wir nicht einmal das bestätigen. In Portugal braucht es immer einen Notar. In England und Wales und in Irland können Sie ihn drucken und vor zwei Zeugen unterschreiben. Die App sagt, was für Sie gilt. Lassen Sie ihn vorher von einem Notar oder einer Anwältin lesen.
+
+Der Entwurf behandelt keine Vormünder für Kinder, Bedingungen, Bestattungswünsche, digitalen Konten und Tiere, und er ist nur für eine Person.
+
+## 6. Drucken oder als PDF speichern
 
 Drücken Sie “Drucken oder als PDF speichern” unter dem Ergebnis. Sie bekommen eine saubere Kopie für den Notar, mit der Grafik und den wichtigsten Zahlen ganz oben: Ihre Eingaben, das Ergebnis, die Steuern, die Regeln und nur die Quellen des gewählten Landes.
 
@@ -59,7 +78,7 @@ Mit Chrome und Edge sind die Seiten nummeriert, zum Beispiel 1 / 4. Firefox und 
 
 Unten auf der Kopie stehen das Datum, die Version der App und ihre Adresse, dazu der Hinweis, dass sie mit KI erstellt wurde und keine Rechtsberatung ist.
 
-## 6. Eine Familie auf ein anderes Gerät übertragen
+## 7. Eine Familie auf ein anderes Gerät übertragen
 
 1. Drücken Sie “Profile und Land”.
 2. Drücken Sie “Exportieren” neben der Familie. Sie bekommen eine Datei.
@@ -69,7 +88,7 @@ Jeder, der die Datei öffnet, kann sie lesen.
 
 Sie können sie auch als Text schicken. Drücken Sie “Als Code kopieren” neben der Familie und dann “Code erstellen und kopieren”. Fügen Sie ihn auf dem anderen Gerät unter “Hat Ihnen jemand ein Profil geschickt?” ein und drücken Sie “Profil laden”. Vorher können Sie ein Passwort wählen: Dann lässt sich der Code nur damit öffnen. Die App speichert es nicht. Wird es vergessen, kann niemand den Code öffnen. Schicken Sie beides nicht zusammen. Ohne Passwort kann jeder, der den Code hat, ihn lesen.
 
-## 7. Installieren und ohne Internet benutzen
+## 8. Installieren und ohne Internet benutzen
 
 Öffnen Sie die [App](https://giopas.github.io/inheritance-calculator-tool/) einmal mit Verbindung. Danach öffnet sie sich auch ohne Internet. Diese Schritte stehen auch unten auf der ersten Seite:
 
@@ -83,7 +102,7 @@ Wenn es eine neue Version gibt, erscheint eine Meldung, sobald Sie die App das n
 
 Bei bestehender Verbindung fragt der Browser an der Adresse der App nach, ob es eine neue Version gibt. Ihre Eingaben werden nicht gesendet.
 
-## 8. Die App weiterempfehlen
+## 9. Die App weiterempfehlen
 
 Drücken Sie “App teilen”, auf der ersten Seite oder neben dem Ergebnis. Ihr Telefon fragt, womit Sie sie schicken möchten, zum Beispiel mit WhatsApp. Verschickt werden der Link und eine kurze Beschreibung in Ihrer Sprache, aber nichts von Ihren Eingaben.
 

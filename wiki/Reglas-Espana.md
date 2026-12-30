@@ -400,6 +400,83 @@ Cada heredero cuenta como mayor de 21 años y con poco patrimonio propio, y la r
 | Vivienda | En muchas comunidades el 95 % o más del valor está exento para la familia cercana, si la conserva unos años. | Las reglas para donar una vivienda cambian de una comunidad a otra. Pregunta antes de firmar. |
 | Proteger al cónyuge | La ley suele dar al cónyuge el uso de por vida de una parte de la herencia, no la propiedad. Un testamento puede añadir la parte libre. | Los cónyuges pueden donarse bienes, pero la donación puede contar para las partes protegidas. |
 
+## Lo que conviene saber sobre los testamentos
+
+### Código Civil (casi toda España)
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, pones la fecha y lo firmas al final (art. 688). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Después de la muerte, un testamento escrito a mano debe llevarse a un notario en un plazo de 5 años (art. 689). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Una persona extranjera puede escribir este testamento en su propio idioma (art. 688). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Si un hijo fue olvidado y no excluido a propósito, el nombramiento de los herederos puede caer (art. 814). El borrador nombra a los hijos que no reciben nada. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Para la parte protegida cuenta el valor del día de la muerte, no el de hoy (art. 818). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada, sus hijos no ocupan su lugar: lo que le dejabas va con el resto (arts. 766, 888). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Si vendes o regalas algo, su línea en el testamento no tiene efecto, aunque después vuelva a ser tuyo (art. 869). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Si dejas a alguien una cosa que es tuya y de tu cónyuge a la vez, esa persona puede recibir dinero en lugar de la cosa (art. 1380). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- La hipoteca de una vivienda que dejas a alguien la pagan los herederos, salvo que el testamento diga otra cosa (art. 867). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Dos personas no pueden hacer un solo testamento juntas (art. 669). Cada una necesita el suyo. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+
+### Cataluña
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, con el lugar y la fecha, y lo firmas (art. 421-17). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Después de la muerte, un testamento escrito a mano debe llevarse a un notario en un plazo de 4 años (art. 421-19). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Aquí un testamento que no nombra heredero no vale, salvo pocas excepciones (arts. 422-1, 423-1). Di quién recibe todo lo demás. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Para la parte protegida cuenta el valor del día de la muerte, no el de hoy (art. 451-5). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Si una persona nombrada para una sola cosa muere antes que tú, va a los demás nombrados para ella, o se queda con el heredero (art. 462-3). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Si vendes o regalas algo, su línea en el testamento no tiene efecto. Si te lo quitaron, por ejemplo el Estado, lo que recibiste a cambio puede ocupar su lugar (art. 427-37). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Si una cosa es de varias personas, solo pasa tu parte (art. 427-24). El borrador lo dice. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+- Después de un divorcio, lo que habías dejado a tu excónyuge no tiene efecto (art. 422-13). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533)
+
+### Aragón
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, pones la fecha y lo firmas al final (art. 408). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- Basta con nombrar a un hijo en cualquier punto del testamento para mostrar que no lo olvidaste (arts. 503-508). [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada, sus hijos ocupan su lugar solo si desciende de ti, o si era tu hermano o tu hermana (art. 336). [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- Si dejas a alguien una cosa que es tuya y de tu cónyuge a la vez, esa persona puede recibir dinero en lugar de la cosa (art. 238). [↗](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007)
+- Si vendes algo antes de la muerte: no hemos encontrado la regla sobre su línea en el testamento.
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+
+### Navarra
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, pones la fecha y lo firmas al final (leyes 190, 191). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- Después de la muerte, un testamento escrito a mano debe llevarse a un notario en un plazo de 5 años (leyes 190, 191). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- Tus hijos deben aparecer en el testamento, al menos para la legítima simbólica, salvo que reciban otra cosa (leyes 267-269). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada: aquí no hemos leído toda la regla, así que di en el testamento qué debe pasar.
+- Si vendes o regalas algo, su línea en el testamento no tiene efecto. Si te lo quitaron, por ejemplo el Estado, lo que recibiste a cambio puede ocupar su lugar (ley 252). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330)
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+
+### País Vasco
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, pones la fecha y lo firmas al final (Código Civil, art. 688). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Después de la muerte, un testamento escrito a mano debe llevarse a un notario en un plazo de 5 años (Código Civil, art. 689). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada: aquí no hemos leído toda la regla, así que di en el testamento qué debe pasar.
+- Si vendes algo antes de la muerte: no hemos encontrado la regla sobre su línea en el testamento.
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+
+### Galicia
+
+- No hemos podido confirmar que un testamento escrito a mano valga con estas reglas: falta esta información. Hazlo ante notario.
+- Para la parte protegida cuenta el valor del día de la muerte, no el de hoy (art. 244). [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563)
+- Si una cosa es de varias personas, solo pasa tu parte (arts. 205-207). El borrador lo dice. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada: aquí no hemos leído toda la regla, así que di en el testamento qué debe pasar.
+- Si vendes algo antes de la muerte: no hemos encontrado la regla sobre su línea en el testamento.
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+
+### Mallorca y Menorca
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, pones la fecha y lo firmas al final (art. 52; Código Civil, art. 688). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001)
+- Aquí un testamento que no nombra heredero no vale, salvo pocas excepciones (arts. 14, 65). Di quién recibe todo lo demás. [↗](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada: aquí no hemos leído toda la regla, así que di en el testamento qué debe pasar.
+- Si vendes algo antes de la muerte: no hemos encontrado la regla sobre su línea en el testamento.
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+
+### Ibiza y Formentera
+
+- Un testamento hecho sin notario solo vale si lo escribes todo a mano, pones la fecha y lo firmas al final (Código Civil, art. 688). Una página impresa con tu firma no vale. [↗](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)
+- Si una persona nombrada muere antes que tú y el testamento no dice nada: aquí no hemos leído toda la regla, así que di en el testamento qué debe pasar.
+- Si vendes algo antes de la muerte: no hemos encontrado la regla sobre su línea en el testamento.
+- Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
+
 ## Lo que la aplicación deja fuera
 
 - No se calculan las reglas de los siete derechos civiles sobre tierras y bienes familiares que vuelven a la familia de la que venían (troncalidad).
@@ -442,6 +519,8 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 - **Dinero, inversiones, otros**: Todo lo que no es un edificio ni un terreno. Ejemplos: cuentas bancarias, acciones, fondos, un coche, joyas, una participación en una empresa.
 - **Bienes concretos**: Algo que merece su propia línea, porque un testamento lo deja a una persona o porque paga impuesto de otra manera. Ejemplos: un cuadro para una sobrina, un coche, participaciones en la empresa familiar, títulos del Estado. No los cuentes otra vez con el dinero y las inversiones.
 - **Una vivienda para varias personas**: Un testamento puede dejar una cosa a varias personas y decir cuánto recibe cada una. Si la cosa ya no está el día del fallecimiento, normalmente esa parte del testamento no tiene efecto. Ejemplo: la mitad de la vivienda a un hijo, el 30 % a una hija, el 20 % a un amigo.
+- **Además, o como parte de la cuota**: Una persona puede recibir una cosa y también una cuota del resto. Ejemplo: Anna y Marco se reparten el resto a medias, y Anna recibe además un piso que vale 100.000. El resto vale 200.000. Además: Anna recibe el piso y 100.000, Marco 100.000. Parte de la cuota: los dos reparten 300.000, así que Anna recibe el piso y 50.000, Marco 150.000.
+- **Si alguien muere antes**: Una persona nombrada en el testamento puede morir antes que quien lo escribió. Entonces la ley de cada país da una respuesta distinta, salvo que el testamento diga qué debe pasar. Ejemplo: «Si mi hermana muere antes que yo, sus hijos ocupan su lugar».
 - **Seguro de vida**: Dinero que paga una aseguradora cuando alguien muere. Si la póliza nombra a una persona, el dinero va directamente a ella y no se reparte con la herencia. Si no nombra a nadie, indícala en «Dinero, inversiones, otros». Una póliza a favor de una ONG o de una entidad pública no se trata. Ejemplo: la póliza nombra a la pareja, que recibe 100.000 aunque no haya testamento.
 - **Cuando muere también el superviviente**: El cónyuge o la pareja hereda ahora y más tarde deja los mismos bienes. La aplicación muestra adónde va después esa parte: por ley, a sus propios hijos. Un hijo solo de quien murió primero no recibe nada de ella. Ejemplo: el padre deja 400.000 a su mujer y a dos hijos. En Italia cada uno recibe 133.333. Cuando muere también la madre, sus 133.333 van a los hijos, así que cada uno tiene 200.000 en total. No se cuenta lo que ella ya tenía ni los impuestos del segundo fallecimiento: es otro cálculo.
 - **Deudas**: Lo que la persona fallecida aún debía. Se resta antes de repartir la herencia. Ejemplos: lo que queda de una hipoteca, un préstamo personal, impuestos sin pagar.
@@ -509,3 +588,11 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 | Código Civil: bienes concretos, partes, muertes simultáneas | [Código Civil, arts. 33, 393, 746, 765, 821, 869, 882](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Texto legal |
 | Inmuebles en este país de una persona que vivía en el extranjero | [Ley 29/1987, artículo 7 y disposición adicional segunda](https://www.hacienda.gob.es/DocLeyes/onlinelt/c06.01.1987.12.18.ley.29.sucesiones_te_23157.htm) | Texto legal |
 | Impuesto pagado en el extranjero y cómo se descuenta | [Ley 29/1987, artículo 23](https://www.hacienda.gob.es/DocLeyes/onlinelt/c06.01.1987.12.18.ley.29.sucesiones_te_23157.htm) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Código Civil, arts. 660, 668, 669, 687-695, 764-774, 814-847, 861-891, 912, 982-986, 1056, 1079, 1379, 1380](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Texto legal |
+| Borrador del testamento: forma | [Código Civil, arts. 688, 689](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Ley 10/2008, arts. 421-1 a 427-40, 451-5 a 451-23, 462-1, 462-3](https://www.boe.es/buscar/act.php?id=BOE-A-2008-13533) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Decreto Legislativo 1/2011, arts. 238, 267, 334-336, 408-417, 465-508](https://www.boe.es/buscar/act.php?id=BOA-d-2011-90007) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Ley 1/1973, leyes 188-199, 215-221, 242-252, 267-269, 300, 312, 313](https://www.boe.es/buscar/act.php?id=BOE-A-1973-330) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Ley 5/2015, arts. 19-24, 48-58, 127-145](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8273) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Ley 2/2006, arts. 183-189, 205-207, 243-251](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563) | Texto legal |
+| Borrador del testamento: las reglas juntas | [Decreto Legislativo 79/1990, arts. 14-24, 42-52, 65, 69, 81](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001) | Texto legal |
