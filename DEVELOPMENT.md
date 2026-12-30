@@ -10,7 +10,9 @@ The plan and the decisions in force are in `WORKPLAN.md`.
   how the app behaves. Decisions go into `WORKPLAN.md` with the date.
 - **Claude builds and checks**: code, tests, documentation, and it says
   plainly what it could not verify.
-- **giopas pushes.** Claude commits locally and gives the exact commands.
+- **giopas pushes, and only pushes.** Claude works in giopas's own working copy
+  on the Mac, through folder access, and commits there. No zip, no bundle and
+  nothing to download. Claude ends with the exact push command.
 - **giopas tests on real devices.** Each check stays on the list in
   `WORKPLAN.md` until he reports back.
 
@@ -20,6 +22,10 @@ A person who is not a lawyer understands their own case and can check every
 rule behind it. A wrong figure is worse than a missing feature.
 
 ## Starting a piece of work
+
+Before the steps below, look at the branch and at any uncommitted work in the
+working copy, and never overwrite it. If the Mac cannot be reached, say so and
+wait for it: do not fall back to a zip.
 
 1. Run `python3 tools/ground_truth.py` and correct `WORKPLAN.md` where the
    two disagree.
