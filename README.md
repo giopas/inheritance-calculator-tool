@@ -1,10 +1,10 @@
-# Chi eredita
+# Inheritance Calculator Tool
 
 Who inherits, how much, and what can be freely left: the law of Italy,
 Luxembourg, France, and England and Wales, side by side, in Italian, English
 and French.
 
-**Open it: https://giopas.github.io/chi-eredita/**
+**Open it: https://giopas.github.io/inheritance-calculator-tool/**
 
 ![A family tree with each person's share](screenshots/02-family.png)
 

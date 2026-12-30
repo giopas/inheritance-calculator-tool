@@ -47,6 +47,7 @@ Checks waiting for giopas:
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
 | 29 Dec 2026 | Usable by chosen people without publishing it. |
 | 29 Dec 2026 | English and French added; sources and error reports in the app. |
+| 30 Dec 2026 | The repository is called `inheritance-calculator-tool` (before: `chi-eredita`). |
 | 30 Dec 2026 | French law and the law of England and Wales added; the repository and the app are public. |
 | 29 Dec 2026 | Same way of working as the other projects: tests, roadmap, work plan, releases from the changelog. |
 
@@ -55,4 +56,4 @@ Readings taken by Claude, giopas to confirm:
 - "English law" means England and Wales. Scotland and Northern Ireland are
   left out and the app says so.
 - English amounts are in pounds, with no currency conversion.
-- Repository name `chi-eredita`, MIT licence, author giopas.
+- MIT licence, author giopas.

@@ -32,7 +32,7 @@ jobs:
         run: |
           npm run build
           mkdir files
-          cp dist/index.html "files/chi-eredita-$GITHUB_REF_NAME.html"
+          cp dist/index.html "files/inheritance-calculator-tool-$GITHUB_REF_NAME.html"
           cd files && sha256sum *.html > SHA256SUMS && cat SHA256SUMS
       - name: Publish
         env:

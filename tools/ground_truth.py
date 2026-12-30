@@ -128,7 +128,7 @@ def github_get(path, timeout=15):
     req = urllib.request.Request(
         f"https://api.github.com/{path}",
         headers={"Accept": "application/vnd.github+json",
-                 "User-Agent": "chi-eredita-ground-truth"})
+                 "User-Agent": "inheritance-calculator-tool-ground-truth"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return resp.status, json.loads(resp.read().decode("utf-8"))

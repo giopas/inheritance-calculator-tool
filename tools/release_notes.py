@@ -27,7 +27,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO = "giopas/chi-eredita"
+REPO = "giopas/inheritance-calculator-tool"
 _HEAD = re.compile(r"^## \[(?P<ver>[^\]]+)\]\s*(?:[—-]\s*(?P<date>\d{4}-\d{2}-\d{2}))?"
                    r"\s*(?:[—-]\s*(?P<title>.+?))?\s*$")
 

@@ -1,5 +1,5 @@
 {
-  "name": "chi-eredita",
+  "name": "inheritance-calculator-tool",
   "version": "0.5.0",
   "private": true,
   "type": "module",
@@ -10,6 +10,6 @@
   },
   "config": {
     "checked": "2026-12-30",
-    "issues": "https://github.com/giopas/chi-eredita"
+    "issues": "https://github.com/giopas/inheritance-calculator-tool"
   }
 }
