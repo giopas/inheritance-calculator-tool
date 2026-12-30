@@ -11,7 +11,7 @@
 # changelog, correct what changed, then write the new version here.
 # npm test fails until it is the version in package.json.
 
-reread_for = "0.4.5.1"
+reread_for = "0.5.0"
 voice = "en-US-AndrewNeural"      # the voice of the earlier videos
 rate = "+0%"
 

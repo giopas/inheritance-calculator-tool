@@ -87,7 +87,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **A form in parts.** Open only what you need. A closed part says in a few words what it holds.
 - **Light or dark.** The page follows your device, or the look you choose. The text follows the size set in your browser.
 - **Saved families.** They stay in your browser. You can move one to another device with a file, or with a code to copy and paste. You can lock the code with a password. In private mode nothing is saved, unless you then press “Save as a profile”.
-- **Sources.** Each rule names its source and says whether it has been fully checked. The printed copy lists only those of the country you chose.
+- **Sources.** Each rule names its source and says whether it has been fully checked. Twice a month a program opens every page again and [lists what changed](https://github.com/giopas/inheritance-calculator-tool/issues?q=%22Check+of+the+sources%22), and a person decides what to do. The printed copy lists only those of the country you chose.
 - **What we could not find is said.** Where a rule or a rate is missing, the app writes "not calculated: information missing" and does not guess.
 - **Share the app.** A button, also next to the result, sends the link and a short description in your language, and nothing you entered.
 - **Report an error.** The app writes the text, you send it.

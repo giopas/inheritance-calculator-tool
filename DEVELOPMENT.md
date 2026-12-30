@@ -39,7 +39,8 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
 | `build.mjs` | Joins everything. `dist/` is what the web address serves: the page, `sw.js`, the manifest and the icons. `build/inheritance-calculator-tool.html` is the single file in each release, with none of these. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
-| `tests/` | Rules, golden cases, translations, browser, video. |
+| `tools/check_sources.py` | Reads every source again twice a month and says what changed. |
+| `tests/` | Rules, golden cases, translations, browser, video, the check of the sources. |
 | `video/` | The presentation video: `script.toml` has all the words, `take_pictures.py` takes the pictures, `make_video.py` makes the video, `page/` is the page that plays it. |
 
 ## Engineering rules
@@ -79,6 +80,21 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 - A bug found in use gets a test that reproduces it.
 - The security check is part of `npm test` and of the browser tests: see below.
 - Test families are invented.
+
+## The check of the sources
+
+`.github/workflows/sources.yml` runs `tools/check_sources.py` on the 1st and the 15th of each month, and by hand with `gh workflow run sources.yml`. It opens every page in `sources.json`, compares it with the last time and writes the report in an issue assigned to giopas. It never changes a file.
+
+- **Closing the issue accepts the pages as they are.** The next check then starts from there. While the issue stays open, the next check updates it and keeps every change not yet read. With nothing to look at, the issue is closed at once: it only shows that the check has run.
+- **What counts as a change.** Each sentence is kept as a fingerprint, never as text. A page that differs is read twice, and only what is there both times counts, so that dates and news boxes are left out. Laws, official pages and any page with a new figure come first. Other changes are listed at the end.
+- **What it cannot read** is listed under “To open by hand”. Do not work around a site that refuses programs.
+- **Newer editions.** For pages that are not laws, it tries the same address with a later year.
+- **New laws** come from the official collections of the United Kingdom, Germany, Spain and Ireland, by title (`SEARCHES`). If a search stops working, the report says so.
+- **Two jobs.** The one that opens other sites can write nothing. The one that writes the issue opens no site. Text from a page is always shown between backquotes, so that it cannot be a link, a picture or a mention.
+- **The fingerprints** are kept with the run for 90 days. If two months go by with no change in the repository, GitHub stops scheduled workflows and writes to giopas: turn it on again under “Actions”. If the fingerprints are lost, the next check is a new starting point and says so.
+- **On this computer:** `python3 tools/check_sources.py --out sources-check/1`, then add `--state sources-check/1/state.json` to compare. `python3 tests/test_sources.py` tests it without the network.
+
+When giopas passes on a report, read each page, correct the rule, its source and its tests, and move `config.checked` only when all of them have been read.
 
 ## Security check
 

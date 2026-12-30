@@ -6,9 +6,33 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.5.0] — 2026-12-31 — The sources, read again twice a month
+
+Laws change. Twice a month, a program on GitHub now opens every page behind the rules of the app and lists what is different. A person then reads the changes and decides whether a rule in the app changes. There is also a short video about the app.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### A check of the sources
+
+- **When.** On the 1st and the 15th of each month.
+- **What it looks at.** The pages of all eight countries. It lists the pages that changed, the links that no longer open, the guides that seem to have a newer edition, and new laws by their title in the official collections of the United Kingdom, Germany, Spain and Ireland.
+- **What it cannot see.** Some sites do not let a program in: a person has to open them, and the list says which ones. For Italy, France, Luxembourg and Portugal we found no official search for new laws that a program can use. There, only a change on a page already linked is seen.
+- **It changes nothing by itself.** No rule and no figure in the app changes without a person who has read the source.
+- **Where to read it.** Each list is public, on the [page for reports](https://github.com/giopas/inheritance-calculator-tool/issues?q=%22Check+of+the+sources%22).
+- **Your data.** The check runs on GitHub, not in the app. The app still contacts no other site.
+
 ### A video
 
 - **The app in two minutes.** [A short video](https://giopas.github.io/inheritance-calculator-tool/video/) shows how the app works, from choosing the country to the taxes. It is in English, with captions. The families in it are invented and the voice is made by a computer. It is made again with every version.
+
+### The app itself
+
+- **Same results.** No rule and no figure changed in this version.
+
+### Checks
+
+- **Security.** The security check passed. The program that opens the pages of others cannot write anything in the project, and only fingerprints of the pages are kept, not their text.
+- **Not checked by an expert.** No lawyer or notary has checked any country yet. The results are a rough idea, with no guarantee.
 
 ## [0.4.5.1] — 2026-12-30 — A name for each gift
 
