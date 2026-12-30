@@ -6,20 +6,18 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- v0.5.0 (30 December 2026) is on `main`: French law, the law
-  of England and Wales, a GitHub Pages workflow. The repository is on GitHub;
-  the tag `v0.5.0` publishes the release and the app.
-- The workflows have not run on GitHub yet.
+- v0.1.0 (30 December 2026) is on `main`: the first release. The tag
+  `v0.1.0` publishes the release and the app.
+- The release and web address workflows have not run on GitHub yet.
+- Before the first release the drafts were numbered 0.1 to 0.5. They were
+  never published; the numbers in old commits mean nothing.
 
 ## What is left
 
-For v0.5.0, giopas:
+For v0.1.0, giopas: push `main` and the tag (see "Git and releases" in
+`DEVELOPMENT.md`), then look at the release page and the web address.
 
-1. Create the public repository, set Settings > Pages > Source to
-   "GitHub Actions", and push (see "Git and releases" in `DEVELOPMENT.md`).
-2. Run `python3 tools/check_links.py`.
-
-For 0.6.0, sources marked "to be confirmed":
+For 0.2.0, sources marked "to be confirmed":
 
 - Every French and English source with no link in `sources.json`. The rules
   were read during research; the address of the page was not kept.
@@ -52,6 +50,9 @@ Checks waiting for giopas:
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
 | 29 Dec 2026 | Usable by chosen people without publishing it. |
 | 29 Dec 2026 | English and French added; sources and error reports in the app. |
+| 30 Dec 2026 | The first release is v0.1.0. |
+| 30 Dec 2026 | Everything people read is in plain language: the app in its three languages, the release notes and the documents. |
+| 30 Dec 2026 | No reference to the podcast. The app has example families instead. |
 | 30 Dec 2026 | The licence is GNU GPL v3, chosen by giopas on GitHub (before: MIT). |
 | 30 Dec 2026 | All code and comments in English. Choosing a law sets its language: Italy Italian, Luxembourg and France French, England English. |
 | 30 Dec 2026 | The repository is called `inheritance-calculator-tool` (before: `chi-eredita`). |

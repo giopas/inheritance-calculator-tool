@@ -8,3 +8,6 @@ test('every literal sentence in the code is in i18n.json',()=>{const lost=[];con
 
 test('the code is in English: no translated sentence is left in it',()=>{const src=['ui.js','engine.js','page.html'].map(f=>readFileSync(new URL('../src/'+f,import.meta.url),'utf8')).join('\n').replace(/\\'/g,"'");
  const same=new Set(Object.keys(D));const left=Object.values(D).flat().filter(v=>v.length>12&&!same.has(v)&&["'"+v+"'",'>'+v+'<','"'+v+'"'].some(x=>src.includes(x)));assert.deepEqual(left,[])});
+
+test('plain language: legal words with a plain equivalent are not used',()=>{const no=/infring|ascendant|descendants exclude|collation|disposable|prodigality|testator|premort|\blesa\b|legittimar|successibil|prédécéd|réservataire|podcast|grano\b/i;
+ assert.deepEqual(Object.entries(D).flatMap(([k,v])=>[k,...v]).filter(x=>no.test(x)),[])});

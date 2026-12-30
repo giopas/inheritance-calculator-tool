@@ -89,6 +89,21 @@ rule behind it. A wrong figure is worse than a missing feature.
 - The release workflow tests, builds and publishes. If a test fails, nothing
   is released.
 
+## Plain language
+
+Everything people read is in plain language: the app in all three languages,
+the release notes and the documents.
+
+- Say what happens to whom. "Everything goes to the children", not "the
+  descendants exclude the other successors".
+- When a legal name helps someone look a rule up, put it after the plain words,
+  in brackets: "the use of the home for life (usufruit)".
+- Short sentences, one idea each. `tests/i18n.test.mjs` refuses a list of
+  legal words that have a plain equivalent.
+- A release note is written for someone who uses the app and has never seen the
+  code: what they can do now, what was wrong and is fixed, what to watch out
+  for. Tests, file names and workflows stay out of it.
+
 ## Writing style
 
 Plain sentences, sentence case, no marketing words, no dashes as

@@ -22,35 +22,35 @@ function legal(P,J,opt,net,mix){
  const uw=p=>p.kind==='half'?.5:1;
  if(J==='IT'){
   const asc=g.pa.length?g.pa:g.gr;
-  if(n){if(g.sp.length){const c=n===1?1/2:1/3;sh.C=c;spread(sh,g.ch,1-c);w.push(n===1?'Spouse and one child take half each (art. 581 Civil Code).':'The spouse takes 1/3, the children share 2/3 equally (art. 581 Civil Code).')}else{spread(sh,g.ch,1);w.push('With no spouse, everything goes to the children equally (art. 566 Civil Code).')}w.push('Children exclude parents and siblings.')}
+  if(n){if(g.sp.length){const c=n===1?1/2:1/3;sh.C=c;spread(sh,g.ch,1-c);w.push(n===1?'Spouse and one child take half each (art. 581 Civil Code).':'The spouse takes 1/3, the children share 2/3 equally (art. 581 Civil Code).')}else{spread(sh,g.ch,1);w.push('With no spouse, everything goes to the children equally (art. 566 Civil Code).')}w.push('When there are children, parents and siblings do not inherit.')}
   else if(g.sp.length){
-   if(!asc.length&&!g.si.length){sh.C=1;w.push('With no children, ascendants or siblings, everything goes to the spouse (art. 583 Civil Code).')}
-   else{sh.C=2/3;const a=asc.length?(g.si.length?1/4:1/3):0;if(a)spread(sh,asc,a);if(1/3-a>1e-9)spread(sh,g.si,1/3-a,uw);w.push('The spouse takes 2/3; the rest goes to ascendants and siblings, with at least 1/4 to ascendants (art. 582 Civil Code).')}}
+   if(!asc.length&&!g.si.length){sh.C=1;w.push('With no children, parents, grandparents or siblings, everything goes to the spouse (art. 583 Civil Code).')}
+   else{sh.C=2/3;const a=asc.length?(g.si.length?1/4:1/3):0;if(a)spread(sh,asc,a);if(1/3-a>1e-9)spread(sh,g.si,1/3-a,uw);w.push('The spouse takes 2/3. The rest goes to parents (or grandparents) and siblings, with at least 1/4 of the estate to the parents (art. 582 Civil Code).')}}
   else if(asc.length&&g.si.length){let ws=0;const seen=new Set();g.si.forEach(p=>{if(!seen.has(p.st)){seen.add(p.st);ws+=uw(p)}});
-   const a=g.pa.length?Math.max(1/2,g.pa.length/(g.pa.length+ws)):1/2;spread(sh,asc,a);spread(sh,g.si,1-a,uw);w.push('Parents and siblings share per head, but parents take at least half (art. 571 Civil Code).')}
-  else if(asc.length){spread(sh,asc,1);w.push('Everything goes to the ascendants (arts. 568 and 569 Civil Code).')}
+   const a=g.pa.length?Math.max(1/2,g.pa.length/(g.pa.length+ws)):1/2;spread(sh,asc,a);spread(sh,g.si,1-a,uw);w.push('Parents and siblings take equal parts, but the parents get at least half (art. 571 Civil Code).')}
+  else if(asc.length){spread(sh,asc,1);w.push('Everything goes to the parents or, if they have died, to the grandparents (arts. 568 and 569 Civil Code).')}
   else if(g.si.length){spread(sh,g.si,1,uw);w.push('Everything goes to the siblings (art. 570 Civil Code).')}
   else if(g.re.length){sh.R=1;w.push('The closest relative inherits, up to the sixth degree (art. 572 Civil Code).')}
-  else w.push('No eligible heir: the estate goes to the State (art. 586 Civil Code).');
+  else w.push('No relative can inherit: the estate goes to the State (art. 586 Civil Code).');
   if(P.some(p=>p.kind==='half')&&!n&&g.si.some(p=>sh[p.id]))w.push('Half-siblings receive half of what full siblings do (arts. 570 and 571 Civil Code).')
  }else if(J==='FR'){
-  if(n){if(g.sp.length&&(mix||opt==='part')){sh.C=1/4;spread(sh,g.ch,3/4);w.push(mix?'There are children from another relationship: the spouse gets 1/4 outright, with no choice (art. 757).':'The spouse chose 1/4 outright; the children get 3/4 (art. 757).')}
-   else{spread(sh,g.ch,1);if(g.sp.length)w.push('The spouse has a life interest in the whole estate; the children get the bare ownership (art. 757). The spouse can choose 1/4 outright instead.')}
-   w.push('Children inherit equally and exclude parents and siblings.')}
+  if(n){if(g.sp.length&&(mix||opt==='part')){sh.C=1/4;spread(sh,g.ch,3/4);w.push(mix?'There are children from another relationship: the spouse gets 1/4 to own, and cannot choose the use for life instead (art. 757).':'The spouse chose to own 1/4; the children get 3/4 (art. 757).')}
+   else{spread(sh,g.ch,1);if(g.sp.length)w.push('The spouse can use the whole estate for life (usufruit); the children own it (nue-propriété, art. 757). The spouse can choose to own 1/4 instead.')}
+   w.push('The children inherit in equal parts. Parents and siblings do not inherit.')}
   else if(g.sp.length){const a=g.pa.length/4;sh.C=1-a;if(a)spread(sh,g.pa,a);w.push(a?'With no children, 1/4 to each living parent and the rest to the spouse (art. 757-1).':'With no children or parents, everything goes to the spouse, who comes before the siblings (art. 757-2).')}
   else if(g.pa.length&&g.si.length){const a=g.pa.length/4;spread(sh,g.pa,a);spread(sh,g.si,1-a);w.push('1/4 to each living parent, the rest to the siblings.')}
   else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything goes to the parents.')}
-  else if(g.si.length){spread(sh,g.si,1);w.push('Everything to the siblings and their descendants.')}
-  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything to the other ascendants.')}
-  else if(g.re.length){sh.R=1;w.push('The nearest relatives inherit, half to the father\'s side and half to the mother\'s.')}
+  else if(g.si.length){spread(sh,g.si,1);w.push('Everything goes to the siblings or, if they have died, to their children.')}
+  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything goes to the grandparents.')}
+  else if(g.re.length){sh.R=1;w.push('The closest relatives inherit, half on the father\'s side and half on the mother\'s.')}
   else w.push('No heir: the estate goes to the State.');
   if(!n&&!g.sp.length&&P.some(p=>p.kind==='half'))w.push('Half-siblings have the same rights as the others.')
  }else if(J==='GB'){
   const full=g.si.filter(p=>p.kind!=='half'),half=g.si.filter(p=>p.kind==='half');
   if(n&&g.sp.length){const c=net>LEGACY?(LEGACY+(net-LEGACY)/2)/net:1;sh.C=c;if(c<1)spread(sh,g.ch,1-c);w.push(c<1?'The spouse gets the personal belongings, the first £322,000 and half of the rest; the children get the other half (AEA 1925, s. 46).':'Up to £322,000 everything goes to the spouse, even if there are children (AEA 1925, s. 46).')}
-  else if(g.sp.length){sh.C=1;w.push('With no children, everything goes to the spouse: parents and siblings are excluded (AEA 1925, s. 46).')}
+  else if(g.sp.length){sh.C=1;w.push('With no children, everything goes to the spouse. Parents and siblings do not inherit (AEA 1925, s. 46).')}
   else if(n){spread(sh,g.ch,1);w.push('Everything to the children in equal shares (AEA 1925, s. 46).')}
-  else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything to the parents, who exclude the siblings (AEA 1925, s. 46).')}
+  else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything goes to the parents. Siblings do not inherit (AEA 1925, s. 46).')}
   else if(full.length){spread(sh,full,1);w.push('Everything to full siblings, or to their children (AEA 1925, s. 46).');if(half.length)w.push('Half-siblings inherit only if there are no full siblings.')}
   else if(half.length){spread(sh,half,1);w.push('Everything to the half-siblings (AEA 1925, s. 46).')}
   else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything to the grandparents (AEA 1925, s. 46).')}
@@ -58,32 +58,32 @@ function legal(P,J,opt,net,mix){
   else w.push('No heirs: everything goes to the Crown (AEA 1925, s. 46).')
  }else{
   const half=(l,t)=>{const f=l.filter(p=>p.kind!=='half'),h=l.filter(p=>p.kind==='half');if(!f.length||!h.length)return spread(sh,l,t);spread(sh,l,t/2);spread(sh,f,t/2)};
-  if(n){if(g.sp.length&&opt==='part'){const c=Math.max(1/4,1/(n+1));sh.C=c;spread(sh,g.ch,1-c);w.push('The spouse has chosen a child\'s share, never below 1/4 (part d\'enfant, art. 767-1).')}
-   else{spread(sh,g.ch,1);if(g.sp.length)w.push('The spouse has the usufruct of the shared home and its furniture; ownership goes to the children (art. 767-1). This is presumed if no choice is made within 3 months and 40 days.')}
-   w.push('Children inherit equally and exclude parents and siblings.')}
+  if(n){if(g.sp.length&&opt==='part'){const c=Math.max(1/4,1/(n+1));sh.C=c;spread(sh,g.ch,1-c);w.push('The spouse has chosen the same share as a child, never less than 1/4 (part d\'enfant, art. 767-1).')}
+   else{spread(sh,g.ch,1);if(g.sp.length)w.push('The spouse can use the shared home and its furniture for life (usufruct); the children own them (art. 767-1). This applies by itself if the spouse makes no choice within 3 months and 40 days.')}
+   w.push('The children inherit in equal parts. Parents and siblings do not inherit.')}
   else if(g.sp.length){sh.C=1;w.push('With no children, the spouse inherits everything, ahead of parents and siblings.')}
   else if(g.pa.length&&g.si.length){const a=g.pa.length/4;spread(sh,g.pa,a);half(g.si,1-a);w.push('1/4 to each living parent, the rest to the siblings.')}
   else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything goes to the parents.')}
-  else if(g.si.length){half(g.si,1);w.push('Everything to the siblings and their descendants.')}
-  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything to the other ascendants.')}
-  else if(g.re.length){sh.R=1;w.push('Collateral relatives inherit, half on the father\'s side and half on the mother\'s.')}
+  else if(g.si.length){half(g.si,1);w.push('Everything goes to the siblings or, if they have died, to their children.')}
+  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything goes to the grandparents.')}
+  else if(g.re.length){sh.R=1;w.push('More distant relatives inherit, half on the father\'s side and half on the mother\'s.')}
   else w.push('No heir: the estate goes to the State.');
  }
- if([...g.ch,...g.si].some(p=>/gchild|nephew/.test(p.kind)&&sh[p.id]))w.push('Descendants of someone who died earlier take their place and split their share (representation).');
- if(P.some(p=>p.id==='P'))w.push({IT:'An unmarried partner is not an heir by law and receives only under a will. If the home belonged to the deceased, they may stay for a limited time (Law 76/2016).',GB:'An unmarried partner does not inherit by law: only under a will, or if a court grants it.'}[J]||'A partner, even registered, is not an heir by law and receives only under a will.');
+ if([...g.ch,...g.si].some(p=>/gchild|nephew/.test(p.kind)&&sh[p.id]))w.push('The children of someone who has already died take that person\'s place and split their share (representation).');
+ if(P.some(p=>p.id==='P'))w.push({IT:'An unmarried partner does not inherit by law, only under a will. If the home belonged to the deceased, they may stay for a limited time (Law 76/2016).',GB:'An unmarried partner does not inherit by law: only under a will, or if a court grants it.'}[J]||'A partner does not inherit by law, even if registered: only under a will.');
  return{sh,why:w}}
 function reserve(P,J){
  const g=groups(P),r={},n=stirps(g.ch),sp=g.sp.length;let w;
  if(J==='IT'){const asc=g.pa.length?g.pa:g.gr;
-  if(n&&sp){r.C=n===1?1/3:1/4;spread(r,g.ch,n===1?1/3:1/2);w=n===1?'Reserved shares: 1/3 to the spouse, 1/3 to the child, 1/3 freely disposable (art. 542 Civil Code).':'Reserved shares: 1/4 to the spouse, 1/2 to the children together, 1/4 freely disposable (art. 542 Civil Code).'}
-  else if(n){spread(r,g.ch,n===1?1/2:2/3);w=n===1?'Reserved share of an only child: 1/2 (art. 537 Civil Code).':'Children\'s reserved share: 2/3 together, 1/3 freely disposable (art. 537 Civil Code).'}
-  else if(sp){r.C=1/2;if(asc.length)spread(r,asc,1/4);w=asc.length?'Reserved shares: 1/2 to the spouse, 1/4 to ascendants, 1/4 freely disposable (art. 544 Civil Code).':'Spouse\'s reserved share: 1/2 (art. 540 Civil Code).'}
-  else if(asc.length){spread(r,asc,1/3);w='Ascendants\' reserved share: 1/3 (art. 538 Civil Code).'}
-  else w='No protected heir: everything can be freely disposed of. Siblings have no reserved share.';
- }else if(J==='GB')w='England and Wales have no reserved share: you can leave everything as you wish.';
+  if(n&&sp){r.C=n===1?1/3:1/4;spread(r,g.ch,n===1?1/3:1/2);w=n===1?'Protected shares (legittima): 1/3 to the spouse, 1/3 to the child. The other 1/3 is free to leave (art. 542 Civil Code).':'Protected shares (legittima): 1/4 to the spouse, 1/2 to the children together. The other 1/4 is free to leave (art. 542 Civil Code).'}
+  else if(n){spread(r,g.ch,n===1?1/2:2/3);w=n===1?'Protected share (legittima) of an only child: 1/2 (art. 537 Civil Code).':'Protected share (legittima) of the children: 2/3 together. The other 1/3 is free to leave (art. 537 Civil Code).'}
+  else if(sp){r.C=1/2;if(asc.length)spread(r,asc,1/4);w=asc.length?'Protected shares (legittima): 1/2 to the spouse, 1/4 to the parents or grandparents. The other 1/4 is free to leave (art. 544 Civil Code).':'Protected share (legittima) of the spouse: 1/2 (art. 540 Civil Code).'}
+  else if(asc.length){spread(r,asc,1/3);w='Protected share (legittima) of the parents or grandparents: 1/3 (art. 538 Civil Code).'}
+  else w='Nobody has a protected share here: a will can leave everything to anyone. Siblings are never protected.';
+ }else if(J==='GB')w='In England and Wales nobody has a protected share: a will can leave everything to anyone.';
  else{if(n){const t=n===1?1/2:n===2?2/3:3/4;spread(r,g.ch,t);w='Children\'s réserve héréditaire: '+(n===1?'1/2':n===2?'2/3':'3/4')+' (art. 913). The spouse has no reserved share.'}
-  else if(J==='FR'&&sp){r.C=1/4;w='With no descendants, the spouse\'s reserved share is 1/4 (art. 914-1). Parents and siblings have none.'}
-  else w='Without descendants there is no reserve: everything can be freely disposed of, even excluding spouse and parents.'}
+  else if(J==='FR'&&sp){r.C=1/4;w='With no children or grandchildren, the protected share of the spouse is 1/4 (art. 914-1). Parents and siblings have none.'}
+  else w='With no children or grandchildren nobody has a protected share: a will can leave everything to anyone, even leaving out spouse and parents.'}
  return{r,why:w}}
 const BARE=a=>a<20?1:a>=90?9:Math.floor(a/10);
 // value of a life usufruct by age: art. 669 CGI in France, the registration scale in Luxembourg
@@ -101,16 +101,16 @@ function calc(s,J){
   const give=(i,k,v)=>{if(i){est[i]+=v*af;(parts[i]=parts[i]||{h:0,i:0})[k]+=v*af}};give(aH,'h',home);give(aI,'i',imm);restN=Math.max(0,net-as*af);
   const f=sumW>1.0001?(scaled=true,1/sumW):1;for(const i in W)est[i]+=restN*W[i]*f;
   const rest=1-Math.min(1,sumW);if(rest>1e-6)for(const i in lg.sh)est[i]+=restN*rest*lg.sh[i];
-  if(rest<=1e-4||!restN)why.length=0;if(as)why.unshift('Assets given to one person leave the division; the percentages apply to what remains.');why.unshift(rest>1e-4&&restN?'The will covers only part of the estate: the rest follows the law.':'The will decides; the statutory shares stay in the background.');
+  if(rest<=1e-4||!restN)why.length=0;if(as)why.unshift('What is left to one person is taken out first; the percentages apply to what remains.');why.unshift(rest>1e-4&&restN?'The will covers only part of the estate: the rest follows the law.':'The will decides who gets what.');
  }else{
   // collation / rapport: only when the law divides the estate
   let co=Object.keys(lg.sh).filter(i=>J!=='GB'&&(CIVIL(J)||n>0));const c=i=>dons.filter(d=>d.to===i&&d.mode==='ord'&&!(CIVIL(J)&&i==='C')).reduce((a,d)=>a+d.val,0);
   const any=co.some(c);
-  if(any){why.push(J==='IT'?'Gifts to children and spouse count in the division unless exempted (collation, art. 737 Civil Code).':J==='FR'?'Gifts to heirs count in the division, except those made "hors part successorale" (rapport, art. 843).':'Gifts to heirs count in the division unless made "par préciput" (rapport, art. 843).');
+  if(any){why.push(J==='IT'?'Gifts to children and spouse count as an advance on their share, unless the deceased said otherwise (collazione, art. 737 Civil Code).':J==='FR'?'Gifts to heirs count as an advance on their share, except those made "hors part successorale" (rapport, art. 843).':'Gifts to heirs count as an advance on their share, unless made "par préciput" (rapport, art. 843).');
    for(;;){const S=net+co.reduce((a,i)=>a+c(i),0),t=co.reduce((a,i)=>a+lg.sh[i],0),bad=co.filter(i=>lg.sh[i]/t*S-c(i)<-1e-6);if(!bad.length||bad.length===co.length){co.forEach(i=>est[i]=Math.max(0,lg.sh[i]/t*S-c(i)));break}co=co.filter(i=>!bad.includes(i));why.push('Anyone who already received more than their share takes nothing further: they are assumed to keep the gift.')}
   }else for(const i in lg.sh)est[i]=net*lg.sh[i]}
  why.push(rs.why);
- if(D&&J!=='GB')why.push('The reserved share is computed on the net estate plus gifts ('+(J==='IT'?'art. 556 Civil Code':'art. 922')+').');
+ if(D&&J!=='GB')why.push('To work out the protected share, start from the estate minus debts and add the gifts ('+(J==='IT'?'art. 556 Civil Code':'art. 922')+').');
  // what counts towards the reserved share
  const imp={};for(const i in R)imp[i]=est[i];let q=disp;
  dons.forEach(d=>{const r=isRes(d.to);if(!r){d.q=d.val;q-=d.val}else if(free(d)){d.q=Math.min(d.val,Math.max(0,q));q-=d.q;imp[d.to]+=d.val-d.q}else{d.q=0;imp[d.to]+=d.val}});
@@ -124,17 +124,17 @@ function calc(s,J){
  const usu=s.part==='spouse'?USU(J,s.age):0,rights=[],allU=J==='FR'&&s.part==='spouse'&&n>0&&(s.hasW?s.wusu:!s.mix&&s.opt!=='part');
  if(s.part==='spouse'&&net>0){
   if(J==='IT'&&home>0)rights.push('The spouse also has the right to live in the family home and use its furniture, whatever their share (art. 540(2) Civil Code).');
-  if(J==='LU'&&n&&!s.hasW&&s.opt!=='part'&&home>0)rights.push({t:'Usufruct of the home: indicative value',v:home*usu});
-  if(J==='LU'&&n&&s.hasW&&s.wusu)rights.push({t:'Spouse\'s usufruct over the others\' share: indicative value',v:(net-est.C)*usu,x:'What spouses may leave each other covers the ordinary disposable share outright plus the usufruct of the rest (art. 1094).'});
-  if(J==='FR'&&allU)rights.push({t:'Spouse\'s usufruct over the others\' share: indicative value',v:(net-est.C)*usu,x:s.hasW?'The free share between spouses can include the ordinary share outright and a life interest in the rest (art. 1094-1).':''});
-  if(J==='FR'&&home>0)rights.push('The spouse can stay in the home for free for one year (art. 763). Within that year they can ask to stay for life, unless a notarial will excludes it (art. 764).')}
+  if(J==='LU'&&n&&!s.hasW&&s.opt!=='part'&&home>0)rights.push({t:'The spouse can use the home for life (usufruct). Rough value:',v:home*usu});
+  if(J==='LU'&&n&&s.hasW&&s.wusu)rights.push({t:'The spouse can use the others\' part for life (usufruct). Rough value:',v:(net-est.C)*usu,x:'A spouse can be left the free share outright, plus the use of the rest for life (art. 1094).'});
+  if(J==='FR'&&allU)rights.push({t:'The spouse can use the others\' part for life (usufruct). Rough value:',v:(net-est.C)*usu,x:s.hasW?'A spouse can be left the free share outright, plus the use of the rest for life (art. 1094-1).':''});
+  if(J==='FR'&&home>0)rights.push('The spouse can stay in the home for free for one year (art. 763). Within that year they can ask to stay for life, unless a will made with a notary rules it out (art. 764).')}
  if(J==='FR'&&s.part==='p3'&&home>0)rights.push('The Pacs partner can stay in the shared home for free for one year, unless the will says otherwise.');
- if(J==='GB'&&net>0&&(s.part!=='none'&&s.part!=='coh'||n))rights.push('Anyone not left enough can ask the court for reasonable provision: spouse, children, a partner of at least two years, and dependants. Normally within six months of the grant (Inheritance Act 1975).');
+ if(J==='GB'&&net>0&&(s.part!=='none'&&s.part!=='coh'||n))rights.push('Anyone left too little can ask a court for a fair part: spouse, children, a partner of at least two years, and people the deceased supported. Normally within six months of the grant, the document that opens the estate (Inheritance Act 1975).');
  const own=o=>o?0:Object.values(est).filter(v=>v>1).length,co=Math.max(home>0?own(parts[s.aH]?.h):0,imm>0?own(parts[s.aI]?.i):0);
- if(co>1&&J==='FR')rights.push('Property not left to anyone in particular ends up jointly owned by '+co+' people. Selling it whole normally needs everyone to agree; those holding at least two thirds can ask the court (art. 815-5-1).');
- else if(co>1&&J!=='GB')rights.push('Unassigned property ends up jointly owned by '+co+' people. Selling it whole needs everyone\'s agreement, or a court partition. A will that gives each property to one person avoids this.');
- if(J==='IT'&&s.minor&&s.kids&&s.kids<9)rights.push('A child under 18 inherits with the benefit of inventory. The surviving parent manages the assets, but selling property needs the guardianship judge\'s authorisation (arts. 320 and 471 Civil Code).');
- if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('Children receive their part at 18, or earlier if they marry. Until then trustees manage it.');
+ if(co>1&&J==='FR')rights.push('Property not left to one person ends up belonging to '+co+' people together. Selling it whole normally needs everyone to agree; those holding at least two thirds can ask the court (art. 815-5-1).');
+ else if(co>1&&J!=='GB')rights.push('Property not left to one person ends up belonging to '+co+' people together. Selling it whole needs everyone to agree, or a court to split it. A will that gives each property to one person avoids this.');
+ if(J==='IT'&&s.minor&&s.kids&&s.kids<9)rights.push('A child under 18 does not pay the deceased\'s debts out of their own money (beneficio d\'inventario). The surviving parent manages the assets, but needs a judge\'s permission to sell property (arts. 320 and 471 Civil Code).');
+ if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('Children receive their part at 18, or earlier if they marry. Until then it is looked after for them by trustees.');
  return{P:all,by,net,usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k}}
 const MAJ=[[10e3,0],[20e3,1],[30e3,2],[40e3,3],[50e3,4],[75e3,5],[100e3,6],[150e3,7],[200e3,8],[250e3,9],[380e3,12],[500e3,13],[620e3,14],[750e3,15],[870e3,16],[1e6,17],[125e4,18],[15e5,19],[175e4,20],[Infinity,22]];
 const maj=v=>MAJ.find(m=>v<=m[0])[1]/10;

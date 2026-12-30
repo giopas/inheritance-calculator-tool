@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """The title and text of a GitHub release, from CHANGELOG.md.
 
-    python3 tools/release_notes.py v0.4.0                 # prints the title, then the notes
-    python3 tools/release_notes.py v0.4.0 --title         # the title only
-    python3 tools/release_notes.py v0.4.0 --out notes.md  # the notes into a file, the title printed
+    python3 tools/release_notes.py v0.1.0                 # prints the title, then the notes
+    python3 tools/release_notes.py v0.1.0 --title         # the title only
+    python3 tools/release_notes.py v0.1.0 --out notes.md  # the notes into a file, the title printed
 
 A release heading in CHANGELOG.md carries a few words on the main change
 after the date:
 
-    ## [0.4.0] — 2026-12-29 — Three languages
+    ## [0.1.0] — 2026-12-30 — First version
 
-The release is called "v0.4.0 (Three languages)" and its text is
+The release is called "v0.1.0 (First version)" and its text is
 that section of the changelog, with a line pointing to the downloads and the
 whole changelog. Without the few words, the release is called by its
 version alone.
@@ -57,15 +57,15 @@ def release(version: str, text: str):
     words, body = section(tag, text)
     name = f"{tag} ({words})" if words else tag
     notes = (body + "\n\n---\n\n"
-             "The app is the one .html file below: download it and open it in a "
-             "browser. The whole history is in the "
+             "To keep a copy for use without the internet, download the .html file "
+             "below and open it in a browser. The whole history is in the "
              f"[CHANGELOG](https://github.com/{REPO}/blob/main/CHANGELOG.md).\n")
     return name, notes
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("version", help="v0.4.0 or 0.4.0")
+    ap.add_argument("version", help="v0.1.0 or 0.1.0")
     ap.add_argument("--title", action="store_true", help="print the release title only")
     ap.add_argument("--out", help="write the notes to this file and print the title")
     ap.add_argument("--changelog", default=os.path.join(ROOT, "CHANGELOG.md"))

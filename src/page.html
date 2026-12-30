@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Inheritance and forced heirship calculator</title>
-<meta name="claude:search" content="Interactive inheritance calculator in Italian, French and English. Describe the family, the estate, a will and past gifts; the page works out legal shares, reserved shares, the freely disposable part, shortfalls and taxes. Italian, Luxembourg, French and English law, kept apart, each in its own language, with a live family tree, a list of sources and error reports. Named profiles stay in the browser; private mode saves nothing. Includes cases from an episode of the Grano podcast. Calcolatore eredità, legittima, testamento o donazione; succession, réserve héréditaire.">
+<title>Inheritance calculator</title>
+<meta name="claude:search" content="Interactive inheritance calculator in Italian, French and English. Describe the family, the estate, a will and past gifts; the page works out legal shares, reserved shares, the freely disposable part, shortfalls and taxes. Italian, Luxembourg, French and English law, kept apart, each in its own language, with a live family tree, a list of sources and error reports. Named profiles stay in the browser; private mode saves nothing. Includes example families to start from. Calcolatore eredità, legittima, testamento o donazione; succession, réserve héréditaire.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#170a16);--ink:light-dark(#241022,#f6e9f2);--mute:light-dark(#6d5569,#bfa5b9);--deep:light-dark(#3b1236,#2b0d28);--soft:light-dark(#f8e6ef,#2a1427);--line:light-dark(#dcc6d5,#4d2f48);--hot:light-dark(#c9320f,#ff7d5c);--fill:light-dark(#3b1236,#e3a9cd)}
@@ -36,7 +36,7 @@ body{overflow-wrap:break-word}body.starting{background:var(--deep);padding:0}bod
  <h1>Who inherits, and how much</h1>
  <h2>Which country's law do you want to use?</h2>
  <div class="pay" role="group" aria-label="Country"><button type="button" id="pIT" aria-pressed="false">Italy</button><button type="button" id="pLU" aria-pressed="false">Luxembourg</button><button type="button" id="pFR" aria-pressed="false">France</button><button type="button" id="pGB" aria-pressed="false">England and Wales</button></div>
- <p class="s">Normally the country of last habitual residence counts. You can change it at any time.</p>
+ <p class="s">Normally the country where the person last lived counts. You can change it at any time.</p>
  <h2>New profile</h2>
  <div class="nm"><input type="text" id="pname" maxlength="40" placeholder="Profile name" aria-label="Profile name" autocomplete="off"><button type="button" class="go" id="pnew">Create and save here</button></div>
  <p class="s">Your data stays in this browser, on this device. It is not sent to anyone.</p>
@@ -87,17 +87,17 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 <main class="band"><div class="in cols">
 <form id="f" onsubmit="return false">
  <p class="s">Fill in the fields or start from a ready-made case.</p>
- <fieldset><legend>Cases from the episode</legend><p class="s">Situations discussed in the Italian podcast “Grano”, already filled in. Some figures are examples.</p><div class="pre" id="cb"></div><div id="cn"></div></fieldset>
+ <fieldset><legend>Example cases</legend><p class="s">Pick one to fill in the form, then change it to match your family. The figures are invented.</p><div class="pre" id="cb"></div><div id="cn"></div></fieldset>
  <fieldset><legend>The family</legend>
   <div class="r"><label for="part">Partner of the deceased</label><select id="part"></select></div>
   <div id="fam"></div>
   <label class="ck" id="minR"><input type="checkbox" id="minor"> There is a child under 18</label>
   <label class="ck"><input type="checkbox" id="rel"> There are other relatives (uncles, cousins…)</label>
-  <p class="s">Adopted children and children born outside marriage count like the others. Enter a child who has already died only if they left descendants, who take their place.</p>
+  <p class="s">Adopted children and children born outside marriage count like the others. Enter a child who has already died only if they left children or grandchildren, who take their place.</p>
  </fieldset>
  <fieldset><legend>The estate</legend>
   <p class="s" id="curr" style="margin-top:0"></p>
-  <div class="r" id="regR"><label for="reg">Matrimonial property</label><select id="reg"></select></div>
+  <div class="r" id="regR"><label for="reg">Property of the couple</label><select id="reg"></select></div>
   <div class="r"><label for="home">Family home</label><input type="text" inputmode="numeric" id="home"></div>
   <div class="r"><label for="imm">Other property</label><input type="text" inputmode="numeric" id="imm"></div>
   <div class="r"><label for="mov">Cash, investments, other</label><input type="text" inputmode="numeric" id="mov"></div>
@@ -109,7 +109,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
   <label class="ck" id="mixR"><input type="checkbox" id="mix"> At least one child is from another relationship</label>
   <label class="ck" id="tnR"><input type="checkbox" id="tnrb"> The deceased was widowed and the first spouse had not used their tax-free thresholds</label>
   <div class="r" id="ageR"><label for="age">Age of the surviving spouse</label><input type="text" inputmode="numeric" id="age"></div>
-  <div class="r" id="optR"><label for="opt">Spouse's option</label><select id="opt"><option value="usu">Usufruct of the home (default)</option><option value="part">A child's share, minimum 1/4</option></select></div>
+  <div class="r" id="optR"><label for="opt">What the spouse chooses</label><select id="opt"><option value="usu">Use of the home for life (default)</option><option value="part">A child's share, at least 1/4</option></select></div>
  </fieldset>
  <fieldset><legend>Gifts already made</legend>
   <p class="s">From oldest to most recent. Property and goods at market value on the date of death; in Italy, cash at face value.</p>
@@ -123,8 +123,8 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 </form>
 <section aria-live="polite">
  <h2 id="rT"></h2><div id="alerts"></div>
- <label class="ck" id="actR"><input type="checkbox" id="act"> Show the outcome if protected heirs claim their share in court</label>
- <p class="s">Solid bar: inheritance. Hatched: gifts already received. Notch: reserved share.</p>
+ <label class="ck" id="actR"><input type="checkbox" id="act"> Show the outcome if the protected heirs claim their share in court</label>
+ <p class="s">Solid bar: inheritance. Hatched: gifts already received. Notch: protected share.</p>
  <div id="res"></div>
  <h3 style="margin-top:26px">Estimated taxes</h3><div id="tax"></div>
  <h3 style="margin-top:26px">Why this result</h3><ol id="why"></ol>
@@ -141,23 +141,21 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
 <section class="band soft"><div class="in"><h2>The same family under four laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><div class="two" id="cmp"></div></div></section>
 
 <style>
-#pod h3{margin:30px 0 8px}.pv{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}.pv>span{font:400 18px/1.4 "Young Serif",serif}.pv.x>span{color:var(--hot)}.pv p{margin:4px 0 0}
+.pv{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}.pv>span{font:400 18px/1.4 "Young Serif",serif}.pv.x>span{color:var(--hot)}.pv p{margin:4px 0 0}
 .pre [aria-pressed=true]{background:var(--fill);color:light-dark(#fff,#170a16)}
 </style>
-<section class="band"><div class="in"><h2>The episode's numbers hold up, but three points need correcting</h2><p>Statements about Italian law, summarised from the minute shown and checked against the code and sources.</p><div id="pod"></div><p class="s">Not checked: will statistics, tax revenue, comparisons with other countries and notary costs. Minutes come from an automatic transcript and are approximate.</p></div></section>
-
-<section class="band soft"><div class="in"><h2 id="tdT"></h2><table class="stack" style="margin-top:18px"><thead><tr><th>Aspect</th><th>Will</th><th>Gift</th></tr></thead><tbody id="td"></tbody></table></div></section>
+<section class="band soft"><div class="in"><h2 id="tdT"></h2><table class="stack" style="margin-top:18px"><thead><tr><th>Topic</th><th>Will</th><th>Gift</th></tr></thead><tbody id="td"></tbody></table></div></section>
 
 <section class="band"><div class="in"><h2>Which law applies?</h2>
-<p>EU Regulation 650/2012 decides: normally the last habitual residence counts, not nationality or where the assets are.</p>
+<p>EU Regulation 650/2012 decides. Normally the country where the person last lived counts, not their nationality or where the assets are.</p>
 <div class="two"><div>
-<div class="r"><label for="resi">Habitual residence at death</label><select id="resi"><option value="IT">Italy</option><option value="LU" selected>Luxembourg</option><option value="FR">France</option><option value="GB">England and Wales</option></select></div>
+<div class="r"><label for="resi">Country where the person lived</label><select id="resi"><option value="IT">Italy</option><option value="LU" selected>Luxembourg</option><option value="FR">France</option><option value="GB">England and Wales</option></select></div>
 <fieldset style="margin:0;padding:8px 0;border-top:1px solid var(--line)"><legend style="font:inherit;float:left;width:54%;margin:0;padding:8px 0">Nationality</legend><div style="display:grid"><label class="ck"><input type="checkbox" id="nIT" checked> Italian</label><label class="ck"><input type="checkbox" id="nLU"> Luxembourgish</label><label class="ck"><input type="checkbox" id="nFR"> French</label><label class="ck"><input type="checkbox" id="nGB"> British</label></div></fieldset>
 <div class="r"><label for="sc">Choice written in the will</label><select id="sc"><option value="">None</option><option value="IT">Italian law</option><option value="LU">Luxembourg law</option><option value="FR">French law</option><option value="GB">English law</option></select></div>
 </div><div id="lex"></div></div></div></section>
 
 <section class="band soft"><div class="in"><h2>Limits</h2>
-<p>This is a rough estimate, not legal advice. See a notary before signing anything.</p>
+<p>This is a rough estimate, not legal advice. See a notary or a lawyer before signing anything.</p>
 <ul id="lim" style="max-width:72ch;padding-left:20px"></ul></div></section>
 
 <style>

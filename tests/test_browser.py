@@ -65,7 +65,7 @@ class Page(unittest.TestCase):
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
     def test_each_law_speaks_its_own_language(self):
-        words = {"IT": ("it", "Eredità netta"), "LU": ("fr", "réserve"), "FR": ("fr", "réserve"), "GB": ("en", "Net estate")}
+        words = {"IT": ("it", "tolti i debiti"), "LU": ("fr", "réserve"), "FR": ("fr", "réserve"), "GB": ("en", "Estate after debts")}
         pg = self.open("en"); self.new(pg, law="IT")
         for law, (lang, word) in words.items():
             pg.click(f"#j{law}")
@@ -82,6 +82,15 @@ class Page(unittest.TestCase):
         pg.reload(); self.assertIn("Old", pg.inner_text("#plist")); pg.click("#plist [data-a=open]")
         self.assertEqual(pg.get_attribute("#jLU", "aria-pressed"), "true")
         self.assertIsNone(pg.evaluate("localStorage.getItem('eredita-profili-v2')"))
+
+    def test_every_example_opens_and_gives_the_data_back(self):
+        pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb button").count()
+        self.assertEqual(n, 12)
+        for law in ("IT", "LU", "FR", "GB"):
+            pg.click(f"#j{law}")
+            for i in range(n):
+                pg.click(f"#c{i}"); self.assertGreater(len(pg.inner_text("#cn")), 60); self.assertGreater(len(pg.inner_text("#res")), 20)
+        pg.click("#cx"); pg.click("#jIT"); self.assertEqual(pg.input_value("#home"), "123.456"); self.assertEqual(self.errors, [])
 
     def test_choice_of_law_needs_the_nationality(self):
         pg = self.open(); self.new(pg); pg.select_option("#resi", "FR"); pg.select_option("#sc", "GB")
@@ -101,7 +110,7 @@ class Page(unittest.TestCase):
     def walk(self, lang):
         random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
-        for i in range(5): pg.click(f"#c{i}")
+        for i in range(12): pg.click(f"#c{i}")
         pg.click("#cx")
         for _ in range(200):
             pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB"])); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))

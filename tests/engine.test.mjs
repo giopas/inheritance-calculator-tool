@@ -31,7 +31,7 @@ r=c({kids:2,mov:300e3,dons:[{to:'F1',val:300e3,mode:'pre'}],hasW:true,will:{T:10
 let s={...B,sib:1,mov:550e3},q=calc(s,'LU');ok('g1',tax(s,'LU',q,q.est).th,79200);
 s={...B,sib:2,mov:600e3,hasW:true,will:{S1:100}};q=calc(s,'LU');ok('g2',tax(s,'LU',q,q.est).th,151200);
 s={...B,kids:1,mov:15e5};q=calc(s,'IT');ok('it tax',tax(s,'IT',q,q.est).th,20000);
-// the cases of the podcast episode
+// wills and shares worked by hand
 {const x=(n,o,f)=>{const S={...B,mov:0,...o},q=calc(S,'IT');f(q,tax(S,'IT',q,q.est),S)};
 x('1',{part:sp,kids:2,home:150e3,mov:100e3,hasW:true,will:{C:33.33,F1:25,F2:41.67}},q=>{ok('c1',q.est.F1,62500);ok('c1l',Object.keys(q.les).length,0)});
 x('2',{part:'p3',kids:1,mov:5e5},q=>{ok('c2',q.est.F1,5e5);ok('c2d',q.dispF,.5)});
@@ -77,6 +77,15 @@ gb('charity 10%',{mov:825e3,hasW:true,will:{E:10,T:90}},(825e3*.9-325e3)*.36);
 gb('gift 4 years',{mov:0,dons:[{to:'T',val:425e3,y:4}]},100e3*.4*.6,'td');
 gb('gift 8 years',{mov:325e3,kids:1,dons:[{to:'T',val:425e3,y:8}]},0);
 gb('gift uses the band',{mov:1e5,kids:1,dons:[{to:'F1',val:325e3,y:1}]},40000);}
+// what the comments of the example families say
+{const g=(o,J)=>calc({...B,mov:5e5,...o},J),all=['IT','LU','FR','GB'];
+for(const J of all){const f=g({part:sp,par:1},J).est;ok('father-in-law '+J,f.G1>0,J==='IT'||J==='FR');
+ok('two siblings '+J,g({part:sp,sib:2},J).est.S1>0,J==='IT');
+ok('unmarried with children '+J,g({part:'p3',kids:2},J).est.P,0);ok('unmarried without '+J,g({part:'p3',par:2,sib:1},J).est.P,0);
+const d=g({part:sp,kids:2,dons:[{to:'F1',val:1e5,mode:'ord',y:5}]},J).est;ok('gift '+J,d.F1<d.F2,J!=='GB');
+ok('left out '+J,Object.keys(g({kids:2,hasW:true,will:{F1:100}},J).les).join()==='F2',J!=='GB');
+ok('died before '+J,g({kids:1,dk:[2]},J).est['N0.1'],125e3);
+ok('home and cash '+J,Object.keys(g({part:sp,kids:2,home:25e4,mov:25e4,hasW:true,aH:'C',will:{F1:50,F2:50}},J).les).length>0,J==='LU'||J==='FR');}}
 // invariants on random families
 const R=n=>Math.floor(Math.random()*n);let N=0;
 for(let i=0;i<40000;i++){const J=['IT','LU','FR','GB'][R(4)];s={...B,part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
