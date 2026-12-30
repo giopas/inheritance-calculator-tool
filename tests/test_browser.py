@@ -79,12 +79,24 @@ class Page(unittest.TestCase):
         # one short sentence for screen readers, not the whole result
         self.assertEqual(pg.locator("[aria-live]").count(), 0); pg.wait_for_timeout(1100); t = pg.text_content("#say"); self.assertIn("Free share", t); self.assertLess(len(t), 160)
 
+    def test_gifts_insurance_and_use_of_the_home_say_what_to_enter(self):
+        pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#home", "0"); pg.fill("#mov", "300000"); pg.click("#addD")
+        say = lambda: pg.inner_text("#dw0"); self.assertIn("now gets 25,000", say()); pg.select_option("#dm0", "pre"); self.assertIn("ends up with more", say()); self.assertIn("deed of gift", say()); self.assertNotIn("changes nothing", say())
+        pg.select_option("#dm0", "imp"); self.assertIn("art. 564", say()); pg.select_option("#dt0", "T"); self.assertEqual(pg.locator("#dm0").count(), 0); self.assertEqual(pg.locator("label[for=dt0]").inner_text(), "Who received the gift")
+        pg.select_option("#dt0", "F1"); pg.select_option("#law", "DE"); pg.select_option("#dm0", "pre"); self.assertNotIn("Choose this only", say())
+        pg.select_option("#law", "IT"); pg.check("#hasW"); pg.select_option("#part", "none"); [pg.fill(f"#w-F{i}", "50") for i in (1, 2)]; pg.select_option("#dm0", "ord"); self.assertIn("changes nothing", say())
+        pg.click("#addL"); self.assertIn("beneficiary", pg.inner_text("label[for=lt0]")); self.assertIn("insurer pays", pg.inner_text("label[for=lv0]")); pg.click("[data-fx=lv0]"); self.assertTrue(pg.is_visible("#fxc")); pg.click("[data-fx=lv0]")
+        pg.fill("#home", "200000"); pg.select_option("#part", "spouse"); self.assertIn("Spouse: the law already gives", pg.text_content("#wuh")); self.assertIn("art. 540", pg.inner_text("#will"))
+        pg.select_option("#part", "none"); self.assertNotIn("Spouse:", pg.text_content("#wuh")); self.assertIn("does not calculate a will that leaves the use", pg.inner_text("#will")); self.assertEqual(self.errors, [])
+
     def test_the_look_can_be_chosen_and_is_kept_only_with_a_saved_family(self):
         pg = self.open("en"); ground = lambda: pg.evaluate("getComputedStyle(document.body).backgroundColor"); light = ground(); kept = lambda: pg.evaluate("localStorage.getItem('inheritance-look')")
         pg.select_option("#lookA", "dark"); dark = ground(); self.assertNotEqual(light, dark); self.assertIsNone(kept())
         pg.click("#pIT"); pg.click("#ppriv"); self.assertEqual(pg.input_value("#lookB"), "dark"); pg.select_option("#lookB", "light"); pg.select_option("#lookB", "dark"); self.assertIsNone(kept()); pg.click("#back"); pg.click("#back")
         self.new(pg); pg.select_option("#lookB", "dark"); self.assertEqual(kept(), "dark"); pg.reload(); self.assertEqual((ground(), pg.input_value("#lookA")), (dark, "dark"))
         pg.select_option("#lookA", ""); self.assertEqual(ground(), light); self.assertIsNone(kept())
+        # a choice made in another tab is left alone by this one
+        pg.evaluate("localStorage.setItem('inheritance-look','light');localStorage.setItem('inheritance-language','de')"); self.again(pg); pg.fill("#home", "5000"); self.assertEqual((kept(), pg.evaluate("localStorage.getItem('inheritance-language')")), ("light", "de")); pg.click("#back")
         pg.select_option("#lookA", "dark"); pg.click("[data-a=del]"); pg.click("[data-a=del]"); self.assertIsNone(kept()); self.assertEqual(self.errors, [])
 
     def test_the_sources_are_grouped_and_closed_at_first(self):
@@ -96,6 +108,9 @@ class Page(unittest.TestCase):
         for lang in ("en", "de"):
             pg = self.open(lang); pg.evaluate("document.documentElement.style.fontSize='200%'"); self.assertEqual(pg.evaluate("getComputedStyle(document.body).fontSize"), "32px"); wide = lambda: pg.evaluate("document.documentElement.scrollWidth")
             self.assertLessEqual(wide(), 390); self.new(pg); pg.select_option("#cb", "8"); pg.check("#hasW"); pg.click("#addD"); self.assertEqual(pg.evaluate("getComputedStyle(document.querySelector('#home')).fontSize"), "32px"); self.assertLessEqual(wide(), 390, lang)
+            # nothing is cut off at the edge, unless it can be moved sideways
+            pg.select_option("#part", "spouse"); pg.check("#two"); cut = """[...document.querySelectorAll('main *,.band *')].filter(x=>{if(!x.offsetParent||x.closest('.ox,svg,.seg,option,.vh'))return false;const r=x.getBoundingClientRect();return r.width&&r.right>innerWidth+1}).map(x=>x.tagName+'#'+x.id+'.'+x.className+' '+x.textContent.slice(0,40))"""
+            for size in ("125%", "150%", "200%"): pg.evaluate("s=>document.documentElement.style.fontSize=s", size); pg.wait_for_timeout(80); self.assertEqual(pg.evaluate(cut), [], (lang, size))
 
     def test_on_a_phone_every_step_leads_back_to_the_form(self):
         pg = self.open("en"); self.new(pg); seen = lambda x: pg.evaluate("x=>{const r=document.querySelector(x).getBoundingClientRect();return r.bottom>0&&r.top<innerHeight-60}", x)

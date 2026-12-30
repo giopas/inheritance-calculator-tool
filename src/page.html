@@ -93,9 +93,9 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
 .sub{border-top:0;padding:0 0 8px 14px}.sub>input[type=text],.sub>select{font-size:0.9375rem}#props+.btn{margin:4px 0 10px}
 .tip{flex:none;width:28px;height:28px;min-height:28px;padding:0;border:1.5px solid var(--hot);border-radius:50%;background:none;color:var(--hot);font:700 0.9375rem/1 "Instrument Sans",sans-serif;position:relative;vertical-align:middle}.tip::after{content:"";position:absolute;inset:-9px}.tip[aria-expanded=true]{background:var(--hot);color:light-dark(#fff,#170a16)}
 .help{background:var(--soft);border-radius:8px;padding:10px 12px;margin:2px 0 10px;color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.5}
-.sec{border-top:1px solid var(--edge)}.sec:last-of-type{border-bottom:1px solid var(--edge);margin-bottom:24px}.sec>summary{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;min-height:56px;padding:8px 0;cursor:pointer;list-style:none}.sec>summary::-webkit-details-marker{display:none}.sec>summary::before{content:"";flex:none;width:9px;height:9px;border:solid var(--hot);border-width:0 2.5px 2.5px 0;transform:rotate(-45deg);margin:0 3px}.sec[open]>summary::before{transform:rotate(45deg)}.sec>summary h3{font-size:1.375rem}.sec>summary small{margin-left:auto;text-align:right}.sec[open]>summary small{display:none}.sb{padding:0 0 22px}#exR{margin:18px 0 22px}#exR select{margin-top:4px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sec{border-top:1px solid var(--edge)}.sec:last-of-type{border-bottom:1px solid var(--edge);margin-bottom:24px}.sec>summary{display:flex;align-items:center;gap:2px 12px;min-height:56px;padding:8px 0;cursor:pointer;list-style:none}.sec>summary::-webkit-details-marker{display:none}.sec>summary::before{content:"";flex:none;width:9px;height:9px;border:solid var(--hot);border-width:0 2.5px 2.5px 0;transform:rotate(-45deg);margin:0 3px}.sec[open]>summary::before{transform:rotate(45deg)}.sec>summary h3{font-size:1.375rem;flex:1 1 55%}.sec>summary small{flex:0 1 auto;text-align:right}.sec>summary small:empty{display:none}.sec[open]>summary small{display:none}.sb{padding:0 0 22px}#exR{margin:18px 0 22px}#exR select{margin-top:4px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #which{margin:0 0 18px}#which .in2 fieldset .ck{gap:6px}#which>summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer}#which .in2{border-left:3px solid var(--line);padding:4px 0 4px 14px;margin-top:10px}.go2{background:var(--fill);color:light-dark(#fff,#170a16);font-weight:700;margin:10px 0 14px}
-.don{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.don .w{grid-column:1/-1}
+.don{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.don .w{grid-column:1/-1}.f{display:grid;gap:4px;align-content:end}.f>label{font-size:.9375rem}.f p{margin:4px 0 0}.ox{overflow-x:auto;max-width:100%}
 .pre{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}.pre button{border:1px solid var(--edge);background:var(--soft);border-radius:8px;padding:6px 12px;font-size:0.9375rem}
 .msg{padding:12px 14px;border-radius:8px;background:var(--soft);margin:12px 0}.bad{background:var(--hot);color:light-dark(#fff,#170a16)}
 .p{padding:14px 0;border-top:1px solid var(--line)}.full{flex-basis:100%}.mn{display:block}.mn.low{color:var(--hot);font-weight:700}[data-low]{border:2px solid var(--hot)!important}.p .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:baseline}.p .h b:last-child{font:400 1.375rem/1 "Young Serif",serif;white-space:nowrap}
@@ -140,7 +140,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
   <div class="r sub" id="wmR"><label for="wm"><small id="wmL" data-raw></small></label><select id="wm"></select></div>
   <div class="r"><label for="deb">Debts</label><button type="button" class="tip" data-h="debts" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="deb"></div>
   <div class="r sub" id="wdR"><label for="wd"><small id="wdL" data-raw></small></label><select id="wd"></select></div>
-  <label class="ck" id="pcR"><input type="checkbox" id="pc"> An heir qualifies for first-home relief (prima casa) <button type="button" class="tip" data-h="first" aria-expanded="false" aria-label="What does this mean?">?</button></label>
+  <div class="ck" id="pcR"><input type="checkbox" id="pc"><label for="pc">An heir qualifies for first-home relief (prima casa)</label> <button type="button" class="tip" data-h="first" aria-expanded="false" aria-label="What does this mean?">?</button></div>
   <label class="ck" id="hxR"><input type="checkbox" id="hx"> <span id="hxT" data-raw></span></label>
   <div id="oLU"><div class="r"><label for="est">Of which property outside Luxembourg</label><input type="text" inputmode="numeric" id="est"></div></div>
   <label class="ck" id="tnR"><input type="checkbox" id="tnrb"> The deceased was widowed and the first spouse had not used their tax-free thresholds</label>
@@ -152,7 +152,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
   <div id="dons"></div><button type="button" class="btn" id="addD">Add a gift</button>
  </div></details>
  <details class="sec" id="insR"><summary><h3>Life insurance</h3><small id="insRN" data-raw></small></summary><div class="sb">
-  <p class="s kb">Only policies that name the person who receives the money. <button type="button" class="tip" data-h="ins" aria-expanded="false" aria-label="What does this mean?">?</button></p>
+  <p class="s kb">Add a policy if it names who receives the money, that is the beneficiary. Choose that person, then type what the insurer pays them. If the policy names nobody, add the money to “Cash, investments, other”. <button type="button" class="tip" data-h="ins" aria-expanded="false" aria-label="What does this mean?">?</button></p>
   <div id="ins"></div><button type="button" class="btn" id="addL">Add a policy</button>
  </div></details>
  <details class="sec" id="pxR"><summary><h3>Details that change the tax</h3><small id="pxRN" data-raw></small></summary><div class="sb">
@@ -160,11 +160,11 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
   <div id="px"></div>
  </div></details>
  <details class="sec" id="wilR"><summary><h3>The will</h3><small id="wilRN" data-raw></small></summary><div class="sb">
-  <label class="ck"><input type="checkbox" id="hasW"> There is a will <button type="button" class="tip" data-h="split" aria-expanded="false" aria-label="What does this mean?">?</button></label>
+  <div class="ck"><input type="checkbox" id="hasW"><label for="hasW">There is a will</label> <button type="button" class="tip" data-h="split" aria-expanded="false" aria-label="What does this mean?">?</button></div>
   <div id="will"></div>
  </div></details>
  <details class="sec" id="twoR"><summary><h3>If the survivor dies later</h3><small id="twoRN" data-raw></small></summary><div class="sb">
-  <label class="ck"><input type="checkbox" id="two"> Show what happens when the spouse or partner dies too <button type="button" class="tip" data-h="two" aria-expanded="false" aria-label="What does this mean?">?</button></label>
+  <div class="ck"><input type="checkbox" id="two"><label for="two">Show what happens when the spouse or partner dies too</label> <button type="button" class="tip" data-h="two" aria-expanded="false" aria-label="What does this mean?">?</button></div>
   <div id="two2"><div class="r"><label for="own2">What the survivor already owns</label><input type="text" inputmode="numeric" id="own2"></div><p class="s" id="ownN" data-raw></p></div>
  </div></details>
  <button type="button" class="btn" id="reset">Clear everything</button>

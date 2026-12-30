@@ -40,7 +40,7 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
 - **It looks for a new version, and nothing else.** When you open the app at its web address with a connection, your browser asks that same address whether a new version is out. Nothing you entered goes with that question. The file you can download never asks.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.3, found nothing dangerous in the app.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.4, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
 - **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported.
 

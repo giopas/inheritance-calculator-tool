@@ -20,11 +20,17 @@ The form is shorter and opens in parts, you choose a light or dark look, and the
 - **Light or dark.** Under “Look”, choose automatic, light or dark. Automatic follows your device, as before. The first page now follows the look too: until now it was always dark. Your choice is remembered together with your saved families, never in private mode.
 - **Sources by topic.** The list is closed at first and grouped: who inherits, the couple and the home, the will, gifts, taxes, and so on. Each group says how many sources it has, and how many still have to be confirmed.
 
+### Clearer questions
+
+- **Gifts already made.** Each gift now has a title over every field. “How this gift counts” explains the choice you made, with a small example. Two children, €100,000 left, and one of them had already received €50,000. If the gift is part of the inheritance received early, that child now gets €25,000 and the other €75,000. If it is an extra, each gets €50,000. When the choice changes nothing for your family, the app says so. For a friend, a charity or a public body the question no longer appears, because it never applied to them.
+- **Life insurance.** The app asks who receives the money, that is the beneficiary named in the policy, and how much the insurer pays them.
+- **Who gets the use of the home for life, in an Italian will.** The spouse is not one of the choices, and the app now says why: the law normally already gives them the right to live in the family home for life, without a will. It also says that it does not calculate a will that leaves this use to someone with a protected share, such as the spouse or the children.
+
 ### Easier to read
 
 - **The text follows the size set in your browser.** Before, that setting had no effect. The words inside the family chart keep their size.
 - **Clearer borders** around fields and buttons, and a darker red for links on a light page.
-- **Screen readers** now hear one short sentence when the result changes, not the whole result again.
+- **Screen readers** now hear a short summary and any warning when the result changes, not the whole result again.
 
 ### On your phone
 

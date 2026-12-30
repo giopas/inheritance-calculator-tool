@@ -54,6 +54,8 @@ Italy, bare ownership and use for life:
 - A will with a use for life: the choice of art. 550 is explained, not calculated. It needs a decision on how to show two possible outcomes.
 - The tax is worked out with the percentages of the table. With the official number, which is cut to two decimals, it can differ by a few euros.
 
+- A will that leaves the use of the home to the spouse or a child: the app says that it does not calculate it. It needs the rules on a legacy to someone with a protected share, and how it adds to the right to live in the home of art. 540.
+
 Germany, Spain and Portugal, information not found (the app says so):
 
 - Portugal: whether the child of a spouse or partner, not adopted, pays the 10%.

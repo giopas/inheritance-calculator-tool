@@ -145,6 +145,7 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Che cosa si conta: patrimonio, debiti e donazioni | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Testo di legge |
 | Valore di mercato degli immobili | [Cassazione 26011/2026](https://brocardi.it/notizie-giuridiche/successione-puoi-chiedere-quota-alta-tuoi-fratelli-valutando-case/7518.html) | Fonte secondaria |
 | Chi restituisce per primo se una quota protetta non è rispettata | [Codice civile, artt. 553-559](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art555.html) | Testo di legge |
+| Donazioni e quota protetta di chi le ha ricevute | [Codice civile, art. 564](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art564.html) | Testo di legge |
 | Donazioni come anticipo sulla quota (collazione) | [Codice civile, art. 737](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art737.html) | Testo di legge |
 | Il denaro donato conta al valore nominale | [Codice civile, art. 751; Cass. 12919/2012 e 26486/2019](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art751.html) | Testo di legge |
 | Denaro dato per comprare una casa | [Codice civile, art. 747; Cass. 18541/2014](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art747.html) | Testo di legge |

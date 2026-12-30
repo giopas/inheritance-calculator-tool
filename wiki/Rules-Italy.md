@@ -145,6 +145,7 @@ The same explanations open in the app with the “?” buttons.
 | What is counted: assets, debts and gifts | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Legal text |
 | Market value of property | [Cassazione 26011/2026](https://brocardi.it/notizie-giuridiche/successione-puoi-chiedere-quota-alta-tuoi-fratelli-valutando-case/7518.html) | Secondary source |
 | Who gives back first when a protected share is too small | [Codice civile, artt. 553-559](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art555.html) | Legal text |
+| Gifts and the protected share of who received them | [Codice civile, art. 564](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art564.html) | Legal text |
 | Gifts as an advance on the share (collazione) | [Codice civile, art. 737](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art737.html) | Legal text |
 | Donated cash counts at face value | [Codice civile, art. 751; Cass. 12919/2012 e 26486/2019](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art751.html) | Legal text |
 | Cash given to buy a home | [Codice civile, art. 747; Cass. 18541/2014](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art747.html) | Legal text |
