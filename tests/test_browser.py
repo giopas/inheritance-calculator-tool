@@ -535,6 +535,16 @@ class Page(unittest.TestCase):
         pg.select_option("#sb-F2", "ch"); self.assertIn("Se Anna muore prima di me, prendono il suo posto i suoi figli", pg.inner_text("#draft"))
         pg.reload(); self.again(pg); self.assertEqual((pg.input_value("#sb-F2"), pg.input_value("#is0")), ("ch", "azzurro, in salotto")); self.assertIn("Se Anna muore", pg.inner_text("#draft")); self.assertEqual(self.errors, [])
 
+    def test_the_questions_of_the_will_follow_the_percentages_as_they_are_typed(self):
+        pg = self.open("en"); self.new(pg); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#home", "100000"); pg.fill("#mov", "200000"); pg.check("#hasW"); pg.select_option("#aH", "F1"); pg.fill("#w-F1", ""); pg.fill("#w-F2", "")
+        self.assertEqual(pg.locator("#htp").count(), 0); pg.click("#w-F2"); pg.keyboard.type("66.75"); pg.click("#w-F1"); pg.keyboard.type("33.25"); self.assertEqual((pg.input_value("#w-F1"), pg.input_value("#w-F2")), ("33.25", "66.75"))
+        self.assertEqual(pg.locator("#htp").count(), 1); self.assertEqual(pg.locator("#sb-F2").count(), 1); t = pg.inner_text("#draft .dw"); self.assertIn("33.25%", t); self.assertIn("66,75%", t)
+        pg.fill("#w-F1", ""); self.assertEqual(pg.locator("#htp").count(), 0); self.assertEqual(self.errors, [])
+
+    def test_a_contract_that_gives_all_to_the_survivor_writes_no_draft(self):
+        pg = self.open("en"); self.new(pg, law="FR"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.check("#hasW"); pg.select_option("#reg", "all"); pg.evaluate("document.getElementById('which').open=true"); pg.set_checked("#nIT", True); pg.select_option("#sc", "IT")
+        self.assertIn("nothing left for a will", pg.inner_text("#draft")); self.assertEqual(pg.locator("#draft .dw").count(), 0); self.assertEqual(self.errors, [])
+
     def test_the_draft_in_two_languages_and_on_paper(self):
         pg = self.will("DE", "fr"); head = pg.inner_text("#draft .hd"); self.assertIn("Deutsch", head); self.assertIn("Français", head); t = pg.inner_text("#draft .x2"); self.assertIn("Als Erben für alles Übrige", t); self.assertIn("Je lègue à", t)
         pg.click("[data-dp=draft]"); self.assertIn("Cette page ne fait pas partie du testament", pg.text_content("#paper")); last = pg.text_content("#paper .pg"); self.assertIn("Ich widerrufe", last); self.assertNotIn("Je ", last); self.assertNotIn("Inheritance", last)

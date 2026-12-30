@@ -31,12 +31,13 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | `src/engine.js` | The rules of Italy, Luxembourg, France, England and Wales and Ireland, and what all laws share. Pure functions, no access to the page. |
 | `src/law-de.js`, `src/law-pt.js`, `src/law-es.js` | The rules of Germany, Portugal and Spain. |
 | `src/abroad.js` | Homes and land in a second country: the tax there and what the country of residence takes off. |
+| `src/will.js` | The list of what a person owns, the draft will, sentence by sentence, and the rules on wills of each country. |
 | `src/law-es-tables.js` | The tax of each Spanish region. |
 | `src/ui.js`, `src/page.html` | The page. |
 | `src/pwa.js`, `src/sw.js`, `src/icons/` | Only at the web address: installing the app, the copy kept on the device, new versions. `tools/icons.py` draws the icons. |
 | `src/i18n.json` | English sentence, then Italian, French, German, Spanish and Portuguese, in this order. |
 | `tools/wiki-words.json` | The words only the wiki uses, in the same languages. |
-| `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
+| `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. `w` ties a source to a rule on wills in `NOTES` (`src/will.js`). |
 | `build.mjs` | Joins everything. `dist/` is what the web address serves: the page, `sw.js`, the manifest and the icons. `build/inheritance-calculator-tool.html` is the single file in each release, with none of these. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
 | `tools/check_sources.py` | Reads every source again twice a month and says what changed. |
@@ -57,6 +58,16 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 ## Names typed by the person
 
 `s.nm` holds the names of people (by id, such as `F1`) and of the home (`home`). A property or an item has its own `nm`. In the engine a named person gets the label `{n:'…'}` instead of a text: `_()` escapes it and never translates it. Names go through `tidy()` when they are typed and when a profile is loaded. Never put `nm` in a report or in the shared link.
+
+## The list and the draft will
+
+`src/will.js` has no access to the page and returns no text: a sentence is `{k: English key, a: what goes into it}`, so that the page can write the same draft in two languages. What a person typed is `{n}` and is escaped only by the page.
+
+1. **Who owns it.** `whoseIs()` puts together the property regime and the answer under “Who owned it” (`ow`, `how` for the home). Joint tenants (`jt`) exist only in England and Wales and in Ireland, and take a home out of `calc()`. Not known (`dk`) shows no result.
+2. **On top, or part of a share.** `tp: 'in'` counts only where `PARTIN()` says that the rule was read. If the thing is worth more than the share it counts in, `calc()` puts it back on top and names the person in `over`.
+3. **The suggestions** (`moves()`) are tried with `calc()` itself, one change at a time. Only a change that leaves nobody short is shown.
+4. **A rule about wills** goes into `NOTES` with its article and the `w` mark of its source. Where no rule was found, the sentence says so and has no article. The wiki shows the same list.
+5. **The words of the draft** come from what the research read in each law and are not a notary's formula. Change them only in all six languages, and read them in the official one.
 
 ## Property in a second country
 

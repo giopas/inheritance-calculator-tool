@@ -8,17 +8,17 @@ const K=(k,...a)=>({k,a}),GAP={gap:1},glue=(l,x=', ')=>({list:l.filter(Boolean),
 const whoseIs=(s,J,x)=>{const a=ASK(s,J);if(a==='every')return'couple';if(a)return partOf(s,J,x.w)<1?'couple':'me';const o=x.ow||'';if(x.land&&JOINT(J,x.at))return o==='jt'||o==='dk'?o:o==='tc'||o==='sh'?'part':o==='me'?'me':'';return o==='sh'||o==='tc'||o==='jt'||o==='dk'?'part':o==='me'||s.part!=='spouse'||SEPARATE(J)?'me':''};
 // everything the person entered, in one list. v: full value, mine: the part that counts here
 function goods(s){const J=s.J,out=[],add=(k,x)=>{const g={k,sp:{},...x};g.is=whoseIs(s,J,g);g.mine=g.is==='jt'?0:g.v*partOf(s,J,g.w);out.push(g)};
- if(s.home>0||s.nm?.home)add('home',{land:true,v:s.home,w:s.wh,to:s.aH,sp:s.aS,tp:s.htp,ow:s.how,nm:s.nm?.home,ds:s.hd});
- (s.props||[]).forEach((x,i)=>{if(x.v>0||x.nm||x.ds)add('r'+i,{...x,land:true,v:x.n&&TABLED(J)?x.v*(1-USU(J,x.a||0)):x.v,bare:!!x.n&&TABLED(J)})});
- (s.items||[]).forEach((x,i)=>{if(x.v>0||x.nm||x.ds)add('t'+i,{...x,kind:x.k,k:'t'+i})});
+ if(s.home>0||s.nm?.home||s.hd||s.aH)add('home',{land:true,v:s.home,w:s.wh,to:s.aH,sp:s.aS,tp:s.htp,ow:s.how,nm:s.nm?.home,ds:s.hd});
+ (s.props||[]).forEach((x,i)=>{if(x.v>0||x.nm||x.ds||x.to)add('r'+i,{...x,land:true,v:x.n&&TABLED(J)?x.v*(1-USU(J,x.a||0)):x.v,bare:!!x.n&&TABLED(J)})});
+ (s.items||[]).forEach((x,i)=>{if(x.v>0||x.nm||x.ds||x.to)add('t'+i,{...x,kind:x.k,k:'t'+i})});
  if(s.mov>0)add('mov',{v:s.mov,w:s.wm,to:''});return out}
 const KIN={spouse:'my spouse',p3:'my partner',coh:'my partner',child:'my child',step:'the child of my spouse',pstep:'the child of my partner',gchild:'my grandchild',parent:'my parent',grand:'my grandparent',sib:'my brother or sister',half:'my half-brother or half-sister',nephew:'my nephew or niece',rel:'my relative'};
 const ORG={char:'the charity {0}, with its seat in {1}',pub:'the public body {0}, with its seat in {1}'};
 // the draft, sentence by sentence. H: the law that divides the estate, c: the result of calc() for this will
 function draftOf(s,H,c){const out=[],by=c.by,seen={},put=(t,...x)=>out.push({t,c:x.filter(Boolean)}),es=H==='ES'?s.cl||'CC':'',W=Object.keys(s.will).filter(i=>by[i]&&s.will[i]>0),sum=W.reduce((a,i)=>a+s.will[i],0),gs=goods(s).filter(g=>g.k!=='mov'&&g.is!=='jt'&&g.is!=='dk');
- const short=i=>by[i].label.n?by[i].label:glue([GAP,{par:{k:by[i].label,a:[]}}],' ');
+ const AI=SEPARATE(H);const short=i=>by[i].label.n?by[i].label:glue([GAP,{par:{k:by[i].label,a:[]}}],' ');
  // the first time with everything that tells who it is, then only the name
- const who=i=>{if(seen[i])return short(i);seen[i]=1;const p=by[i];if(ORG[p.kind])return K(ORG[p.kind],p.label.n?p.label:GAP,GAP);return glue([short(i),KIN[p.kind]&&K(KIN[p.kind]),K('born on {0} in {1}',GAP,GAP)])};
+ const who=i=>{if(seen[i])return short(i);seen[i]=1;const p=by[i];if(ORG[p.kind])return K(ORG[p.kind],p.label.n?p.label:GAP,GAP);const kin=p.id==='P'&&p.kind==='spouse'?'my partner':p.kind==='spouse'&&(H==='IT'||H==='DE'||AI)?'my husband, wife or civil partner':KIN[p.kind];return glue([short(i),kin&&K(kin),K('born on {0} in {1}',GAP,GAP)])};
  const each=l=>glue(l.map(([i,q])=>K('{0}: {1}',who(i),{q})),'; ');
  const what=g=>{let t=g.k==='home'?g.nm?K('my home, {0}',{n:g.nm}):K('my home, at {0} (address)',GAP):g.land?g.nm?K('the property “{0}”',{n:g.nm}):K('the property at {0} (address)',GAP):g.nm?{n:g.nm}:K('{0} (what it is)',GAP);if(g.ds)t=glue([t,{n:g.ds}]);if(g.bare)t=K('the bare ownership of {0}',t);return g.is==='me'||!g.is?t:K('only my part of {0}',t)};
  put('start',K('I, {0} (first and last name), born on {1} in {2}, living at {3}, write here my will.',GAP,GAP,GAP,GAP),K('I cancel every will I have made before.'));
@@ -26,24 +26,24 @@ function draftOf(s,H,c){const out=[],by=c.by,seen={},put=(t,...x)=>out.push({t,c
  const things=gs.map(g=>{const l=owners(g.to,g.sp,by).filter(([i])=>i);return[g,l]}).filter(x=>x[1].length);
  if(things.length)put('things',K('What I leave to one person is what I own on the day of my death. If I no longer own something by then, nothing takes its place.'));
  for(const[g,l]of things){const i=l[0][0],one=l.length===1&&l[0][1]>.9999,rest=W.includes(i)&&W.length>1;
-  if(one)put('thing',K('I leave to {0}: {1}.',who(i),what(g)),rest&&(g.tp==='in'&&c.inn[i]?K('This counts as a part of their share of everything else.'):K('This is on top of their share of everything else.')));
+  if(one)put('thing',K('I leave to {0}: {1}.',who(i),what(g)),rest&&(g.to!=='*'&&g.tp==='in'&&(c.inn[i]||!g.mine&&PARTIN({J:H,cl:s.cl})&&!c.over[i])?K('This counts as a part of their share of everything else.'):K('This is on top of their share of everything else.')));
   else{const t=l.reduce((a,x)=>a+x[1],0);put('thing',K('I leave to several people together, each for the part written here: {0}. They are: {1}.',what(g),each(l)),t<.9999&&K('The part that is missing from 100% goes with everything else.'))}}
  if(c.use&&by[s.wuh])put('use',K('I leave to {0} the use of my home for life. The others own it, but cannot use it meanwhile.',who(s.wuh)));
- const FL=CIVIL(H),AI=SEPARATE(H);
+ const FL=CIVIL(H);
  if(W.length){const tot=Math.max(100,sum),l=W.map(i=>[i,s.will[i]/tot]),one=W.length===1&&l[0][1]>.9999;
   put('rest',one?K(FL?'I leave everything else I own to {0}, who takes the whole of it.':AI?'I give everything else I own, after debts, costs and taxes, to {0}.':'As the heir to everything else I own I name: {0}.',who(W[0])):K(FL?'I leave everything else I own to these people, each for the part written here: {0}.':AI?'I give everything else I own, after debts, costs and taxes, to these people, each for the part written here: {0}.':'As the heirs to everything else I own I name these people, each for the part written here: {0}.',each(l)),
    Object.keys(c.inn).length&&K('These parts are worked out on everything else together with the things that count as a part of a share.'),sum<99.99&&K('What is missing from 100% follows the law.'))}
  if(s.wusu&&FL&&by.C&&c.n)put('use',K('I also leave to {0} the use for life of everything that goes to the others.',who('C')));
  // Luxembourg: without these words, a thing left to an heir counts on the free part (art. 843). The app counts it on the protected share
  if(H==='LU')for(const i of[...new Set(things.flatMap(x=>x[1].map(y=>y[0])))])if(c.R[i])put('count',K('What I leave to {0} counts first towards the share the law protects for them.',short(i)));
- const named=Object.keys(seen);
- for(const i of named){const v=s.sb?.[i];if(!v||ORG[by[i].kind])continue;if(v==='ch')put('sub',K('If {0} dies before me, their children take their place, in equal parts.',short(i)));else if(v==='rest'&&W.some(x=>x!==i))put('sub',K('If {0} dies before me, what I leave them goes to the others named for everything else, in proportion to their parts.',short(i)));else if(by[v]&&v!==i)put('sub',K('If {0} dies before me, what I leave them goes to {1}.',short(i),who(v)))}
- const kids=c.P.filter(p=>/^(child|gchild)$/.test(p.kind)&&!named.includes(p.id)).map(p=>p.id);
- if(H==='ES'&&kids.length)put('out',es==='NA'?K('To {0} I leave the symbolic protected share of Navarre (legítima navarra).',glue(kids.map(who),'; ')):K('I also name {0}. I leave them nothing in this will, and I do so on purpose.',glue(kids.map(who),'; ')));
+ const named=Object.keys(seen),subs=[],put2=(i,x)=>{subs.push(i);put('sub',x)};
+ for(const i of named){const v=s.sb?.[i];if(!v||ORG[by[i].kind])continue;if(v==='ch')put2(i,K('If {0} dies before me, their children take their place, in equal parts.',short(i)));else if(v==='rest'&&W.some(x=>x!==i))put2(i,K('If {0} dies before me, what I leave them goes to the others named for everything else, in proportion to their parts.',short(i)));else if(by[v]&&v!==i)put2(i,K('If {0} dies before me, what I leave them goes to {1}.',short(i),who(v)))}
+ const kids=c.P.filter(p=>/^(child|gchild)$/.test(p.kind)&&!named.includes(p.id)).map(p=>p.id),left=es==='NA'?kids:kids.filter(i=>!seen[i]);
+ if(H==='ES'&&left.length)put('out',es==='NA'?K('To {0} I leave the symbolic protected share of Navarre (legítima navarra).',glue(left.map(who),'; ')):K('I also name {0}. I leave them nothing in this will, and I do so on purpose.',glue(left.map(who),'; ')));
  if(AI)put('exec',K('To carry out this will (executor) I name {0}, living at {1}.',GAP,GAP));
  const F=WILLFORM[H];if(F==='sign')put('sign',K('Date: {0}',GAP),K('My signature: {0}',GAP),K('Signed by me in front of two witnesses, present together, who then signed in front of me.'),K('First witness (signature, name, address): {0}',GAP),K('Second witness (signature, name, address): {0}',GAP));
  else if(F==='hand')put('sign',K('Place and date (day, month, year): {0}',GAP),K('Signature, first and last name: {0}',GAP));
- return{lines:out,named,things,W,sum,kids}}
+ return{lines:out,named,subs,things,W,sum,kids}}
 // what a person should know about wills, country by country: [sentence, article, mark of its source in sources.json (w)]. No article: not found, and said
 const NOTE={hand:'A will made without a notary is valid only if you write all of it by hand, date it and sign it at the end ({0}). A printed page with your signature is not valid.',handDE:'A will made without a notary is valid only if you write all of it by hand and sign it. Write the place and the date too ({0}). A printed page with your signature is not valid.',handCT:'A will made without a notary is valid only if you write all of it by hand, with the place and the date, and sign it ({0}). A printed page with your signature is not valid.',noHand:'We could not confirm that a will written by hand is valid under these rules: this information is missing. Make it with a notary.',years5:'After the death, a will written by hand must be taken to a notary within 5 years ({0}).',years4:'After the death, a will written by hand must be taken to a notary within 4 years ({0}).',
  notary:'A will written at home is not valid on its own. A notary writes it, or approves the one you bring ({0}). Use the draft as notes for that meeting.',sign:'You can print the draft and sign it in front of two witnesses who are present together. Then they sign it in front of you ({0}).',witness:'Do not choose as a witness anyone named in the will, or their husband, wife or civil partner: they would lose what you leave them ({0}).',
@@ -79,11 +79,12 @@ function toSettle(s,H,c,d){const out=[],add=(n,k,...a)=>out.push([K(k,...a),n]),
  if(c.short)add(1,'The part kept for the children and grandchildren together is short by {0}.',{e:c.short});
  if(H!=='ES')for(const i of d.kids)add(1,'{0} receives nothing in this will. If you want this, ask a notary or a lawyer how to write it.',nm(i));
  for(const g of goods(s)){const t={g:g.k};if(g.is==='jt')add(1,'{0} goes to the other owner, whatever the will says. The app leaves it out of the shares and of the draft. It can still be taxed: this is not calculated.',t);
+  else if(g.is==='dk')add(2,'{0}: say who owns it. A home owned as joint tenants cannot be left by will.',t);
   else if(!g.is&&g.to)add(1,g.land&&JOINT(s.J,g.at)?'{0}: say who owns it. A home owned as joint tenants cannot be left by will.':'{0}: say who owns it, so that the draft can write “only my part” where needed.',t);
-  if(g.k!=='mov'&&!g.v&&g.is!=='jt')add(0,'{0} has no value: it is in the will and counts as zero.',t);if(g.k!=='mov'&&!g.nm&&!g.ds&&g.to&&g.is!=='jt')add(0,'{0} has no name or description. Add one, so that nobody can mistake it for something else.',t);
+  if(g.k!=='mov'&&!g.v&&g.is!=='jt'&&g.is!=='dk')add(0,'{0} has no value: it is in the will and counts as zero.',t);if(g.k!=='mov'&&!g.nm&&!g.ds&&g.to&&g.is!=='jt')add(0,'{0} has no name or description. Add one, so that nobody can mistake it for something else.',t);
   if(g.at&&g.at!==s.J&&g.to)add(1,'{0} is in another country. We did not read whether this will is enough there: ask a notary in that country.',t)}
  if(d.named.some(i=>!c.by[i].label.n))add(0,'Type the names under “Names of the people”. Until then the draft leaves a gap and says in brackets who it is.');
- if(d.named.some(i=>!s.sb?.[i]&&!ORG[c.by[i].kind]))add(0,'Say what happens if someone you name dies before you: the law of each country has a different answer.');
+ if(d.named.some(i=>!d.subs.includes(i)&&!ORG[c.by[i].kind]))add(0,'Say what happens if someone you name dies before you: the law of each country has a different answer.');
  if(H!==(s.res||s.J))add(1,'The law that divides the estate is not that of the country where you live. We did not research which form the will must have in this case: ask a notary.');
  if(s.sc&&H===(s.res||s.J)&&deciding(s)!==s.sc)add(1,'The choice of law you entered is not valid, so the draft leaves it out.');return out.sort((a,b)=>b[1]-a[1])}
 // one thing given to someone else that would leave nobody short: tried one by one with the same calculation. run(state) gives the result of calc()

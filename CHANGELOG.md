@@ -6,6 +6,42 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.6.0] — 2026-12-31 — A list of what you own, and a draft will
+
+Write down what you own, say who should receive each thing, and see whether everyone gets at least what the law protects. The app then writes a first draft of the will.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### A list of what you own
+
+- **Down to single things.** Homes, accounts, earrings, a painting. Each has a name, a rough value and a few words to recognise it. Something without a price can stay without a value: it is in the will and counts as zero.
+- **Who owned it.** Say whether something belonged only to the deceased or to others too. The draft then writes “only my part” where needed.
+- **England and Wales, and Ireland.** A home owned as joint tenants goes to the other owner, whatever the will says. The app now asks, and leaves such a home out of the shares. It does not calculate the tax that can still be due on it, and says so. If you do not know how a home is shared, the app shows no result, because the two cases differ.
+- **On paper.** The list prints on its own.
+
+### Who receives what
+
+- **The sum for each person.** Single things and everything else, next to the share the law protects, with how much is missing if it is too little.
+- **A way to put it right.** If giving one thing to someone else is enough to respect every protected share, a button does it.
+- **On top of a share, or part of it.** When someone gets one thing and also a share of the rest, you choose which of the two you mean. The app works out “part of it” for Italy, Luxembourg, Germany and the Spanish Civil Code. For the others we did not find the rule, so the thing always counts on top.
+- **If someone dies first.** For each person in the will, choose who takes their place.
+
+### The draft will
+
+- **In the language of the country.** If you use the app in another language, you see the two side by side. On paper, the text to use has a page of its own.
+- **It is a starting point, not a finished will.** In Italy, Luxembourg, France, Germany and Spain, a will made without a notary is valid only if you copy all of it by hand and sign it. In Portugal you need a notary. In England and Wales and in Ireland you can print it and sign it in front of two witnesses. The app tells you which case is yours. For Galicia we could not confirm that a will written by hand is valid, so the app sends you to a notary.
+- **What to settle first.** A list of what is missing or unclear, and what to know about wills in that country, with the sources. What we could not find is said there too.
+- **What it does not cover.** Guardians for children, conditions, funeral wishes, digital accounts and animals. It is for one person, not for a couple together.
+
+### What stays the same
+
+- **Results.** Families you saved give the same results as before, unless you change something in them.
+
+### Checks
+
+- **Security.** The security check passed. A second reading of the changes, by a Claude that had not written them, found no way for a profile file to do harm. It found eleven other points, such as percentages rounded in the draft, and all are corrected. The page still contacts no other site and sends nothing you enter.
+- **Not checked by an expert.** No lawyer or notary has checked any country yet, nor the words of the draft. Ask one to read your will before you sign it. There is no guarantee.
+
 ## [0.5.0] — 2026-12-31 — The sources, read again twice a month
 
 Laws change. Twice a month, a program on GitHub now opens every page behind the rules of the app and lists what is different. A person then reads the changes and decides whether a rule in the app changes. There is also a short video about the app.

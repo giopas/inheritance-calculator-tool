@@ -94,6 +94,13 @@ def main():
         shot("will_result", y("header.band h1") - 22, y("header.band", "bottom") - 3)
         shot("will_alert", y("#rT") - 16, y("#tax") - 44)
 
+        # The same will, as a draft
+        draft = text("#draft")
+        facts["draft"] = all(x in draft for x in ("What there is", "What each person receives", "copy all of it by hand", "Good to know about wills")) and "Io, ______" in draft
+        head = lambda t: pg.evaluate("t => [...document.querySelectorAll('#draft h3')].find(e => e.textContent.trim() === t).getBoundingClientRect().top + scrollY", t)
+        shot("each_person", head("What there is") - 16, head("The draft will") - 14)
+        shot("draft_will", y("#draft .dw") - 12, y("#draft .dw", "bottom") + 12)
+
         # A sister, and a house in France
         example(16)
         pg.evaluate("document.querySelectorAll('#tax details').forEach(x => x.open = true)")

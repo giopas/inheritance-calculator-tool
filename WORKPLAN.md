@@ -5,9 +5,22 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 ## Where we are
 
 - Released: v0.4.5.1. Every version from v0.1.0 on was checked after its release (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, waiting for giopas to push: v0.5.0, the check of the sources on the 1st and the 15th of each month. After the push, run it once by hand: `gh workflow run sources.yml`. That first run is the starting point. Next: v0.6.0, the list of what a person owns and the draft will.
+- Ready, waiting for giopas to push: v0.5.0, the check of the sources on the 1st and the 15th of each month. After the push, run it once by hand: `gh workflow run sources.yml`. That first run is the starting point. Ready after it: v0.6.0, the list of what a person owns and the draft will, on `feat/v0.6.0`, on top of `feat/v0.5.0`.
 
 ## What is left
+
+The draft will (v0.6.0). Information not found, and said in the app:
+
+- France: how a thing left to a child counts towards the protected share was not read. The app counts it on the protected share first. Read the articles on Légifrance (giopas can open it).
+- Whether a thing can be a part of someone's share of the rest: read for Italy, Luxembourg, Germany and the Spanish Civil Code only.
+- Spain: whether the Civil Code fills the gaps in Galicia, the Basque Country, Aragon and the Balearics when someone named dies first or a thing is sold; whether a handwritten will is valid in Galicia. The wording of law 267 of Navarre was not reread: boe.es refuses programs.
+- Balearics: Ley 6/2026 on the property of couples starts on 17 January 2027. Check whether the app needs it.
+- Ireland: the rule on things sold before the death rests on a newspaper.
+- Who pays the mortgage on a home left to one person: Portugal, Ireland and the Spanish regions.
+- The form of the will when the law chosen is not that of the country of residence, and wills used in another country: not researched. The draft sends to a notary.
+- Joint tenants: the inheritance tax on the part that goes to the other owner is not calculated.
+- A lawyer or notary for the words of the draft in each language.
+
 
 Reading the sources:
 
@@ -114,6 +127,7 @@ Checks waiting for giopas:
 | 30 Dec 2026 | v0.4.4: all twelve points of the layout and working-method review. The start page follows the look, the menus replace the buttons for country and language at every width, and the chosen look is kept like the language, only next to saved families. The points by giopas, the details by Claude, giopas to confirm. |
 | 30 Dec 2026 | v0.4.5: only homes and land are taxed in a second country, not accounts or shares. The profile code has an optional password. The printed copy has page numbers. People, homes and items can have a name typed by the person: it goes into the printed copy, the file and the code, never into the shared link or a report. No button shares a result: only the PDF, or the family with a password, so “Copy summary” is gone. Private mode is the first choice, and a private family can be saved as a profile. Decided by giopas. |
 | 30 Dec 2026 | v0.4.5.1: gifts can have a name. “If the survivor dies later” counts only what comes from this estate, because what the survivor already owns is another calculation. Decided by giopas. The taxes of the second death are left out for the same reason: by Claude, giopas to confirm. |
+| 31 Dec 2026 | v0.6.0, proposed by Claude, giopas to confirm: “if they die first” is asked once for each person, not for each thing; a thing is on top of a share unless the person says it is part of it; if everything else is not given to anyone, it follows the law and the app warns; a home shared in an unknown way in England or Ireland shows no result; the printed draft has the notes first and the will on a page of its own, in the official language only. |
 | 31 Dec 2026 | v0.5.0: the check of the sources runs on GitHub on the 1st and the 15th, because GitHub has no “every two weeks”. The report is a public issue assigned to giopas. Closing it accepts the pages as they are. Italy, France, Luxembourg and Portugal have no official search for new laws that a program can use. Order decided by giopas, details by Claude, giopas to confirm. |
 | 30 Dec 2026 | v0.6.0 starts from a list of what the person owns, with who receives each thing and a sum for each person against the protected share. The draft will is written from it. Asked for by giopas, details by Claude in ROADMAP.md, giopas to confirm. |
 | 30 Dec 2026 | Next: v0.4.5 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will: always written, with a warning where the law wants it by hand, in two columns if another language is chosen. Decided by giopas. |

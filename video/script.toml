@@ -11,7 +11,7 @@
 # changelog, correct what changed, then write the new version here.
 # npm test fails until it is the version in package.json.
 
-reread_for = "0.5.0"
+reread_for = "0.6.0"
 voice = "en-US-AndrewNeural"      # the voice of the earlier videos
 rate = "+0%"
 
@@ -73,7 +73,16 @@ say = "Here, a will leaves everything to one of two children. The app warns you:
 checks = ["left_out_child"]
 
 [[scene]]
-kicker = "6 · THE TAXES"
+kicker = "6 · YOUR OWN WILL"
+title = "A list of what you own, and a first draft"
+sub = "Say who gets each thing, down to a painting."
+pictures = ["each_person", "draft_will"]
+points = ["What each person gets, next to the protected share", "A starting point: in Italy, copied by hand to be valid"]
+say = "For your own will, list what you own and say who gets each thing. The app writes a first draft, and tells you what makes a will valid in that country. A notary or a lawyer should read it first."
+checks = ["draft"]
+
+[[scene]]
+kicker = "7 · THE TAXES"
 title = "Taxes, step by step"
 sub = "Roughly how much each person would pay, and why."
 pictures = ["tax_steps"]
@@ -82,7 +91,7 @@ say = "You also see roughly how much tax each person would pay, worked out step 
 checks = ["tax_italy"]
 
 [[scene]]
-kicker = "7 · A HOUSE ABROAD"
+kicker = "8 · A HOUSE ABROAD"
 title = "A house in another country"
 sub = "Someone who lived in Italy leaves a sister a house in France."
 pictures = ["abroad"]
@@ -91,7 +100,7 @@ say = "And a house in another country? You see the tax there, and what the count
 checks = ["abroad"]
 
 [[scene]]
-kicker = "8 · YOUR DATA"
+kicker = "9 · YOUR DATA"
 title = "What you enter stays with you"
 sub = "Nothing you enter leaves your browser."
 pictures = ["private", "paper"]

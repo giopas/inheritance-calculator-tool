@@ -22,6 +22,7 @@ You describe the family, the home, the savings and the debts, any large gifts ma
 - the part the law keeps for close family, and the part you can leave to anyone;
 - whether a will or a gift leaves someone with too little, and how much is missing;
 - roughly how much tax each person would pay;
+- a list of what you own, and a first draft of a will;
 - the rule behind each result;
 - a clean copy to print, or to save as a PDF, for the notary, with the names you choose for people and homes.
 
@@ -50,7 +51,7 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
 - **It looks for a new version, and nothing else.** When you open the app at its web address with a connection, your browser asks that same address whether a new version is out. Nothing you entered goes with that question. The file you can download never asks.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.5, found nothing dangerous in the app.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.6.0, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
 - **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported, or a code you made without a password.
 
@@ -72,6 +73,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **A chart that stays in sight.** It shows what each person receives, also a friend, a charity or the State, and changes as you type.
 - **Example families.** Seventeen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a ready-made will such as "as much as possible to the spouse". Next to each person you see the least the law protects, and a warning if the will goes below.
+- **A list of what you own, and a draft will.** Name each thing and who should receive it. The app adds up what each person gets, says who gets too little, and writes a first draft in the language of the country, next to yours. It tells you how to make it valid there: copied by hand, signed in front of witnesses, or with a notary.
 - **Before or after the wedding.** Choose the couple's property regime, and say for each home, piece of land or savings whether it came before or after. Where it makes no difference, the app says so.
 - **As many properties as you need**, each with its own value and its own heir.
 - **"?" buttons** explain the difficult words, with examples.
@@ -111,7 +113,7 @@ npm run build      # dist/ is the web page, build/ the single file to download
 
 ## What it leaves out
 
-Trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
+In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
 
 ## Licence
 
