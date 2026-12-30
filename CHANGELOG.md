@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Corrected
 
+- **France and Luxembourg, gifts to the spouse.** A warning now appears when the person had already made a gift to the husband or wife and there is no will: the spouse's part can be shown too high.
 - **Luxembourg, gifts sold before the death.** The form now says which value to enter: the one on the day of the sale or, if something else was bought with the money, what that is worth on the date of death.
 - **Luxembourg, marriage contracts.** The app now says precisely which children can object when everything goes to the survivor: those one spouse already had on the wedding day.
 

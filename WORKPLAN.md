@@ -27,7 +27,7 @@ Still "to be confirmed" (`D`):
 Sources with a link that should become legal text (`L`):
 
 - The French articles. Legifrance shows a check for robots, so Claude read the rules on public and notaries' pages instead. giopas can open them in a browser.
-- Luxembourg arts. 843 and 920 to 930, except art. 922. Legilux does not allow automatic reading. The rules were read in a guide by lawyers and in a ruling of the Cour de cassation (161/2020, on Juricaf because the court's own address answers 404), which replaces TAL-2024-06186.
+- Luxembourg arts. 920 to 930, except art. 922. Legilux does not allow automatic reading. The rules were read in a guide by lawyers and in a ruling of the Cour de cassation (161/2020, on Juricaf because the court's own address answers 404), which replaces TAL-2024-06186.
 - Italian mortgage and cadastral taxes: read on a notary's site.
 - In France, gifts count at their value when the estate is divided (justice.fr). The app asks for the value on the date of death. Decide whether to say so.
 - Luxembourg art. 1094 was read in the 2018 consolidated code: check the current one.
@@ -36,7 +36,8 @@ Sources with a link that should become legal text (`L`):
 Whose child each one is:
 
 - Luxembourg, tax of a child of the spouse who was not adopted: 15%, as "any other person" on Guichet.lu, which does not name the case. Same for gifts (14.4%).
-- Luxembourg, art. 1098 of the Civil Code: could not be read, so whether it still limits what a will leaves a new spouse is not known. Ask giopas to open it.
+- Gifts to a surviving spouse, when the law divides the estate. France: art. 758-6 takes them off the spouse's share, and the app still adds them. To correct in v0.4.2, together with the two amounts of art. 758-5. Luxembourg: ruling 161/2020 says that a spouse who received gifts cannot claim the share of art. 767-1 too, in a case with children of an earlier marriage and a contract that gave everything to the survivor. Whether this holds in every case has to be read. Until then a warning appears.
+- Luxembourg, art. 1098 of the Civil Code: repealed by the law of 26 April 1979 (text sent by giopas), so it limits nothing.
 - Italy: the 6% for the spouse's child rests on affinity through marriage. For a civil union, whether affinity exists is debated: the app uses 6% there too.
 - Italy, adoption in special cases (art. 44 of Law 184/1983): the effect on the adopter's relatives has changed over time. The app says nothing about it.
 - France, art. 1098 for children of another relationship: explained, not calculated.

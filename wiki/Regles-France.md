@@ -149,6 +149,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 
 | Règle | Où | État |
 | --- | --- | --- |
+| Donations au conjoint et part fixée par la loi | [Code civil, art. 758-5 et 758-6; CMS Francis Lefebvre](https://cms.law/fr/fra/news-information/l-imputation-des-liberalites-recues-par-le-conjoint-survivant) | Source secondaire |
 | Loi applicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
 | Le Danemark et l'Irlande ne participent pas au règlement | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Source officielle |
 | Parts avec enfants | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Source officielle |

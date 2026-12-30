@@ -158,7 +158,9 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Droits de succession : majorations | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Source officielle |
 | Droits de donation et valeur de l'usage à vie | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
 | Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Texte de loi |
-| Donations comme avance, et qui rend en premier | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
+| Donations comme avance sur la part | [Code civil, art. 843](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Texte de loi |
+| Qui rend en premier | [Code civil, art. 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
+| Donations au conjoint et part fixée par la loi | [Code civil, art. 767-1; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Source secondaire |
 | Enfants du conjoint seulement | [testament.lu](https://testament.lu/blog/devolution-legale/) | Source secondaire |
 | Enfants du conjoint seulement : impôts | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Source officielle |
 | Enfants adoptés | [myLIFE; Guichet.lu](https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/) | Source secondaire |

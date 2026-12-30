@@ -121,6 +121,14 @@ class Page(unittest.TestCase):
         pg.select_option("#sc", "IT"); pg.select_option("#resi", "ZZ"); self.assertIn("300,000", pg.inner_text("#res")); self.assertIn("Not calculated", pg.inner_text("#tax"))
         pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.input_value("#resi"), pg.input_value("#sc"), pg.is_checked("#nZZ")), ("ZZ", "IT", True)); self.assertEqual(self.errors, [])
 
+    def test_a_gift_to_the_spouse_shows_a_warning_in_france_and_luxembourg(self):
+        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "50000"); pg.select_option("#opt", "part") if pg.is_visible("#opt") else None
+        for law, there in (("IT", False), ("FR", True), ("LU", True)):
+            pg.click(f"#j{law}"); pg.click("header [data-lang=en]"); pg.select_option("#dt0", "C")
+            if pg.is_visible("#opt"): pg.select_option("#opt", "part")
+            self.assertEqual("already made a gift to the spouse" in pg.inner_text("#alerts") + pg.inner_text("#res"), there, law)
+        self.assertEqual(self.errors, [])
+
     def test_the_value_of_the_use_for_life_comes_from_the_age(self):
         pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#addP"); pg.fill("#pv0", "200000"); self.assertFalse(pg.is_visible("#pa0"))
         pg.check("#pn0"); pg.fill("#pa0", "70"); self.assertIn("120,000", pg.inner_text("#uv")); self.assertIn("120,000", pg.inner_text("#res"))

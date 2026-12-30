@@ -158,7 +158,9 @@ The same explanations open in the app with the “?” buttons.
 | Inheritance tax: surcharges | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
 | Gift tax and value of the use for life | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
 | Children from another relationship and marriage contracts | [Code civil, art. 1527](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Legal text |
-| Gifts as an advance, and who gives back first | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Secondary source |
+| Gifts as an advance on the share | [Code civil, art. 843](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Legal text |
+| Who gives back first | [Code civil, art. 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Secondary source |
+| Gifts to the spouse and the share set by law | [Code civil, art. 767-1; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Secondary source |
 | Children of the spouse alone | [testament.lu](https://testament.lu/blog/devolution-legale/) | Secondary source |
 | Children of the spouse alone: tax | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Official source |
 | Adopted children | [myLIFE; Guichet.lu](https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/) | Secondary source |
