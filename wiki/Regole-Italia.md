@@ -98,6 +98,7 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 
 ## Che cosa l'app non calcola
 
+- Chi è stato adottato da maggiorenne eredita da chi l'ha adottato, ma non dai parenti di quella persona (art. 567 codice civile). Non inserirlo come fratello, nipote di zio o nipote di nonno per adozione.
 - La casa e gli altri immobili si possono lasciare a una persona solo in blocco, non uno per uno. Uso a vita lasciato per testamento, trust e assicurazioni vita non sono calcolati.
 - Un ente benefico è contato come esente da imposte. Vale solo per gli enti riconosciuti.
 - Non sono calcolati: la soglia esente di 1,5 milioni per eredi con disabilità grave, i titoli di Stato esenti e le agevolazioni per le imprese.
@@ -135,6 +136,9 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 | Valore dell'usufrutto per età, dal 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Fonte secondaria |
 | Imposte sulla donazione della nuda proprietà | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Fonte secondaria |
 | Testo finale della manovra 2027 | 29.12.2026 | Da confermare |
+| Figli solo del coniuge | [Codice civile, artt. 536 e 565](https://www.laleggepertutti.it/468092_eredita-i-figliastri-uguali-ai-figli) | Fonte secondaria |
+| Figli solo del coniuge: imposte | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Fonte secondaria |
+| Figli adottivi | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Testo di legge |
 | Legge applicabile | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |
 | L'Irlanda è fuori dal Regolamento UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte ufficiale |

@@ -92,6 +92,8 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 | 36% rate when a tenth goes to charity | [Inheritance Tax Act 1984, Sch. 1A](https://www.legislation.gov.uk/ukpga/1984/51/schedule/1A) | Legal text |
 | Residence and assets abroad | [Inheritance Tax Act 1984, s. 6A](https://www.legislation.gov.uk/ukpga/1984/51/section/6A) | Legal text |
 | Form of the will | [Wills Act 1837, ss. 9 and 15](https://legislation.gov.uk/ukpga/Will4and1Vict/7/26/data.html) | Legal text |
+| Children of the spouse alone | [Citizens Advice](https://www.citizensadvice.org.uk/family/death-and-wills/who-can-inherit-if-there-is-no-will-the-rules-of-intestacy/) | Secondary source |
+| Children of the spouse alone: tax | [HMRC manual, IHTM46034](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm46034) | Official source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |

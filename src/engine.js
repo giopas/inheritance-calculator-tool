@@ -1,14 +1,18 @@
 // Calculation engine: pure functions, no access to the page. Texts are the English keys of i18n.json.
 // Laws: IT Italy, LU Luxembourg, FR France, GB England and Wales (amounts in pounds), IE Ireland (the Republic)
 const L='ABCDEFGH',CIVIL=J=>J==='LU'||J==='FR',LEGACY=322000,SEPARATE=J=>J==='GB'||J==='IE'; // SEPARATE: marriage does not make property shared
+// Whose child is each one? 'b' of both (also when nobody says), 'd' only of the person who died, 's' only of the surviving
+// spouse or partner and not adopted by the deceased: the last ones are not heirs. s.dko says it for children who have died.
+const whose=(s,i)=>s.ori?.[i]||'b',ownKids=s=>s.dk.length+Array.from({length:s.kids},(_,i)=>whose(s,i)).filter(x=>x!=='s').length;
+const mixed=s=>s.part==='spouse'&&(!!s.mix||Array.from({length:s.kids},(_,i)=>whose(s,i)).includes('d')||s.dk.some((_,i)=>s.dko?.[i]==='d'));
 function people(s,J){
  const P=[],add=(id,kind,label,sh,st)=>P.push({id,kind,label,sh,st:st||id});
  if(s.part==='spouse')add('C','spouse',J==='IT'?'Spouse or civil union partner':SEPARATE(J)?'Spouse or civil partner':'Spouse','Spouse');
  else if(s.part==='p3'||s.part==='coh')add('P',s.part,s.part==='p3'?({IT:'Unmarried partner',LU:'Registered partner',FR:'Pacs partner',GB:'Unmarried partner',IE:'Unmarried partner'})[J]:'Unmarried partner','Partner');
- for(let i=1;i<=s.kids;i++)add('F'+i,'child','Child '+i,'Ch. '+i);
+ for(let i=1;i<=s.kids;i++){const st=whose(s,i-1)==='s';add('F'+i,!st?'child':s.part==='spouse'?'step':'pstep','Child '+i+(!st?'':s.part==='spouse'?' (only the spouse\'s)':' (only the partner\'s)'),'Ch. '+i)};
  s.dk.forEach((n,i)=>{for(let j=1;j<=n;j++)add('N'+i+'.'+j,'gchild','Grandchild '+L[i]+j+' (child of a deceased child)','Gc. '+L[i]+j,'DK'+i)});
- for(let i=1;i<=s.par;i++)add('G'+i,'parent','Parent '+i,'Par. '+i);
- for(let i=1;i<=s.gra;i++)add('A'+i,'grand','Grandparent '+i,'Gp. '+i);
+ for(let i=1;i<=s.par;i++)add('G'+i,'parent','Parent '+i+' of the deceased','Par. '+i);
+ for(let i=1;i<=s.gra;i++)add('A'+i,'grand','Grandparent '+i+' of the deceased','Gp. '+i);
  for(let i=1;i<=s.sib;i++)add('S'+i,'sib','Sibling '+i,'Sib. '+i);
  for(let i=1;i<=s.half;i++)add('U'+i,'half','Half-sibling '+i,'Half '+i);
  s.ds.forEach((n,i)=>{for(let j=1;j<=n;j++)add('Z'+i+'.'+j,'nephew','Niece or nephew '+L[7-i]+j+' (child of a deceased sibling)','Nn. '+L[7-i]+j,'DS'+i)});
@@ -82,6 +86,8 @@ function legal(P,J,opt,net,mix){
   else w.push('No heir: the estate goes to the State.');
  }
  if(J!=='IE'&&[...g.ch,...g.si].some(p=>/gchild|nephew/.test(p.kind)&&sh[p.id]))w.push('The children of someone who has already died take that person\'s place and split their share (representation).');
+ if(P.some(p=>/step/.test(p.kind)))w.push('A child only of the spouse or partner, whom the deceased did not adopt, does not inherit by law. A will or a gift can leave them something.');
+ if(mix&&J!=='FR')w.push('All the children of the deceased have the same rights, whoever the other parent is.');
  if(P.some(p=>p.id==='P'))w.push({IT:'An unmarried partner does not inherit by law, only under a will. If the home belonged to the deceased, they may stay for a limited time (Law 76/2016).',GB:'An unmarried partner does not inherit by law: only under a will, or if a court grants it.',IE:'An unmarried partner does not inherit by law: only under a will, or if a court grants it.'}[J]||'A partner does not inherit by law, even if registered: only under a will.');
  return{sh,why:w}}
 function reserve(P,J){
@@ -108,10 +114,10 @@ const LIFE=[[20,95],[30,90],[40,85],[45,80],[50,75],[53,70],[56,65],[60,60],[63,
 const LIFENUM=(p,rate)=>Math.floor(p*100/rate+1e-9)/100;
 const USU=(J,a)=>J==='IT'?LIFE.find(x=>a<=x[0])[1]/100:J==='FR'?(a<21?.9:a>=91?.1:(9-Math.floor((a-1)/10)+1)/10):1-BARE(a)/10;
 function calc(s,J){
- const P=people(s,J),all=[...P,{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'}],by=Object.fromEntries(all.map(p=>[p.id,p]));
+ const mix=mixed(s),P=people(s,J),all=[...P,{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'}],by=Object.fromEntries(all.map(p=>[p.id,p]));
  const k=!SEPARATE(J)&&s.part==='spouse'&&s.reg==='com'?.5:1,home=s.home*k,imm=s.imm*k,mov=s.mov*k,deb=s.deb*k;
  const net=Math.max(0,home+imm+mov-deb),dons=s.dons.filter(d=>by[d.to]&&d.val>0).map(d=>({...d})),D=dons.reduce((a,d)=>a+d.val,0),M=SEPARATE(J)?net:net+D; // in England and Ireland gifts do not count towards a protected share
- const lg=legal(P,J,s.opt,net,s.mix),rs=reserve(P,J),R={};let sumR=0;for(const i in rs.r){R[i]=rs.r[i]*M;sumR+=rs.r[i]}
+ const lg=legal(P,J,s.opt,net,mix),rs=reserve(P,J),R={};let sumR=0;for(const i in rs.r){R[i]=rs.r[i]*M;sumR+=rs.r[i]}
  const disp=M*(1-sumR),est={},why=[...lg.why],parts={};let restN=net;all.forEach(p=>est[p.id]=0);
  const g=groups(P),n=stirps(g.ch);let scaled=false,sumW=0;
  const isRes=i=>i in R,free=d=>d.mode==='imp'||(CIVIL(J)&&d.mode==='pre');
@@ -143,7 +149,7 @@ function calc(s,J){
   const a=Math.min(T,need);for(const i in red){const x=red[i]/T*a;fin[i]-=x;if(isRes(i))imp[i]-=x}need-=a;
   for(let j=dons.length-1;j>=0&&need>1e-6;j--){const d=dons[j],e=isRes(d.to)?Math.max(0,imp[d.to]-R[d.to]):0,x=Math.min(need,isRes(d.to)?d.q+Math.min(d.val-d.q,e):d.val);cut[j]=x;need-=x;if(isRes(d.to))imp[d.to]-=Math.max(0,x-d.q)}
   const got=need0-need;for(const i in les)fin[i]+=les[i]/need0*got}
- const usu=s.part==='spouse'?USU(J,s.age):0,rights=[],allU=J==='FR'&&s.part==='spouse'&&n>0&&(s.hasW?s.wusu:!s.mix&&s.opt!=='part');
+ const usu=s.part==='spouse'?USU(J,s.age):0,rights=[],allU=J==='FR'&&s.part==='spouse'&&n>0&&(s.hasW?s.wusu:!mix&&s.opt!=='part');
  if(s.part==='spouse'&&net>0){
   if(J==='IT'&&home>0)rights.push('The spouse also has the right to live in the family home and use its furniture, whatever their share (art. 540(2) Civil Code).');
   if(J==='LU'&&n&&!s.hasW&&s.opt!=='part'&&home>0)rights.push({t:'The spouse can use the home for life (usufruct). Rough value:',v:home*usu});
@@ -156,17 +162,17 @@ function calc(s,J){
   if(s.part==='spouse'&&home>0)rights.push('A spouse who lived in the home can ask to receive it as part of their share, and pay the difference if it is worth more (Succession Act 1965, s. 56).');
   if(s.hasW&&P.some(p=>p.kind==='child'))rights.push('A child of any age who was not properly provided for can ask a court for more, within six months of the grant, the document that opens the estate. The court cannot touch the spouse\'s legal right share (Succession Act 1965, s. 117).');
   if(s.part==='p3')rights.push('The partner can ask a court for a part of the estate, within six months of the grant, the document that opens the estate (Civil Partnership Act 2010, s. 194).');
-  if(s.minor&&s.kids&&!s.hasW)rights.push('What goes to a child under 18 is looked after for them by trustees (Succession Act 1965, s. 57).')}
+  if(s.minor&&ownKids(s)>s.dk.length&&!s.hasW)rights.push('What goes to a child under 18 is looked after for them by trustees (Succession Act 1965, s. 57).')}
  const own=o=>o?0:Object.values(est).filter(v=>v>1).length,co=Math.max(home>0?own(parts[s.aH]?.h):0,imm>0?own(parts[s.aI]?.i):0);
  if(co>1&&J==='FR')rights.push('Property not left to one person ends up belonging to '+co+' people together. Selling it whole normally needs everyone to agree; those holding at least two thirds can ask the court (art. 815-5-1).');
  else if(co>1&&!SEPARATE(J))rights.push('Property not left to one person ends up belonging to '+co+' people together. Selling it whole needs everyone to agree, or a court to split it. A will that gives each property to one person avoids this.');
- if(J==='IT'&&s.minor&&s.kids&&s.kids<9)rights.push('A child under 18 does not pay the deceased\'s debts out of their own money (beneficio d\'inventario). The surviving parent manages the assets, but needs a judge\'s permission to sell property (arts. 320 and 471 Civil Code).');
+ if(J==='IT'&&s.minor&&ownKids(s)>s.dk.length)rights.push('A child under 18 does not pay the deceased\'s debts out of their own money (beneficio d\'inventario). The surviving parent manages the assets, but needs a judge\'s permission to sell property (arts. 320 and 471 Civil Code).');
  if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('Children receive their part at 18, or earlier if they marry. Until then it is looked after for them by trustees.');
  return{P:all,by,net,usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k}}
 const MAJ=[[10e3,0],[20e3,1],[30e3,2],[40e3,3],[50e3,4],[75e3,5],[100e3,6],[150e3,7],[200e3,8],[250e3,9],[380e3,12],[500e3,13],[620e3,14],[750e3,15],[870e3,16],[1e6,17],[125e4,18],[15e5,19],[175e4,20],[Infinity,22]];
 const maj=v=>MAJ.find(m=>v<=m[0])[1]/10;
 const DIR=['child','gchild','parent','grand'];
-const itRate=k=>k==='spouse'||DIR.includes(k)?[.04,1e6]:k==='sib'||k==='half'?[.06,1e5]:k==='nephew'||k==='rel'?[.06,0]:k==='char'?[0,0]:[.08,0];
+const itRate=k=>k==='spouse'||DIR.includes(k)?[.04,1e6]:k==='step'?[.06,0]:k==='sib'||k==='half'?[.06,1e5]:k==='nephew'||k==='rel'?[.06,0]:k==='char'?[0,0]:[.08,0];
 // taxable part of what each person receives, asset by asset
 function ratios(c,ch,ci){const gl=c.net?Math.max(0,ch+ci+c.mov-c.deb)/c.net:0,P=c.parts,sum=k=>Object.values(P).reduce((a,x)=>a+x[k],0),h=sum('h'),im=sum('i');
  const rr=c.restN?Math.max(0,(h?0:ch)+(im?0:ci)+c.mov-c.deb)/c.restN:0;
@@ -191,13 +197,13 @@ function taxGB(s,c,amt,o){
  c.dons.map((d,j)=>({...d,j})).filter(d=>(d.y||0)<7&&!ex(d.to)).sort((a,b)=>(b.y||0)-(a.y||0)||a.j-b.j).forEach(d=>{const over=Math.max(0,d.val-band);band=Math.max(0,band-d.val);o.don[d.to]=(o.don[d.to]||0)+over*.4*TAPER(d.y||0)});
  const tot=Object.values(amt).reduce((a,b)=>a+b,0);if(!tot)return;
  const P=c.parts,free=Object.values(P).some(x=>x.h>0);let ch=0,desc=0;
- for(const i in amt)if(!ex(i)){ch+=amt[i];if(/child/.test(c.by[i].kind)){const p=P[i]||{h:0,i:0};desc+=free?p.h:c.restN?Math.max(0,c.est[i]-p.h-p.i)*c.home/c.restN:0}}
+ for(const i in amt)if(!ex(i)){ch+=amt[i];if(/child|^step/.test(c.by[i].kind)){const p=P[i]||{h:0,i:0};desc+=free?p.h:c.restN?Math.max(0,c.est[i]-p.h-p.i)*c.home/c.restN:0}}
  const res=Math.min(desc,c.home),rn=Math.min(res,Math.max(0,175000*two-Math.max(0,c.net-2e6)/2)),char=amt.E||0,base=Math.max(0,ch+char-band),rate=char>0&&char>=base*.1?.36:.4,T=Math.max(0,ch-band-rn)*rate;
  for(const i in amt)if(amt[i]>0)o.heir[i]=ex(i)?0:T*amt[i]/ch}
 // Ireland: each person has one tax-free amount for each group, used up by gifts first; 33% above it
 const CAT={A:420000,B:44000,C:22000},CATRATE=.33;
 function taxIE(c,amt,o){
- const grp=(k,gift)=>k==='child'||k==='parent'&&!gift?'A':k==='parent'||['gchild','grand','sib','half','nephew'].includes(k)?'B':'C',ex=i=>i==='C'||i==='E',due=(v,g)=>Math.max(0,v-CAT[g])*CATRATE,had={};
+ const grp=(k,gift)=>k==='child'||k==='step'||k==='parent'&&!gift?'A':k==='parent'||['gchild','grand','sib','half','nephew'].includes(k)?'B':'C',ex=i=>i==='C'||i==='E',due=(v,g)=>Math.max(0,v-CAT[g])*CATRATE,had={};
  c.dons.forEach(d=>had[d.to]=(had[d.to]||0)+d.val);
  for(const i in had)o.don[i]=ex(i)?0:due(had[i],grp(c.by[i].kind,true));
  for(const i in amt)if(amt[i]>0){const k=c.by[i].kind,g=grp(k),b=grp(k,true)===g?had[i]||0:0;o.heir[i]=ex(i)?0:due(b+amt[i],g)-due(b,g)}}

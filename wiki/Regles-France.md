@@ -110,6 +110,8 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 
 ## Ce que l'application ne calcule pas
 
+- Un enfant adopté par adoption simple est taxé ici comme les autres. Ce n'est exact que dans certains cas, par exemple pour l'enfant du conjoint ou une personne élevée au moins 5 ans pendant sa minorité. Sinon l'impôt peut être aussi élevé que pour des personnes sans lien de parenté.
+- Si un testament laisse au conjoint plus en propriété que ce que donne la loi, les enfants d'une autre union peuvent demander qu'il n'ait que l'usage à vie de leur part (art. 1098) : ce n'est pas calculé.
 - La donation de la nue-propriété, où le donateur garde l'usage à vie, est comptée et taxée ici pour sa pleine valeur.
 - Le logement et les autres immeubles se laissent chacun en bloc à une personne. Les contrats de mariage où tout est commun, les sociétés et l'assurance-vie ne sont pas gérés.
 - Sans enfants ni parents, la moitié des biens reçus des parents par succession ou donation revient aux frères et sœurs (art. 757-3) : ce n'est pas calculé.
@@ -142,6 +144,10 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Biens en France et loi étrangère | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Source secondaire |
 | Budget 2027 : droits de succession inchangés | Loi de finances pour 2027 | À confirmer |
 | Impôt de ceux qui prennent la place d'un parent | [Service-Public; CGI, art. 779](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
+| Enfants du conjoint seulement | [Boursorama, 6.11.2023](https://www.boursorama.com/patrimoine/fiches-pratiques/succession-dans-les-familles-recomposees-qui-herite-de-quoi-49379c840ef5fa056293c101fa4f755c) | Source secondaire |
+| Enfants du conjoint seulement : impôts | [Fortuny Conseil](https://fortunyconseil.fr/blog/abattement-beaux-enfants-succession-donation/) | Source secondaire |
+| Enfants adoptés | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
+| Enfants d'une autre union et ce qu'un testament laisse au conjoint | [Code civil, art. 1098; Village de la Justice](https://www.village-justice.com/articles/quotite-disponible-speciale-entre-epoux-primat-successoral-conjugalite-sur,34185.html) | Source secondaire |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |

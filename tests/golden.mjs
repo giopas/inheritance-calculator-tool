@@ -26,6 +26,10 @@ export const CASES={
  'two sets of allowances':{home:6e5,mov:6e5,kids:1,tnrb:true},
  'home given, use kept for life':{part:'spouse',kids:2,mov:400000,dons:[{to:'F1',val:200000,mode:'ord',imm:true,nuda:true,a:70}]},
  'bare ownership to a friend':{part:'spouse',kids:2,mov:100000,dons:[{to:'T',val:300000,mode:'ord',imm:true,nuda:true,a:80}]},
+ 'children of one, of the other and of both':{...est,part:'spouse',kids:3,ori:['b','d','s']},
+ 'home left to the spouse\'s child':{...est,part:'spouse',kids:2,ori:['b','s'],hasW:true,aH:'F2',will:{C:50,F1:50}},
+ 'large gift and legacy to the spouse\'s child':{mov:12e5,part:'spouse',kids:1,ori:['s'],hasW:true,will:{F1:50,C:50},dons:[{to:'F1',val:1e5,mode:'ord',y:4}]},
+ 'legacy to the child of an unmarried partner':{mov:5e5,part:'p3',kids:2,ori:['d','s'],hasW:true,will:{F1:60,F2:40}},
  'property abroad':{home:200000,imm:300000,est:300000,part:'none',sib:1}
 };
 const r=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>Math.abs(v)>.005).map(([k,v])=>[k,Math.round(v*100)/100]));

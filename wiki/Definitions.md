@@ -16,6 +16,7 @@ uses. Use that name when you look a rule up or talk to a notary.
 | Use for life | Living in a home or receiving its rent for life, without owning it | usufrutto | usufruit | life interest | life interest |
 | Ownership without the use | Owning something that someone else has the use of | nuda proprietà | nue-propriété | a similar right is called a reversionary interest | a similar right is called a remainder |
 | Taking a parent's place | The children of an heir who has already died share that heir's part | rappresentazione | représentation | taking by representation (per stirpes) | taking per stirpes |
+| Child of the spouse | A child of the surviving spouse whom the deceased did not adopt: not an heir by law | figlio del coniuge (figliastro) | enfant du conjoint (bel-enfant) | stepchild | stepchild |
 | Handwritten will | A will written, dated and signed by hand | testamento olografo | testament olographe | needs two witnesses | needs two witnesses |
 | Shared ownership | Several people own the same home together | comunione ereditaria | indivision | co-ownership | co-ownership |
 | Accepting without risk | Inheriting without paying debts beyond what was inherited | beneficio d'inventario | acceptation à concurrence de l'actif net (France), sous bénéfice d'inventaire (Luxembourg) | debts are paid by the estate | debts are paid by the estate |

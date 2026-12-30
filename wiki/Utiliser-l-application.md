@@ -26,6 +26,9 @@ Vous pouvez changer de langue en haut.
 Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire :
 
 - “La famille” : le partenaire, les enfants, les parents, les frères et sœurs.
+  Parents, grands-parents, frères et sœurs sont ceux de la personne décédée. S'il
+  y a un partenaire, indiquez pour chaque enfant : “Des deux”, “Du défunt seulement”
+  ou “Du conjoint survivant seulement”.
 - “Le patrimoine” : le logement, les autres immeubles, l'argent et les dettes.
   Des montants approximatifs suffisent.
 - “Les donations déjà faites” : les donations importantes du passé. Dans

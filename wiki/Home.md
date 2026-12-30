@@ -15,7 +15,7 @@ minutes, for Italy, Luxembourg, France, England and Wales, and Ireland.
 
 - [[How to use the app|How-to-use-the-app]]
   ([italiano](Come-usare-l-app), [français](Utiliser-l-application))
-- [[Example families|Example-families]]: thirteen families under the five laws
+- [[Example families|Example-families]]: fourteen families under the five laws
 - [[Definitions]]: the legal words, explained simply
 
 ## The rules

@@ -113,6 +113,7 @@ As a part of the full value, by age of the person who has the use.
 
 ## What the app leaves out
 
+- A child adopted by simple adoption (adoption simple) is counted and taxed like the others. That is right if they are the spouse's child or were adopted before the age of 16. Otherwise they pay more: 9% on the share set by law and 15% on the rest, before the surcharge.
 - A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
 - The home and the other property can each go to one person as a whole. Marriage contracts where everything goes to the survivor, companies and life insurance are not handled.
 - Children from another relationship can object if the marriage contract gives the spouse more than the law allows between spouses (art. 1527).
@@ -134,6 +135,9 @@ As a part of the full value, by age of the person who has the use.
 | Gift tax and value of the use for life | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
 | Children from another relationship and marriage contracts | [Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Secondary source |
 | Gifts as an advance, and who gives back first | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Secondary source |
+| Children of the spouse alone | [testament.lu](https://testament.lu/blog/devolution-legale/) | Secondary source |
+| Children of the spouse alone: tax | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Official source |
+| Adopted children | [myLIFE; Guichet.lu](https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/) | Secondary source |
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |

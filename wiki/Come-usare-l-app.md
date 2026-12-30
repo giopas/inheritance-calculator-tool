@@ -25,7 +25,9 @@ lingua in alto.
 
 Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo:
 
-- “La famiglia”: il partner, i figli, i genitori, i fratelli.
+- “La famiglia”: il partner, i figli, i genitori, i fratelli. Genitori, nonni e
+  fratelli sono quelli di chi è morto. Se c'è un partner, indica per ogni figlio:
+  “Di entrambi”, “Solo del defunto” o “Solo del coniuge superstite”.
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano
   cifre approssimative.
 - “Le donazioni già fatte”: le donazioni importanti del passato. In alcuni

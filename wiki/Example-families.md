@@ -25,7 +25,7 @@ The father of the person who died is the father-in-law of the surviving spouse. 
 
 | Italy | Luxembourg | France | England and Wales | Ireland |
 | --- | --- | --- | --- | --- |
-| Spouse or civil union partner €333,333<br>Parent 1 €166,667 | Spouse €500,000 | Spouse €375,000<br>Parent 1 €125,000 | Spouse or civil partner £500,000 | Spouse or civil partner €500,000 |
+| Spouse or civil union partner €333,333<br>Parent 1 of the deceased €166,667 | Spouse €500,000 | Spouse €375,000<br>Parent 1 of the deceased €125,000 | Spouse or civil partner £500,000 | Spouse or civil partner €500,000 |
 
 ## Married, no children, two siblings
 
@@ -41,7 +41,7 @@ Without a will the partner gets nothing: everything goes to the parents and sibl
 
 | Italy | Luxembourg | France | England and Wales | Ireland |
 | --- | --- | --- | --- | --- |
-| Parent 1 €166,667<br>Parent 2 €166,667<br>Sibling 1 €166,667 | Parent 1 €125,000<br>Parent 2 €125,000<br>Sibling 1 €250,000 | Parent 1 €125,000<br>Parent 2 €125,000<br>Sibling 1 €250,000 | Parent 1 £250,000<br>Parent 2 £250,000 | Parent 1 €250,000<br>Parent 2 €250,000 |
+| Parent 1 of the deceased €166,667<br>Parent 2 of the deceased €166,667<br>Sibling 1 €166,667 | Parent 1 of the deceased €125,000<br>Parent 2 of the deceased €125,000<br>Sibling 1 €250,000 | Parent 1 of the deceased €125,000<br>Parent 2 of the deceased €125,000<br>Sibling 1 €250,000 | Parent 1 of the deceased £250,000<br>Parent 2 of the deceased £250,000 | Parent 1 of the deceased €250,000<br>Parent 2 of the deceased €250,000 |
 
 ## Widowed parent, three children
 
@@ -106,3 +106,11 @@ The parent gave the home to Child 1 at the age of 70 and went on living there. I
 | Italy | Luxembourg | France | England and Wales | Ireland |
 | --- | --- | --- | --- | --- |
 | Spouse or civil union partner €200,000<br>Child 2 €200,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
+
+## Children of one, of the other and of both
+
+Child 1 is of both, Child 2 only of the person who died, Child 3 only of the surviving spouse. Without a will Child 1 and Child 2 inherit in the same way, and Child 3 gets nothing. Tick “There is a will” to leave them something, or change Child 3 to “Of both” to see what happens if the deceased had adopted them.
+
+| Italy | Luxembourg | France | England and Wales | Ireland |
+| --- | --- | --- | --- | --- |
+| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €125,000<br>Child 1 €187,500<br>Child 2 €187,500 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |

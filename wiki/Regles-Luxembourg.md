@@ -113,6 +113,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 
 ## Ce que l'application ne calcule pas
 
+- Un enfant adopté par adoption simple est compté et taxé comme les autres. C'est exact s'il est l'enfant du conjoint ou s'il a été adopté avant 16 ans. Sinon il paie plus : 9 % sur la part légale et 15 % sur le reste, avant la majoration.
 - La donation de la nue-propriété, où le donateur garde l'usage à vie, est comptée et taxée ici pour sa pleine valeur.
 - Le logement et les autres immeubles se laissent chacun en bloc à une personne. Les contrats de mariage où tout va au survivant, les sociétés et les assurances-vie ne sont pas gérés.
 - Les enfants d'une autre union peuvent s'opposer si le contrat de mariage donne au conjoint plus que ce que la loi permet entre époux (art. 1527).
@@ -134,6 +135,9 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Droits de donation et valeur de l'usage à vie | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
 | Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Source secondaire |
 | Donations comme avance, et qui rend en premier | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
+| Enfants du conjoint seulement | [testament.lu](https://testament.lu/blog/devolution-legale/) | Source secondaire |
+| Enfants du conjoint seulement : impôts | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Source officielle |
+| Enfants adoptés | [myLIFE; Guichet.lu](https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/) | Source secondaire |
 | Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |

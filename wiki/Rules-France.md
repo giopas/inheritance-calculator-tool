@@ -110,6 +110,8 @@ As a part of the full value, by age of the person who has the use.
 
 ## What the app leaves out
 
+- A child adopted by simple adoption (adoption simple) is taxed here like the others. That is right in some cases only, for example for the spouse's child or someone looked after for at least 5 years as a minor. Otherwise the tax can be as high as for unrelated people.
+- If a will leaves the spouse more outright than the law gives, children from another relationship can ask that the spouse has only the use for life of their part (art. 1098): this is not calculated.
 - A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
 - The home and the other property can each go to one person as a whole. Marriage contracts where everything is shared, companies and life insurance are not handled.
 - With no children or parents, half of the assets inherited or received from the parents goes back to the siblings (art. 757-3): this is not calculated.
@@ -142,6 +144,10 @@ As a part of the full value, by age of the person who has the use.
 | Assets in France and foreign law | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Secondary source |
 | 2027 budget: inheritance tax unchanged | Loi de finances pour 2027 | To be confirmed |
 | Tax for those who take a parent's place | [Service-Public; CGI, art. 779](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
+| Children of the spouse alone | [Boursorama, 6.11.2023](https://www.boursorama.com/patrimoine/fiches-pratiques/succession-dans-les-familles-recomposees-qui-herite-de-quoi-49379c840ef5fa056293c101fa4f755c) | Secondary source |
+| Children of the spouse alone: tax | [Fortuny Conseil](https://fortunyconseil.fr/blog/abattement-beaux-enfants-succession-donation/) | Secondary source |
+| Adopted children | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
+| Children from another relationship and what a will leaves the spouse | [Code civil, art. 1098; Village de la Justice](https://www.village-justice.com/articles/quotite-disponible-speciale-entre-epoux-primat-successoral-conjugalite-sur,34185.html) | Secondary source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |

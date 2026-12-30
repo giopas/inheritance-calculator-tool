@@ -117,5 +117,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | Tax for an unmarried partner | [Law Society of Ireland; Revenue](https://www.lawsociety.ie/public/Legal-guides/Wills--Probate/tax/) | Secondary source |
 | Stamp duty on gifts of property | [Revenue](https://www.revenue.ie/en/property/stamp-duty/gifts-and-inheritances/gifts.aspx) | Official source |
 | Residence and assets abroad | [Revenue, CATCA 2003, Part 2](https://www.revenue.ie/en/tax-professionals/documents/notes-for-guidance/cat/2025/part02.pdf) | Official source |
+| Children of the spouse alone | [The Irish Times; Succession Act 1965](https://www.irishtimes.com/business/personal-finance/children-shut-out-of-stepmother-s-estate-as-she-left-no-will-1.3998586) | Secondary source |
+| Children of the spouse alone: tax | [Revenue, CAT groups](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-groups.aspx) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |

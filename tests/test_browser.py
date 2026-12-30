@@ -87,7 +87,7 @@ class Page(unittest.TestCase):
 
     def test_every_example_opens_and_gives_the_data_back(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb button").count()
-        self.assertEqual(n, 13)
+        self.assertEqual(n, 14)
         for law in ("IT", "LU", "FR", "GB", "IE"):
             pg.click(f"#j{law}")
             for i in range(n):
@@ -145,6 +145,23 @@ class Page(unittest.TestCase):
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.click("header [data-lang=en]"); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
         self.assertIn("giver aged 80", pg.text_content("#paper")); pg.click("#jFR"); self.assertEqual(pg.locator("#db0").count(), 0); self.assertEqual(self.errors, [])
 
+    def test_whose_child_each_one_is(self):
+        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.fill("#home", "0"); pg.fill("#mov", "600000")
+        for _ in range(2): pg.click("#p-kids")
+        self.assertEqual(pg.locator("[data-o]").count(), 0)  # nobody to be the other parent
+        pg.select_option("#part", "spouse"); self.assertEqual(pg.locator("[data-o=ori]").count(), 2)
+        pg.select_option("#ori-1", "s"); t = pg.inner_text("#res"); self.assertIn("300,000", t); self.assertNotIn("Child 2", t)
+        self.assertIn("did not adopt", pg.inner_text("#why"))
+        pg.select_option("#ori-1", "b"); self.assertIn("Child 2", pg.inner_text("#res"))
+        pg.select_option("#ori-1", "s"); pg.click("#back"); pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#ori-1"), "s")
+        pg.select_option("#part", "none"); self.assertEqual(pg.input_value("#ori-1"), "s")  # never turned into an heir in silence
+        pg.click("#m-kids"); pg.click("#p-kids"); self.assertEqual(pg.locator("[data-o]").count(), 0)
+        self.assertEqual(self.errors, [])
+
+    def test_the_old_tick_about_another_relationship_is_kept(self):
+        pg = self.open("en"); pg.evaluate("localStorage.setItem('inheritance-profiles', JSON.stringify([{id:'a',name:'Old',s:{J:'FR',part:'spouse',kids:2,mix:true},t:1}]))")
+        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.input_value("#ori-0"), pg.input_value("#ori-1")), ("d", "b")); self.assertFalse(pg.is_visible("#optR"))
+
     def test_report_leaves_the_profile_name_out(self):
         pg = self.open(); self.new(pg, "SecretName"); pg.fill("#rmsg", "test"); pg.click("#rinc")
         self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
@@ -166,11 +183,12 @@ class Page(unittest.TestCase):
     def walk(self, lang):
         random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
-        for i in range(13): pg.click(f"#c{i}")
+        for i in range(14): pg.click(f"#c{i}")
         pg.click("#cx")
         for _ in range(200):
             pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB", "#jIE"])); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
             for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
+            if pg.locator("[data-o]").count(): pg.locator("[data-o]").last.select_option(index=random.randrange(2)); pg.locator("[data-o=ori]").count() and pg.locator("[data-o=ori]").first.select_option(index=random.randrange(3))
             if random.random() < .3: pg.click("#rel")
             if random.random() < .4: pg.click("#hasW")
             if random.random() < .3: pg.click("#addD")
@@ -180,7 +198,7 @@ class Page(unittest.TestCase):
             if pg.is_visible("#opt"): pg.select_option("#opt", index=random.randrange(2))
             if random.random() < .3: pg.fill("#home", random.choice(["0", "300000"]))
             if random.random() < .3: pg.evaluate("dispatchEvent(new Event('beforeprint'))")
-            for x in ("#act", "#mix", "#tnrb", "#wusu"):
+            for x in ("#act", "#tnrb", "#wusu"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
         for law in ("IT", "LU", "FR", "GB", "IE"):
             pg.click(f"#j{law}"); pg.click(f"header [data-lang={lang}]"); pg.select_option("#resi", law)

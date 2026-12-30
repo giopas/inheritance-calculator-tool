@@ -98,6 +98,7 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 
 ## What the app leaves out
 
+- Someone adopted as an adult inherits from the person who adopted them, but not from that person's relatives (art. 567 Civil Code). Do not enter them as a sibling, niece or nephew, or grandchild through adoption.
 - The home and the other property can each go to one person as a whole, not item by item. Use for life left by will, trusts and life insurance are not calculated.
 - A charity is counted as paying no tax. This is true only for recognised bodies.
 - Not calculated: the €1.5 million tax-free amount for heirs with a severe disability, tax-free government bonds, and business reliefs.
@@ -135,6 +136,9 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 | Value of the use for life by age, from 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Secondary source |
 | Taxes on a gift of the bare ownership | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Secondary source |
 | Final text of the 2027 Italian budget law | 29.12.2026 | To be confirmed |
+| Children of the spouse alone | [Codice civile, artt. 536 e 565](https://www.laleggepertutti.it/468092_eredita-i-figliastri-uguali-ai-figli) | Secondary source |
+| Children of the spouse alone: tax | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Secondary source |
+| Adopted children | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Legal text |
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |

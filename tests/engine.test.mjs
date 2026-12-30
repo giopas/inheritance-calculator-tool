@@ -43,6 +43,12 @@ x('7',{home:300e3,mov:0,deb:200e3,hasW:true,aH:'T',will:{}},q=>ok('c7',q.est.T,1
 for(const[n,o,v]of[['state',{},0],['charity all',{hasW:true,will:{E:100}},0],['charity half',{sib:1,hasW:true,will:{E:50,S1:50}},4500],['home to charity',{sib:1,imm:100e3,hasW:true,aH:'E',will:{S1:100}},3000],['child',{kids:1},9000]]){const S={...B,home:300e3,mov:200e3,...o},q=calc(S,'IT');ok('imm '+n,tax(S,'IT',q,q.est).imm,v)}
 // France
 T('fr usu',{part:sp,kids:2},'FR',{C:0,F1:.5},{F1:1/3},1/3);
+T('fr mix by child',{part:sp,kids:3,ori:['b','d','b']},'FR',{C:.25,F1:.25},{F1:.25},.25);
+T('fr step child is not an heir',{part:sp,kids:2,ori:['b','s']},'FR',{C:0,F1:1,F2:0},{F1:.5},.5);
+T('fr dead child of the deceased only',{part:sp,kids:1,dk:[1],dko:['d']},'FR',{C:.25,F1:3/8},{F1:1/3},1/3);
+T('it step child',{part:sp,kids:2,ori:['b','s']},'IT',{C:.5,F1:.5,F2:0},{C:1/3,F1:1/3},1/3);
+T('it only a step child',{part:sp,kids:1,ori:['s']},'IT',{C:1,F1:0},{C:.5},.5);
+T('ie only a step child',{part:sp,kids:1,ori:['s']},'IE',{C:1,F1:0},{C:.5},.5);
 T('fr mix',{part:sp,kids:3,mix:true},'FR',{C:.25,F1:.25},{F1:.25},.25);
 T('fr c+2p',{part:sp,par:2,sib:1},'FR',{C:.5,G1:.25,S1:0},{C:.25},.75);
 T('fr c+1p',{part:sp,par:1},'FR',{C:.75,G1:.25},{},.75);
@@ -122,7 +128,7 @@ ok('died before '+J,g({kids:1,dk:[2]},J).est['N0.1'],125e3);
 ok('home and cash '+J,Object.keys(g({part:sp,kids:2,home:25e4,mov:25e4,hasW:true,aH:'C',will:{F1:50,F2:50}},J).les).length>0,J==='LU'||J==='FR');}}
 // invariants on random families
 const R=n=>Math.floor(Math.random()*n);let N=0;
-for(let i=0;i<40000;i++){const J=['IT','LU','FR','GB','IE'][R(5)];s={...B,part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
+for(let i=0;i<40000;i++){const J=['IT','LU','FR','GB','IE'][R(5)];s={...B,part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,ori:[0,1,2,3].map(()=>'bbds'[R(4)]),dko:['bd'[R(2)]],mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
  const ids=calc(s,J).P.map(p=>p.id).filter(x=>x!=='R');s.dons=[...Array(R(4))].map(()=>({to:ids[R(ids.length)],val:1+R(4e5),y:R(20),mode:['ord','pre','imp'][R(3)]}));
  if(R(2)){s.hasW=true;let t=100;for(let k=0;k<3;k++){const v=R(t+1);s.will[ids[R(ids.length)]]=v;t-=v}s.will={...s.will};if(R(2))s.aH=ids[R(ids.length)];if(R(2))s.aI=ids[R(ids.length)]}
  const tx=(a,c)=>{const z=tax(s,J,c,a);return[z.th,z.td,z.imm].some(v=>!isFinite(v)||v<0)};if(tx(calc(s,J).est,calc(s,J))||tx(calc(s,J).fin,calc(s,J))){N++;console.log('TAX',J,JSON.stringify(s))}

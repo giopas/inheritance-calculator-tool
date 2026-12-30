@@ -22,7 +22,9 @@ switches to the language of that law. You can change the language at the top.
 
 Start from one of the “Example cases” and change it, or fill in the form:
 
-- “The family”: the partner, children, parents, brothers and sisters.
+- “The family”: the partner, children, parents, brothers and sisters. Parents,
+  grandparents and siblings are those of the person who died. If there is a
+  partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
 - “The estate”: the home, other property, cash and debts. Rough amounts are
   enough.
 - “Gifts already made”: large gifts from the past. In some countries they count
