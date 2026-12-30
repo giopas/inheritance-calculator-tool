@@ -119,7 +119,7 @@ The same explanations open in the app with the “?” buttons.
 | Stamp duty rates | [Tabela Geral do Imposto do Selo, verbas 1.1 e 1.2](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx) | Legal text |
 | Who is exempt | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Legal text |
 | Scope, territory, values | [Código do Imposto do Selo, artigos 1.º, 4.º e 13.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cod_download/Documents/CIS_07_2025.pdf) | Legal text |
-| Gifts to the spouse: open debate | [F. de Sousa, dissertation, Universidade de Lisboa](https://repositorio.ulisboa.pt/server/api/core/bitstreams/45024122-2bfa-4ed8-8672-d41bfd5ad40c/content) | Secondary source |
+| Gifts to the spouse: open debate | [S. J. Figueira de Sousa, dissertation, Universidade de Lisboa](https://repositorio.ulisboa.pt/server/api/core/bitstreams/45024122-2bfa-4ed8-8672-d41bfd5ad40c/content) | Secondary source |
 | 2027 budget: homes given from age 60 | [OE 2027 (press, law text not read)](https://imojuris.vidaimobiliaria.com/actualidade/noticias/OE-2027-Aprovada-a-isencao-de-imposto-do-selo-nas/) | To be confirmed |
 | Property bought before or after the wedding | [Código Civil, arts. 1722 e 1724; Jurisprudencia.pt](https://jurisprudencia.pt/acordao/232840) | Secondary source |
 | Form of a gift of property | [Montepio](https://www.montepio.org/blog/familia/doacao-de-bens-em-vida-como-fazer/) | Secondary source |

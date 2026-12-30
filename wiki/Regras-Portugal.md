@@ -119,7 +119,7 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 | Taxas do imposto do selo | [Tabela Geral do Imposto do Selo, verbas 1.1 e 1.2](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx) | Texto legal |
 | Quem está isento | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Texto legal |
 | O que é tributado, território, valores | [Código do Imposto do Selo, artigos 1.º, 4.º e 13.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cod_download/Documents/CIS_07_2025.pdf) | Texto legal |
-| Doações ao cônjuge: debate em aberto | [F. de Sousa, dissertation, Universidade de Lisboa](https://repositorio.ulisboa.pt/server/api/core/bitstreams/45024122-2bfa-4ed8-8672-d41bfd5ad40c/content) | Fonte secundária |
+| Doações ao cônjuge: debate em aberto | [S. J. Figueira de Sousa, dissertation, Universidade de Lisboa](https://repositorio.ulisboa.pt/server/api/core/bitstreams/45024122-2bfa-4ed8-8672-d41bfd5ad40c/content) | Fonte secundária |
 | Orçamento 2027: casas doadas a partir dos 60 anos | [OE 2027 (press, law text not read)](https://imojuris.vidaimobiliaria.com/actualidade/noticias/OE-2027-Aprovada-a-isencao-de-imposto-do-selo-nas/) | A confirmar |
 | Bens comprados antes ou depois do casamento | [Código Civil, arts. 1722 e 1724; Jurisprudencia.pt](https://jurisprudencia.pt/acordao/232840) | Fonte secundária |
 | Forma da doação de um imóvel | [Montepio](https://www.montepio.org/blog/familia/doacao-de-bens-em-vida-como-fazer/) | Fonte secundária |

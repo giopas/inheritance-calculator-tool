@@ -494,5 +494,5 @@ The same explanations open in the app with the “?” buttons.
 | Galicia and Castile-La Mancha 2027 | [Trendencias](https://www.trendencias.com/silver/cambios-herencias-2027-bonificaciones-para-padres-tios-sobrinos-reducciones-para-heredar-empresas-familiares) | Secondary source |
 | Catalonia: tax relief for the home | [Garrigues](https://www.garrigues.com/es_ES/noticia/heredar-la-vivienda-habitual) | Secondary source |
 | Ibiza and Formentera: use for life of the spouse | [Compilación, art. 84; Notarios y Registradores](https://www.notariosyregistradores.com/web/secciones/oficina-notarial/otros-temas/declaracion-de-herederos-intestados-en-las-islas-baleares/) | Secondary source |
-| Property bought before or after the wedding | [Código Civil, arts. 1344, 1346, 1347, 1354, 1357](https://noticias.juridicas.com/external/nj_masterunizar/cc.l4t3.html) | Secondary source |
+| Property bought before or after the wedding | [Código Civil, arts. 1344, 1346, 1347, 1354, 1357](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763&p=20250103&tn=0#art1344) | Legal text |
 | Form of a gift of property | [Código Civil, art. 633](https://www.conceptosjuridicos.com/articulos/codigo-civil-articulo-633/) | Secondary source |

@@ -8,11 +8,15 @@ a page that says what the rule says: read it too. "refused" is a site that
 turns scripts away (403, 429): open it in a browser. It ends with a summary by
 country and the rules whose page did not open. Exit 1 if a link fails.
 """
-import json, pathlib, sys, urllib.error, urllib.request
+import json, pathlib, sys, threading, time, urllib.error, urllib.parse, urllib.request
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-NAMES = {"IT": "Italy", "LU": "Luxembourg", "FR": "France", "GB": "England and Wales", "IE": "Ireland", "*": "All countries"}
+NAMES = {"IT": "Italy", "LU": "Luxembourg", "FR": "France", "GB": "England and Wales", "IE": "Ireland",
+         "DE": "Germany", "ES": "Spain", "PT": "Portugal", "*": "All countries"}
+WAITS = (3, 10)  # seconds before the second and the third try
+SITE = defaultdict(lambda: threading.Semaphore(2))  # some sites cut the connection when many pages are asked at once
 
 
 def look(s):
@@ -21,14 +25,17 @@ def look(s):
         return "no link", ""
     req = urllib.request.Request(s["url"], headers={"User-Agent": "Mozilla/5.0"})
     try:
-        try:
-            r = urllib.request.urlopen(req, timeout=20)
-        except urllib.error.HTTPError:
-            raise
-        except OSError:  # slow site: one more try, with more time
-            r = urllib.request.urlopen(req, timeout=45)
-        with r:
-            return "ok", str(r.status)
+        with SITE[urllib.parse.urlsplit(s["url"]).hostname]:
+            for n in range(len(WAITS) + 1):
+                try:
+                    with urllib.request.urlopen(req, timeout=45 if n else 20) as r:
+                        return "ok", str(r.status)
+                except urllib.error.HTTPError:
+                    raise
+                except OSError:  # slow site, or connection cut: wait and try again
+                    if n == len(WAITS):
+                        raise
+                    time.sleep(WAITS[n])
     except urllib.error.HTTPError as e:
         return ("refused" if e.code in (403, 429) else "failed"), str(e.code)
     except Exception as e:

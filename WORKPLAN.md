@@ -33,6 +33,16 @@ table is the one the app uses). Three rules on notaires.fr refused even a normal
 browser and now point to other pages. One page on lawscot.org.uk turns scripts
 away: giopas opened it in a browser, and it supports the rule.
 
+Link check of v0.4.0, same day and same Mac: six German pages on
+gesetze-im-internet.de cut the connection, although they open in a browser. The
+check now asks each site for two pages at a time, waits and tries again.
+giopas sent their text (BGB 2247, 2325, 2329; ErbStG 5, 13d; BewG 14), compared
+with the app: nothing contradicts it. One Spanish page refused even a normal
+browser and now points to the Civil Code on boe.es, arts. 1344 to 1357, reread
+there. The Portuguese dissertation was read too: writers hold three views on
+gifts to the spouse; the app follows the first (not evened out, counted on the
+free part), and gives the same result as its worked example.
+
 Still "to be confirmed" (`D`):
 
 - The French budget law for 2027: adopted on 18 December 2026, before the

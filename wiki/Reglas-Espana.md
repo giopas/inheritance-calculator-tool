@@ -494,5 +494,5 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 | Galicia y Castilla-La Mancha 2027 | [Trendencias](https://www.trendencias.com/silver/cambios-herencias-2027-bonificaciones-para-padres-tios-sobrinos-reducciones-para-heredar-empresas-familiares) | Fuente secundaria |
 | Cataluña: reducción del impuesto por la vivienda | [Garrigues](https://www.garrigues.com/es_ES/noticia/heredar-la-vivienda-habitual) | Fuente secundaria |
 | Ibiza y Formentera: uso de por vida del cónyuge | [Compilación, art. 84; Notarios y Registradores](https://www.notariosyregistradores.com/web/secciones/oficina-notarial/otros-temas/declaracion-de-herederos-intestados-en-las-islas-baleares/) | Fuente secundaria |
-| Bienes comprados antes o después de la boda | [Código Civil, arts. 1344, 1346, 1347, 1354, 1357](https://noticias.juridicas.com/external/nj_masterunizar/cc.l4t3.html) | Fuente secundaria |
+| Bienes comprados antes o después de la boda | [Código Civil, arts. 1344, 1346, 1347, 1354, 1357](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763&p=20250103&tn=0#art1344) | Texto legal |
 | Forma de la donación de un inmueble | [Código Civil, art. 633](https://www.conceptosjuridicos.com/articulos/codigo-civil-articulo-633/) | Fuente secundaria |
