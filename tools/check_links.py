@@ -5,18 +5,22 @@
 
 Needs the network, so it is not part of the tests. A page that answers is not
 a page that says what the rule says: read it too. "refused" is a site that
-turns scripts away (403, 429): open it in a browser. Exit 1 if a link fails.
+turns scripts away (403, 429): open it in a browser. It ends with a summary by
+country and the rules whose page did not open. Exit 1 if a link fails.
 """
 import json, pathlib, sys, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-bad = 0
-for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8")):
+NAMES = {"IT": "Italy", "LU": "Luxembourg", "FR": "France", "GB": "England and Wales", "IE": "Ireland", "*": "All countries"}
+
+
+def look(s):
+    """Returns (state, detail): ok, refused, failed or no link."""
     if not s.get("url"):
-        print(f"no link  {s['J']}  {s['t']} ({s['ref']})")
-        continue
+        return "no link", ""
+    req = urllib.request.Request(s["url"], headers={"User-Agent": "Mozilla/5.0"})
     try:
-        req = urllib.request.Request(s["url"], headers={"User-Agent": "Mozilla/5.0"})
         try:
             r = urllib.request.urlopen(req, timeout=20)
         except urllib.error.HTTPError:
@@ -24,14 +28,42 @@ for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8")):
         except OSError:  # slow site: one more try, with more time
             r = urllib.request.urlopen(req, timeout=45)
         with r:
-            state = str(r.status)
+            return "ok", str(r.status)
     except urllib.error.HTTPError as e:
-        if e.code in (403, 429):
-            state = "refused"
-        else:
-            state, bad = f"FAILED ({e.code})", bad + 1
+        return ("refused" if e.code in (403, 429) else "failed"), str(e.code)
     except Exception as e:
-        state, bad = f"FAILED ({e})", bad + 1
-    print(f"{state:8} {s['J']}  {s['url']}")
-print(f"{bad} link(s) failed")
-sys.exit(bool(bad))
+        return "failed", str(getattr(e, "reason", e))
+
+
+def summary(rows):
+    """rows: (source, state, detail). The text shown at the end."""
+    out = ["", f"{'Country':20}{'ok':>5}{'refused':>9}{'failed':>8}{'no link':>9}"]
+    for j in [*NAMES, *sorted({s["J"] for s, _, _ in rows} - set(NAMES))]:
+        n = [sum(1 for s, st, _ in rows if s["J"] == j and st == k) for k in ("ok", "refused", "failed", "no link")]
+        if sum(n):
+            out.append(f"{NAMES.get(j, j):20}{n[0]:5}{n[1]:9}{n[2]:8}{n[3]:9}")
+    for k, title in (("failed", "FAILED: the page did not open"), ("refused", "Refused: open these in a browser"), ("no link", "No link yet")):
+        hit = [(s, d) for s, st, d in rows if st == k]
+        if hit:
+            out += ["", title]
+            for s, d in hit:
+                out.append(f"  {NAMES.get(s['J'], s['J'])}: {s['t']}" + (f" ({d})" if d else ""))
+                if s.get("url"):
+                    out.append(f"    {s['url']}")
+    return "\n".join(out)
+
+
+def main():
+    sources, rows = json.loads((ROOT / "sources.json").read_text(encoding="utf-8")), []
+    with ThreadPoolExecutor(6) as pool:
+        for s, (state, detail) in zip(sources, pool.map(look, sources)):
+            rows.append((s, state, detail))
+            print(f"{state:8} {s['J']:3} {s.get('url') or s['t']}", flush=True)
+    print(summary(rows))
+    bad = sum(1 for _, state, _ in rows if state == "failed")
+    print(f"\n{bad} link(s) failed" if bad else "\nNo link failed")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

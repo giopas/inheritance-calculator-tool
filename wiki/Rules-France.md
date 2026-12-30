@@ -1,7 +1,7 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Inheritance rules: France
 
-> A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.
+> A rough idea, not legal advice. Made with AI, not checked by an inheritance expert. Comments and corrections are welcome.
 
 This page is made from the app's own code, so it always shows the rules the app uses.
 
@@ -135,11 +135,11 @@ As a part of the full value, by age of the person who has the use.
 | Jointly owned property | [Notaires de France; Code civil, art. 815-5-1](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/vendre-un-bien-indivis-en-cas-de-desaccord-des-indivisaires) | Secondary source |
 | Inheritance tax: thresholds and rates | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
 | Gift tax: thresholds and rates | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Official source |
-| Value of the use for life, by age | [BOFiP; CGI, art. 669](https://bofip.impots.gouv.fr/bofip/2323-PGP.html/identifiant=BOI-ENR-DMTG-10-40-10-50-20131223) | Official source |
-| 20% reduction on the home | [BOFiP; CGI, art. 764 bis](https://bofip.impots.gouv.fr/export/pdf/2627) | Official source |
+| Value of the use for life, by age | [LégiFiscal; CGI, art. 669](https://www.legifiscal.fr/reperes-fiscaux/bareme-fiscal-usufruit-art-669-cgi.html) | Secondary source |
+| 20% reduction on the home | [Service-Public; CGI, art. 764 bis](https://www.service-public.gouv.fr/particuliers/vosdroits/F14198?lang=fr) | Official source |
 | Assets in France and foreign law | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Secondary source |
 | 2027 budget: inheritance tax unchanged | Loi de finances pour 2027 | To be confirmed |
-| Tax for those who take a parent's place | [BOFiP; CGI, art. 779](https://bofip.impots.gouv.fr/bofip/3369-PGP.html/identifiant=BOI-ENR-DMTG-10-50-20-20230524) | Official source |
+| Tax for those who take a parent's place | [Service-Public; CGI, art. 779](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |

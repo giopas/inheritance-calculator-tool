@@ -1,7 +1,7 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Règles de succession: France
 
-> Une idée approximative, pas un avis juridique. Fait avec l'intelligence artificielle, non vérifié par un avocat ou un notaire.
+> Une idée approximative, pas un avis juridique. Fait avec l'intelligence artificielle, non vérifié par un expert en successions. Commentaires et corrections sont les bienvenus.
 
 Cette page est tirée du code de l'application : elle montre donc toujours les règles utilisées.
 
@@ -135,11 +135,11 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Immeubles en indivision | [Notaires de France; Code civil, art. 815-5-1](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/vendre-un-bien-indivis-en-cas-de-desaccord-des-indivisaires) | Source secondaire |
 | Droits de succession : seuils et taux | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
 | Droits de donation : seuils et taux | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Source officielle |
-| Valeur de l'usage à vie, selon l'âge | [BOFiP; CGI, art. 669](https://bofip.impots.gouv.fr/bofip/2323-PGP.html/identifiant=BOI-ENR-DMTG-10-40-10-50-20131223) | Source officielle |
-| Abattement de 20 % sur le logement | [BOFiP; CGI, art. 764 bis](https://bofip.impots.gouv.fr/export/pdf/2627) | Source officielle |
+| Valeur de l'usage à vie, selon l'âge | [LégiFiscal; CGI, art. 669](https://www.legifiscal.fr/reperes-fiscaux/bareme-fiscal-usufruit-art-669-cgi.html) | Source secondaire |
+| Abattement de 20 % sur le logement | [Service-Public; CGI, art. 764 bis](https://www.service-public.gouv.fr/particuliers/vosdroits/F14198?lang=fr) | Source officielle |
 | Biens en France et loi étrangère | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Source secondaire |
 | Budget 2027 : droits de succession inchangés | Loi de finances pour 2027 | À confirmer |
-| Impôt de ceux qui prennent la place d'un parent | [BOFiP; CGI, art. 779](https://bofip.impots.gouv.fr/bofip/3369-PGP.html/identifiant=BOI-ENR-DMTG-10-50-20-20230524) | Source officielle |
+| Impôt de ceux qui prennent la place d'un parent | [Service-Public; CGI, art. 779](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |

@@ -54,6 +54,10 @@ Pour avoir un fichier au lieu du papier, choisissez l'enregistrement en PDF dans
 la fenêtre d'impression. La copie ne montre pas le nom du profil, mais elle
 contient vos chiffres.
 
+En bas de page, vous trouvez la date, la version de l'application et son
+adresse, et le rappel qu'elle est faite avec l'intelligence artificielle et ne
+remplace pas un avis juridique.
+
 ## 6. Passez une famille sur un autre appareil
 
 1. Cliquez sur “Profils et pays”.

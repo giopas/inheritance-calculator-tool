@@ -1,7 +1,7 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Règles de succession: Luxembourg
 
-> Une idée approximative, pas un avis juridique. Fait avec l'intelligence artificielle, non vérifié par un avocat ou un notaire.
+> Une idée approximative, pas un avis juridique. Fait avec l'intelligence artificielle, non vérifié par un expert en successions. Commentaires et corrections sont les bienvenus.
 
 Cette page est tirée du code de l'application : elle montre donc toujours les règles utilisées.
 

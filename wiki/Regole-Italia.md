@@ -1,7 +1,7 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Regole sull'eredità: Italia
 
-> Un'idea approssimativa, non un parere legale. Fatto con l'intelligenza artificiale, non controllato da un avvocato o un notaio.
+> Un'idea approssimativa, non un parere legale. Fatto con l'intelligenza artificiale, non controllato da un esperto di successioni. Commenti e correzioni sono benvenuti.
 
 Questa pagina è ricavata dal codice dell'app, quindi mostra sempre le regole che l'app usa.
 

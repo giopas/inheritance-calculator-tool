@@ -1,7 +1,7 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Inheritance rules: Ireland
 
-> A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.
+> A rough idea, not legal advice. Made with AI, not checked by an inheritance expert. Comments and corrections are welcome.
 
 This page is made from the app's own code, so it always shows the rules the app uses.
 

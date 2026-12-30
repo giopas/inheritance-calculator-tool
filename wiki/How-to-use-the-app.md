@@ -49,6 +49,9 @@ notary: what you entered, the result, the taxes, the rules and their sources.
 To get a file instead of paper, choose the option to save as PDF in the print window. The
 copy leaves out the name of the profile, but it holds your figures.
 
+At the foot of the copy you find the date, the version of the app and its
+address, with a reminder that it was made with AI and is not legal advice.
+
 ## 6. Move a family to another device
 
 1. Press “Profiles and country”.

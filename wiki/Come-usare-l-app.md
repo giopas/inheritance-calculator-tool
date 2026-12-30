@@ -55,6 +55,9 @@ Per avere un file al posto della carta, scegli il salvataggio in PDF nella
 finestra di stampa. La copia non riporta il nome del profilo, ma contiene le
 tue cifre.
 
+A piè di pagina trovi la data, la versione dell'app e il suo indirizzo, e il
+promemoria che è fatta con l'intelligenza artificiale e non è un parere legale.
+
 ## 6. Sposta una famiglia su un altro dispositivo
 
 1. Premi “Profili e Paese”.

@@ -5,8 +5,11 @@ minutes, for Italy, Luxembourg, France, England and Wales, and Ireland.
 
 **[Open the app](https://giopas.github.io/inheritance-calculator-tool/)**
 
-> Made with AI. It gives a rough idea, not legal advice. No lawyer or notary
-> has checked the rules. Before you act, ask a notary or a lawyer.
+> Made with AI. It gives a rough idea, not legal advice. So far no inheritance
+> expert has looked at the rules or the results of any country. We do our best,
+> without liability. Before you act, ask a notary or a lawyer.
+>
+> Comments and corrections are welcome: [[Send feedback|Send-feedback]].
 
 ## Use it
 
