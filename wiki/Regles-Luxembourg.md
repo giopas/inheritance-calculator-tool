@@ -116,7 +116,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 - Un enfant adopté par adoption simple est compté et taxé comme les autres. C'est exact s'il est l'enfant du conjoint ou s'il a été adopté avant 16 ans. Sinon il paie plus : 9 % sur la part légale et 15 % sur le reste, avant la majoration.
 - Pour une donation de la nue-propriété, l'application considère que l'usage à vie a pris fin avec le donateur. S'il continue pour le conjoint, nous n'avons pas trouvé comment compter la donation : cette information manque.
 - Nous n'avons pas trouvé l'impôt sur ce qu'un testament laisse à l'État : il est compté ici comme pour une commune, à 4 %.
-- Les enfants d'une autre union peuvent s'opposer si le contrat de mariage donne au conjoint plus que ce que la loi permet entre époux (art. 1527).
+- Les enfants qu'un des époux avait déjà le jour du mariage, nés d'un mariage ou non, peuvent s'opposer si le contrat de mariage donne à l'autre époux plus que ce que la loi permet (art. 1094 et 1527).
 - La valeur de l'usage à vie dépend de l'âge, selon le barème des droits d'enregistrement. Elle est seulement indicative.
 - On suppose que tous les demi-frères et demi-sœurs ont le même parent en commun avec le défunt.
 - Les immeubles hors du Luxembourg ne sont pas imposés ici, mais le sont en général dans le pays où ils se trouvent.
@@ -157,7 +157,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Droits de succession : taux de base | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Source officielle |
 | Droits de succession : majorations | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Source officielle |
 | Droits de donation et valeur de l'usage à vie | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
-| Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Source secondaire |
+| Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
 | Donations comme avance, et qui rend en premier | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
 | Enfants du conjoint seulement | [testament.lu](https://testament.lu/blog/devolution-legale/) | Source secondaire |
 | Enfants du conjoint seulement : impôts | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Source officielle |
@@ -169,8 +169,8 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |
 | Biens achetés avant ou après le mariage | [Guichet.lu](https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html) | Source officielle |
 | Donation de la nue-propriété : impôt | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
-| Donations comptées à leur valeur au jour du décès | [Code civil, art. 922; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Source secondaire |
-| Tout au survivant : limite avec des enfants d'un seul conjoint | [Code civil, art. 1094 et 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Source secondaire |
+| Donations comptées à leur valeur au jour du décès | [Code civil, art. 922](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
+| Tout au survivant : limite avec des enfants d'un seul conjoint | [Code civil, art. 1094 et 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
 | Tout au survivant : la succession est vide | [CSL et ULC, Successions et testaments](https://www.csl.lu/app/uploads/2020/08/20150515_csl-ulc_successionsettestaments_fr.pdf) | Source secondaire |
 | Assurance-vie : impôt | [Allianz Life Luxembourg, 2022](https://www.allianz.lu/content/dam/onemarketing/benelu/azlux/pdf/activite-international/annexes/Fiche-fiscale-Vie-Luxembourg-FR.pdf) | Source secondaire |
 | Assurance-vie et part protégée | [Cour d'appel, 30.1.2019 (Legaloz)](https://www.legaloz.lu/post/assurance-vie-actif-successoral-droits-des-h%C3%A9ritiers-donation-indirecte-non) | Source secondaire |

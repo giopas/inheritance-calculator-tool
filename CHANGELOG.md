@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Corrected
+
+- **Luxembourg, gifts sold before the death.** The form now says which value to enter: the one on the day of the sale or, if something else was bought with the money, what that is worth on the date of death.
+- **Luxembourg, marriage contracts.** The app now says precisely which children can object when everything goes to the survivor: those one spouse already had on the wedding day.
+
 ## [0.4.1] — 2026-12-30 — How each tax is worked out, and more cases
 
 You can now follow every tax step by step. The section on which law applies changes the result, and the app handles many cases it used to leave out.

@@ -116,7 +116,7 @@ As a part of the full value, by age of the person who has the use.
 - A child adopted by simple adoption (adoption simple) is counted and taxed like the others. That is right if they are the spouse's child or were adopted before the age of 16. Otherwise they pay more: 9% on the share set by law and 15% on the rest, before the surcharge.
 - For a gift of the bare ownership, the app takes it that the use for life ended with the giver. If it goes on for the spouse, we did not find how to count the gift: this information is missing.
 - We did not find the tax on what a will leaves to the State: it is counted here like a gift to a town, at 4%.
-- Children from another relationship can object if the marriage contract gives the spouse more than the law allows between spouses (art. 1527).
+- Children that one spouse already had on the wedding day, born inside or outside a marriage, can object if the marriage contract gives the other spouse more than the law allows (arts. 1094 and 1527).
 - The value of the use for life depends on age, using the scale for registration tax. It is only a rough guide.
 - All half-siblings are assumed to share the same parent with the deceased.
 - Property outside Luxembourg is not taxed here, but usually is in the country where it is located.
@@ -157,7 +157,7 @@ The same explanations open in the app with the “?” buttons.
 | Inheritance tax: base rates | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Official source |
 | Inheritance tax: surcharges | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
 | Gift tax and value of the use for life | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
-| Children from another relationship and marriage contracts | [Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Secondary source |
+| Children from another relationship and marriage contracts | [Code civil, art. 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
 | Gifts as an advance, and who gives back first | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Secondary source |
 | Children of the spouse alone | [testament.lu](https://testament.lu/blog/devolution-legale/) | Secondary source |
 | Children of the spouse alone: tax | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Official source |
@@ -169,8 +169,8 @@ The same explanations open in the app with the “?” buttons.
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Guichet.lu](https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html) | Official source |
 | Gift of the bare ownership: tax | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
-| Gifts counted at their value on the day of the death | [Code civil, art. 922; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Secondary source |
-| Everything to the survivor: limit with children of one spouse only | [Code civil, art. 1094 et 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Secondary source |
+| Gifts counted at their value on the day of the death | [Code civil, art. 922](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
+| Everything to the survivor: limit with children of one spouse only | [Code civil, art. 1094 et 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
 | Everything to the survivor: the estate is empty | [CSL et ULC, Successions et testaments](https://www.csl.lu/app/uploads/2020/08/20150515_csl-ulc_successionsettestaments_fr.pdf) | Secondary source |
 | Life insurance: tax | [Allianz Life Luxembourg, 2022](https://www.allianz.lu/content/dam/onemarketing/benelu/azlux/pdf/activite-international/annexes/Fiche-fiscale-Vie-Luxembourg-FR.pdf) | Secondary source |
 | Life insurance and the protected share | [Cour d'appel, 30.1.2019 (Legaloz)](https://www.legaloz.lu/post/assurance-vie-actif-successoral-droits-des-h%C3%A9ritiers-donation-indirecte-non) | Secondary source |
