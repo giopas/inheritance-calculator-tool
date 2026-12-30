@@ -5,7 +5,7 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=new URL('../',import.meta.url),read=f=>readFileSync(new URL(f,root),'utf8');
 const ui=read('src/ui.js'),cut=(a,z)=>ui.slice(ui.indexOf(a),ui.indexOf(z));
-const E=new Function(['engine.js','law-de.js','law-pt.js','law-es-tables.js','law-es.js'].map(f=>read('src/'+f)).join('\n')+';return{people,legal,reserve,calc,tax,USU,LIFE,LIFENUM,LINE,PAIR,SIB,MAJ,TAPER,DE_UP,DE_RATE,sourceOf,uncite,missing,ES_CIVIL,ES_REGION,civilOf}')();
+const E=new Function(['engine.js','law-de.js','law-pt.js','law-es-tables.js','law-es.js','abroad.js'].map(f=>read('src/'+f)).join('\n')+';return{people,legal,reserve,calc,tax,USU,LIFE,LIFENUM,LINE,PAIR,SIB,MAJ,TAPER,DE_UP,DE_RATE,sourceOf,uncite,missing,ES_CIVIL,ES_REGION,civilOf}')();
 const {TD,LIM,CASES,LIFETXT,LEXT,FISC,HELP}=new Function('_','$','s',cut('const HELP=','const why=k')+cut('const TD=','function cases(){')+cut('const LEXT=','function lex(){')+';return{TD,LIM,CASES,LIFETXT,LEXT,FISC,HELP}')();
 const I18N=JSON.parse(read('src/i18n.json')),SOURCES=JSON.parse(read('sources.json')),P=JSON.parse(read('package.json'));
 const BASE={part:'none',kids:0,dk:[],par:0,gra:0,sib:0,half:0,ds:[],rel:false,reg:'own',home:0,imm:0,mov:0,deb:0,chome:0,cimm:0,pc:true,est:0,age:55,opt:'usu',dons:[],hasW:false,will:{},wusu:false,aH:'',aI:'',minor:false,mix:false,tnrb:false,props:[],ca:'MD',cl:'CC'};

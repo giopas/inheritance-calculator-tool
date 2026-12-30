@@ -26,7 +26,7 @@ Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in 
 Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila il modulo. Premi il titolo di una parte per aprirla o chiuderla: una parte chiusa mostra in poche parole che cosa contiene. Il pulsante **?** accanto a una parola la spiega con un esempio.
 
 - “La famiglia”: il partner, i figli, i genitori, i fratelli. Genitori, nonni e fratelli sono quelli di chi è morto. Se c'è un partner, indica per ogni figlio: “Di entrambi”, “Solo del defunto” o “Solo del coniuge superstite”.
-- “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna.
+- “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna. Se uno di questi è in un altro Paese, sceglilo sotto “Dove si trova”.
 - “Regime patrimoniale della coppia”: per una coppia sposata, scegli che cosa era in comune. Dove cambia qualcosa, l'app chiede se ogni bene è stato comprato prima o dopo le nozze. Se non sei sicuro, lascia “Inserisco solo la parte del defunto” e scrivi solo ciò che era del defunto.
 - Per la Spagna, scegli “Regione di residenza abituale del defunto” e “Regole sull'eredità”.
 - “Aggiungi un singolo bene”: un'auto, un quadro o quote di una società, ognuno con il suo erede. “Aggiungi una polizza”: un'assicurazione sulla vita, con la persona indicata. Di solito resta fuori dall'eredità.
@@ -41,6 +41,7 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - Il **grafico** in alto mostra quanto riceve ciascuno, anche un amico, un ente benefico o lo Stato. Resta visibile mentre scorri la pagina, così vedi subito l'effetto di ogni modifica. La × lo nasconde. Un bordo rosso segna chi riceve meno di quanto la legge protegge.
 - Ogni **barra** mostra quanto riceve una persona. La tacca segna la parte che la legge protegge.
 - “Imposte stimate” dà un'idea delle imposte di ciascuno. Se leggi “non calcolata: mancano informazioni”, non abbiamo trovato una regola o un'aliquota affidabile, e l'app non la inventa. Apri “Come si calcola questa imposta” sotto un nome per vedere ogni passaggio: il valore tassato, la franchigia, le aliquote e la pagina da cui vengono.
+- “Immobili in un altro Paese” compare sotto le imposte quando una casa o un terreno è all'estero. Leggi l'imposta in quel Paese, quanto toglie il Paese di residenza e il totale di tutti i Paesi. Conti e azioni all'estero non sono compresi.
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
 Più in basso trovi “La stessa famiglia con otto leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
@@ -63,6 +64,8 @@ A piè di pagina trovi la data, la versione dell'app e il suo indirizzo, e il pr
 
 Chiunque apra il file può leggerlo.
 
+Puoi anche inviarla come testo. Premi “Copia come codice” accanto alla famiglia, poi “Crea e copia il codice”. Sull'altro dispositivo incollalo sotto “Hai ricevuto un profilo?” e premi “Carica il profilo”. Prima puoi scegliere una password: il codice si apre solo con quella. L'app non la conserva, quindi se viene dimenticata nessuno può aprire il codice. Non inviarli insieme. Senza password, chiunque abbia il codice può leggerlo.
+
 ## 7. Installala e usala senza internet
 
 Apri l'[app](https://giopas.github.io/inheritance-calculator-tool/) una volta con la connessione. Da quel momento si apre anche senza internet. Trovi questi passaggi anche in fondo alla prima pagina:
@@ -76,6 +79,10 @@ Su iPhone, iPad o Mac, l'app installata non vede le famiglie salvate in Safari. 
 Quando esce una nuova versione, un messaggio appare la volta dopo che apri l'app con la connessione. Premi “Aggiorna ora” per passare alla nuova, oppure “Più tardi” per continuare ciò che stavi facendo. Le famiglie salvate restano. Dopo l'aggiornamento, l'app ti dice una volta quale versione hai. La versione è scritta anche nella prima pagina. In modalità privata, ciò che hai inserito si perde con l'aggiornamento. Puoi anche premere “Cerca una nuova versione” in fondo alla prima pagina.
 
 Quando c'è connessione, il browser chiede all'indirizzo dell'app se è uscita una nuova versione. Niente di ciò che hai inserito viene inviato.
+
+## 8. Fai conoscere l'app
+
+Premi “Condividi l'app”, nella prima pagina o in fondo ai risultati. Il telefono chiede come inviarla, per esempio con WhatsApp. Si inviano il link e una breve descrizione nella tua lingua, e nulla di quello che hai inserito.
 
 ## Se qualcosa non torna
 

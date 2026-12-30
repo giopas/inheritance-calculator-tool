@@ -109,6 +109,7 @@ The same explanations open in the app with the “?” buttons.
 - **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
 - **Home of the couple or of the deceased**: The home that belonged to the deceased, in full or in part, and where the couple lived. It is still this one if only the deceased lived there, or only the spouse or partner. If the home belongs only to the survivor or to someone else, leave the box empty. Example: the flat in town where the couple lived, not the house used in summer.
 - **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
+- **Where it is**: Homes and land are taxed by the country where they are. The country where the deceased lived normally taxes them too, and then takes off all or part of the tax paid there. Choose the country of this property, and the results show both taxes. If you leave the first choice, the property is in the country where the deceased lived.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
@@ -198,3 +199,6 @@ The same explanations open in the app with the “?” buttons.
 | Joint will and the lost allowance | [Finanztip](https://www.finanztip.de/erbschaftsteuer-berliner-testament/) | Secondary source |
 | State and municipalities, household goods: no tax | [ErbStG, § 13](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | Legal text |
 | Two deaths within ten years | [ErbStG, § 27](https://www.gesetze-im-internet.de/erbstg_1974/__27.html) | Legal text |
+| Property in this country of someone who lived abroad | [ErbStG, § 16(2)](https://www.gesetze-im-internet.de/erbstg_1974/__16.html) | Legal text |
+| Property in this country of someone who lived abroad | [ErbStG, § 17(3)](https://www.gesetze-im-internet.de/erbstg_1974/__17.html) | Legal text |
+| Tax paid abroad and how it is taken off | [ErbStG, § 21](https://www.gesetze-im-internet.de/erbstg_1974/__21.html) | Legal text |

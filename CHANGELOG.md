@@ -6,6 +6,44 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.4.5] — 2026-12-30 — A home in another country
+
+Say where each home or piece of land is, and the app shows the tax there and what the country of residence takes off for it. You can also share the app with a button, and move a family with a code.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Homes and land in another country
+
+- **“Where it is”.** Each property now has a country. At first it is the one where the deceased lived. For Spain you also choose the region.
+- **Both taxes.** Under “Estimated taxes” you find the tax in the other country for each person, what the country of residence takes off, and the total of all the countries.
+- **How it works.** The country where the property is always taxes it. Italy, France, Germany, Spain, the United Kingdom and Ireland then take off the tax paid there, but never more than their own tax on that property. Luxembourg and Portugal do not tax homes and land abroad. Between France and Spain a treaty says that only the country where the property is taxes it.
+- **Example.** Someone who lived in Italy leaves €600,000 to a sister: a home worth €250,000 and savings of €100,000 in Italy, and a house worth €250,000 in France. The tax in France is about €103,000, and on everything together Italy asks €30,000. Italy takes off €12,500, its own tax on the French house. The taxes on passing on the Italian home are added.
+- **A seventeenth example family,** “A sister, and a house in France”.
+
+### Share and move
+
+- **Share the app.** A button on the first page and under the results sends the link and a short description in your language, for example with WhatsApp. Nothing you entered is in it. The small preview with the app's icon is made by WhatsApp from the page, and is the same in English for everyone.
+- **A family as a code.** “Copy as a code” gives you a text to paste in the app on another device. It holds the whole family, like the exported file.
+- **With a password, if you want.** The code then opens only with that password. The app does not keep it: if it is forgotten, no one can open the code. Without a password, anyone who has the code can read it.
+
+### Changed
+
+- Italy no longer adds its 3% for passing on property to a home that is in another country, once you say where it is.
+- Luxembourg and Portugal leave out each property abroad, so a will that gives it to one person changes the tax of that person only. In Luxembourg this replaces the field “Of which property outside Luxembourg”, which stays only in families where you had filled it in.
+
+### Is it safe?
+
+The security check passed. The page still contacts no other site. Two links can open another app, WhatsApp or your mail, and only when you press them. We tried damaged codes, foreign texts and a code made to fill the memory: the app refuses them all. The password is not weaker than what you choose: a short one can be guessed.
+
+### Good to know
+
+- **Only homes and land.** Accounts, shares and other things abroad can be taxed there too, but the rules change from one pair of countries to the next. The app says so and gives no figure.
+- **Left out in the other country:** debts, past gifts, the use of a home for life and the reliefs for a family home. The tax there can be lower or higher than shown.
+- **Not calculated, and said:** Navarre and the Basque provinces when the deceased lived abroad, an unmarried partner, and in some cases the spouse's extra tax-free amount in Germany.
+- An heir who lives in another country can owe tax there too. The app does not calculate it.
+- We tried the page in Chromium only. We have not tried the share button on a real iPhone or Android phone.
+- So far no inheritance expert has checked the rules or the results of any country. We do our best, without liability. Comments and corrections are welcome.
+
 ## [0.4.4] — 2026-12-30 — A clearer page
 
 The form is shorter and opens in parts, you choose a light or dark look, and the text follows the size set in your browser. No result changes.

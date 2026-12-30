@@ -147,6 +147,18 @@ class Page(unittest.TestCase):
         pg.set_input_files("#pfile", str(f)); pg.wait_for_function("document.querySelectorAll('.pf').length===2")
         self.assertEqual(json.loads(f.read_text())["s"]["home"], 5000)
 
+    def test_a_house_in_another_country_shows_both_taxes(self):
+        pg = self.open("en"); self.new(pg, law="IT"); pg.click("#p-sib"); pg.fill("#mov", "350000"); self.assertEqual(pg.locator("#away").count(), 0)
+        pg.click("#addP"); pg.fill("#pv0", "250000"); pg.select_option("#pl0", "FR"); text = pg.inner_text("#away")
+        for x in ("Property in another country", "France", "102,888", "What Italy takes off", "12,500", "Taxes of all the countries together"): self.assertIn(x, text)
+        self.assertNotIn("ipotecaria", pg.inner_text("#tax")); self.assertEqual(pg.locator("#pc0").count(), 0)
+        # Italy asks for the cadastral value, Spain for the region, the United Kingdom for the rate
+        pg.select_option("#pl0", "ES"); self.assertIn("information missing", pg.inner_text("#away")); pg.select_option("#pq0", "MD"); self.assertIn("Spain (Madrid)", pg.inner_text("#away"))
+        pg.select_option("#pl0", "GB"); self.assertIn("exchange rate", pg.inner_text("#away")); pg.evaluate("document.querySelector('#which').open=true"); pg.fill("#gp", "0.85"); self.assertNotIn("exchange rate", pg.inner_text("#away"))
+        pg.select_option("#law", "FR"); pg.select_option("#pl0", "IT"); self.assertEqual(pg.locator("#pc0").count(), 1); self.assertIn("ipotecaria", pg.inner_text("#away"))
+        pg.select_option("#law", "IT"); self.assertEqual(pg.locator("#away").count(), 0)
+        pg.select_option("#law", "LU"); self.assertIn("Luxembourg does not tax homes and land abroad", pg.inner_text("#away")); pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#pl0"), "IT"); self.assertEqual(self.errors, [])
+
     def test_a_profile_travels_as_a_code(self):
         import gzip
         def until(js):

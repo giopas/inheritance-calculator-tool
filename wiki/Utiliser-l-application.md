@@ -26,7 +26,7 @@ Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en ang
 Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplissez le formulaire. Appuyez sur le titre d'une partie pour l'ouvrir ou la fermer : une partie fermée montre en quelques mots ce qu'elle contient. Le bouton **?** à côté d'un mot l'explique avec un exemple.
 
 - “La famille” : le partenaire, les enfants, les parents, les frères et sœurs. Les parents, grands-parents, frères et sœurs sont ceux de la personne décédée. S'il y a un partenaire, indiquez pour chaque enfant : “Des deux”, “Du défunt seulement” ou “Du conjoint survivant seulement”.
-- “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne.
+- “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne. Si l'un d'eux est dans un autre pays, choisissez-le sous “Où il se trouve”.
 - “Régime matrimonial du couple” : pour un couple marié, choisissez ce qui était en commun. Là où cela change quelque chose, l'application demande si chaque bien a été acheté avant ou après le mariage. Si vous n'êtes pas sûr, laissez “J'indique seulement la part du défunt” et indiquez seulement ce qui appartenait au défunt.
 - Pour l'Espagne, choisissez “Région de résidence habituelle du défunt” et “Règles de succession”.
 - “Ajouter un bien particulier” : une voiture, un tableau ou des parts de société, chacun avec son héritier. “Ajouter un contrat” : une assurance-vie, avec la personne désignée. Elle reste en général hors de la succession.
@@ -41,6 +41,7 @@ Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplis
 - Le **graphique** en haut montre ce que chacun reçoit, y compris un ami, une association ou l'État. Il reste visible quand vous faites défiler la page : vous voyez tout de suite l'effet d'un changement. Le × le masque. Un cadre rouge marque qui reçoit moins que ce que la loi protège.
 - Chaque **barre** montre ce qu'une personne reçoit. Le repère marque la part que la loi protège.
 - “Impôts estimés” donne une idée de l'impôt de chacun. Si vous lisez “non calculé : information manquante”, nous n'avons pas trouvé de règle ou de taux fiable, et l'application n'en invente pas. Ouvrez “Comment cet impôt est calculé” sous un nom pour voir chaque étape : la valeur taxée, l'abattement, les taux et la page d'où ils viennent.
+- “Biens immobiliers dans un autre pays” s'affiche sous les impôts quand une maison ou un terrain est à l'étranger. Vous lisez l'impôt dans ce pays, ce que déduit le pays de résidence et le total de tous les pays. Les comptes et les actions à l'étranger ne sont pas couverts.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
 Plus bas, vous trouvez “La même famille selon huit lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
@@ -63,6 +64,8 @@ En bas de page, vous trouvez la date, la version de l'application et son adresse
 
 Toute personne qui ouvre le fichier peut le lire.
 
+Vous pouvez aussi l'envoyer sous forme de texte. Cliquez sur “Copier sous forme de code” à côté de la famille, puis sur “Créer et copier le code”. Sur l'autre appareil, collez-le sous “Vous avez reçu un profil ?” et cliquez sur “Charger le profil”. Vous pouvez d'abord choisir un mot de passe : le code ne s'ouvre alors qu'avec lui. L'application ne le garde pas : s'il est oublié, personne ne peut ouvrir le code. N'envoyez pas les deux ensemble. Sans mot de passe, toute personne qui a le code peut le lire.
+
 ## 7. Installez-la et utilisez-la sans internet
 
 Ouvrez l'[application](https://giopas.github.io/inheritance-calculator-tool/) une fois avec une connexion. Ensuite, elle s'ouvre aussi sans internet. Vous trouvez aussi ces étapes en bas de la première page :
@@ -76,6 +79,10 @@ Sur iPhone, iPad ou Mac, l'application installée ne voit pas les familles enreg
 Quand une nouvelle version sort, un message apparaît la prochaine fois que vous ouvrez l'application avec une connexion. Cliquez sur “Mettre à jour” pour en changer, ou sur “Plus tard” pour continuer. Les familles enregistrées restent. Après la mise à jour, l'application vous dit une fois quelle version vous avez. La version est aussi écrite sur la première page. En mode privé, ce que vous avez saisi est perdu lors de la mise à jour. Vous pouvez aussi cliquer sur “Chercher une nouvelle version” en bas de la première page.
 
 Quand il y a une connexion, le navigateur demande à l'adresse de l'application si une nouvelle version est sortie. Rien de ce que vous avez saisi n'est envoyé.
+
+## 8. Faites connaître l'application
+
+Cliquez sur “Partager l'application”, sur la première page ou en bas des résultats. Votre téléphone demande comment l'envoyer, par exemple avec WhatsApp. Il envoie le lien et une courte description dans votre langue, et rien de ce que vous avez saisi.
 
 ## Si quelque chose ne va pas
 

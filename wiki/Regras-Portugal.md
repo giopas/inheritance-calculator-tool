@@ -70,7 +70,7 @@ Imposto se uma só pessoa receber toda a herança, em dinheiro, e não houve doa
 
 ## O que a aplicação deixa de fora
 
-- Em Portugal só são tributados os bens lá situados. Deixe os outros de fora para ver o imposto português.
+- Só os bens situados em Portugal são aí tributados. Para casas e terrenos noutro lugar, escolha o país. Deixe de fora contas e ações no estrangeiro para ver o imposto português.
 - Os filhos são igualados pelo valor da doação à data da morte. Para o dinheiro, indique o valor atualizado aos preços de hoje.
 - Não tributados, e a não indicar: objetos pessoais e da casa, e presentes habituais até 500 €. As doações até 5000 € à família próxima não têm de ser declaradas.
 - Os cônjuges casados em separação de bens podem renunciar, na convenção antenupcial, a herdar um do outro. Nesse caso escolha «Ninguém» (art. 1700 Código Civil).
@@ -95,6 +95,7 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 - **Antes ou depois do casamento**: Onde o casal partilha o que compra durante o casamento, a data faz diferença. Exemplo: um apartamento que o falecido comprou em solteiro é só dele. Um comprado depois do casamento é dos dois. Um herdado de um progenitor é só de quem o herdou, seja qual for a data.
 - **Casa do casal ou do falecido**: A casa que pertencia ao falecido, no todo ou em parte, e onde o casal vivia. É também esta se só o falecido lá vivia, ou só o cônjuge ou parceiro. Se a casa pertence só ao sobrevivente ou a outra pessoa, deixe o campo vazio. Exemplo: o apartamento na cidade onde o casal vivia, não a casa de verão.
 - **Quem vivia na casa**: Conta o dia da morte. Disso dependem alguns direitos e reduções de imposto. Exemplos: a mulher vivia lá sozinha porque o marido estava num lar; o casal tinha-se separado e só ele tinha ficado na casa.
+- **Onde fica**: As casas e os terrenos são tributados pelo país onde ficam. O país onde vivia o falecido normalmente também os tributa e depois desconta todo ou parte do imposto pago lá. Escolha o país deste imóvel e os resultados mostram os dois impostos. Se deixar a primeira opção, o imóvel fica no país onde vivia o falecido.
 - **Imóvel**: Qualquer outro edifício ou terreno. Adicione uma linha para cada um, para poder dizer quando foi comprado e quem o recebe. Exemplos: uma casa na praia, uma casa na serra, um apartamento arrendado, uma garagem, um campo.
 - **Dinheiro, investimentos, outros**: Tudo o que não é edifício nem terreno. Exemplos: contas bancárias, ações, fundos, um carro, joias, uma quota numa empresa.
 - **Bens concretos**: Algo que merece a sua própria linha, porque um testamento o deixa a uma pessoa ou porque é tributado de outra forma. Exemplos: um quadro para uma sobrinha, um carro, participações na empresa da família, títulos do Estado. Não os conte outra vez no dinheiro e investimentos.

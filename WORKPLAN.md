@@ -4,8 +4,8 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released and checked: every version from v0.1.0 to v0.4.3 (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, waiting for giopas to push: v0.4.4, the clearer page. No result changes. Next: v0.4.5, tax in a second country.
+- Released and checked: every version from v0.1.0 to v0.4.4 (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, waiting for giopas to push: v0.4.5, homes and land in a second country, the share button and the profile code. Next: v0.5.0, the check of the sources.
 
 ## What is left
 
@@ -72,7 +72,17 @@ Law and tax of different countries (v0.4.1), information not found:
 - Luxembourg: whether the share free of tax is the one of Luxembourg law or of the chosen law. No figure where the two differ.
 - German law with the property regime of another country: whether the spouse gets the extra quarter of § 1371 BGB. CJEU C-558/16 says it belongs to inheritance law, but does not settle this case. Not counted, and said.
 - How each country values a use for life created by a foreign law. The tax leaves it out, and the app says so.
-- The tax of a second country on property located there needs the place of each asset. Proposed for a 0.4.x version, giopas to confirm.
+
+Property in a second country (v0.4.5), information not found or not covered:
+
+- Debts of someone who lived abroad: Germany and the United Kingdom have rules, for the others none was found. The app leaves debts out in the second country, and says so.
+- Which rules Navarre and the Basque provinces apply when the deceased lived abroad, and how they take off the tax paid abroad.
+- How Spain uses the rate of the whole estate under the treaty with France.
+- Germany, § 17(3) ErbStG: whether each country gives the tax help the law asks for before a spouse gets the extra allowance.
+- How each country treats an unmarried partner from another country.
+- The full list of the German inheritance tax treaties. Only the one with France was read.
+- Accounts, shares and other things abroad: decided by giopas to leave them out for now.
+- Gifts made earlier do not count in the second country, because the app does not know where the thing given was.
 - The French budget for 2027 changes life insurance: read again once it is promulgated.
 
 For Ireland, points for that reader:

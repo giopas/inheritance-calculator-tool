@@ -26,7 +26,7 @@ Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La 
 Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el formulario. Pulsa el título de una parte para abrirla o cerrarla: una parte cerrada muestra en pocas palabras lo que contiene. El botón **?** junto a una palabra la explica con un ejemplo.
 
 - “La familia”: la pareja, los hijos, los padres, los hermanos. Los padres, abuelos y hermanos son los de la persona fallecida. Si hay pareja, indica para cada hijo: “De los dos”, “Solo de la persona fallecida” o “Solo del cónyuge superviviente”.
-- “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña.
+- “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña. Si alguno está en otro país, elígelo en “Dónde está”.
 - “Comunidad de residencia habitual de la persona fallecida” fija los impuestos. “Reglas de herencia” fija quién hereda: normalmente dependen de la vecindad civil, y pueden ser de otra comunidad.
 - “Régimen económico del matrimonio”: para un matrimonio, elige qué era común. Donde importa, la aplicación pregunta si cada bien se compró antes o después de la boda. Si no estás seguro, deja “Indico solo la parte de la persona fallecida” y escribe solo lo que era de la persona fallecida.
 - “Añadir un bien concreto”: un coche, un cuadro o participaciones de una empresa, cada uno con su heredero. “Añadir una póliza”: un seguro de vida, con la persona designada. Normalmente queda fuera de la herencia.
@@ -41,6 +41,7 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - El **gráfico** de arriba muestra lo que recibe cada uno, también un amigo, una entidad benéfica o el Estado. Sigue a la vista mientras te desplazas, así ves enseguida el efecto de cada cambio. La × lo oculta. Un borde rojo marca a quien recibe menos de lo que la ley protege.
 - Cada **barra** muestra lo que recibe una persona. La muesca marca la parte que la ley protege.
 - “Impuestos estimados” da una idea del impuesto de cada uno. Si lees “sin calcular: falta información”, no encontramos una regla o un tipo fiable, y la aplicación no lo inventa. Abre “Cómo se calcula este impuesto” debajo de un nombre para ver cada paso: el valor que paga impuesto, la parte libre, los tipos y la página de donde salen.
+- “Inmuebles en otro país” aparece debajo de los impuestos cuando una casa o un terreno está en el extranjero. Verás el impuesto de allí, lo que descuenta el país de residencia y el total de todos los países. Las cuentas y acciones en el extranjero no se incluyen.
 - “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
 
 Más abajo puedes ver “La misma familia con ocho leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
@@ -63,6 +64,8 @@ Al pie de la copia están la fecha, la versión de la aplicación y su direcció
 
 Cualquiera que abra el archivo puede leerlo.
 
+También puedes enviarla como texto. Pulsa “Copiar como código” junto a la familia y después “Crear y copiar el código”. En el otro dispositivo, pégalo en “¿Alguien te ha enviado un perfil?” y pulsa “Cargar el perfil”. Antes puedes elegir una contraseña: el código solo se abre con ella. La aplicación no la guarda, así que si se olvida nadie puede abrir el código. No envíes las dos cosas juntas. Sin contraseña, cualquiera que tenga el código puede leerlo.
+
 ## 7. Instálala y úsala sin internet
 
 Abre la [aplicación](https://giopas.github.io/inheritance-calculator-tool/) una vez con conexión. A partir de entonces también se abre sin internet. Estos pasos están también al final de la primera página:
@@ -76,6 +79,10 @@ En un iPhone, iPad o Mac, la aplicación instalada no ve las familias guardadas 
 Cuando sale una nueva versión, aparece un mensaje la próxima vez que abres la aplicación con conexión. Pulsa “Actualizar ahora” para cambiar, o “Más tarde” para seguir con lo que hacías. Las familias guardadas se conservan. Después de actualizar, la aplicación te dice una vez qué versión tienes. La versión también está escrita en la primera página. En modo privado, lo que has escrito se pierde al actualizar. También puedes pulsar “Buscar una nueva versión” al final de la primera página.
 
 Cuando hay conexión, el navegador pregunta a la dirección de la aplicación si hay una nueva versión. Nada de lo que has escrito se envía.
+
+## 8. Da a conocer la aplicación
+
+Pulsa “Compartir la aplicación”, en la primera página o al final de los resultados. El teléfono pregunta cómo enviarla, por ejemplo con WhatsApp. Se envían el enlace y una breve descripción en tu idioma, y nada de lo que has introducido.
 
 ## Si algo no cuadra
 

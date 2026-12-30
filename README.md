@@ -40,9 +40,9 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
 - **It looks for a new version, and nothing else.** When you open the app at its web address with a connection, your browser asks that same address whether a new version is out. Nothing you entered goes with that question. The file you can download never asks.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.4, found nothing dangerous in the app.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.5, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
-- **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported.
+- **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported, or a code you made without a password.
 
 ## Learn more
 
@@ -60,7 +60,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 
 - **Eight countries.** Choose one when you start and switch whenever you like. One view compares the same family under all eight laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region.
 - **A chart that stays in sight.** It shows what each person receives, also a friend, a charity or the State, and changes as you type.
-- **Example families.** Sixteen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
+- **Example families.** Seventeen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a ready-made will such as "as much as possible to the spouse". Next to each person you see the least the law protects, and a warning if the will goes below.
 - **Before or after the wedding.** Choose the couple's property regime, and say for each home, piece of land or savings whether it came before or after. Where it makes no difference, the app says so.
 - **As many properties as you need**, each with its own value and its own heir.
@@ -71,13 +71,15 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Two deaths in a row.** See what each child has after both parents.
 - **The use of a home for life (Italy, Luxembourg, France).** Enter the age of the person who uses it, and the app works out what the use and the bare ownership (nuda proprietà) are worth.
 - **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.
+- **A home or land in another country.** Say where each property is. You see the tax there, what the country of residence takes off for it, and the total. Accounts and shares abroad are not covered.
 - **How each tax is worked out**, step by step, under each person.
 - **Six languages.** The first page starts in the language of your browser. It can be Italian, French, German, Spanish, Portuguese or English, and it stays the same when you choose a country. You can switch at any time. The legal name of a rule stays next to the plain words, so you can look it up.
 - **A form in parts.** Open only what you need. A closed part says in a few words what it holds.
 - **Light or dark.** The page follows your device, or the look you choose. The text follows the size set in your browser.
-- **Saved families.** They stay in your browser. You can move one to another device with a file. In private mode nothing is saved.
+- **Saved families.** They stay in your browser. You can move one to another device with a file, or with a code to copy and paste. You can lock the code with a password. In private mode nothing is saved.
 - **Sources.** Each rule names its source and says whether it has been fully checked. The printed copy lists only those of the country you chose.
 - **What we could not find is said.** Where a rule or a rate is missing, the app writes "not calculated: information missing" and does not guess.
+- **Share the app.** A button sends the link and a short description in your language, and nothing you entered.
 - **Report an error.** The app writes the text, you send it.
 
 ![The same family under the eight laws](screenshots/03-eight-laws.png)
@@ -99,7 +101,7 @@ npm run build      # dist/ is the web page, build/ the single file to download
 
 ## What it leaves out
 
-Trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on property located there. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
+Trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
 
 ## Licence
 

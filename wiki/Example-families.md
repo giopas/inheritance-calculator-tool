@@ -130,3 +130,11 @@ The couple shares what they buy. The home was the deceased's before the wedding,
 | Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spouse or civil union partner €150,000<br>Child 1 €150,000<br>Child 2 €150,000 | Spouse: use of the home for life<br>Child 1 €225,000<br>Child 2 €225,000 | Spouse: use of everything for life<br>Child 1 €225,000<br>Child 2 €225,000 | Spouse or registered partner €300,000<br>Child 1 €150,000<br>Child 2 €150,000 | Spouse: use of part of the estate for life<br>Child 1 €225,000<br>Child 2 €225,000 | Spouse €150,000<br>Child 1 €150,000<br>Child 2 €150,000 | Spouse or civil partner £461,000<br>Child 1 £69,500<br>Child 2 £69,500 | Spouse or civil partner €400,000<br>Child 1 €100,000<br>Child 2 €100,000 |
+
+## A sister, and a house in France
+
+The person who died had no children and also owned a house in France. France taxes the house because it is there. The country where they lived usually taxes it too, and then takes off all or part of the French tax. Look under “Estimated taxes” for both. Change the country of the house to compare.
+
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sibling 1 €600,000 | Sibling 1 €600,000 | Sibling 1 €600,000 | Sibling 1 €600,000 | Sibling 1 €600,000 | Sibling 1 €600,000 | Sibling 1 £600,000 | Sibling 1 €600,000 |

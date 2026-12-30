@@ -26,7 +26,7 @@ Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch)
 Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie sie, oder füllen Sie das Formular aus. Drücken Sie auf den Titel eines Teils, um ihn zu öffnen oder zu schließen: Ein geschlossener Teil zeigt in wenigen Worten, was er enthält. Die Schaltfläche **?** neben einem Wort erklärt es mit einem Beispiel.
 
 - “Die Familie”: Partner, Kinder, Eltern, Geschwister. Gemeint sind Eltern, Großeltern und Geschwister der verstorbenen Person. Gibt es einen Partner, geben Sie für jedes Kind an: “Von beiden”, “Nur der verstorbenen Person” oder “Nur des überlebenden Ehegatten”.
-- “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen.
+- “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen. Liegt eine davon in einem anderen Land, wählen Sie es unter “Wo sie liegt”.
 - “Güterstand des Paares”: Wählen Sie bei einem Ehepaar, was gemeinsam war. In Deutschland macht es keinen Unterschied, ob etwas vor oder nach der Hochzeit gekauft wurde: Es zählt, wem es gehört.
 - Für Spanien wählen Sie “Region des gewöhnlichen Aufenthalts der verstorbenen Person” und “Erbregeln”.
 - “Einzelnen Gegenstand hinzufügen”: ein Auto, ein Bild oder Firmenanteile, jeweils mit eigenem Erben. “Police hinzufügen”: eine Lebensversicherung mit der benannten Person. Sie gehört meist nicht zum Nachlass.
@@ -41,6 +41,7 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - Die **Grafik** oben zeigt, was jeder bekommt, auch ein Freund, eine gemeinnützige Organisation oder der Staat. Sie bleibt beim Scrollen sichtbar, sodass Sie die Wirkung jeder Änderung sofort sehen. Mit × blenden Sie sie aus. Ein roter Rahmen zeigt, wer weniger als den Pflichtteil bekommt.
 - Jeder **Balken** zeigt, was eine Person bekommt. Die Kerbe markiert den Pflichtteil.
 - “Geschätzte Steuern” gibt eine ungefähre Vorstellung der Steuer für jede Person. Steht dort “nicht berechnet: Information fehlt”, haben wir keine verlässliche Regel oder keinen Steuersatz gefunden, und die App erfindet nichts. Öffnen Sie “Wie diese Steuer berechnet wird” unter einem Namen, um jeden Schritt zu sehen: den besteuerten Wert, den Freibetrag, die Sätze und die Seite, von der sie stammen.
+- “Immobilien in einem anderen Land” erscheint unter den Steuern, wenn ein Haus oder Grundstück im Ausland liegt. Sie sehen die Steuer dort, was das Wohnsitzland dafür abzieht und die Summe aller Länder. Konten und Aktien im Ausland sind nicht erfasst.
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
 Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
@@ -63,6 +64,8 @@ Unten auf der Kopie stehen das Datum, die Version der App und ihre Adresse, dazu
 
 Jeder, der die Datei öffnet, kann sie lesen.
 
+Sie können sie auch als Text schicken. Drücken Sie “Als Code kopieren” neben der Familie und dann “Code erstellen und kopieren”. Fügen Sie ihn auf dem anderen Gerät unter “Hat Ihnen jemand ein Profil geschickt?” ein und drücken Sie “Profil laden”. Vorher können Sie ein Passwort wählen: Dann lässt sich der Code nur damit öffnen. Die App speichert es nicht. Wird es vergessen, kann niemand den Code öffnen. Schicken Sie beides nicht zusammen. Ohne Passwort kann jeder, der den Code hat, ihn lesen.
+
 ## 7. Installieren und ohne Internet benutzen
 
 Öffnen Sie die [App](https://giopas.github.io/inheritance-calculator-tool/) einmal mit Verbindung. Danach öffnet sie sich auch ohne Internet. Diese Schritte stehen auch unten auf der ersten Seite:
@@ -76,6 +79,10 @@ Auf iPhone, iPad oder Mac sieht die installierte App die in Safari gespeicherten
 Wenn es eine neue Version gibt, erscheint eine Meldung, sobald Sie die App das nächste Mal mit Verbindung öffnen. Drücken Sie “Jetzt aktualisieren”, um zu wechseln, oder “Später”, um weiterzumachen. Gespeicherte Familien bleiben erhalten. Nach dem Aktualisieren sagt die App einmal, welche Version Sie haben. Die Version steht auch auf der ersten Seite. Im privaten Modus gehen Ihre Eingaben beim Aktualisieren verloren. Sie können auch unten auf der ersten Seite “Nach neuer Version suchen” drücken.
 
 Bei bestehender Verbindung fragt der Browser an der Adresse der App nach, ob es eine neue Version gibt. Ihre Eingaben werden nicht gesendet.
+
+## 8. Die App weiterempfehlen
+
+Drücken Sie “App teilen”, auf der ersten Seite oder unter den Ergebnissen. Ihr Telefon fragt, womit Sie sie schicken möchten, zum Beispiel mit WhatsApp. Verschickt werden der Link und eine kurze Beschreibung in Ihrer Sprache, aber nichts von Ihren Eingaben.
 
 ## Wenn etwas nicht stimmt
 

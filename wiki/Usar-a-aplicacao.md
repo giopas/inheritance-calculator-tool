@@ -26,7 +26,7 @@ Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A pá
 Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o formulário. Carregue no título de uma parte para a abrir ou fechar: uma parte fechada mostra em poucas palavras o que contém. O botão **?** ao lado de uma palavra explica-a com um exemplo.
 
 - “A família”: o parceiro, os filhos, os pais, os irmãos. Os pais, avós e irmãos são os do falecido. Se há um parceiro, indique para cada filho: “Dos dois”, “Só do falecido” ou “Só do cônjuge sobrevivo”.
-- “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra.
+- “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra. Se algum deles fica noutro país, escolha-o em “Onde fica”.
 - “Regime de bens do casal”: para um casal casado, escolha o que era comum. Onde faz diferença, a aplicação pergunta se cada bem foi comprado antes ou depois do casamento. Se não tem a certeza, deixe “Indico só a parte do falecido” e escreva só o que era do falecido.
 - Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
 - “Adicionar um bem concreto”: um carro, um quadro ou quotas de uma empresa, cada um com o seu herdeiro. “Adicionar uma apólice”: um seguro de vida, com a pessoa indicada. Em geral fica fora da herança.
@@ -41,6 +41,7 @@ Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o 
 - O **gráfico** em cima mostra o que cada um recebe, também um amigo, uma instituição ou o Estado. Fica à vista enquanto percorre a página, e assim vê logo o efeito de cada alteração. O × esconde-o. Uma moldura vermelha marca quem recebe menos do que a lei protege.
 - Cada **barra** mostra o que uma pessoa recebe. O entalhe marca a parte que a lei protege.
 - “Impostos estimados” dá uma ideia do imposto de cada um. Se ler “não calculado: falta informação”, não encontrámos uma regra ou uma taxa fiável, e a aplicação não a inventa. Abra “Como se calcula este imposto” por baixo de um nome para ver cada passo: o valor sujeito a imposto, a parte isenta, as taxas e a página de onde vêm.
+- “Imóveis noutro país” aparece por baixo dos impostos quando uma casa ou um terreno fica no estrangeiro. Lê o imposto nesse país, o que o país de residência deduz e o total de todos os países. As contas e ações no estrangeiro não estão incluídas.
 - “Porquê este resultado” indica a regra, com uma ligação quando existe.
 
 Mais abaixo pode comparar “A mesma família segundo oito leis”. No telefone, “Voltar ao formulário”, no fundo do ecrã, leva-o ao último campo que usou.
@@ -63,6 +64,8 @@ No fim da cópia estão a data, a versão da aplicação e o seu endereço, com 
 
 Quem abrir o ficheiro pode lê-lo.
 
+Também a pode enviar como texto. Carregue em “Copiar como código” ao lado da família e depois em “Criar e copiar o código”. No outro dispositivo, cole-o em “Alguém lhe enviou um perfil?” e carregue em “Carregar o perfil”. Antes pode escolher uma palavra-passe: o código só abre com ela. A aplicação não a guarda, por isso, se for esquecida, ninguém pode abrir o código. Não envie os dois juntos. Sem palavra-passe, qualquer pessoa que tenha o código pode lê-lo.
+
 ## 7. Instale-a e use-a sem internet
 
 Abra a [aplicação](https://giopas.github.io/inheritance-calculator-tool/) uma vez com ligação. A partir daí também abre sem internet. Estes passos estão também no fim da primeira página:
@@ -76,6 +79,10 @@ Num iPhone, iPad ou Mac, a aplicação instalada não vê as famílias guardadas
 Quando sai uma nova versão, aparece uma mensagem na próxima vez que abrir a aplicação com ligação. Carregue em “Atualizar agora” para mudar, ou em “Mais tarde” para continuar o que estava a fazer. As famílias guardadas ficam. Depois de atualizar, a aplicação diz-lhe uma vez que versão tem. A versão também está escrita na primeira página. Em modo privado, o que escreveu perde-se ao atualizar. Também pode carregar em “Procurar uma nova versão” no fim da primeira página.
 
 Quando há ligação, o navegador pergunta ao endereço da aplicação se há uma nova versão. Nada do que escreveu é enviado.
+
+## 8. Dê a conhecer a aplicação
+
+Carregue em “Partilhar a aplicação”, na primeira página ou no fim dos resultados. O telemóvel pergunta como a enviar, por exemplo com o WhatsApp. São enviados o link e uma breve descrição na sua língua, e nada do que introduziu.
 
 ## Se algo não bate certo
 

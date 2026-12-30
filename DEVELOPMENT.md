@@ -30,6 +30,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 |---|---|
 | `src/engine.js` | The rules of Italy, Luxembourg, France, England and Wales and Ireland, and what all laws share. Pure functions, no access to the page. |
 | `src/law-de.js`, `src/law-pt.js`, `src/law-es.js` | The rules of Germany, Portugal and Spain. |
+| `src/abroad.js` | Homes and land in a second country: the tax there and what the country of residence takes off. |
 | `src/law-es-tables.js` | The tax of each Spanish region. |
 | `src/ui.js`, `src/page.html` | The page. |
 | `src/pwa.js`, `src/sw.js`, `src/icons/` | Only at the web address: installing the app, the copy kept on the device, new versions. `tools/icons.py` draws the icons. |
@@ -50,6 +51,18 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 6. **All six languages in the same commit.** Code, comments and source sentences are in English; the other five languages live in `src/i18n.json`. The page starts in the language of the browser, else in the one the time zone suggests, else in English. Choosing a country never changes the language. Names of legal institutions and citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.
 8. The version lives in `package.json`, and nowhere else. `config.checked` is the date the sources were last read.
+
+## Property in a second country
+
+`src/abroad.js` works only from `at`, the country chosen for a property. No `at` means the country of residence.
+
+1. **The tax there.** Each person's part of the property, before debts, goes through the tax of that country as if it were the whole estate. Germany reduces the tax-free amount in proportion (§ 16(2) ErbStG). France uses the average rate of the whole estate when the deceased lived in Spain (treaty of 1963).
+2. **What the country of residence takes off.** For each person: the smaller of the tax paid there and its own tax multiplied by the part of the property in what the person receives, both before debts. This is the calculation of the French form 2740, and the principle is the same in Italy, Germany, Spain, the United Kingdom and Ireland. Spain takes it off before the discount of the region. Between France and Spain the property is left out instead. Luxembourg and Portugal never tax it.
+3. **What is missing is not a figure.** If the tax there is unknown for a person, so is what comes off.
+
+## The code of a profile
+
+`ICT1.` is the exported file, made smaller and written as text. `ICT0.` is the same without making it smaller, for older browsers. `ICT2.` is one of the two, locked with AES-GCM and a key made from the password with PBKDF2-SHA-256, 600,000 rounds. What comes out goes through `clean()` like a file. The app never keeps the password. A change of format needs a new number, and the old ones must still open.
 
 ## Testing
 

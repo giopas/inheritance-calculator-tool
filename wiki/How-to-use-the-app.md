@@ -24,7 +24,7 @@ There are exceptions: see [[Which law applies|Which-law-applies]]. The page keep
 Choose a family under “Start from an example” and change it, or fill in the form. Press the title of a part to open or close it: a closed part shows in a few words what it holds. A **?** button next to a word explains it with an example. The same explanations are in [[Definitions]].
 
 - “The family”: the partner, children, parents, brothers and sisters. Parents, grandparents and siblings are those of the person who died. If there is a partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
-- “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains.
+- “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains. If one of them is in another country, choose it under “Where it is”.
 - “Property regime of the couple”: for a married couple, choose what the couple shared. Where it matters, the app then asks whether each thing was bought before or after the wedding. If you are not sure, leave “I enter only the deceased's part” and write only what belonged to the deceased.
 - For Spain, choose “Region of habitual residence of the deceased” and “Inheritance rules”.
 - “Add a single item”: a car, a painting or company shares, each with its own heir. “Add a policy”: life insurance, with the person named in it. It usually stays outside the estate.
@@ -39,6 +39,7 @@ Choose a family under “Start from an example” and change it, or fill in the 
 - The **chart** at the top shows what each person receives, also a friend, a charity or the State. It stays in sight while you scroll, so you see at once what a change does. The × hides it. A red frame marks someone who gets less than the law protects.
 - Each **bar** shows what a person receives. The notch marks the part the law protects.
 - “Estimated taxes” gives a rough idea of the tax for each person. If you read “not calculated: information missing”, we did not find a reliable rule or rate, and the app does not invent one. Open “How this tax is worked out” under a name to see every step: the taxed value, the tax-free amount, the rates and the page they come from.
+- “Property in another country” appears under the taxes when a home or land is abroad. You read the tax there, what the country of residence takes off for it, and the total of all the countries. Accounts and shares abroad are not covered.
 - “Why this result” names the rule behind it, with a link when there is one.
 
 Lower on the page you can compare “The same family under eight laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
@@ -61,6 +62,8 @@ At the foot of the copy you find the date, the version of the app and its addres
 
 Anyone who opens the file can read it.
 
+You can also send it as a text. Press “Copy as a code” next to the family, then “Create and copy the code”. On the other device, paste it under “Has someone sent you a profile?” and press “Load the profile”. You can choose a password first: the code then opens only with it. The app does not keep the password, so if it is forgotten no one can open the code. Do not send the two together. Without a password, anyone who has the code can read it.
+
 ## 7. Install it, and use it without internet
 
 Open the [app](https://giopas.github.io/inheritance-calculator-tool/) once with a connection. From then on it also opens without internet. At the bottom of the first page you find these steps too:
@@ -74,6 +77,10 @@ On an iPhone, iPad or Mac, the installed app does not see the families saved in 
 When a new version is out, a message appears the next time you open the app with a connection. Press “Update now” to change to it, or “Later” to go on with what you were doing. Saved families stay. After the update, the app tells you once which version you have. The version is also written on the first page. In private mode, what you entered is lost when you update. You can also press “Check for a new version” at the bottom of the first page.
 
 When there is a connection, the browser asks this app's own address whether a new version is out. Nothing you entered is sent.
+
+## 8. Tell someone about the app
+
+Press “Share the app”, on the first page or at the bottom of the results. Your phone asks how to send it, for example with WhatsApp. It sends the link and a short description in your language, and nothing you entered.
 
 ## If something looks wrong
 
