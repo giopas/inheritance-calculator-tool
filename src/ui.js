@@ -445,7 +445,10 @@ function setLang(l){lang=LOC[l]?l:'en';document.documentElement.lang=lang;for(co
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
  if(document.body.classList.contains('starting')){plist();warn('')}else{all();who()}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
-const boot=d=>{setLang(d?.lang||(navigator.language||'en').slice(0,2).toLowerCase());try{const o=localStorage.getItem(OLD_PK);if(o&&!localStorage.getItem(PK))localStorage.setItem(PK,o);localStorage.removeItem(OLD_PK);localStorage.removeItem('eredita-lingua')}catch{}try{const old=localStorage.getItem(KEY);if(old){const c=clean(JSON.parse(old));if(!c||add(free(_('My data')),c).ok)localStorage.removeItem(KEY)}}catch{}
+// the first language: one the browser asks for, if the app has it. Otherwise the clock setting of the device hints at the country (nothing is asked or sent). Otherwise English
+const NEAR={it:'Europe/Rome Europe/Vatican Europe/San_Marino',fr:'Europe/Luxembourg Europe/Paris Europe/Monaco Europe/Brussels',de:'Europe/Berlin Europe/Busingen Europe/Vienna Europe/Vaduz Europe/Zurich',es:'Europe/Madrid Africa/Ceuta Atlantic/Canary',pt:'Europe/Lisbon Atlantic/Madeira Atlantic/Azores America/Sao_Paulo'};
+const first=()=>{const l=(navigator.languages?.length?navigator.languages:[navigator.language||'']).map(x=>x.slice(0,2).toLowerCase()).find(x=>LOC[x]);if(l)return l;let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch{}return Object.keys(NEAR).find(k=>NEAR[k].split(' ').includes(z))||'en'};
+const boot=d=>{setLang(d?.lang||first());try{const o=localStorage.getItem(OLD_PK);if(o&&!localStorage.getItem(PK))localStorage.setItem(PK,o);localStorage.removeItem(OLD_PK);localStorage.removeItem('eredita-lingua')}catch{}try{const old=localStorage.getItem(KEY);if(old){const c=clean(JSON.parse(old));if(!c||add(free(_('My data')),c).ok)localStorage.removeItem(KEY)}}catch{}
  if(d?.s&&d.in&&(d.priv||read().some(p=>p.id===d.cur))){load(d.s);priv=!!d.priv;cur=priv?null:d.cur;enter();if(d.lang)setLang(d.lang);return}
  country=d?.country||byHash()||'';show();if(d?.nm)$('pname').value=d.nm};
 addEventListener('hashchange',()=>{const j=byHash();if(!document.body.classList.contains('starting')&&j)setJ(j)});

@@ -53,6 +53,12 @@ class Page(unittest.TestCase):
         pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#home"), "300\u202f000")
         self.assertEqual((self.errors, self.net), ([], []))
 
+    def test_it_starts_in_the_language_of_the_browser_or_of_the_place(self):
+        for locale, zone, lang, words in (("fr-CA", "Europe/Rome", "fr", "Changer de langue"), ("nl-NL", "Europe/Luxembourg", "fr", "Changer de langue"), ("pl-PL", "Europe/Berlin", "de", "Sprache ändern"),
+                ("sv-SE", "Atlantic/Canary", "es", "Cambiar idioma"), ("nl-NL", "Europe/Amsterdam", "en", "Change language"), ("en-US", "Europe/Rome", "en", "Change language"), ("pt-BR", "Europe/Rome", "pt", "Mudar idioma"), ("ja", "Europe/Rome", "it", "Cambia lingua")):
+            ctx = self.browser.new_context(locale=locale, timezone_id=zone, viewport={"width": 360, "height": 780}); pg = ctx.new_page(); pg.goto(URL)
+            self.assertEqual(pg.evaluate("document.documentElement.lang"), lang, (locale, zone)); self.assertIn(words, pg.inner_text("#start .lg")); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 360); ctx.close()
+
     def test_private_mode_writes_nothing(self):
         pg = self.open(); pg.click("#pIT"); pg.click("#ppriv"); pg.fill("#home", "777"); pg.click("#p-kids")
         self.assertEqual(pg.evaluate("JSON.stringify(localStorage)"), "{}")

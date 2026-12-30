@@ -18,6 +18,8 @@ You can install the app on a phone or a computer. It opens without internet, and
 - **Use it without internet.** Open the app once with a connection. After that it opens anywhere, also in airplane mode.
 - **New versions.** When there is a connection, the app checks whether a new version is out. A message appears, and nothing changes until you press “Update now”. A button on the first page checks at once.
 - **Nothing you enter is sent.** The check only asks the app's own address for its latest files.
+- **Easier to change language.** “Change language” now stands above the six languages, on the first page and on the results page.
+- **It starts in your language.** The first page uses the language of your browser. If the app does not have it, the time zone of your device suggests one: French in Luxembourg, for example. Otherwise it starts in English. Nothing is asked and nothing is sent.
 
 ### Good to know
 
