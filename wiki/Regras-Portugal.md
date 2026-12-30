@@ -97,6 +97,10 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 - **Quem vivia na casa**: Conta o dia da morte. Disso dependem alguns direitos e reduções de imposto. Exemplos: a mulher vivia lá sozinha porque o marido estava num lar; o casal tinha-se separado e só ele tinha ficado na casa.
 - **Imóvel**: Qualquer outro edifício ou terreno. Adicione uma linha para cada um, para poder dizer quando foi comprado e quem o recebe. Exemplos: uma casa na praia, uma casa na serra, um apartamento arrendado, uma garagem, um campo.
 - **Dinheiro, investimentos, outros**: Tudo o que não é edifício nem terreno. Exemplos: contas bancárias, ações, fundos, um carro, joias, uma quota numa empresa.
+- **Bens concretos**: Algo que merece a sua própria linha, porque um testamento o deixa a uma pessoa ou porque é tributado de outra forma. Exemplos: um quadro para uma sobrinha, um carro, participações na empresa da família, títulos do Estado. Não os conte outra vez no dinheiro e investimentos.
+- **Uma casa para várias pessoas**: Um testamento pode deixar uma coisa a várias pessoas e dizer quanto cabe a cada uma. Se a coisa já não existir no dia da morte, em regra essa parte do testamento não tem efeito. Exemplo: metade da casa a um filho, 30% a uma filha, 20% a um amigo.
+- **Seguro de vida**: Dinheiro que uma seguradora paga quando alguém morre. Se a apólice indica uma pessoa, o dinheiro vai diretamente para ela e não se divide com a herança. Se não indica ninguém, coloque-a em “Dinheiro, investimentos, outros”. Uma apólice a favor de uma instituição de solidariedade ou entidade pública não é tratada. Exemplo: a apólice indica o parceiro, que recebe 100 000 mesmo sem testamento.
+- **Quando morre também o sobrevivente**: O cônjuge ou parceiro herda agora e mais tarde deixa os mesmos bens, junto com os seus. A aplicação divide essa segunda herança segundo a lei entre os seus próprios filhos. Um filho só de quem morreu primeiro não recebe nada dela. Exemplo: o pai deixa 400 000 à mulher e a dois filhos, a mãe já tem 100 000. Em Itália recebe 133 333, por isso mais tarde deixa 233 333.
 - **Dívidas**: O que o falecido ainda devia. É descontado antes de dividir a herança. Exemplos: o que falta de um crédito à habitação, um empréstimo pessoal, impostos por pagar.
 - **Valor patrimonial tributário**: O valor que as Finanças dão a um imóvel, muitas vezes mais baixo do que o preço de mercado. Onde se usa, o imposto é calculado sobre ele. Exemplo: uma casa que vale 300 000 no mercado pode ter um valor patrimonial de 120 000.
 - **Uso vitalício**: O direito de viver numa casa, ou de receber a renda, durante toda a vida, sem ser dono dela. Quem é dono sem a poder usar tem a nua-propriedade. Exemplo: a mãe continua a viver na casa, que já é dos filhos.
@@ -110,7 +114,8 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 
 | Regra | Onde | Estado da verificação |
 | --- | --- | --- |
-| Lei aplicável | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texto legal |
+| Lei aplicável | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texto legal |
+| A Dinamarca e a Irlanda não participam no Regulamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fonte oficial |
 | Reino Unido: edifícios, terrenos e tudo o resto | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte oficial |
 | A Irlanda está fora do Regulamento da UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte oficial |
 | Irlanda: edifícios, terrenos e tudo o resto | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fonte secundária |
@@ -126,3 +131,5 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 | Forma da doação de um imóvel | [Montepio](https://www.montepio.org/blog/familia/doacao-de-bens-em-vida-como-fazer/) | Fonte secundária |
 | Seguro de vida: sem imposto | [Código do Imposto do Selo, artigo 1.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo1.aspx) | Texto legal |
 | Seguro de vida e parte protegida | [STJ, 17.6.2014, 930/11.4T2AVR.C1.S1](https://jurisprudencia.pt/acordao/127977/) | Texto legal |
+| Estado e autarquias locais: sem imposto | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Texto legal |
+| Código Civil: bens concretos, partes, mortes simultâneas | [Código Civil, artigos 68.º, 1403.º, 2030.º, 2174.º, 2254.º, 2316.º](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis) | Texto legal |

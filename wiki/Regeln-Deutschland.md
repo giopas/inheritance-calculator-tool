@@ -89,7 +89,7 @@ Der ganze Betrag nach Abzug des Freibetrags wird mit dem Satz seiner Stufe beste
 - Bei Halbgeschwistern wird angenommen, dass der gemeinsame Elternteil gestorben ist.
 - Wer als Erwachsener adoptiert wurde, behält die Geburtsfamilie und wird nicht mit der Familie des Adoptierenden verwandt (§ 1770 BGB). Geben Sie solche Personen nicht als Geschwister, Neffe, Nichte oder Enkel durch Adoption an.
 - Eine Schenkung, die ein Pflichtteilsberechtigter selbst bekommen hat, wird auf seinen Anspruch wegen Schenkungen an andere angerechnet, egal wie alt sie ist. So verstehen wir § 2327 BGB.
-- Nicht berechnet: Freibeträge für Hausrat und für Kinder bis 27, Begünstigungen für vermietete Wohnungen und Betriebe, Lebensversicherungen sowie Renten, die den zusätzlichen Freibetrag des Ehegatten von 256.000 € mindern.
+- Nicht berechnet: Freibeträge für Hausrat und für Kinder bis 27, Begünstigungen für vermietete Wohnungen und Betriebe sowie Renten, die den zusätzlichen Freibetrag des Ehegatten von 256.000 € mindern.
 - Erbt der Ehegatte neben Kindern, wäre der Zugewinn aus der Ehe steuerfrei (§ 5 ErbStG): Das wird nicht berechnet, die Steuer des Ehegatten kann also niedriger sein.
 - Beim Familienheim geht die App für Kinder von höchstens 200 Quadratmetern aus.
 
@@ -111,6 +111,10 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 - **Wer im Heim lebte**: Es zählt der Todestag. Davon hängen einige Rechte und Steuerermäßigungen ab. Beispiele: Die Frau lebte dort allein, weil ihr Mann in ein Pflegeheim gezogen war; das Paar hatte sich getrennt und nur er war im Heim geblieben.
 - **Immobilie**: Jedes andere Gebäude oder Grundstück. Legen Sie für jedes eine Zeile an, damit Sie angeben können, wann es gekauft wurde und wer es bekommt. Beispiele: ein Haus am Meer, ein Haus in den Bergen, eine vermietete Wohnung, eine Garage, ein Acker.
 - **Geld, Anlagen, Übriges**: Alles, was kein Gebäude oder Grundstück ist. Beispiele: Bankkonten, Aktien, Fonds, ein Auto, Schmuck, ein Anteil an einer Firma.
+- **Einzelne Gegenstände**: Etwas, das eine eigene Zeile verdient, weil ein Testament es einer Person hinterlässt oder weil es anders besteuert wird. Beispiele: ein Gemälde für eine Nichte, ein Auto, Anteile am Familienunternehmen, Staatsanleihen. Zählen Sie sie nicht noch einmal bei Geld und Anlagen.
+- **Ein Heim für mehrere Personen**: Ein Testament kann eine Sache mehreren Personen hinterlassen und sagen, wie viel jede bekommt. Ist die Sache am Todestag nicht mehr da, hat dieser Teil des Testaments in der Regel keine Wirkung. Beispiel: die Hälfte des Heims an einen Sohn, 30 % an eine Tochter, 20 % an einen Freund.
+- **Lebensversicherung**: Geld, das ein Versicherer zahlt, wenn jemand stirbt. Nennt die Police eine Person, geht das Geld direkt an sie und wird nicht mit dem Nachlass geteilt. Nennt sie niemanden, tragen Sie sie unter „Geld, Anlagen, Übriges“ ein. Eine Police zugunsten einer Hilfsorganisation oder öffentlichen Stelle wird nicht behandelt. Beispiel: Die Police nennt den Partner, der auch ohne Testament 100.000 erhält.
+- **Wenn auch der Überlebende stirbt**: Der Ehegatte oder Partner erbt jetzt und hinterlässt später dasselbe Vermögen zusammen mit dem eigenen. Die App teilt diesen zweiten Nachlass nach dem Gesetz unter den eigenen Kindern dieser Person auf. Ein Kind nur der zuerst verstorbenen Person bekommt daraus nichts. Beispiel: Der Vater hinterlässt 400.000 seiner Frau und zwei Kindern, die Mutter besitzt schon 100.000. In Italien erhält sie 133.333 und hinterlässt später also 233.333.
 - **Schulden**: Was die verstorbene Person noch schuldete. Es wird abgezogen, bevor der Nachlass geteilt wird. Beispiele: der Rest eines Hauskredits, ein Privatkredit, offene Steuern.
 - **Lebenslange Nutzung**: Das Recht, lebenslang in einem Heim zu wohnen oder die Miete zu bekommen, ohne dass es einem gehört. Wem es gehört, ohne es nutzen zu dürfen, der hat das Eigentum ohne Nutzung. Beispiel: Die Mutter wohnt weiter im Heim, das schon den Kindern gehört.
 - **Pflichtteil**: Der Teil des Nachlasses, den das Gesetz engen Angehörigen sichert, egal was im Testament steht. Nicht jedes Land kennt ihn. Beispiel: Ein Vater hinterlässt alles einem Freund. In den meisten Ländern können seine Kinder trotzdem ihren Teil verlangen.
@@ -123,7 +127,9 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 
 | Regel | Wo | Stand der Prüfung |
 | --- | --- | --- |
-| Anwendbares Recht | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Gesetzestext |
+| Anwendbares Recht | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Gesetzestext |
+| Dänemark und Irland nehmen an der Verordnung nicht teil | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Amtliche Quelle |
+| Das zusätzliche Viertel des Ehegatten gehört zum Erbrecht | [CJEU, C-558/16 (Mahnkopf)](https://www.iww.de/ee/gesetzliche-und-gewillkuerte-erbfolge/gesetzliches-ehegattenerbrecht-gehoert-1371-abs1-bgb-zum-gueter-oder-zum-erbrecht-das-machtwort-des-eugh-f114137) | Zweitquelle |
 | Vereinigtes Königreich: Gebäude, Land und alles andere | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Amtliche Quelle |
 | Irland steht außerhalb der EU-Verordnung | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Amtliche Quelle |
 | Irland: Gebäude, Land und alles andere | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Zweitquelle |
@@ -189,3 +195,5 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 | Der Vermächtnisnehmer hat einen Anspruch gegen die Erben | [BGB, § 2174](https://www.gesetze-im-internet.de/bgb/__2174.html) | Gesetzestext |
 | Gemeinschaftliches Testament der Ehegatten | [BGB, § 2269](https://www.gesetze-im-internet.de/bgb/__2269.html) | Gesetzestext |
 | Gemeinschaftliches Testament und verlorener Freibetrag | [Finanztip](https://www.finanztip.de/erbschaftsteuer-berliner-testament/) | Zweitquelle |
+| Staat und Gemeinden, Hausrat: keine Steuer | [ErbStG, § 13](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | Gesetzestext |
+| Zwei Todesfälle innerhalb von zehn Jahren | [ErbStG, § 27](https://www.gesetze-im-internet.de/erbstg_1974/__27.html) | Gesetzestext |

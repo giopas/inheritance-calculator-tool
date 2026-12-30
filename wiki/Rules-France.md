@@ -113,7 +113,7 @@ As a part of the full value, by age of the person who has the use.
 - A child adopted by simple adoption (adoption simple) is taxed here like the others. That is right in some cases only, for example for the spouse's child or someone looked after for at least 5 years as a minor. Otherwise the tax can be as high as for unrelated people.
 - If a will leaves the spouse more outright than the law gives, children from another relationship can ask that the spouse has only the use for life of their part (art. 1098): this is not calculated.
 - For a gift of the bare ownership, the app takes it that the use for life ended with the giver. If it goes on for the spouse, we did not find how to count the gift: this information is missing.
-- Each property can go to one person as a whole. Companies and life insurance are not handled.
+- What a will leaves to a town is counted as not taxed: this is true if it is not used for a business.
 - With no children or parents, half of the assets inherited or received from the parents goes back to the siblings (art. 757-3): this is not calculated.
 - If only one parent is alive and there are no siblings, grandparents on the other side may get half: this is not calculated.
 - For nephews and nieces who inherit by law, the sibling's tax-free amount is used, divided among them.
@@ -133,6 +133,10 @@ The same explanations open in the app with the “?” buttons.
 - **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
+- **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
+- **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later, together with their own. The app divides that second estate by law among their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children, and she already owns 100,000. In Italy she receives 133,333, so she later leaves 233,333.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
 - **Use for life**: The right to live in a home, or to receive its rent, for as long as one lives, without owning it. The person who owns it without being able to use it has the bare ownership. Example: the mother goes on living in the home, which already belongs to the children.
 - **Protected share**: The part of the estate that the law keeps for close family, whatever the will says. Not every country has one. Example: a father leaves everything to a friend. In most countries his children can still claim their part.
@@ -145,7 +149,8 @@ The same explanations open in the app with the “?” buttons.
 
 | Rule | Where | State of the check |
 | --- | --- | --- |
-| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
 | Shares with children | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Official source |
 | Shares without children | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Official source |
 | Protected share of children and spouse | [Service Public, F2529; Code civil, art. 913 et 914-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) | Official source |
@@ -182,3 +187,5 @@ The same explanations open in the app with the “?” buttons.
 | State, towns and public bodies: no tax | [BOFiP; CGI, art. 794, 795 et 1040](https://bofip.impots.gouv.fr/bofip/3366-PGP.html/identifiant%3DBOI-ENR-DMTG-10-20-20-20220614) | Official source |
 | One thing left by will | [Code civil, art. 1024](https://www.justifit.fr/b/guides/droit-famille/legs-particulier/) | Secondary source |
 | Two people who die together | [Code civil, art. 725-1](https://gdroit.fr/droit-des-successions/les-regles-de-devolution-successorale-en-cas-de-deces-simultanes-ou-la-situation-des-comourants/) | Secondary source |
+| Life insurance in the 2027 budget (not yet promulgated) | [Senturio, 28.12.2026](https://www.senturio.fr/post/assurance-vie-transmission-budget-2027) | Secondary source |
+| Gifts of money in 2027 (not yet promulgated) | [Maxcompta, 19.12.2026](https://www.maxcompta.com/blogs/investissement/budget-2027-adopte-epargne-placements-fiscalite) | Secondary source |

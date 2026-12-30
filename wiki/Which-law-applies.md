@@ -4,12 +4,14 @@
 EU Regulation 650/2012 decides in Italy, Luxembourg, France, Germany, Spain and Portugal. The United Kingdom and Ireland do not apply it.
 
 1. **Normally, the country of habitual residence of the deceased**, that is where they normally lived when they died. The place of death does not count, for example a hospital or a holiday abroad. It covers all the assets, wherever they are.
-2. **A person can choose** the law of a country whose nationality they hold. The choice must be written in the will.
+2. **A person can choose** the law of a country whose nationality they hold. The choice must be written in the will. The app then divides the estate by the chosen law and works out the tax of the country of habitual residence.
 3. **The British and Irish case.** An English or an Irish court applies to a building or land the law of the country where it is, and to everything else the law of the person's permanent home (domicile).
 4. **French assets.** If English law applies and there are assets in France, children who were left out can ask there for the share French law protects (art. 913).
 5. **Inside Spain.** Spain has several sets of rules. Which one applies depends on the person's regional civil status (vecindad civil), not only on where they lived.
+6. **Another country.** The person may live in a country that is not in the app, or choose its law. Then the app shows no shares, because it does not know that law. The rules of a country outside the Regulation can also send the case back to a country in the app (art. 34). Denmark and Ireland are in the EU but do not take part in the Regulation.
+7. **What stays open.** If the chosen law gives someone the use of assets for life, the tax of the other country leaves it out. In Luxembourg the share set by law is exempt, and we did not find which law that means: where it matters, no figure is shown.
 
-Source: [EU Regulation 650/2012, articles 21 and 22](https://www.legislation.gov.uk/eur/2012/650/chapter/III).
+Source: [EU Regulation 650/2012, articles 20 to 22 and 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III).
 
 ## Taxes follow their own rules
 

@@ -1,5 +1,5 @@
 // The cases added in 0.4.1, each with a figure worked out by hand. The families are invented
-import test from 'node:test';import assert from 'node:assert/strict';import {calc,tax,BASE} from './helpers.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {calc,tax,second,BASE} from './helpers.mjs';
 const run=(o,J)=>{const s={...structuredClone(BASE),mov:0,...o},c=calc(s,J);return{s,c,t:tax(s,J,c,c.est)}},is=(a,b,w)=>assert.ok(Math.abs(a-b)<1,`${w||''} ${a} is not ${b}`);
 test('Ireland: exempt home, 3,000 a year, gifts from others in the group',()=>{
  const n={kids:1,home:6e5,mov:2e5};is(run(n,'IE').t.th,125400);is(run({...n,px:{F1:{h:true}}},'IE').t.th,0);
@@ -22,3 +22,28 @@ test('France and Luxembourg: the marriage contract gives everything to the survi
  assert.equal(run({part:'spouse',kids:2,mov:3e5,reg:'all'},'IT').c.all,null)});
 test('who lived in the home changes the rights of the spouse and the French discount',()=>{const o={part:'spouse',kids:1,home:1e6,opt:'part'},fr=l=>run({...o,liv:l},'FR').t.th;assert.ok(fr('both')<fr('alone'));is(fr('alone'),fr('sp'));
  const r=(J,l)=>run({...o,opt:'usu',liv:l},J).c.rights.map(x=>x.t||x).join(' ');assert.match(r('IT','both'),/also has the right/);assert.match(r('IT','alone'),/probably/);assert.match(r('IT','else'),/no right to live/);assert.match(r('FR','else'),/Here it was not/);assert.match(r('LU','both'),/use the home for life/);assert.doesNotMatch(r('LU','else'),/^The spouse can use the home/)});
+test('a home split between several people, and single items',()=>{const o={kids:2,sib:0,ds:[1],home:3e5,mov:1e5,items:[{k:'ob',v:1e4,w:'post',to:'Z0.1'}],hasW:true,aH:'*',aS:{F1:50,F2:30,T:20},will:{F1:50,F2:50}},{c}=run(o,'IT');
+ is(c.est.F1,15e4+5e4);is(c.est.F2,9e4+5e4);is(c.est.T,6e4);is(c.est['Z0.1'],1e4);is(c.net,41e4);
+ is(run({...o,aS:{F1:50}},'IT').c.est.F2,5e4+75e3,'the rest of the home follows the percentages');is(run({...o,aS:{F1:100,F2:100}},'IT').c.est.F1,15e4+5e4,'more than 100 is scaled down')});
+test('Italy: a car and government bonds count for the shares, not for the tax',()=>{const o={part:'none',hasW:true,will:{T:100}};is(run({...o,mov:1e5,items:[{k:'car',v:2e4,to:''},{k:'gov',v:3e4,to:''},{k:'ob',v:1e4,to:''}]},'IT').t.th,11e4*.08);
+ const r=run({...o,mov:1e5,items:[{k:'car',v:2e4,to:'T'}]},'IT');is(r.c.est.T,12e4);is(r.t.th,8000);is(run({...o,mov:1e5,items:[{k:'car',v:2e4,to:'T'}]},'FR').t.th,(12e4-1594)*.6)});
+test('the State or a town in a will',()=>{const o={mov:3e5,hasW:true,will:{M:66.6667,T:33.3333}};const a=run(o,'IT').t;is(a.heir.M,0);is(a.heir.T,8000);for(const J of['FR','DE','ES','PT','GB','IE'])is(run(o,J).t.heir.M,0,J);is(run(o,'LU').t.heir.M,8000);
+ // in England it does not count towards the 10% that lowers the rate
+ is(run({mov:1e6,hasW:true,will:{M:50,T:50}},'GB').t.th,175e3*.4);is(run({mov:1e6,hasW:true,will:{E:50,T:50}},'GB').t.th,175e3*.36);
+ is(run({home:2e5,hasW:true,aH:'M',will:{T:100}},'IT').t.imm,0)});
+test('life insurance stays outside the estate and is taxed on its own rules',()=>{const p=(to,val,o={})=>({ins:[{to,val,...o}]});
+ for(const J of['IT','LU','FR','DE','ES','PT','GB','IE'])assert.deepEqual(run({kids:2,mov:1e5,...p('T',5e5)},J).c.est,run({kids:2,mov:1e5},J).c.est);
+ is(run({kids:1,...p('F1',4e5)},'FR').t.tl,49500);is(run({part:'p3',...p('P',4e5)},'FR').t.tl,0);is(run(p('T',152500+7e5+1e5),'FR').t.tl,14e4+31250);
+ is(run(p('T',9e4,{o70:true,prem:5e4}),'FR').t.th,(19500-1594)*.6,'premiums after 70');
+ is(run({part:'p3',...p('P',3e5)},'IE').t.th,91740);is(run({kids:1,...p('F1',5e5)},'DE').t.th,11000);for(const J of['IT','PT','GB']){const t=run(p('T',5e5),J).t;is(t.th+t.tl+t.td,0,J)}
+ assert.ok('lT' in run(p('T',5e5),'ES').t.na)});
+test('two deaths in a row',()=>{const go=(o,J)=>{const r=run({two:true,...o},J);return second(r.s,J,r.c,r.c.est,r.t)};
+ const w=go({part:'spouse',kids:2,mov:4e5,own2:1e5},'IT');is(w.total,233333);is(w.who.F1,116667);
+ // a child only of the first to die gets nothing from the second, a child only of the survivor does
+ const m=go({part:'spouse',kids:3,ori:['b','d','s'],mov:4e5},'IT');assert.deepEqual(Object.keys(m.who),['F1','F3']);is(m.who.F1,m.total/2);
+ // half of what was shared is the survivor's already, and the use for life ends
+ is(go({part:'spouse',kids:2,home:3e5,reg:'com',wh:'post'},'FR').total,15e4);is(go({part:'spouse',kids:2,home:5e5,mov:3e5,reg:'all'},'FR').tax,2*58194);
+ // England: what the first spouse did not use of the thresholds passes on
+ is(go({part:'spouse',kids:1,home:4e5,mov:6e5,hasW:true,will:{C:100}},'GB').tax,0);is(go({part:'spouse',kids:1,mov:1e6,hasW:true,will:{C:100}},'GB').tax,(1e6-65e4)*.4);is(go({part:'spouse',kids:1,mov:1e6,hasW:true,will:{F1:32.5,C:67.5}},'GB').tax,(675e3-325e3)*.4);
+ // Ireland: a child has one tax-free amount for both parents
+ is(go({part:'spouse',kids:1,mov:9e5},'IE').tax,(9e5-42e4)*.33);assert.equal(go({kids:1,mov:1e5},'IT'),null);assert.equal(go({part:'spouse',mov:1e5},'IT').heirs,false)});

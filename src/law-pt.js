@@ -15,7 +15,7 @@ function reservePT(P){const g=groups(P),r={},n=stirps(g.ch),sp=g.sp.length,asc=g
  else if(asc.length){part(g.pa.length?1/2:1/3);w=g.pa.length?'Protected share (legítima) of the parents: 1/2 (art. 2161 Civil Code).':'Protected share (legítima) of the grandparents: 1/3 (art. 2161 Civil Code).'}
  else w='Nobody has a protected share here: a will can leave everything to anyone. Siblings are never protected.';
  return{r,why:w}}
-const PT_FREE=['spouse','p3','child','gchild','parent','grand','char'];
+const PT_FREE=['spouse','p3','child','gchild','parent','grand','char','pub'];
 function taxPT(s,c,amt,o){const rt=ratios(c,(s.chome||s.home)*c.k,c.pr.reduce((a,x)=>a+x.cad,0),true),free=i=>PT_FREE.includes(c.by[i].kind),step=i=>/step/.test(c.by[i].kind),NA='Portugal: no official text says whether the child of a spouse or partner is exempt. The law names only the spouse, the partner, descendants, parents and grandparents, so the tax is probably 10%.';
  for(const i in amt)if(amt[i]>0){if(step(i)){o.na[i]=NA;continue}o.heir[i]=free(i)?0:amt[i]*rt(i)*.1;const h=noter(o,i),v=amt[i]*rt(i);h('v','What this person receives',amt[i]);if(free(i))nil(h);else{h('v','Homes and land count at their cadastral value',v-amt[i]);taxed(h,v);line(h,v,.1)}}
- c.dons.forEach(d=>{const i=d.to;if(step(i)){o.na['g'+i]=NA;return}const h=noter(o,'g'+i),land=d.imm&&i!=='E';o.don[i]=(o.don[i]||0)+d.val*((free(i)?0:.1)+(land?.008:0));if(free(i)){if(!land)nil(h)}else line(h,d.val,.1);if(land)line(h,d.val,.008)})}
+ c.dons.forEach(d=>{const i=d.to;if(step(i)){o.na['g'+i]=NA;return}const h=noter(o,'g'+i),land=d.imm&&!PUB.includes(c.by[i].kind);o.don[i]=(o.don[i]||0)+d.val*((free(i)?0:.1)+(land?.008:0));if(free(i)){if(!land)nil(h)}else line(h,d.val,.1);if(land)line(h,d.val,.008)})}

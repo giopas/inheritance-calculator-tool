@@ -59,7 +59,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 
 ### What the use for life and the bare ownership are worth
 
-The tax office works out both values from the age of the person who has the use: the older they are, the less the use is worth. The official numbers change with the legal interest rate, which goes from 1.6% to 3.4% on 1 January 2027. The percentages stay the same: number times rate (at least 2.5%). If the person who died had only the use for life of a property, leave it out, because it ends at death. If they had only the bare ownership, enter its value from this table.
+The tax office works out both values from the age of the person who has the use: the older they are, the less the use is worth. If the person who died had only the use for life of a property, leave it out, because it ends at death. If they had only the bare ownership, add the property and tick the box for it: the app works out the value. The official numbers change with the legal interest rate, which goes from 1.6% to 3.4% on 1 January 2027. The percentages stay the same: number times rate (at least 2.5%).
 
 Example: for a home worth €200,000 and a person aged 70, the use for life is worth €80,000 and the bare ownership €120,000.
 
@@ -99,9 +99,9 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 ## What the app leaves out
 
 - Someone adopted as an adult inherits from the person who adopted them, but not from that person's relatives (art. 567 Civil Code). Do not enter them as a sibling, niece or nephew, or grandchild through adoption.
-- Each property can go to one person as a whole, not in parts. Use for life left by will, trusts and life insurance are not calculated.
+- Not calculated: trusts, and a use for life left by will on anything other than the home.
 - A charity is counted as paying no tax. This is true only for recognised bodies.
-- Not calculated: tax-free government bonds, and business reliefs.
+- Cars and government bonds are not taxed: enter them as single items. The relief for company shares is explained but not calculated.
 - A separated spouse whom a court held responsible for the separation does not inherit: choose "Nobody". They may only get a regular payment, if they were already receiving support.
 - Past gifts are treated as an advance only when there is no will.
 - For a gift whose use for life goes on for the spouse, and for the use of a home left by will, the value follows the tax table by age: no ruling sets a method. The right only to live in a home (abitazione), left by will, is not calculated: we found no source on how to compare it with the free part.
@@ -120,6 +120,10 @@ The same explanations open in the app with the “?” buttons.
 - **Severe disability**: For someone whose disability is recognised as severe under art. 3, paragraph 3, of Law 104/1992, the tax starts above €1,500,000. This replaces the usual tax-free amount. Paragraph 1 is not enough. Example: a son with this recognition inherits 1,700,000 and pays 4% on 200,000.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
+- **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
+- **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later, together with their own. The app divides that second estate by law among their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children, and she already owns 100,000. In Italy she receives 133,333, so she later leaves 233,333.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
 - **Cadastral value**: The value the tax office gives to a building, often lower than the market price. Where it is used, the tax is worked out on this value. Example: a home worth 300,000 on the market can have a cadastral value of 120,000.
 - **First-home relief**: A lower tax on the transfer of a home, for an heir who makes it their main home and does not already own one bought with the same relief. Example: a daughter who rents inherits the flat and moves in.
@@ -162,7 +166,9 @@ The same explanations open in the app with the “?” buttons.
 | Children of the spouse alone | [Codice civile, artt. 536 e 565](https://www.laleggepertutti.it/468092_eredita-i-figliastri-uguali-ai-figli) | Secondary source |
 | Children of the spouse alone: tax | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Secondary source |
 | Adopted children | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Legal text |
-| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
+| Italy taxes only what is in Italy when the person lived abroad | [D.Lgs. 346/1990, art. 2](https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/) | Secondary source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
@@ -181,3 +187,4 @@ The same explanations open in the app with the “?” buttons.
 | Shares of something owned together | [Codice civile, art. 1101](https://www.brocardi.it/codice-civile/libro-terzo/titolo-vii/capo-i/art1101.html) | Legal text |
 | Two people who die together | [Codice civile, art. 4](https://brocardi.it/codice-civile/libro-primo/titolo-i/art4.html) | Legal text |
 | Right to live in the home when the couple had separated | [Cass. 22566/2023](https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/) | Secondary source |
+| A use for life ends with the person | [Codice civile, art. 979](https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html) | Legal text |

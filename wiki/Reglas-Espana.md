@@ -439,6 +439,10 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 - **Quién vivía en la vivienda**: Cuenta el día del fallecimiento. De ello dependen algunos derechos y reducciones de impuestos. Ejemplos: la mujer vivía allí sola porque su marido estaba en una residencia; la pareja se había separado y solo él se había quedado en la vivienda.
 - **Inmueble**: Cualquier otro edificio o terreno. Añade una línea para cada uno, así puedes decir cuándo se compró y quién lo recibe. Ejemplos: una casa en la playa, una casa en la montaña, un piso alquilado, un garaje, un campo.
 - **Dinero, inversiones, otros**: Todo lo que no es un edificio ni un terreno. Ejemplos: cuentas bancarias, acciones, fondos, un coche, joyas, una participación en una empresa.
+- **Bienes concretos**: Algo que merece su propia línea, porque un testamento lo deja a una persona o porque paga impuesto de otra manera. Ejemplos: un cuadro para una sobrina, un coche, participaciones en la empresa familiar, títulos del Estado. No los cuentes otra vez con el dinero y las inversiones.
+- **Una vivienda para varias personas**: Un testamento puede dejar una cosa a varias personas y decir cuánto recibe cada una. Si la cosa ya no está el día del fallecimiento, normalmente esa parte del testamento no tiene efecto. Ejemplo: la mitad de la vivienda a un hijo, el 30 % a una hija, el 20 % a un amigo.
+- **Seguro de vida**: Dinero que paga una aseguradora cuando alguien muere. Si la póliza nombra a una persona, el dinero va directamente a ella y no se reparte con la herencia. Si no nombra a nadie, indícala en «Dinero, inversiones, otros». Una póliza a favor de una ONG o de una entidad pública no se trata. Ejemplo: la póliza nombra a la pareja, que recibe 100.000 aunque no haya testamento.
+- **Cuando muere también el superviviente**: El cónyuge o la pareja hereda ahora y más tarde deja los mismos bienes, junto con los suyos. La aplicación reparte esa segunda herencia según la ley entre sus propios hijos. Un hijo solo de quien murió primero no recibe nada de ella. Ejemplo: el padre deja 400.000 a su mujer y a dos hijos, la madre ya tiene 100.000. En Italia recibe 133.333, así que más tarde deja 233.333.
 - **Deudas**: Lo que la persona fallecida aún debía. Se resta antes de repartir la herencia. Ejemplos: lo que queda de una hipoteca, un préstamo personal, impuestos sin pagar.
 - **Uso de por vida**: El derecho a vivir en una vivienda, o a cobrar su alquiler, mientras se viva, sin ser su dueño. Quien es dueño sin poder usarla tiene la nuda propiedad. Ejemplo: la madre sigue viviendo en la casa, que ya es de los hijos.
 - **Parte protegida**: La parte de la herencia que la ley reserva a la familia cercana, diga lo que diga el testamento. No existe en todos los países. Ejemplo: un padre deja todo a un amigo. En la mayoría de los países sus hijos pueden reclamar igualmente su parte.
@@ -452,7 +456,8 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 
 | Regla | Dónde | Estado de la comprobación |
 | --- | --- | --- |
-| Ley aplicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texto legal |
+| Ley aplicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texto legal |
+| Dinamarca e Irlanda no participan en el Reglamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fuente oficial |
 | Reino Unido: edificios, terrenos y todo lo demás | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fuente oficial |
 | Irlanda está fuera del Reglamento de la UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fuente oficial |
 | Irlanda: edificios, terrenos y todo lo demás | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fuente secundaria |
@@ -498,3 +503,5 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 | Bienes comprados antes o después de la boda | [Código Civil, arts. 1344, 1346, 1347, 1354, 1357](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763&p=20250103&tn=0#art1344) | Texto legal |
 | Forma de la donación de un inmueble | [Código Civil, art. 633](https://www.conceptosjuridicos.com/articulos/codigo-civil-articulo-633/) | Fuente secundaria |
 | Seguro de vida: quién lo recibe | [Ley 50/1980, arts. 84, 85 y 88](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501) | Texto legal |
+| Impuesto de sucesiones: seguros, empresas, entidades públicas, dos fallecimientos | [Ley 29/1987, arts. 3, 5, 9 y 20](https://www.boe.es/buscar/act.php?id=BOE-A-1987-28141) | Texto legal |
+| Código Civil: bienes concretos, partes, muertes simultáneas | [Código Civil, arts. 33, 393, 746, 765, 821, 869, 882](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763) | Texto legal |

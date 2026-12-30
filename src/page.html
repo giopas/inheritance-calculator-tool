@@ -94,25 +94,27 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 <main class="band"><div class="in cols">
 <form id="f">
  <div id="whereR" class="r"><span id="whereT" data-raw></span><button type="button" class="tip" data-h="where" aria-expanded="false" aria-label="What does this mean?">?</button></div>
+ <p class="s"><span id="lawT" data-raw></span> <button type="button" class="btn" id="lawB">Which law applies?</button></p>
  <p class="s">Fill in the fields or start from a ready-made case.</p>
  <fieldset><legend>Example cases</legend><p class="s">Pick one to fill in the form, then change it to match your family. The figures are invented.</p><div class="pre" id="cb"></div><div id="cn"></div></fieldset>
- <fieldset><legend>The family</legend>
+ <fieldset id="famR"><legend>The family</legend>
   <div class="r"><label for="part">Partner of the deceased</label><button type="button" class="tip" data-h="reg" aria-expanded="false" aria-label="What does this mean?">?</button><select id="part"></select></div>
   <div id="fam"></div>
   <label class="ck" id="minR"><input type="checkbox" id="minor"> There is a child under 18</label>
   <label class="ck"><input type="checkbox" id="rel"> There are other relatives (uncles, cousins…)</label>
   <p class="s">Children born outside marriage count like the others. Enter a child who has already died only if they left children or grandchildren, who take their place.</p>
  </fieldset>
- <fieldset><legend>The estate</legend>
+ <fieldset id="estR"><legend>The estate</legend>
   <p class="s" id="curr" style="margin-top:0"></p>
-  <div id="esR"><div class="r"><label for="ca">Region of habitual residence of the deceased</label><select id="ca"></select></div>
-  <div class="r"><label for="cl">Inheritance rules</label><button type="button" class="tip" data-h="civil" aria-expanded="false" aria-label="What does this mean?">?</button><select id="cl"></select></div></div>
+  <div id="esR"><div class="r" id="caR"><label for="ca">Region of habitual residence of the deceased</label><select id="ca"></select></div>
+  <div class="r" id="clR"><label for="cl">Inheritance rules</label><button type="button" class="tip" data-h="civil" aria-expanded="false" aria-label="What does this mean?">?</button><select id="cl"></select></div></div>
   <div class="r" id="regR"><label for="reg">Property regime of the couple</label><button type="button" class="tip" data-h="regime" aria-expanded="false" aria-label="What does this mean?">?</button><select id="reg"></select></div><p class="s" id="regN"></p>
   <div class="r"><label for="home">Home of the couple or of the deceased</label><button type="button" class="tip" data-h="home" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="home"></div>
   <div class="r sub" id="whR"><label for="wh"><small id="whL" data-raw></small></label><select id="wh"></select></div>
   <div class="r sub" id="livR"><label for="liv"><small>Who lived there on the day of the death</small></label><button type="button" class="tip" data-h="liv" aria-expanded="false" aria-label="What does this mean?">?</button><select id="liv"></select></div>
   <div id="cadR"><div class="r sub"><label for="chome"><small>Cadastral value of home (blank = market value)</small></label><button type="button" class="tip" data-h="cad" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="chome"></div></div>
   <div id="props"></div><button type="button" class="btn" id="addP">Add a property</button>
+  <div id="items"></div><button type="button" class="btn" id="addI" style="margin:4px 0 10px">Add a single item</button>
   <div class="r"><label for="mov">Cash, investments, other</label><button type="button" class="tip" data-h="movable" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="mov"></div>
   <div class="r sub" id="wmR"><label for="wm"><small id="wmL" data-raw></small></label><select id="wm"></select></div>
   <div class="r"><label for="deb">Debts</label><button type="button" class="tip" data-h="debts" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="deb"></div>
@@ -128,12 +130,20 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
   <p class="s">From oldest to most recent. Property and goods at market value on the date of death; in Italy, cash at face value. In Italy, cash given to buy a home normally counts as the home: enter what the home is worth. In Ireland, enter the value on the day of the gift. In Germany, cash counts at face value, and other things at the lower of the value then and at death.</p>
   <div id="dons"></div><button type="button" class="btn" id="addD">Add a gift</button>
  </fieldset>
+ <fieldset><legend>Life insurance <button type="button" class="tip" data-h="ins" aria-expanded="false" aria-label="What does this mean?">?</button></legend>
+  <p class="s">Only policies that name the person who receives the money.</p>
+  <div id="ins"></div><button type="button" class="btn" id="addL">Add a policy</button>
+ </fieldset>
  <fieldset id="pxR"><legend>Details that change the tax <span id="pxH" data-raw></span></legend>
   <div id="px"></div>
  </fieldset>
- <fieldset><legend>The will</legend>
+ <fieldset id="wilR"><legend>The will <button type="button" class="tip" data-h="split" aria-expanded="false" aria-label="What does this mean?">?</button></legend>
   <label class="ck"><input type="checkbox" id="hasW"> There is a will</label>
   <div id="will"></div>
+ </fieldset>
+ <fieldset id="twoR"><legend>If the survivor dies later <button type="button" class="tip" data-h="two" aria-expanded="false" aria-label="What does this mean?">?</button></legend>
+  <label class="ck"><input type="checkbox" id="two"> Show what happens when the spouse or partner dies too</label>
+  <div id="two2"><div class="r"><label for="own2">What the survivor already owns</label><input type="text" inputmode="numeric" id="own2"></div><p class="s" id="ownN" data-raw></p></div>
  </fieldset>
  <button type="button" class="btn" id="reset">Clear everything</button>
 </form>
@@ -142,7 +152,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
  <label class="ck" id="actR"><input type="checkbox" id="act"> Show the outcome if the protected heirs claim their share</label>
  <p class="s kb">Solid bar: inheritance. Hatched: gifts already received. Notch: protected share. <button type="button" class="tip" data-h="prot" aria-expanded="false" aria-label="What does this mean?">?</button></p>
  <div id="res"></div>
- <h3 style="margin-top:26px">Estimated taxes</h3><div id="tax"></div>
+ <h3 style="margin-top:26px">Estimated taxes</h3><div id="tax"></div><div id="second"></div>
  <h3 style="margin-top:26px">Why this result</h3><ol id="why"></ol>
  <button type="button" class="btn" id="print">Print or save as PDF</button> <button type="button" class="btn" id="copy">Copy summary</button>
  <p class="s">A clean copy to take to a notary: what you entered, the result, the taxes, the rules and their sources. It holds your figures, so think about who you give it to.</p>
@@ -152,7 +162,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 <style>
 .two{display:grid;gap:28px;margin-top:20px}@media(min-width:760px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .seg{display:flex;height:54px;border-radius:4px;overflow:hidden;margin:6px 0 4px;gap:2px}.seg i{font-style:normal;font-size:13px;font-weight:600;color:light-dark(#fff,#170a16);background:var(--fill);padding:6px;overflow:hidden;white-space:nowrap}.seg i.q{background:var(--hot)}
-table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{cursor:pointer;font-size:14px;padding:6px 0;min-height:32px}.how td{padding:5px 10px 5px 0;font-size:14px}.how td.n{text-align:right;white-space:nowrap;padding-right:0}.how .b td,.how .t td{font-weight:700;border-top:1px solid var(--line)}#uv{margin-top:18px}#uv summary{font-weight:700;padding:10px 0;cursor:pointer}#uv th,#uv td{padding:7px 8px 7px 0;font-size:14px}#uv th{font-size:12px}#uv td:first-child{white-space:nowrap}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{cursor:pointer;font-size:14px;padding:6px 0;min-height:32px}.how td{padding:5px 10px 5px 0;font-size:14px}.how td.n{text-align:right;white-space:nowrap;padding-right:0}.how .b td,.how .t td{font-weight:700;border-top:1px solid var(--line)}#second td,#second th{padding:7px 8px 7px 0;font-size:14px}#second .n{text-align:right;white-space:nowrap;padding-right:0;padding-left:8px}#uv{margin-top:18px}#uv .on td{font-weight:700;background:var(--bg)}.uvi{display:flex;flex-wrap:wrap;gap:14px}.uvi label{flex:1 1 200px;display:grid;gap:4px;font-size:15px}.uvi input{width:100%}#uv summary{font-weight:700;padding:10px 0;cursor:pointer}#uv th,#uv td{padding:7px 8px 7px 0;font-size:14px}#uv th{font-size:12px}#uv td:first-child{white-space:nowrap}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border-top:1px solid var(--line);padding:12px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) ": ";font-weight:600}}
 </style>
 <section class="band soft"><div class="in"><h2>The same family under eight laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><div class="two" id="cmp"></div></div></section>
@@ -163,12 +173,12 @@ table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{curs
 </style>
 <section class="band soft"><div class="in"><h2 id="tdT"></h2><table class="stack" style="margin-top:18px"><thead><tr><th>Topic</th><th>Will</th><th>Gift</th></tr></thead><tbody id="td"></tbody></table><div id="uv"></div></div></section>
 
-<section class="band"><div class="in"><h2>Which law applies?</h2>
+<section class="band" id="which"><div class="in"><h2>Which law applies?</h2>
 <p>EU Regulation 650/2012 decides. Normally the country of habitual residence at the time of death counts, not the nationality, the place of death or where the assets are.</p>
 <div class="two"><div>
-<div class="r"><label for="resi">Country of habitual residence</label><select id="resi"><option value="IT">Italy</option><option value="LU" selected>Luxembourg</option><option value="FR">France</option><option value="DE">Germany</option><option value="ES">Spain</option><option value="PT">Portugal</option><option value="GB">England and Wales</option><option value="IE">Ireland</option></select></div>
-<fieldset style="margin:0;padding:8px 0;border-top:1px solid var(--line)"><legend style="font:inherit;float:left;width:54%;margin:0;padding:8px 0">Nationality</legend><div style="display:grid"><label class="ck"><input type="checkbox" id="nIT" checked> Italian</label><label class="ck"><input type="checkbox" id="nLU"> Luxembourgish</label><label class="ck"><input type="checkbox" id="nFR"> French</label><label class="ck"><input type="checkbox" id="nDE"> German</label><label class="ck"><input type="checkbox" id="nES"> Spanish</label><label class="ck"><input type="checkbox" id="nPT"> Portuguese</label><label class="ck"><input type="checkbox" id="nGB"> British</label><label class="ck"><input type="checkbox" id="nIE"> Irish</label></div></fieldset>
-<div class="r"><label for="sc">Choice written in the will</label><select id="sc"><option value="">None</option><option value="IT">Italian law</option><option value="LU">Luxembourg law</option><option value="FR">French law</option><option value="DE">German law</option><option value="ES">Spanish law</option><option value="PT">Portuguese law</option><option value="GB">English law</option><option value="IE">Irish law</option></select></div>
+<div class="r"><label for="resi">Country of habitual residence</label><select id="resi"><option value="IT">Italy</option><option value="LU">Luxembourg</option><option value="FR">France</option><option value="DE">Germany</option><option value="ES">Spain</option><option value="PT">Portugal</option><option value="GB">England and Wales</option><option value="IE">Ireland</option><option value="ZZ">Another country</option></select></div>
+<fieldset style="margin:0;padding:8px 0;border-top:1px solid var(--line)"><legend style="font:inherit;float:left;width:54%;margin:0;padding:8px 0">Nationality</legend><div style="display:grid"><label class="ck"><input type="checkbox" id="nIT"> Italian</label><label class="ck"><input type="checkbox" id="nLU"> Luxembourgish</label><label class="ck"><input type="checkbox" id="nFR"> French</label><label class="ck"><input type="checkbox" id="nDE"> German</label><label class="ck"><input type="checkbox" id="nES"> Spanish</label><label class="ck"><input type="checkbox" id="nPT"> Portuguese</label><label class="ck"><input type="checkbox" id="nGB"> British</label><label class="ck"><input type="checkbox" id="nIE"> Irish</label><label class="ck"><input type="checkbox" id="nZZ"> Another country</label></div></fieldset>
+<div class="r"><label for="sc">Choice written in the will</label><select id="sc"><option value="">None</option><option value="IT">Italian law</option><option value="LU">Luxembourg law</option><option value="FR">French law</option><option value="DE">German law</option><option value="ES">Spanish law</option><option value="PT">Portuguese law</option><option value="GB">English law</option><option value="IE">Irish law</option><option value="ZZ">Law of another country</option></select></div>
 </div><div id="lex"></div></div></div></section>
 
 <section class="band soft"><div class="in"><h2>Limits</h2>

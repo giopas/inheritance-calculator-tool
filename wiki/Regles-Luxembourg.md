@@ -115,7 +115,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 
 - Un enfant adopté par adoption simple est compté et taxé comme les autres. C'est exact s'il est l'enfant du conjoint ou s'il a été adopté avant 16 ans. Sinon il paie plus : 9 % sur la part légale et 15 % sur le reste, avant la majoration.
 - Pour une donation de la nue-propriété, l'application considère que l'usage à vie a pris fin avec le donateur. S'il continue pour le conjoint, nous n'avons pas trouvé comment compter la donation : cette information manque.
-- Chaque bien immobilier peut aller à une seule personne, en entier. Les sociétés et les assurances-vie ne sont pas traitées.
+- Nous n'avons pas trouvé l'impôt sur ce qu'un testament laisse à l'État : il est compté ici comme pour une commune, à 4 %.
 - Les enfants d'une autre union peuvent s'opposer si le contrat de mariage donne au conjoint plus que ce que la loi permet entre époux (art. 1527).
 - La valeur de l'usage à vie dépend de l'âge, selon le barème des droits d'enregistrement. Elle est seulement indicative.
 - On suppose que tous les demi-frères et demi-sœurs ont le même parent en commun avec le défunt.
@@ -134,6 +134,10 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 - **Qui vivait dans le logement**: C'est le jour du décès qui compte. Certains droits et réductions d'impôt en dépendent. Exemples : la femme y vivait seule car son mari était en maison de retraite ; le couple s'était séparé et lui seul était resté dans le logement.
 - **Bien immobilier**: Tout autre bâtiment ou terrain. Ajoutez une ligne pour chacun, afin de dire quand il a été acheté et qui le reçoit. Exemples : une maison à la mer, une maison à la montagne, un appartement loué, un garage, un champ.
 - **Argent, titres, autres**: Tout ce qui n'est pas un bâtiment ou un terrain. Exemples : comptes en banque, actions, fonds, une voiture, des bijoux, une part de société.
+- **Biens particuliers**: Quelque chose qui mérite sa propre ligne, parce qu'un testament le laisse à une personne ou parce qu'il est taxé autrement. Exemples : un tableau pour une nièce, une voiture, des parts de la société familiale, des titres d'État. Ne les comptez pas de nouveau avec l'argent et les placements.
+- **Un logement pour plusieurs personnes**: Un testament peut laisser un bien à plusieurs personnes et dire quelle part chacune reçoit. Si le bien n'est plus là le jour du décès, cette partie du testament n'a normalement pas d'effet. Exemple : la moitié du logement à un fils, 30 % à une fille, 20 % à un ami.
+- **Assurance-vie**: L'argent versé par un assureur quand quelqu'un meurt. Si le contrat désigne une personne, l'argent lui revient directement et n'est pas partagé avec la succession. S'il ne désigne personne, saisissez-le sous « Argent, titres, autres ». Un contrat en faveur d'une association ou d'un organisme public n'est pas traité. Exemple : le contrat désigne le partenaire, qui reçoit 100 000 même sans testament.
+- **Quand le survivant meurt aussi**: Le conjoint ou partenaire hérite maintenant et laisse plus tard les mêmes biens, avec les siens. L'application partage cette seconde succession selon la loi entre ses propres enfants. Un enfant seulement du premier décédé n'en reçoit rien. Exemple : le père laisse 400 000 à sa femme et à deux enfants, la mère possède déjà 100 000. En Italie elle reçoit 133 333, donc elle laisse plus tard 233 333.
 - **Dettes**: Ce que le défunt devait encore. On le retire avant de partager la succession. Exemples : le reste d'un crédit immobilier, un prêt personnel, des impôts impayés.
 - **Usage à vie (usufruit)**: Le droit d'habiter un logement, ou d'en toucher le loyer, toute sa vie, sans en être propriétaire. La personne qui le possède sans pouvoir l'utiliser a la nue-propriété. Exemple : la mère continue de vivre dans le logement, qui appartient déjà aux enfants.
 - **Part protégée**: La partie de la succession que la loi garde pour les proches, quoi que dise le testament. Tous les pays n'en ont pas. Exemple : un père laisse tout à un ami. Dans la plupart des pays, ses enfants peuvent quand même demander leur part.
@@ -158,7 +162,8 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Enfants du conjoint seulement | [testament.lu](https://testament.lu/blog/devolution-legale/) | Source secondaire |
 | Enfants du conjoint seulement : impôts | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Source officielle |
 | Enfants adoptés | [myLIFE; Guichet.lu](https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/) | Source secondaire |
-| Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
+| Loi applicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
+| Le Danemark et l'Irlande ne participent pas au règlement | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Source officielle |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |

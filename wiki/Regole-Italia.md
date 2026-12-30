@@ -59,7 +59,7 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 
 ### Quanto valgono l'usufrutto e la nuda proprietà
 
-Il fisco calcola i due valori dall'età di chi ha l'usufrutto: più la persona è anziana, meno vale l'usufrutto. I coefficienti ufficiali cambiano con il tasso di interesse legale, che dal 1° gennaio 2027 passa dall'1,6% al 3,4%. Le percentuali restano le stesse: coefficiente per tasso (almeno il 2,5%). Se chi è morto aveva solo l'usufrutto di un immobile, non inserirlo: finisce con la morte. Se aveva solo la nuda proprietà, inserisci il suo valore secondo questa tabella.
+Il fisco calcola i due valori dall'età di chi ha l'usufrutto: più la persona è anziana, meno vale l'usufrutto. Se chi è morto aveva solo l'usufrutto di un immobile, non inserirlo: finisce con la morte. Se aveva solo la nuda proprietà, aggiungi l'immobile e spunta la casella: l'app ne calcola il valore. I coefficienti ufficiali cambiano con il tasso di interesse legale, che dal 1° gennaio 2027 passa dall'1,6% al 3,4%. Le percentuali restano le stesse: coefficiente per tasso (almeno il 2,5%).
 
 Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutto vale 80.000 € e la nuda proprietà 120.000 €.
 
@@ -99,9 +99,9 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 ## Che cosa l'app non calcola
 
 - Chi è stato adottato da maggiorenne eredita da chi l'ha adottato, ma non dai parenti di quella persona (art. 567 codice civile). Non inserirlo come fratello, nipote di zio o nipote di nonno per adozione.
-- Ogni immobile si può lasciare per intero a una persona, non a pezzi. Uso a vita lasciato per testamento, trust e assicurazioni vita non sono calcolati.
+- Non calcolati: i trust e l'usufrutto lasciato per testamento su qualcosa di diverso dalla casa.
 - Un ente benefico è contato come esente da imposte. Vale solo per gli enti riconosciuti.
-- Non calcolati: titoli di Stato esenti e agevolazioni per le imprese.
+- Auto e titoli di Stato non sono tassati: inseriscili come singoli beni. L'agevolazione per le quote di società è spiegata ma non calcolata.
 - Il coniuge separato a cui il giudice ha dato la colpa della separazione (addebito) non eredita: scegli "Nessuno". Può avere solo un assegno, se già riceveva gli alimenti.
 - Le donazioni fatte in vita sono trattate come anticipo solo se non c'è un testamento.
 - Per una donazione il cui usufrutto continua per il coniuge, e per l'usufrutto di una casa lasciato per testamento, il valore segue la tabella fiscale per età: nessuna sentenza fissa un metodo. Il solo diritto di abitazione, lasciato per testamento, non è calcolato: non abbiamo trovato una fonte su come confrontarlo con la quota libera.
@@ -120,6 +120,10 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 - **Disabilità grave**: Per chi ha una disabilità riconosciuta grave ai sensi dell'art. 3, comma 3, della legge 104/1992, l'imposta si paga solo sopra 1.500.000 €. Questa franchigia sostituisce quella normale. Il comma 1 non basta. Esempio: un figlio con questo riconoscimento eredita 1.700.000 e paga il 4% su 200.000.
 - **Immobile**: Ogni altro edificio o terreno. Aggiungi una riga per ciascuno, così puoi dire quando è stato comprato e chi lo riceve. Esempi: una casa al mare, una casa in montagna, un appartamento affittato, un garage, un campo.
 - **Denaro, titoli, altro**: Tutto ciò che non è un edificio o un terreno. Esempi: conti in banca, azioni, fondi, un'auto, gioielli, una quota di società.
+- **Singoli beni**: Qualcosa che merita una riga propria, perché un testamento lo lascia a una persona o perché è tassato in modo diverso. Esempi: un quadro per una nipote, un'auto, le quote dell'azienda di famiglia, i titoli di Stato. Non contarli di nuovo tra contanti e investimenti.
+- **Una casa a più persone**: Un testamento può lasciare un bene a più persone e dire quanto ne riceve ciascuna. Se il giorno della morte il bene non c'è più, di norma quella parte del testamento non ha effetto. Esempio: metà della casa a un figlio, il 30% a una figlia, il 20% a un amico.
+- **Assicurazione sulla vita**: I soldi che un assicuratore paga quando qualcuno muore. Se la polizza indica una persona, i soldi vanno direttamente a lei e non si dividono con l'eredità. Se non indica nessuno, inseriscila in “Denaro, titoli, altro”. Una polizza a favore di un ente benefico o pubblico non è gestita. Esempio: la polizza indica il partner, che riceve 100.000 anche senza testamento.
+- **Quando muore anche chi è rimasto**: Il coniuge o il partner eredita adesso e più tardi lascia gli stessi beni, insieme ai propri. L'app divide questa seconda eredità secondo la legge tra i suoi figli. Un figlio solo di chi è morto per primo non ne riceve nulla. Esempio: il padre lascia 400.000 a moglie e due figli, la madre ha già 100.000. In Italia riceve 133.333, quindi più tardi lascia 233.333.
 - **Debiti**: Ciò che il defunto doveva ancora pagare. Si toglie prima di dividere l'eredità. Esempi: quello che resta di un mutuo, un prestito personale, tasse non pagate.
 - **Valore catastale**: Il valore che il fisco dà a un immobile, spesso più basso del prezzo di mercato. Dove si usa, l'imposta si calcola su questo valore. Esempio: una casa che sul mercato vale 300.000 può avere un valore catastale di 120.000.
 - **Agevolazione prima casa**: Un'imposta più bassa sul passaggio di una casa, per l'erede che ne fa la sua abitazione principale e non ne ha già una comprata con la stessa agevolazione. Esempio: una figlia in affitto eredita l'appartamento e ci va a vivere.
@@ -162,7 +166,9 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Figli solo del coniuge | [Codice civile, artt. 536 e 565](https://www.laleggepertutti.it/468092_eredita-i-figliastri-uguali-ai-figli) | Fonte secondaria |
 | Figli solo del coniuge: imposte | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Fonte secondaria |
 | Figli adottivi | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Testo di legge |
-| Legge applicabile | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
+| Legge applicabile | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
+| Danimarca e Irlanda non partecipano al Regolamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fonte ufficiale |
+| L'Italia tassa solo i beni in Italia se la persona viveva all'estero | [D.Lgs. 346/1990, art. 2](https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/) | Fonte secondaria |
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |
 | L'Irlanda è fuori dal Regolamento UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte ufficiale |
 | Irlanda: immobili e tutto il resto | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fonte secondaria |
@@ -181,3 +187,4 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Quote di un bene in comune | [Codice civile, art. 1101](https://www.brocardi.it/codice-civile/libro-terzo/titolo-vii/capo-i/art1101.html) | Testo di legge |
 | Due persone che muoiono insieme | [Codice civile, art. 4](https://brocardi.it/codice-civile/libro-primo/titolo-i/art4.html) | Testo di legge |
 | Diritto di abitazione se la coppia si era separata | [Cass. 22566/2023](https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/) | Fonte secondaria |
+| L'usufrutto finisce con la persona | [Codice civile, art. 979](https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html) | Testo di legge |

@@ -39,7 +39,10 @@
 {"J": "LU", "t": "Children of the spouse alone", "ref": "testament.lu", "url": "https://testament.lu/blog/devolution-legale/", "k": "S"},
 {"J": "LU", "t": "Children of the spouse alone: tax", "ref": "Guichet.lu (toute autre personne)", "url": "https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html", "k": "U"},
 {"J": "LU", "t": "Adopted children", "ref": "myLIFE; Guichet.lu", "url": "https://my-life.lu/les-droits-de-succession-au-luxembourg-40026/", "k": "S"},
-{"J": "*", "t": "Applicable law", "ref": "Reg. (EU) 650/2012, art. 21-22", "k": "L", "url": "https://www.legislation.gov.uk/eur/2012/650/chapter/III", "by": ["IT", "LU", "FR", "DE", "ES", "PT"]},
+{"J": "*", "t": "Applicable law", "ref": "Reg. (EU) 650/2012, art. 20-22, 34", "k": "L", "url": "https://www.legislation.gov.uk/eur/2012/650/chapter/III", "by": ["IT", "LU", "FR", "DE", "ES", "PT"]},
+{"J": "*", "t": "Denmark and Ireland do not take part in the Regulation", "ref": "European e-Justice Portal, Succession", "k": "U", "url": "https://e-justice.europa.eu/166/EN/succession", "by": ["IT", "LU", "FR", "DE", "ES", "PT"]},
+{"J": "DE", "t": "The extra quarter of the spouse belongs to inheritance law", "ref": "CJEU, C-558/16 (Mahnkopf)", "k": "S", "url": "https://www.iww.de/ee/gesetzliche-und-gewillkuerte-erbfolge/gesetzliches-ehegattenerbrecht-gehoert-1371-abs1-bgb-zum-gueter-oder-zum-erbrecht-das-machtwort-des-eugh-f114137"},
+{"J": "IT", "t": "Italy taxes only what is in Italy when the person lived abroad", "ref": "D.Lgs. 346/1990, art. 2", "k": "S", "url": "https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/"},
 {"J": "FR", "t": "Shares with children", "ref": "Service Public, F36739; Code civil, art. 757", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36739", "k": "U", "a": ["757"]},
 {"J": "FR", "t": "Shares without children", "ref": "Service Public, F1272; Code civil, art. 757-1", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1272", "k": "U", "a": ["757-1", "757-2"]},
 {"J": "FR", "t": "Protected share of children and spouse", "ref": "Service Public, F2529; Code civil, art. 913 et 914-1", "k": "U", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en", "a": ["913", "914-1"]},
@@ -275,5 +278,14 @@
 {"J": "ES", "t": "Life insurance: who receives it", "ref": "Ley 50/1980, arts. 84, 85 y 88", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501", "k": "L"},
 {"J": "PT", "t": "Life insurance: no tax", "ref": "Código do Imposto do Selo, artigo 1.º", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo1.aspx", "k": "L"},
 {"J": "PT", "t": "Life insurance and the protected share", "ref": "STJ, 17.6.2014, 930/11.4T2AVR.C1.S1", "url": "https://jurisprudencia.pt/acordao/127977/", "k": "L"},
-{"J": "IT", "t": "Right to live in the home when the couple had separated", "ref": "Cass. 22566/2023", "url": "https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/", "k": "S"}
+{"J": "IT", "t": "Right to live in the home when the couple had separated", "ref": "Cass. 22566/2023", "url": "https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/", "k": "S"},
+{"J": "FR", "t": "Life insurance in the 2027 budget (not yet promulgated)", "ref": "Senturio, 28.12.2026", "url": "https://www.senturio.fr/post/assurance-vie-transmission-budget-2027", "k": "S"},
+{"J": "FR", "t": "Gifts of money in 2027 (not yet promulgated)", "ref": "Maxcompta, 19.12.2026", "url": "https://www.maxcompta.com/blogs/investissement/budget-2027-adopte-epargne-placements-fiscalite", "k": "S"},
+{"J": "IT", "t": "A use for life ends with the person", "ref": "Codice civile, art. 979", "url": "https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html", "k": "L"},
+{"J": "DE", "t": "State and municipalities, household goods: no tax", "ref": "ErbStG, § 13", "url": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html", "k": "L"},
+{"J": "DE", "t": "Two deaths within ten years", "ref": "ErbStG, § 27", "url": "https://www.gesetze-im-internet.de/erbstg_1974/__27.html", "k": "L"},
+{"J": "ES", "t": "Inheritance tax: insurance, companies, public bodies, two deaths", "ref": "Ley 29/1987, arts. 3, 5, 9 y 20", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28141", "k": "L"},
+{"J": "ES", "t": "Civil Code: single items, shares, dying together", "ref": "Código Civil, arts. 33, 393, 746, 765, 821, 869, 882", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763", "k": "L"},
+{"J": "PT", "t": "State and local authorities: no tax", "ref": "Código do Imposto do Selo, artigo 6.º", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx", "k": "L"},
+{"J": "PT", "t": "Civil Code: single items, shares, dying together", "ref": "Código Civil, artigos 68.º, 1403.º, 2030.º, 2174.º, 2254.º, 2316.º", "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis", "k": "L"}
 ]

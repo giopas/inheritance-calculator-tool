@@ -1,0 +1,18 @@
+// The law that divides the estate and the tax can belong to two countries: residence, nationality and the choice in the will
+import test from 'node:test';import assert from 'node:assert/strict';import {calc,tax,under,deciding,taxFor,BASE,ES_REGION} from './helpers.mjs';
+const is=(a,b,w='')=>assert.ok(Math.abs(a-b)<1,`${w} ${a} is not ${b}`),S=o=>Object.values(o).reduce((a,b)=>a+b,0);
+const run=(o,act)=>{const s={...structuredClone(BASE),mov:0,...o},{H,S}=under(s),c=calc(S,H),t=taxFor(s,H,c,act?c.fin:c.est);return{s,H,S,c,t}};
+test('which law decides',()=>{const d=(J,sc,nat,res)=>deciding({J,sc,nat,res});assert.equal(d('LU','IT',['IT']),'IT');assert.equal(d('LU','IT',['FR']),'LU');assert.equal(d('LU','',['IT']),'LU');assert.equal(d('GB','IT',['IT']),'GB');assert.equal(d('IE','IT',['IT']),'IE');assert.equal(d('LU','ZZ',['ZZ']),'ZZ');assert.equal(d('LU','ZZ',['IT']),'LU');assert.equal(d('IT','',['IT'],'ZZ'),'ZZ');assert.equal(d('IT','IT',['IT'],'ZZ'),'IT')});
+test('lives in France, chose Italian law: Italian shares, French tax',()=>{const{H,c,t}=run({J:'FR',sc:'IT',nat:['IT'],part:'spouse',kids:2,mov:9e5});assert.equal(H,'IT');is(c.est.C,3e5);is(c.est.F1,3e5);is(t.heir.C,0);is(t.heir.F1,38194);
+ // and the other way round
+ const b=run({J:'IT',sc:'FR',nat:['FR'],part:'spouse',kids:1,mov:3e6,opt:'part'});is(b.c.est.C,75e4);is(b.c.est.F1,225e4);is(b.t.heir.F1,5e4)});
+test('what the couple shared is split once, by the country of residence',()=>{const o={J:'FR',nat:['DE','GB','IT'],part:'spouse',kids:1,home:4e5,mov:2e5,deb:1e5,reg:'com',wh:'pre',wm:'post',wd:'post',props:[{v:1e5,cad:0,w:'inh',to:''}]},net=calc({...structuredClone(BASE),...o},'FR').net;is(net,4e5+1e5+1e5-5e4);for(const sc of['DE','GB','IT','ES','PT','LU','IE'])is(run({...o,nat:[sc],sc}).c.net,net,sc);
+ is(run({...o,reg:'all',sc:'IT'}).c.net,0)});
+test('Germany: the extra quarter is not given to a couple with a foreign regime',()=>is(run({J:'FR',sc:'DE',nat:['DE'],part:'spouse',kids:2,mov:4e5}).c.est.C,1e5));
+test('Luxembourg: no figure when it is not known which share set by law is exempt',()=>{
+ // a will gives a child half; the share by law is 1/2 in Luxembourg and 1/3 in Italy
+ const w={J:'LU',nat:['IT'],part:'spouse',kids:2,mov:9e5,hasW:true,will:{F1:50,F2:25,C:25}},a=run({...w,sc:'IT'});assert.ok('F1' in a.t.na);assert.ok(!('F1' in a.t.heir));is(a.t.heir.C,0);is(a.t.th,S(a.t.heir));
+ const n=run({J:'LU',nat:['IT'],sc:'IT',part:'spouse',kids:2,mov:9e5});assert.deepEqual(n.t.na,{});is(n.t.th,0)});
+test('every pair of countries gives shares that add up and a tax that is a number',()=>{const L=['IT','LU','FR','DE','ES','PT','GB','IE'];for(const J of L.slice(0,6))for(const sc of L)for(const o of[{part:'spouse',kids:2,ori:['b','d']},{part:'p3',sib:2},{part:'coh',kids:1,hasW:true,will:{P:60,T:10}},{part:'spouse',par:1,hasW:true,aH:'*',aS:{C:50,T:20},will:{C:100}},{part:'spouse',kids:1,hasW:true,wuh:'T',wua:70,wusu:true,will:{F1:100}}])for(const reg of['own','com','sep','uni']){
+ const{c,t}=run({J,sc,nat:[sc],home:4e5,mov:3e5,deb:5e4,reg,wh:'pre',wm:'half',ca:'CT',cl:'CC',props:[{v:2e5,cad:9e4,w:'post',to:'',n:true,a:75}],items:[{k:'car',v:1e4,w:'post',to:'T'}],ins:[{to:'T',val:2e5}],dons:[{to:'T',val:5e4,mode:'pre',imm:true,y:2}],...o});is(S(c.est)+c.lost,c.net,J+sc);for(const k of['th','td','tl','imm'])assert.ok(isFinite(t[k])&&t[k]>=0,J+sc+k)}});
+test('a property of which the deceased had only the bare ownership',()=>{const o={kids:1,props:[{v:2e5,cad:0,w:'post',to:'',n:true,a:70}]};for(const[J,v]of[['IT',12e4],['FR',12e4],['LU',14e4],['DE',2e5]])is(calc({...structuredClone(BASE),mov:0,...o},J).net,v,J)});

@@ -89,7 +89,7 @@ The whole amount left after the tax-free part pays the rate of its band.
 - Half-siblings are assumed to have in common with the deceased a parent who has died.
 - Someone adopted as an adult keeps their family of birth and does not become a relative of the adopter's family (§ 1770 BGB). Do not enter them as a sibling, niece or nephew, or grandchild through adoption.
 - A gift that a person with a protected share received is counted against what they can ask for because of gifts to others, however old it is. This is our reading of § 2327 BGB.
-- Not calculated: the tax-free amounts for household goods and for children up to 27, the relief for rented homes and for businesses, life insurance, and pensions that reduce the spouse's extra €256,000.
+- Not calculated: the tax-free amounts for household goods and for children up to 27, the relief for rented homes and for businesses, and pensions that reduce the spouse's extra €256,000.
 - When the spouse and the children are taxed, what the spouse gained during the marriage would be tax-free (§ 5 ErbStG): this is not calculated, so the spouse's tax can be lower.
 - For the home, the app assumes no more than 200 square metres for children.
 
@@ -111,6 +111,10 @@ The same explanations open in the app with the “?” buttons.
 - **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Single items**: Something worth its own line, because a will leaves it to one person or because it is taxed in its own way. Examples: a painting for a niece, a car, shares in the family company, government bonds. Do not count them again under cash and investments.
+- **A home for several people**: A will can leave one thing to several people and say how much of it each one gets. If the thing is no longer there on the day of the death, that part of the will normally has no effect. Example: half of the home to a son, 30% to a daughter, 20% to a friend.
+- **Life insurance**: Money paid by an insurer when someone dies. If the policy names a person, the money goes straight to them and is not divided with the estate. If it names nobody, enter it under “Cash, investments, other”. A policy in favour of a charity or a public body is not handled. Example: the policy names the partner, who receives 100,000 even without a will.
+- **When the survivor dies too**: The spouse or partner inherits now and leaves the same assets later, together with their own. The app divides that second estate by law among their own children. A child who is only of the first to die receives nothing from it. Example: the father leaves 400,000 to his wife and two children, and she already owns 100,000. In Italy she receives 133,333, so she later leaves 233,333.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
 - **Use for life**: The right to live in a home, or to receive its rent, for as long as one lives, without owning it. The person who owns it without being able to use it has the bare ownership. Example: the mother goes on living in the home, which already belongs to the children.
 - **Protected share**: The part of the estate that the law keeps for close family, whatever the will says. Not every country has one. Example: a father leaves everything to a friend. In most countries his children can still claim their part.
@@ -123,7 +127,9 @@ The same explanations open in the app with the “?” buttons.
 
 | Rule | Where | State of the check |
 | --- | --- | --- |
-| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
+| The extra quarter of the spouse belongs to inheritance law | [CJEU, C-558/16 (Mahnkopf)](https://www.iww.de/ee/gesetzliche-und-gewillkuerte-erbfolge/gesetzliches-ehegattenerbrecht-gehoert-1371-abs1-bgb-zum-gueter-oder-zum-erbrecht-das-machtwort-des-eugh-f114137) | Secondary source |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
@@ -189,3 +195,5 @@ The same explanations open in the app with the “?” buttons.
 | The legatee has a claim against the heirs | [BGB, § 2174](https://www.gesetze-im-internet.de/bgb/__2174.html) | Legal text |
 | Joint will of spouses | [BGB, § 2269](https://www.gesetze-im-internet.de/bgb/__2269.html) | Legal text |
 | Joint will and the lost allowance | [Finanztip](https://www.finanztip.de/erbschaftsteuer-berliner-testament/) | Secondary source |
+| State and municipalities, household goods: no tax | [ErbStG, § 13](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | Legal text |
+| Two deaths within ten years | [ErbStG, § 27](https://www.gesetze-im-internet.de/erbstg_1974/__27.html) | Legal text |

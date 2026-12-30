@@ -113,7 +113,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 - Un enfant adopté par adoption simple est taxé ici comme les autres. Ce n'est exact que dans certains cas, par exemple pour l'enfant du conjoint ou une personne élevée au moins 5 ans pendant sa minorité. Sinon l'impôt peut être aussi élevé que pour des personnes sans lien de parenté.
 - Si un testament laisse au conjoint plus en propriété que ce que donne la loi, les enfants d'une autre union peuvent demander qu'il n'ait que l'usage à vie de leur part (art. 1098) : ce n'est pas calculé.
 - Pour une donation de la nue-propriété, l'application considère que l'usage à vie a pris fin avec le donateur. S'il continue pour le conjoint, nous n'avons pas trouvé comment compter la donation : cette information manque.
-- Chaque bien immobilier peut aller à une seule personne, en entier. Les sociétés et les assurances-vie ne sont pas traitées.
+- Ce qu'un testament laisse à une commune est compté comme non taxé : c'est vrai si ce n'est pas utilisé pour une activité commerciale.
 - Sans enfants ni parents, la moitié des biens reçus des parents par succession ou donation revient aux frères et sœurs (art. 757-3) : ce n'est pas calculé.
 - Si un seul parent est vivant et qu'il n'y a pas de frères et sœurs, les grands-parents de l'autre branche peuvent avoir la moitié : ce n'est pas calculé.
 - Pour les neveux et nièces qui héritent par la loi, on utilise l'abattement du frère ou de la sœur, partagé entre eux.
@@ -133,6 +133,10 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 - **Qui vivait dans le logement**: C'est le jour du décès qui compte. Certains droits et réductions d'impôt en dépendent. Exemples : la femme y vivait seule car son mari était en maison de retraite ; le couple s'était séparé et lui seul était resté dans le logement.
 - **Bien immobilier**: Tout autre bâtiment ou terrain. Ajoutez une ligne pour chacun, afin de dire quand il a été acheté et qui le reçoit. Exemples : une maison à la mer, une maison à la montagne, un appartement loué, un garage, un champ.
 - **Argent, titres, autres**: Tout ce qui n'est pas un bâtiment ou un terrain. Exemples : comptes en banque, actions, fonds, une voiture, des bijoux, une part de société.
+- **Biens particuliers**: Quelque chose qui mérite sa propre ligne, parce qu'un testament le laisse à une personne ou parce qu'il est taxé autrement. Exemples : un tableau pour une nièce, une voiture, des parts de la société familiale, des titres d'État. Ne les comptez pas de nouveau avec l'argent et les placements.
+- **Un logement pour plusieurs personnes**: Un testament peut laisser un bien à plusieurs personnes et dire quelle part chacune reçoit. Si le bien n'est plus là le jour du décès, cette partie du testament n'a normalement pas d'effet. Exemple : la moitié du logement à un fils, 30 % à une fille, 20 % à un ami.
+- **Assurance-vie**: L'argent versé par un assureur quand quelqu'un meurt. Si le contrat désigne une personne, l'argent lui revient directement et n'est pas partagé avec la succession. S'il ne désigne personne, saisissez-le sous « Argent, titres, autres ». Un contrat en faveur d'une association ou d'un organisme public n'est pas traité. Exemple : le contrat désigne le partenaire, qui reçoit 100 000 même sans testament.
+- **Quand le survivant meurt aussi**: Le conjoint ou partenaire hérite maintenant et laisse plus tard les mêmes biens, avec les siens. L'application partage cette seconde succession selon la loi entre ses propres enfants. Un enfant seulement du premier décédé n'en reçoit rien. Exemple : le père laisse 400 000 à sa femme et à deux enfants, la mère possède déjà 100 000. En Italie elle reçoit 133 333, donc elle laisse plus tard 233 333.
 - **Dettes**: Ce que le défunt devait encore. On le retire avant de partager la succession. Exemples : le reste d'un crédit immobilier, un prêt personnel, des impôts impayés.
 - **Usage à vie (usufruit)**: Le droit d'habiter un logement, ou d'en toucher le loyer, toute sa vie, sans en être propriétaire. La personne qui le possède sans pouvoir l'utiliser a la nue-propriété. Exemple : la mère continue de vivre dans le logement, qui appartient déjà aux enfants.
 - **Part protégée**: La partie de la succession que la loi garde pour les proches, quoi que dise le testament. Tous les pays n'en ont pas. Exemple : un père laisse tout à un ami. Dans la plupart des pays, ses enfants peuvent quand même demander leur part.
@@ -145,7 +149,8 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 
 | Règle | Où | État |
 | --- | --- | --- |
-| Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
+| Loi applicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
+| Le Danemark et l'Irlande ne participent pas au règlement | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Source officielle |
 | Parts avec enfants | [Service Public, F36739; Code civil, art. 757](https://www.service-public.gouv.fr/particuliers/vosdroits/F36739) | Source officielle |
 | Parts sans enfants | [Service Public, F1272; Code civil, art. 757-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F1272) | Source officielle |
 | Part protégée des enfants et du conjoint | [Service Public, F2529; Code civil, art. 913 et 914-1](https://www.service-public.gouv.fr/particuliers/vosdroits/F2529?lang=en) | Source officielle |
@@ -182,3 +187,5 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | État, communes et organismes publics : pas d'impôt | [BOFiP; CGI, art. 794, 795 et 1040](https://bofip.impots.gouv.fr/bofip/3366-PGP.html/identifiant%3DBOI-ENR-DMTG-10-20-20-20220614) | Source officielle |
 | Un bien particulier laissé par testament | [Code civil, art. 1024](https://www.justifit.fr/b/guides/droit-famille/legs-particulier/) | Source secondaire |
 | Deux personnes qui meurent ensemble | [Code civil, art. 725-1](https://gdroit.fr/droit-des-successions/les-regles-de-devolution-successorale-en-cas-de-deces-simultanes-ou-la-situation-des-comourants/) | Source secondaire |
+| Assurance-vie dans le budget 2027 (pas encore promulgué) | [Senturio, 28.12.2026](https://www.senturio.fr/post/assurance-vie-transmission-budget-2027) | Source secondaire |
+| Dons d'argent en 2027 (loi pas encore promulguée) | [Maxcompta, 19.12.2026](https://www.maxcompta.com/blogs/investissement/budget-2027-adopte-epargne-placements-fiscalite) | Source secondaire |
