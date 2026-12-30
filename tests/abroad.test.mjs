@@ -33,3 +33,14 @@ test('abroad: any family, any pair of countries',()=>{let z=7;const R=n=>(z=(z*4
   for(const i in r.x.off){assert.ok(r.x.off[i]>=0&&r.x.off[i]<=r.t.heir[i]+.01,w)}
   for(const p of r.x.places){const got=Object.values(p.got);assert.ok(got.every(v=>v>=0&&isFinite(v)),w);if(got.some(v=>v>0))is(got.reduce((a,b)=>a+b,0),p.B,w,2);for(const i in p.tax)assert.ok(p.tax[i]>=0&&p.tax[i]<=p.got[i]*.61+1,w);
    for(const i in p.how)if(p.how[i])is(p.how[i].filter(l=>l[0]==='x').reduce((a,l)=>a+l[2],0),p.tax[i],w)}}});
+test('abroad: France lets the children of a dead sister share her allowance and her rate',()=>is(run({J:'IT',ds:[1],kids:0,props:[at('FR',2e5)]}).x.places[0].tax['Z0.1'],80387.6));
+test('abroad: France counts the premiums paid after 70 when it takes off a treaty property',()=>{const r=run({J:'FR',kids:1,mov:3e5,props:[at('ES',3e5,{ca:'MD'})],ins:[{to:'F1',val:1e6,o70:true,prem:1e6}]});is(r.t.heir.F1,440478.15);is(r.x.off.F1,440478.15*3e5/(6e5+1e6-30500))});
+test('abroad: debts larger than what is left never hide the other tax',()=>{const r=run({J:'IT',sib:1,mov:1e5,deb:5e5,props:[at('FR',2e5)]}).x;assert.equal(r.places[0].why,AB.debts);assert.ok(r.missing);assert.equal(r.there,0)});
+test('abroad: an old Luxembourg family with the field for property abroad is not counted twice',()=>{const o={J:'LU',sib:1,home:3e5,est:2e5};is(run({...o,props:[at('',2e5)]}).t.heir.S1,39600);is(run({...o,props:[at('FR',2e5)]}).t.heir.S1,39600)});
+test('abroad: Italy takes off a part of its tax in line with what it taxes, also under a chosen law and with the use of the home',()=>{
+ // the tax tells what Italy counted for the child: 4% above one million, or 8% without a tax-free amount
+ const fits=(o,i,rate,free)=>{const r=run(o),T=r.t.heir[i],G=T/rate+free;assert.ok(T>0);is(r.x.off[i],T*r.x.places[0].got[i]/G,'',2)};
+ for(const reg of['own','com'])fits({J:'IT',sc:'FR',nat:['FR'],part:'spouse',kids:1,reg,home:2e6,mov:2e6,props:[at('FR',2e6)]},'F1',.04,1e6);
+ const u={J:'IT',part:'p3',sib:1,home:6e5,mov:3e5,hasW:true,will:{S1:100},wuh:'P',wua:70,props:[at('FR',4e5)]};fits(u,'S1',.06,1e5);assert.ok(run(u).c.use)});
+test('names typed by the person change the labels and nothing else',()=>{const o={J:'IT',part:'spouse',kids:2,home:3e5,mov:2e5,hasW:true,will:{T:20},props:[at('FR',2e5,{to:'F1'})]},a=run(o),b=run({...o,nm:{F1:'Anna',T:'Leo',S9:'x'}});
+ assert.deepEqual(a.c.est,b.c.est);assert.deepEqual(a.t.heir,b.t.heir);assert.deepEqual(a.x.off,b.x.off);assert.deepEqual(b.c.by.F1.label,{n:'Anna'});assert.equal(b.c.by.F1.was,a.c.by.F1.label);assert.deepEqual(b.c.by.T.sh,{n:'Leo'});assert.equal(b.c.by.F2.label,a.c.by.F2.label)});

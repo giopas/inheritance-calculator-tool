@@ -52,6 +52,10 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 7. **No dependencies** in the app. Playwright is for tests only.
 8. The version lives in `package.json`, and nowhere else. `config.checked` is the date the sources were last read.
 
+## Names typed by the person
+
+`s.nm` holds the names of people (by id, such as `F1`) and of the home (`home`). A property or an item has its own `nm`. In the engine a named person gets the label `{n:'…'}` instead of a text: `_()` escapes it and never translates it. Names go through `tidy()` when they are typed and when a profile is loaded. Never put `nm` in a report or in the shared link.
+
 ## Property in a second country
 
 `src/abroad.js` works only from `at`, the country chosen for a property. No `at` means the country of residence.

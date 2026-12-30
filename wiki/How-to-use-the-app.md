@@ -24,6 +24,7 @@ There are exceptions: see [[Which law applies|Which-law-applies]]. The page keep
 Choose a family under “Start from an example” and change it, or fill in the form. Press the title of a part to open or close it: a closed part shows in a few words what it holds. A **?** button next to a word explains it with an example. The same explanations are in [[Definitions]].
 
 - “The family”: the partner, children, parents, brothers and sisters. Parents, grandparents and siblings are those of the person who died. If there is a partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
+- Names, if you want: open “Names of the people (optional)” in “The family”. A home, another property or a single item has its own field for a name or an address. Your names take the place of “Child 1” and the like in the form, the result and the printed copy, and names of people also in the chart.
 - “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains. If one of them is in another country, choose it under “Where it is”.
 - “Property regime of the couple”: for a married couple, choose what the couple shared. Where it matters, the app then asks whether each thing was bought before or after the wedding. If you are not sure, leave “I enter only the deceased's part” and write only what belonged to the deceased.
 - For Spain, choose “Region of habitual residence of the deceased” and “Inheritance rules”.
@@ -50,7 +51,9 @@ Lower on the page you can compare “The same family under eight laws”. On a p
 
 Press “Print or save as PDF” under the result. You get a clean copy to take to a notary, with the chart and the main figures at the top: what you entered, the result, the taxes, the rules, and the sources of the chosen country only. For Spain, only those of the chosen region.
 
-To get a file instead of paper, choose the option to save as PDF in the print window. The copy leaves out the name of the profile, but it holds your figures.
+To get a file instead of paper, choose the option to save as PDF in the print window. The copy leaves out the name of the profile, but it holds your figures. If you typed names, it holds them too.
+
+The pages are numbered, such as 1 / 4, with Chrome and Edge. Firefox and Safari, also on the iPhone, do not support this yet: there the copy has no page numbers, unless the browser adds its own.
 
 At the foot of the copy you find the date, the version of the app and its address, with a reminder that it was made with AI and is not legal advice.
 

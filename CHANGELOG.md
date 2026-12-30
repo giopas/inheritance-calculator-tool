@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [0.4.5] — 2026-12-30 — A home in another country
 
-Say where each home or piece of land is, and the app shows the tax there and what the country of residence takes off for it. You can also share the app with a button, and move a family with a code.
+Say where each home or piece of land is, and the app shows the tax there and what the country of residence takes off for it. You can also give names to people and homes, share the app with a button, and move a family with a code. The printed copy now has page numbers.
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -19,6 +19,12 @@ Say where each home or piece of land is, and the app shows the tax there and wha
 - **How it works.** The country where the property is always taxes it. Italy, France, Germany, Spain, the United Kingdom and Ireland then take off the tax paid there, but never more than their own tax on that property. Luxembourg and Portugal do not tax homes and land abroad. Between France and Spain a treaty says that only the country where the property is taxes it.
 - **Example.** Someone who lived in Italy leaves €600,000 to a sister: a home worth €250,000 and savings of €100,000 in Italy, and a house worth €250,000 in France. The tax in France is about €103,000, and on everything together Italy asks €30,000. Italy takes off €12,500, its own tax on the French house. The taxes on passing on the Italian home are added.
 - **A seventeenth example family,** “A sister, and a house in France”.
+
+### Names and page numbers
+
+- **Your own names.** You can type a name for each person, and a name or an address for the home, each property and each single item. They take the place of “Child 1” or “Property 1” in the form, the result, the copied summary and the printed copy. In the results and in the table of the printed copy, “Child 1” stays next to the name. The chart shows the names of the people, cut if they are too long.
+- **Where the names go.** Nothing is sent anywhere. But the printed copy, the copied summary, the exported file and the code hold the names you typed. The button to share the app and the reports to the author leave them out.
+- **Page numbers.** The printed copy and the PDF show the page and the total, such as 1 / 4. This works in Chrome and Edge, version 131 or later. Firefox and Safari, also on the iPhone, do not support it yet.
 
 ### Share and move
 
@@ -41,6 +47,7 @@ The security check passed. The page still contacts no other site. Two links can 
 - **Left out in the other country:** debts, past gifts, the use of a home for life and the reliefs for a family home. The tax there can be lower or higher than shown.
 - **Not calculated, and said:** Navarre and the Basque provinces when the deceased lived abroad, an unmarried partner, and in some cases the spouse's extra tax-free amount in Germany.
 - An heir who lives in another country can owe tax there too. The app does not calculate it.
+- If the debts use up everything that the will does not leave to someone by name, the app does not calculate the tax abroad, and says so.
 - We tried the page in Chromium only. We have not tried the share button on a real iPhone or Android phone.
 - So far no inheritance expert has checked the rules or the results of any country. We do our best, without liability. Comments and corrections are welcome.
 

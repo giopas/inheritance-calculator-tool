@@ -19,7 +19,7 @@ function people(s,J){
  for(let i=1;i<=s.half;i++)add('U'+i,'half','Half-sibling '+i,'Half '+i);
  s.ds.forEach((n,i)=>{for(let j=1;j<=n;j++)add('Z'+i+'.'+j,'nephew','Niece or nephew '+L[7-i]+j+' (child of a deceased sibling)','Nn. '+L[7-i]+j,'DS'+i)});
  if(s.rel)add('R','rel','Next closest relatives','Relatives');
- return P}
+ return named(s,P)}
 const spread=(sh,list,tot,w)=>{const st={};list.forEach(p=>(st[p.st]=st[p.st]||[]).push(p));const W=Object.values(st).reduce((a,g)=>a+(w?w(g[0]):1),0);Object.values(st).forEach(g=>g.forEach(p=>sh[p.id]=(sh[p.id]||0)+tot*(w?w(g[0]):1)/W/g.length))};
 const stirps=l=>new Set(l.map(p=>p.st)).size;
 function groups(P){const k=(...a)=>P.filter(p=>a.includes(p.kind));return{sp:k('spouse'),ch:k('child','gchild'),pa:k('parent'),gr:k('grand'),si:k('sib','half','nephew'),re:k('rel')}}
@@ -134,10 +134,12 @@ const owners=(to,sp,by)=>{if(to!=='*')return[[by[to]?to:'',1]];const L=Object.en
 const itemsOf=s=>(s.items||[]).filter(x=>x.v>0),UNTAXED=['car','gov'],PUB=['char','pub'];
 // a property of which the deceased had only the bare ownership (n), while someone aged x.a uses it for life: Italy, France and Luxembourg have a table for its value
 const TABLED=J=>J==='IT'||CIVIL(J),propsOf=(s,J)=>[...(s.imm>0?[{v:s.imm,cad:s.cimm,w:s.wi,to:s.aI}]:[]),...(s.props||[])].filter(x=>x.v>0).map(x=>x.n&&TABLED(J)?{...x,v:x.v*(1-USU(J,x.a||0)),cad:(x.cad||x.v)*(1-USU(J,x.a||0))}:x);
+// a name typed by the person takes the place of the ready-made label. It is an object, so that it is never translated; the page escapes it
+const named=(s,l)=>s.nm?l.map(p=>s.nm[p.id]?{...p,was:p.label,label:{n:s.nm[p.id]},sh:{n:s.nm[p.id]}}:p):l;
 // the value the taxes use, J being the country of residence. A property in another country (x.at) has no cadastral value here, and Luxembourg and Portugal leave it out
 const cadOf=(x,J)=>x.at&&x.at!==J?(['LU','PT'].includes(J)?0:x.v):J==='LU'?x.v:x.cad||x.v;
 function calc(s,J){
- const mix=mixed(s),P=people(s,J),all=[...P,{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'},{id:'M',kind:'pub',label:'State, town or other public body'}],by=Object.fromEntries(all.map(p=>[p.id,p]));
+ const mix=mixed(s),P=people(s,J),all=[...P,...named(s,[{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'},{id:'M',kind:'pub',label:'State, town or other public body'}])],by=Object.fromEntries(all.map(p=>[p.id,p]));
  const f=w=>partOf(s,J,w),k=f(s.wh),home=s.home*k,ho=owners(s.aH,s.aS,by),pr=propsOf(s,J).flatMap(x=>owners(x.to,x.sp,by).map(([to,q])=>({v:x.v*f(x.w)*q,cad:cadOf(x,s.tj||J)*f(x.w)*q,to,...(x.at&&x.at!==(s.tj||J)?{at:x.at,ca:x.ca,cf:(['IT','PT'].includes(x.at)&&x.cad||x.v)*f(x.w)*q}:{})}))),it=itemsOf(s).flatMap(x=>owners(x.to,x.sp,by).map(([to,q])=>({v:x.v*f(x.w)*q,k:x.k,to}))),imm=pr.reduce((a,x)=>a+x.v,0),mov=s.mov*f(s.wm)+it.reduce((a,x)=>a+x.v,0),deb=s.deb*f(s.wd);
  const net=Math.max(0,home+imm+mov-deb),dons=s.dons.filter(d=>by[d.to]&&d.val>0).map(d=>({...d,...(J==='IT'&&d.nuda&&d.rev&&s.part==='spouse'?{val:d.val*(1-USU('IT',s.age)),val0:d.val}:{rev:false}),mode:d.mode==='cnt'&&J!=='DE'||J==='PT'&&d.to==='C'?'pre':d.mode,on:J!=='ES'||countES(s.cl||'CC',d,by[d.to].kind)})),D=dons.reduce((a,d)=>a+(d.on?d.val:0),0),M=SEPARATE(J)||J==='DE'?net:net+D; // in England and Ireland gifts do not count towards a protected share
  // Germany: a spouse left nothing at all by the will loses the extra quarter
@@ -256,6 +258,8 @@ const frDuty=(k,v,m,rep,gift)=>{const t=frTable(k,m,rep,gift);return t?step(Math
 // what the tax counts of a gift: without the value of the use for life the giver kept
 const gifted=(J,d)=>{const v=d.val0||d.val;return d.nuda?v*(1-USU(J,d.a||0)):v},bareLine=(h,J,l)=>{const f=l.reduce((a,d)=>a+(d.val0||d.val),0),t=l.reduce((a,d)=>a+gifted(J,d),0);h('v','Only the bare ownership is taxed',t-f);return f};
 const TAPER=y=>y<3?1:y<4?.8:y<5?.6:y<6?.4:y<7?.2:0;
+// premiums paid after 70 that count with the inheritance, for each person
+const lateFR=c=>{const ex=i=>['spouse','p3'].includes(c.by[i].kind),late=Object.entries(c.ins).filter(([i])=>!ex(i)).reduce((a,[,x])=>a+x.o,0);return i=>c.ins[i]&&!ex(i)&&late>0?c.ins[i].o*Math.max(0,late-30500)/late:0};
 function taxFR(s,c,amt,o){
  // 20% off the home if it was the main home of the deceased and of the spouse, the Pacs partner or a child under 18
  const LV=lives(s),occ=LV==='both'&&(s.part==='spouse'||s.part==='p3')||(LV==='both'||LV==='alone')&&s.minor&&s.kids>0,rt=ratios(c,c.home*(occ?.8:1),c.imm),m=i=>c.P.filter(p=>p.st===c.by[i].st).length,near={},old={};
@@ -263,7 +267,7 @@ function taxFR(s,c,amt,o){
  for(const t of[near,old])for(const i in t){const k=c.by[i].kind,h=noter(o,'g'+i),mine=c.dons.filter(d=>d.to===i&&((d.y||0)<15)===(t===near)),q=frTable(k,m(i),false,true);o.don[i]=(o.don[i]||0)+frDuty(k,t[i],m(i),false,true);
   h('v',t===near?'Gifts of the last 15 years':'Older gifts',mine.reduce((a,d)=>a+d.val,0));bareLine(h,'FR',mine);if(!q)nil(h);else{const z=allow(h,'Tax-free amount: {0}',t[i],q[0],EU(q[0]));bandLines(h,z,q[1])}}
  // life insurance: €152,500 free for each person on what comes from premiums paid before the age of 70 (art. 990 I CGI); premiums paid later are taxed like the estate above €30,500 for all together (art. 757 B)
- const exF=i=>['spouse','p3'].includes(c.by[i].kind),late=Object.entries(c.ins).filter(([i])=>!exF(i)).reduce((a,[,x])=>a+x.o,0),after=i=>c.ins[i]&&!exF(i)&&late>0?c.ins[i].o*Math.max(0,late-30500)/late:0;
+ const exF=i=>['spouse','p3'].includes(c.by[i].kind),after=lateFR(c);
  for(const i in c.ins)if(c.ins[i].y>0||exF(i)){const h=noter(o,'l'+i),v=c.ins[i].y;h('v','Life insurance',c.ins[i].v);if(exF(i)){o.ins[i]=0;nil(h);continue}h('v','Premiums paid after 70: counted with the inheritance',v-c.ins[i].v);const z=allow(h,'Tax-free amount: {0}',v,152500,EU(152500)),t=[[7e5,.2],[Infinity,.3125]];o.ins[i]=step(z,t);taxed(h,z);bandLines(h,z,t)}
  for(const i in amt)if(amt[i]>0||after(i)>0){const k=c.by[i].kind,rep=!s.hasW&&(c.sh[i]||0)>0,all=amt[i]*rt(i),v0=all*(i==='C'?1:1-c.usu),v=v0+after(i),b=near[i]||0,h=noter(o,i),q=frTable(k,m(i),rep);o.heir[i]=Math.max(0,frDuty(k,b+v,m(i),rep)-frDuty(k,b,m(i),rep));
   h('v','What this person receives',amt[i]);if(!q){nil(h);continue}h('v','The home counts for 80% of its value',all-amt[i]);h('v','Value of the use for life, which goes to the spouse or partner',v0-all);h('v','Life insurance premiums paid after 70, above the amount free for all',v-v0);h('v','Gifts of the last 15 years, added',b);
@@ -307,7 +311,7 @@ function tax(s,J,c,amt){
   // a gift of the bare ownership is taxed without the value of the use the giver kept
   const tv=d=>gifted('IT',d),t={},taxd=c.dons.filter(d=>!d.buy);taxd.forEach(d=>t[d.to]=(t[d.to]||0)+tv(d));for(const i in t){const[r,f]=rate(i),h=noter(o,'g'+i),mine=taxd.filter(d=>d.to===i);o.don[i]=Math.max(0,t[i]-f)*r;h('v','Gifts received',mine.reduce((a,d)=>a+(d.val0||d.val),0));bareLine(h,'IT',mine);if(!r)nil(h);else{const z=allow(h,'Tax-free amount: {0}',t[i],f,EU(f));taxed(h,z);line(h,z,r)}}
   taxd.forEach(d=>{if(d.imm){o.don[d.to]+=tv(d)*.03;noter(o,'g'+d.to)('x','Taxes on passing on property: 3% of {0}',tv(d)*.03,EU(tv(d)))}})
- }else{const im=c.home+c.imm,fo=im?Math.min(1,s.est/c.gross):0,rt=ratios({...c,pr:c.pr.map(x=>({...x,cad:x.cad*(1-fo)})),parts:Object.fromEntries(Object.entries(c.parts).map(([i,p])=>[i,{...p,c:p.c*(1-fo)}]))},c.home*(1-fo),c.pr.reduce((a,x)=>a+x.cad,0)*(1-fo),true),ratio=rt('');
+ }else{const im=c.home+c.imm,away=propsOf(s,J).reduce((a,x)=>a+(x.at&&x.at!==J?x.v:0),0),fo=im&&c.gross>away?Math.min(1,Math.max(0,s.est-away)/(c.gross-away)):0,rt=ratios({...c,pr:c.pr.map(x=>({...x,cad:x.cad*(1-fo)})),parts:Object.fromEntries(Object.entries(c.parts).map(([i,p])=>[i,{...p,c:p.c*(1-fo)}]))},c.home*(1-fo),c.pr.reduce((a,x)=>a+x.cad,0)*(1-fo),true),ratio=rt('');
   for(const i in amt){const k=c.by[i].kind,ve=amt[i]*rt(i),v=ve+(c.ins[i]?.v||0);if(v<=0)continue;let t=0;const h=noter(o,i),up=q=>{const m=maj(q);if(m)h('x','Surcharge for the amount received: {0}',t*m/(1+m),PC(m))};
    h('v','What this person receives',amt[i]);h('v','Property outside Luxembourg is left out',ve-amt[i]);h('v','Life insurance',v-ve);
    if(c.net<=1250)nil(h,'Estate of €1,250 or less: exempt');

@@ -189,6 +189,42 @@ class Page(unittest.TestCase):
         # a browser that cannot make texts smaller still gives a code, and the other one opens it
         pg.evaluate("window.CompressionStream=undefined"); plain = make(); self.assertTrue(plain.startswith("ICT0.")); pg.fill("#pcode", plain); pg.click("#pcodeB"); count(4); self.assertEqual(self.errors, [])
 
+    def test_names_typed_by_the_person(self):
+        pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.click("#addP"); pg.fill("#pv0", "200000"); pg.check("#pn0"); pg.click("#addI"); pg.fill("#iv0", "5000")
+        pg.click("#nmD summary"); self.assertEqual(pg.locator("#nms input").count(), 3); pg.check("#hasW"); self.assertEqual(pg.locator("#nms input").count(), 6)
+        nasty = "Anna <img src=x onerror=alert(1)> & Co"; pg.fill("#nm-F1", nasty); pg.fill("#hn", "Oak Street"); pg.fill("#pm0", "Lake <b>house</b>"); pg.fill("#im0", "Piano")
+        # the label changes while typing, and the cursor stays where it is
+        pg.focus("#nm-F2"); pg.keyboard.type("Zoe"); self.assertEqual(pg.evaluate("document.activeElement.id"), "nm-F2"); pg.keyboard.type("X"); self.assertEqual(pg.input_value("#nm-F2"), "ZoeX")
+        w = pg.inner_text("#will"); [self.assertIn(x, w) for x in ("Oak Street goes to", "Lake <b>house</b> goes to", "Piano goes to", nasty, "ZoeX")]
+        pg.select_option("#pt0", label="ZoeX"); self.assertIn("ZoeX Child 2", pg.inner_text("#res")); self.assertIn("ZoeX", pg.inner_html("#tree")); self.assertIn("Anna", pg.inner_html("#tree"))
+        self.assertEqual(pg.locator("#app img[src=x], #tree img, #tree b").count(), 0); self.assertIn("Lake <b>house</b>", pg.inner_text("#uv"))
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.text_content("#paper"); [self.assertIn(x, t) for x in (nasty, "ZoeX", "Oak Street", "Lake <b>house</b>", "Piano")]; self.assertEqual(pg.locator("#paper img").count(), 0)
+        # a report to the author and the shared link hold no name
+        pg.fill("#rmsg", "x"); pg.click("#rinc"); r = pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()")
+        self.assertIn('"kids":2', r); [self.assertNotIn(x, r) for x in ("Anna", "Zoe", "Oak", "Lake", "Piano", "Test")]
+        pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:async d=>{window.sent=d}})"); pg.click("[data-share] >> visible=true"); [self.assertNotIn(x, json.dumps(pg.evaluate("window.sent"))) for x in ("Anna", "Zoe", "Oak")]
+        # saved with the family, in every language; a person who leaves the family takes the name away
+        pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#hn"), "Oak Street"); self.assertEqual(pg.input_value("#pm0"), "Lake <b>house</b>"); pg.select_option("#langB", "de"); self.assertIn("ZoeX Kind 2", pg.inner_text("#res"))
+        pg.click("#m-kids"); pg.click("#p-kids"); self.assertNotIn("ZoeX", pg.inner_text("#res")); self.assertEqual(self.errors, [])
+
+    def test_the_printed_copy_has_page_numbers(self):
+        import io
+        pg = self.open("en"); self.new(pg); self.assertIn("counter(page)", pg.evaluate("[...document.styleSheets].flatMap(x=>[...x.cssRules]).map(x=>x.cssText).join(' ')"))
+        # reading the PDF needs pypdf, which is not installed everywhere
+        try: import pypdf
+        except ImportError: return
+        pg.select_option("#cb", "3"); pages = pypdf.PdfReader(io.BytesIO(pg.pdf(prefer_css_page_size=True, format="A4"))).pages; self.assertGreater(len(pages), 2)
+        for i, p in enumerate(pages): self.assertRegex(p.extract_text(), rf"(?<!\d){i + 1} ?/ ?{len(pages)}(?!\d)"); self.assertIn("version", p.extract_text())
+
+    def test_the_rate_field_and_regions_that_do_not_exist(self):
+        pg = self.open("en"); self.new(pg); pg.click("#p-sib"); pg.click("#addP"); pg.select_option("#pl0", "GB"); self.assertNotEqual(pg.evaluate("document.querySelector('#gbR').style.display"), "none")
+        for ca in ("toString", "constructor", "__proto__", ["MD"]):
+            code = "ICT0." + base64.urlsafe_b64encode(json.dumps({"app": "eredita", "name": "x", "s": {"J": "ES", "sib": 1, "ca": ca, "cl": ca, "props": [{"v": 100000, "at": "ES", "ca": ca}], "nm": {"S1": 5, "__proto__": "a", "home": "a\u202eb\n"}}}).encode()).decode().rstrip("=")
+            pg.click("#back"); n = pg.locator(".pf").count(); pg.fill("#pcode", code); pg.click("#pcodeB"); pg.wait_for_selector(f".pf >> nth={n}"); pg.locator("#plist [data-a=open]").first.click(); self.unfold(pg)
+            self.assertEqual(pg.input_value("#ca"), "MD"); self.assertEqual(pg.input_value("#hn"), "ab"); self.assertIn("100,000", pg.inner_text("#res")); self.assertEqual(self.errors, [])
+        # a code on the screen goes away with its family
+        pg.click("#back"); pg.click("#plist [data-a=code] >> nth=0"); pg.click("#cgo"); pg.wait_for_selector("#ptxt"); pg.click("#plist [data-a=del] >> nth=0"); pg.click("#plist [data-a=del] >> nth=0"); self.assertEqual(pg.inner_html("#pout"), "")
+
     def test_sharing_the_app_sends_only_the_link_and_a_fixed_text(self):
         app = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["config"]["app"]
         for lang, word in (("en", "Who inherits"), ("it", "Chi eredita"), ("de", "Wer erbt")):
@@ -229,7 +265,7 @@ class Page(unittest.TestCase):
 
     def test_every_example_opens_and_gives_the_data_back(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb option").count() - 1
-        self.assertEqual(n, 16)
+        self.assertEqual(n, 17)
         for law in LAWS:
             pg.select_option("#law", law)
             for i in range(n):

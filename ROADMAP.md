@@ -6,7 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
-| **v0.4.5** | **Homes and land in a second country: the tax there and what the country of residence takes off. A button to share the app, and a family as a code, with a password if you want** |
+| **v0.4.5** | **Homes and land in a second country: the tax there and what the country of residence takes off. Names for people, homes and items, and page numbers in the printed copy. A button to share the app, and a family as a code, with a password if you want** |
 | **v0.4.4** | **A clearer page: a form in parts, a light or dark look, menus for country and language, text that follows the size set in the browser** |
 | **v0.4.3** | **On the phone: install the app, use it without internet, get told when a new version is out, and stay in your own language. Italy: a home bought in a child's name** |
 | **v0.4.2** | **Amounts in other currencies, old ones included, and the spouse's share in France after a gift** |

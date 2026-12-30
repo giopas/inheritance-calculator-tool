@@ -26,6 +26,7 @@ Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A pá
 Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o formulário. Carregue no título de uma parte para a abrir ou fechar: uma parte fechada mostra em poucas palavras o que contém. O botão **?** ao lado de uma palavra explica-a com um exemplo.
 
 - “A família”: o parceiro, os filhos, os pais, os irmãos. Os pais, avós e irmãos são os do falecido. Se há um parceiro, indique para cada filho: “Dos dois”, “Só do falecido” ou “Só do cônjuge sobrevivo”.
+- Nomes, se quiser: abra “Nomes das pessoas (opcional)” em “A família”. A casa, cada outro imóvel e cada bem concreto têm um campo para um nome ou uma morada. Os seus nomes substituem «Filho 1» e semelhantes no formulário, no resultado e na cópia impressa, e os das pessoas também no gráfico.
 - “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra. Se algum deles fica noutro país, escolha-o em “Onde fica”.
 - “Regime de bens do casal”: para um casal casado, escolha o que era comum. Onde faz diferença, a aplicação pergunta se cada bem foi comprado antes ou depois do casamento. Se não tem a certeza, deixe “Indico só a parte do falecido” e escreva só o que era do falecido.
 - Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
@@ -52,7 +53,9 @@ Mais abaixo pode comparar “A mesma família segundo oito leis”. No telefone,
 
 Carregue em “Imprimir ou guardar como PDF” por baixo do resultado. Obtém uma cópia limpa para levar ao notário, com o gráfico e os números principais em cima: o que escreveu, o resultado, os impostos, as regras e só as fontes do país escolhido.
 
-Para ter um ficheiro em vez de papel, escolha guardar como PDF na janela de impressão. A cópia não leva o nome do perfil, mas contém os seus valores.
+Para ter um ficheiro em vez de papel, escolha guardar como PDF na janela de impressão. A cópia não leva o nome do perfil, mas contém os seus valores. Se escreveu nomes, também os contém.
+
+As páginas são numeradas, por exemplo 1 / 4, com o Chrome e o Edge. O Firefox e o Safari, também no iPhone, ainda não o permitem: aí a cópia não tem números de página, a não ser que o navegador acrescente os seus.
 
 No fim da cópia estão a data, a versão da aplicação e o seu endereço, com o aviso de que é feita com IA e não é aconselhamento jurídico.
 

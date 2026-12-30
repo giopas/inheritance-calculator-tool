@@ -26,6 +26,7 @@ Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en ang
 Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplissez le formulaire. Appuyez sur le titre d'une partie pour l'ouvrir ou la fermer : une partie fermée montre en quelques mots ce qu'elle contient. Le bouton **?** à côté d'un mot l'explique avec un exemple.
 
 - “La famille” : le partenaire, les enfants, les parents, les frères et sœurs. Les parents, grands-parents, frères et sœurs sont ceux de la personne décédée. S'il y a un partenaire, indiquez pour chaque enfant : “Des deux”, “Du défunt seulement” ou “Du conjoint survivant seulement”.
+- Des noms, si vous voulez : ouvrez “Noms des personnes (facultatif)” dans “La famille”. Le logement, chaque autre bien immobilier et chaque bien particulier ont un champ pour un nom ou une adresse. Vos noms remplacent les mentions générales, comme « Enfant 1 », dans le formulaire, le résultat et la copie imprimée ; ceux des personnes aussi dans le graphique.
 - “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne. Si l'un d'eux est dans un autre pays, choisissez-le sous “Où il se trouve”.
 - “Régime matrimonial du couple” : pour un couple marié, choisissez ce qui était en commun. Là où cela change quelque chose, l'application demande si chaque bien a été acheté avant ou après le mariage. Si vous n'êtes pas sûr, laissez “J'indique seulement la part du défunt” et indiquez seulement ce qui appartenait au défunt.
 - Pour l'Espagne, choisissez “Région de résidence habituelle du défunt” et “Règles de succession”.
@@ -52,7 +53,9 @@ Plus bas, vous trouvez “La même famille selon huit lois”. Sur un téléphon
 
 Cliquez sur “Imprimer ou enregistrer en PDF” sous le résultat. Vous obtenez une copie claire à apporter au notaire, avec le graphique et les chiffres principaux en haut : ce que vous avez saisi, le résultat, les impôts, les règles et les sources du seul pays choisi. Pour l'Espagne, seulement celles de la région choisie.
 
-Pour avoir un fichier au lieu du papier, choisissez l'enregistrement en PDF dans la fenêtre d'impression. La copie ne montre pas le nom du profil, mais elle contient vos chiffres.
+Pour avoir un fichier au lieu du papier, choisissez l'enregistrement en PDF dans la fenêtre d'impression. La copie ne montre pas le nom du profil, mais elle contient vos chiffres. Si vous avez saisi des noms, elle les contient aussi.
+
+Les pages sont numérotées, par exemple 1 / 4, avec Chrome et Edge. Firefox et Safari, aussi sur iPhone, ne le permettent pas encore : la copie n'y a pas de numéros de page, sauf si le navigateur ajoute les siens.
 
 En bas de page, vous trouvez la date, la version de l'application et son adresse, et le rappel qu'elle est faite avec l'intelligence artificielle et ne remplace pas un avis juridique.
 

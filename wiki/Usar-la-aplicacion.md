@@ -26,6 +26,7 @@ Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La 
 Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el formulario. Pulsa el título de una parte para abrirla o cerrarla: una parte cerrada muestra en pocas palabras lo que contiene. El botón **?** junto a una palabra la explica con un ejemplo.
 
 - “La familia”: la pareja, los hijos, los padres, los hermanos. Los padres, abuelos y hermanos son los de la persona fallecida. Si hay pareja, indica para cada hijo: “De los dos”, “Solo de la persona fallecida” o “Solo del cónyuge superviviente”.
+- Nombres, si quieres: abre “Nombres de las personas (opcional)” en “La familia”. La vivienda, cada otro inmueble y cada bien concreto tienen un campo para un nombre o una dirección. Tus nombres sustituyen a «Hijo 1» y similares en el formulario, el resultado y la copia impresa, y los de las personas también en el gráfico.
 - “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña. Si alguno está en otro país, elígelo en “Dónde está”.
 - “Comunidad de residencia habitual de la persona fallecida” fija los impuestos. “Reglas de herencia” fija quién hereda: normalmente dependen de la vecindad civil, y pueden ser de otra comunidad.
 - “Régimen económico del matrimonio”: para un matrimonio, elige qué era común. Donde importa, la aplicación pregunta si cada bien se compró antes o después de la boda. Si no estás seguro, deja “Indico solo la parte de la persona fallecida” y escribe solo lo que era de la persona fallecida.
@@ -52,7 +53,9 @@ Más abajo puedes ver “La misma familia con ocho leyes”. En el teléfono, �
 
 Pulsa “Imprimir o guardar como PDF” debajo del resultado. Obtienes una copia clara para llevar al notario, con el gráfico y las cifras principales arriba: lo que has escrito, el resultado, los impuestos, las reglas y solo las fuentes del país elegido. Para España, solo las de la comunidad elegida.
 
-Para tener un archivo en lugar de papel, elige guardar como PDF en la ventana de impresión. La copia no lleva el nombre del perfil, pero contiene tus cifras.
+Para tener un archivo en lugar de papel, elige guardar como PDF en la ventana de impresión. La copia no lleva el nombre del perfil, pero contiene tus cifras. Si has escrito nombres, también los contiene.
+
+Las páginas van numeradas, por ejemplo 1 / 4, con Chrome y Edge. Firefox y Safari, también en el iPhone, aún no lo permiten: allí la copia no lleva números de página, salvo que el navegador añada los suyos.
 
 Al pie de la copia están la fecha, la versión de la aplicación y su dirección, con el aviso de que está hecha con IA y no es asesoramiento jurídico.
 

@@ -128,6 +128,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
  <details class="sec" id="famR" open><summary><h3>The family</h3><small id="famRN" data-raw></small></summary><div class="sb">
   <div class="r"><label for="part">Partner of the deceased</label><button type="button" class="tip" data-h="reg" aria-expanded="false" aria-label="What does this mean?">?</button><select id="part"></select></div>
   <div id="fam"></div>
+  <details id="nmD"><summary>Names of the people (optional)</summary><p class="s">They take the place of “Child 1” and the like in the form, the chart, the result and the printed copy. Anyone who gets the printed copy, the copied summary, the exported file or the code can read them.</p><div id="nms"></div></details>
   <label class="ck" id="minR"><input type="checkbox" id="minor"> There is a child under 18</label>
   <label class="ck"><input type="checkbox" id="rel"> There are other relatives (uncles, cousins…)</label>
   <p class="s">Children born outside marriage count like the others. Enter a child who has already died only if they left children or grandchildren, who take their place.</p>
@@ -138,6 +139,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
   <div class="r" id="clR"><label for="cl">Inheritance rules</label><button type="button" class="tip" data-h="civil" aria-expanded="false" aria-label="What does this mean?">?</button><select id="cl"></select></div></div>
   <div class="r" id="regR"><label for="reg">Property regime of the couple</label><button type="button" class="tip" data-h="regime" aria-expanded="false" aria-label="What does this mean?">?</button><select id="reg"></select></div><p class="s" id="regN"></p>
   <div class="r"><label for="home">Home of the couple or of the deceased</label><button type="button" class="tip" data-h="home" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="home"></div>
+  <div class="r sub"><label for="hn"><small>Name or address</small></label><input type="text" id="hn" data-nm="home" maxlength="60" autocomplete="off" placeholder="optional"></div>
   <div class="r sub" id="whR"><label for="wh"><small id="whL" data-raw></small></label><select id="wh"></select></div>
   <div class="r sub" id="livR"><label for="liv"><small>Who lived there on the day of the death</small></label><button type="button" class="tip" data-h="liv" aria-expanded="false" aria-label="What does this mean?">?</button><select id="liv"></select></div>
   <div id="cadR"><div class="r sub"><label for="chome"><small>Cadastral value of home (blank = market value)</small></label><button type="button" class="tip" data-h="cad" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="chome"></div></div>
@@ -184,7 +186,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
  <h3 style="margin-top:26px">Estimated taxes</h3><div id="tax"></div><div id="second"></div>
  <h3 style="margin-top:26px">Why this result</h3><ol id="why"></ol>
  <button type="button" class="btn" id="print">Print or save as PDF</button> <button type="button" class="btn" id="copy">Copy summary</button>
- <p class="s">A clean copy to take to a notary: what you entered, the result, the taxes, the rules and their sources. It holds your figures, so think about who you give it to.</p>
+ <p class="s">A clean copy to take to a notary: what you entered, the result, the taxes, the rules and their sources. It holds your figures and the names you typed, so think about who you give it to.</p>
 </section>
 </div></main>
 
@@ -217,7 +219,7 @@ table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{curs
 <p>If a rule, a calculation or a translation looks wrong, or your kind of family is missing, write it here. Nothing is sent: you copy the text and send it yourself.</p>
 <select id="rtype" aria-label="Type of message"><option>Legal rule</option><option>Calculation</option><option>Tax</option><option>Translation</option><option>Source</option><option>A case to add</option><option>Another country</option><option>Other</option></select>
 <textarea id="rmsg" placeholder="What is wrong, and which source shows it?" aria-label="Description of the error"></textarea>
-<label class="ck"><input type="checkbox" id="rinc"> Include the case data (figures and family, without the profile name)</label>
+<label class="ck"><input type="checkbox" id="rinc"> Include the case data (figures and family, without any name)</label>
 <div><button type="button" class="btn" id="rcopy">Copy report</button> <a id="rgh" hidden href="#">Open an issue on GitHub</a></div>
 <p id="rst" role="status"></p><textarea id="rout" hidden readonly aria-label="Report text"></textarea>
 </div></div></section>
@@ -238,7 +240,7 @@ table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{curs
 
 <style>
 #paper{display:none}
-@media print{@page{margin:16mm 15mm}:root,:root[data-theme]{color-scheme:light}body:not(.starting){padding:0;background:#fff;color:#000;font-size:10.5pt;line-height:1.4}body:not(.starting)>*{display:none!important}body:not(.starting)>#paper{display:block!important}
+@media print{@page{margin:16mm 15mm;@bottom-right{content:counter(page) " / " counter(pages);font:9pt sans-serif;color:#555}}:root,:root[data-theme]{color-scheme:light}body:not(.starting){padding:0;background:#fff;color:#000;font-size:10.5pt;line-height:1.4}body:not(.starting)>*{display:none!important}body:not(.starting)>#paper{display:block!important}
 #paper h1{font-size:22pt}#paper h2{font-size:14pt;margin:18pt 0 5pt;break-after:avoid}#paper p,#paper ul,#paper ol{max-width:none}#paper ul,#paper ol{padding-left:16pt;margin:4pt 0}#paper li{margin:2pt 0}#paper .s,#paper small{font-size:9pt;color:#444}
 #paper .top{break-inside:avoid;margin:10pt 0}#paper .chart{display:block;width:100%;height:auto;max-height:105mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}#paper .key{border-top:.5pt solid #3b1236;margin-top:9pt;padding-top:7pt;gap:12pt}#paper .key b{font-size:16pt;color:#3b1236}#paper .key span{font-size:9pt;color:#444}
 #paper .note{border:1pt solid #3b1236;border-radius:4pt;padding:6pt 9pt;margin:9pt 0;break-inside:avoid}#paper th,#paper td{padding:4pt 8pt 4pt 0;border-top:.5pt solid #999}#paper th{border-top:0}#paper td.n,#paper th.n{text-align:right;padding-right:0;padding-left:8pt;white-space:nowrap}#paper tr,#paper li,#paper .tot{break-inside:avoid}#paper .tot{padding:3pt 0;border-top:.5pt solid #999}#paper .tot:last-of-type{break-before:avoid}#paper .url{overflow-wrap:anywhere;font-size:8.5pt;color:#444}#paper .sheet>tfoot>tr>td,#paper .sheet>tbody>tr>td{border:0;padding:0}#paper .sheet>tbody>tr{break-inside:auto}#paper .foot{border-top:.5pt solid #3b1236;margin-top:12pt;padding-top:5pt;font-size:8pt;line-height:1.35;color:#444;overflow-wrap:anywhere}#paper .foot p{margin:0}#paper .bad{background:none;color:#000;border:1.5pt solid #000}#paper .msg{padding:5pt 8pt;margin:5pt 0;break-inside:avoid}#paper .msg:not(.bad){background:none;border-left:2pt solid #3b1236;border-radius:0}}

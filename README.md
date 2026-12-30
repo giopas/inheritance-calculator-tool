@@ -13,7 +13,7 @@ You describe the family, the home, the savings and the debts, any large gifts ma
 - whether a will or a gift leaves someone with too little, and how much is missing;
 - roughly how much tax each person would pay;
 - the rule behind each result;
-- a clean copy to print, or to save as a PDF, for the notary.
+- a clean copy to print, or to save as a PDF, for the notary, with the names you choose for people and homes.
 
 ## Which country do I choose?
 

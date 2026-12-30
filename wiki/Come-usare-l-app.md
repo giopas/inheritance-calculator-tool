@@ -26,6 +26,7 @@ Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in 
 Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila il modulo. Premi il titolo di una parte per aprirla o chiuderla: una parte chiusa mostra in poche parole che cosa contiene. Il pulsante **?** accanto a una parola la spiega con un esempio.
 
 - “La famiglia”: il partner, i figli, i genitori, i fratelli. Genitori, nonni e fratelli sono quelli di chi è morto. Se c'è un partner, indica per ogni figlio: “Di entrambi”, “Solo del defunto” o “Solo del coniuge superstite”.
+- I nomi, se vuoi: apri “Nomi delle persone (facoltativo)” in “La famiglia”. La casa, ogni altro immobile e ogni singolo bene hanno un campo per un nome o un indirizzo. I tuoi nomi prendono il posto di “Figlio 1” e simili nel modulo, nel risultato e nella copia stampata; quelli delle persone anche nel grafico.
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna. Se uno di questi è in un altro Paese, sceglilo sotto “Dove si trova”.
 - “Regime patrimoniale della coppia”: per una coppia sposata, scegli che cosa era in comune. Dove cambia qualcosa, l'app chiede se ogni bene è stato comprato prima o dopo le nozze. Se non sei sicuro, lascia “Inserisco solo la parte del defunto” e scrivi solo ciò che era del defunto.
 - Per la Spagna, scegli “Regione di residenza abituale del defunto” e “Regole sull'eredità”.
@@ -52,7 +53,9 @@ Più in basso trovi “La stessa famiglia con otto leggi”. Sul telefono, “To
 
 Premi “Stampa o salva in PDF” sotto il risultato. Ottieni una copia pulita da portare al notaio, con il grafico e le cifre principali in cima: ciò che hai inserito, il risultato, le imposte, le regole e le fonti del solo Paese scelto. Per la Spagna, solo quelle della regione scelta.
 
-Per avere un file al posto della carta, scegli il salvataggio in PDF nella finestra di stampa. La copia non riporta il nome del profilo, ma contiene le tue cifre.
+Per avere un file al posto della carta, scegli il salvataggio in PDF nella finestra di stampa. La copia non riporta il nome del profilo, ma contiene le tue cifre. Se hai scritto dei nomi, contiene anche quelli.
+
+Le pagine sono numerate, per esempio 1 / 4, con Chrome ed Edge. Firefox e Safari, anche su iPhone, non lo permettono ancora: lì la copia non ha numeri di pagina, a meno che il browser aggiunga i suoi.
 
 A piè di pagina trovi la data, la versione dell'app e il suo indirizzo, e il promemoria che è fatta con l'intelligenza artificiale e non è un parere legale.
 

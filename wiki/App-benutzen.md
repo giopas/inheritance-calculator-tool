@@ -26,6 +26,7 @@ Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch)
 Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie sie, oder füllen Sie das Formular aus. Drücken Sie auf den Titel eines Teils, um ihn zu öffnen oder zu schließen: Ein geschlossener Teil zeigt in wenigen Worten, was er enthält. Die Schaltfläche **?** neben einem Wort erklärt es mit einem Beispiel.
 
 - “Die Familie”: Partner, Kinder, Eltern, Geschwister. Gemeint sind Eltern, Großeltern und Geschwister der verstorbenen Person. Gibt es einen Partner, geben Sie für jedes Kind an: “Von beiden”, “Nur der verstorbenen Person” oder “Nur des überlebenden Ehegatten”.
+- Namen, wenn Sie möchten: Öffnen Sie “Namen der Personen (optional)” unter “Die Familie”. Das Heim, jede weitere Immobilie und jeder einzelne Gegenstand haben ein Feld für einen Namen oder eine Adresse. Ihre Namen ersetzen Bezeichnungen wie „Kind 1“ im Formular, im Ergebnis und in der gedruckten Kopie, die der Personen auch in der Grafik.
 - “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen. Liegt eine davon in einem anderen Land, wählen Sie es unter “Wo sie liegt”.
 - “Güterstand des Paares”: Wählen Sie bei einem Ehepaar, was gemeinsam war. In Deutschland macht es keinen Unterschied, ob etwas vor oder nach der Hochzeit gekauft wurde: Es zählt, wem es gehört.
 - Für Spanien wählen Sie “Region des gewöhnlichen Aufenthalts der verstorbenen Person” und “Erbregeln”.
@@ -52,7 +53,9 @@ Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen”. Auf de
 
 Drücken Sie “Drucken oder als PDF speichern” unter dem Ergebnis. Sie bekommen eine saubere Kopie für den Notar, mit der Grafik und den wichtigsten Zahlen ganz oben: Ihre Eingaben, das Ergebnis, die Steuern, die Regeln und nur die Quellen des gewählten Landes.
 
-Für eine Datei statt Papier wählen Sie im Druckfenster das Speichern als PDF. Die Kopie enthält nicht den Namen des Profils, aber Ihre Zahlen.
+Für eine Datei statt Papier wählen Sie im Druckfenster das Speichern als PDF. Die Kopie enthält nicht den Namen des Profils, aber Ihre Zahlen. Wenn Sie Namen eingegeben haben, enthält sie auch diese.
+
+Mit Chrome und Edge sind die Seiten nummeriert, zum Beispiel 1 / 4. Firefox und Safari, auch auf dem iPhone, können das noch nicht: Dort hat die Kopie keine Seitenzahlen, außer der Browser fügt eigene hinzu.
 
 Unten auf der Kopie stehen das Datum, die Version der App und ihre Adresse, dazu der Hinweis, dass sie mit KI erstellt wurde und keine Rechtsberatung ist.
 
