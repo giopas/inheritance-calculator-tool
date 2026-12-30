@@ -12,7 +12,7 @@ Choose the country where the deceased had their habitual residence, that is wher
 - The country of the heirs, the nationality and the place of the assets do not count either.
 - In Spain, choose the region too.
 
-There are exceptions: see [[Which law applies|Which-law-applies]]. The page keeps your language. You can change it at the top.
+There are exceptions: see [[Which law applies|Which-law-applies]]. The page keeps your language. You can change it at the top. There you can also choose the “Look”: automatic (as on your device), light or dark.
 
 ## 2. Save your family, or not
 
@@ -21,7 +21,7 @@ There are exceptions: see [[Which law applies|Which-law-applies]]. The page keep
 
 ## 3. Describe the family and the estate
 
-Start from one of the “Example cases” and change it, or fill in the form. A **?** button next to a word explains it with an example. The same explanations are in [[Definitions]].
+Choose a family under “Start from an example” and change it, or fill in the form. Press the title of a part to open or close it: a closed part shows in a few words what it holds. A **?** button next to a word explains it with an example. The same explanations are in [[Definitions]].
 
 - “The family”: the partner, children, parents, brothers and sisters. Parents, grandparents and siblings are those of the person who died. If there is a partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
 - “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains.
@@ -71,7 +71,7 @@ Open the [app](https://giopas.github.io/inheritance-calculator-tool/) once with 
 
 On an iPhone, iPad or Mac, the installed app does not see the families saved in Safari. Export them first, then open the file in the installed app.
 
-When a new version is out, a message appears the next time you open the app with a connection. Press “Update now” to change to it, or “Later” to go on with what you were doing. Saved families stay. In private mode, what you entered is lost when you update. You can also press “Check for a new version” at the bottom of the first page.
+When a new version is out, a message appears the next time you open the app with a connection. Press “Update now” to change to it, or “Later” to go on with what you were doing. Saved families stay. After the update, the app tells you once which version you have. The version is also written on the first page. In private mode, what you entered is lost when you update. You can also press “Check for a new version” at the bottom of the first page.
 
 When there is a connection, the browser asks this app's own address whether a new version is out. Nothing you entered is sent.
 

@@ -42,22 +42,60 @@ class Page(unittest.TestCase):
         return pg
 
     def new(self, pg, name="Test", law="IT"):
-        pg.click(f"#p{law}"); pg.fill("#pname", name); pg.click("#pnew")
+        pg.click(f"#p{law}"); pg.fill("#pname", name); pg.click("#pnew"); self.unfold(pg)
+
+    def again(self, pg):  # opens the saved family
+        pg.click("#plist [data-a=open]"); self.unfold(pg)
+
+    def unfold(self, pg):  # most tests need every part of the form
+        pg.evaluate("document.querySelectorAll('.sec').forEach(x => x.open = true)")
 
     def test_country_first_then_profile_saved(self):
         pg = self.open()
         pg.click("#pnew"); self.assertTrue(pg.inner_text("#warn"))
-        self.new(pg, law="LU"); self.assertEqual(pg.get_attribute("#jLU", "aria-pressed"), "true")
+        self.new(pg, law="LU"); self.assertEqual(pg.input_value("#law"), "LU")
         pg.click("#p-kids"); pg.fill("#home", "300000"); pg.reload()
         self.assertTrue(pg.is_visible("#start"))
-        pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#home"), "300.000")
+        self.again(pg); self.assertEqual(pg.input_value("#home"), "300.000")
         self.assertEqual((self.errors, self.net), ([], []))
 
     def test_it_starts_in_the_language_of_the_browser_or_of_the_place(self):
         for locale, zone, lang, words in (("fr-CA", "Europe/Rome", "fr", "Changer de langue"), ("nl-NL", "Europe/Luxembourg", "fr", "Changer de langue"), ("pl-PL", "Europe/Berlin", "de", "Sprache ändern"),
                 ("sv-SE", "Atlantic/Canary", "es", "Cambiar idioma"), ("nl-NL", "Europe/Amsterdam", "en", "Change language"), ("en-US", "Europe/Rome", "en", "Change language"), ("pt-BR", "Europe/Rome", "pt", "Mudar idioma"), ("ja", "Europe/Rome", "it", "Cambia lingua")):
             ctx = self.browser.new_context(locale=locale, timezone_id=zone, viewport={"width": 360, "height": 780}); pg = ctx.new_page(); pg.goto(URL)
-            self.assertEqual(pg.evaluate("document.documentElement.lang"), lang, (locale, zone)); self.assertIn(words, pg.inner_text("#start .lg")); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 360); ctx.close()
+            self.assertEqual(pg.evaluate("document.documentElement.lang"), lang, (locale, zone)); self.assertIn(words, pg.inner_text("#start .menus")); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 360); ctx.close()
+
+    def test_the_form_opens_and_closes_by_sections(self):
+        pg = self.open("en"); pg.click("#pIT"); pg.fill("#pname", "Test"); pg.click("#pnew"); is_open = lambda: pg.evaluate("[...document.querySelectorAll('.sec[open]')].map(x=>x.id)")
+        self.assertEqual(is_open(), ["famR", "estR"]); self.assertFalse(pg.is_visible("#hasW")); self.assertIn("No will", pg.inner_text("#wilRN"))
+        pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "300000"); pg.click("#donR summary"); pg.click("#addD"); pg.click("#donR summary")
+        self.assertIn("1 · ", pg.inner_text("#donRN")); pg.click("#famR summary"); self.assertIn("Living children: 2", pg.inner_text("#famRN"))
+        pg.click("#wilR summary"); pg.check("#hasW"); pg.click("#wilR summary"); self.assertIn("There is a will", pg.inner_text("#wilRN"))
+        # the paper copy holds what the closed sections hold, and they stay closed
+        before = is_open(); pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.text_content("#paper"); self.assertIn("Living children: 2", t); self.assertIn("The will", t); self.assertEqual(is_open(), before)
+        # an example takes the place of what was entered, and one button brings it back
+        pg.select_option("#cb", "3"); self.assertIn("Living children: 0", pg.text_content("#famRN")); pg.click("#cx"); self.assertIn("Living children: 2", pg.inner_text("#famRN")); self.assertEqual(pg.input_value("#cb"), "")
+        pg.select_option("#cb", "2"); pg.select_option("#cb", ""); self.assertIn("Living children: 2", pg.inner_text("#famRN")); self.assertEqual(self.errors, [])
+        # one short sentence for screen readers, not the whole result
+        self.assertEqual(pg.locator("[aria-live]").count(), 0); pg.wait_for_timeout(1100); t = pg.text_content("#say"); self.assertIn("Free share", t); self.assertLess(len(t), 160)
+
+    def test_the_look_can_be_chosen_and_is_kept_only_with_a_saved_family(self):
+        pg = self.open("en"); ground = lambda: pg.evaluate("getComputedStyle(document.body).backgroundColor"); light = ground(); kept = lambda: pg.evaluate("localStorage.getItem('inheritance-look')")
+        pg.select_option("#lookA", "dark"); dark = ground(); self.assertNotEqual(light, dark); self.assertIsNone(kept())
+        pg.click("#pIT"); pg.click("#ppriv"); self.assertEqual(pg.input_value("#lookB"), "dark"); pg.select_option("#lookB", "light"); pg.select_option("#lookB", "dark"); self.assertIsNone(kept()); pg.click("#back"); pg.click("#back")
+        self.new(pg); pg.select_option("#lookB", "dark"); self.assertEqual(kept(), "dark"); pg.reload(); self.assertEqual((ground(), pg.input_value("#lookA")), (dark, "dark"))
+        pg.select_option("#lookA", ""); self.assertEqual(ground(), light); self.assertIsNone(kept())
+        pg.select_option("#lookA", "dark"); pg.click("[data-a=del]"); pg.click("[data-a=del]"); self.assertIsNone(kept()); self.assertEqual(self.errors, [])
+
+    def test_the_sources_are_grouped_and_closed_at_first(self):
+        pg = self.open("en"); self.new(pg); n = len([x for x in json.loads((pathlib.Path(__file__).resolve().parent.parent / "sources.json").read_text()) if x["J"] in ("IT", "*")])
+        self.assertEqual(pg.locator("#srcs .pv").count(), n); self.assertEqual(pg.locator("#srcs details[open]").count(), 0); self.assertIn("To be confirmed: 1", pg.inner_text("#srcs"))
+        pg.locator("#srcs summary").first.click(); pg.click("#p-kids"); self.assertEqual(pg.locator("#srcs details[open]").count(), 1); self.assertRegex(pg.inner_text("#about"), r"Version \d+\.\d+\.\d+")
+
+    def test_the_text_follows_the_size_chosen_in_the_browser(self):
+        for lang in ("en", "de"):
+            pg = self.open(lang); pg.evaluate("document.documentElement.style.fontSize='200%'"); self.assertEqual(pg.evaluate("getComputedStyle(document.body).fontSize"), "32px"); wide = lambda: pg.evaluate("document.documentElement.scrollWidth")
+            self.assertLessEqual(wide(), 390); self.new(pg); pg.select_option("#cb", "8"); pg.check("#hasW"); pg.click("#addD"); self.assertEqual(pg.evaluate("getComputedStyle(document.querySelector('#home')).fontSize"), "32px"); self.assertLessEqual(wide(), 390, lang)
 
     def test_on_a_phone_every_step_leads_back_to_the_form(self):
         pg = self.open("en"); self.new(pg); seen = lambda x: pg.evaluate("x=>{const r=document.querySelector(x).getBoundingClientRect();return r.bottom>0&&r.top<innerHeight-60}", x)
@@ -68,8 +106,8 @@ class Page(unittest.TestCase):
 
     def test_the_ready_made_will_in_use_is_highlighted(self):
         pg = self.open("en"); self.new(pg); pg.select_option("#part", "p3"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "300000"); pg.check("#hasW"); on = lambda: pg.evaluate("[...document.querySelectorAll('#will .pre [aria-pressed=true]')].map(x=>x.dataset.w)")
-        self.assertEqual(on(), ["law"]); pg.click("[data-w=P]"); self.assertEqual(on(), ["P"]); pg.click("header [data-lang=it]"); self.assertEqual(on(), ["P"]); pg.click("[data-w=T]"); self.assertEqual(on(), ["T"])
-        pg.fill("#w-T", "5"); self.assertEqual(on(), []); pg.click("[data-w=law]"); self.assertEqual(on(), ["law"]); pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual(on(), ["law"]); self.assertEqual(self.errors, [])
+        self.assertEqual(on(), ["law"]); pg.click("[data-w=P]"); self.assertEqual(on(), ["P"]); pg.select_option("#langB", "it"); self.assertEqual(on(), ["P"]); pg.click("[data-w=T]"); self.assertEqual(on(), ["T"])
+        pg.fill("#w-T", "5"); self.assertEqual(on(), []); pg.click("[data-w=law]"); self.assertEqual(on(), ["law"]); pg.reload(); self.again(pg); self.assertEqual(on(), ["law"]); self.assertEqual(self.errors, [])
 
     def test_a_home_bought_in_the_name_of_a_child(self):
         pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "400000"); pg.click("#addD"); pg.select_option("#dt0", "F1"); pg.fill("#dv0", "200000")
@@ -80,7 +118,7 @@ class Page(unittest.TestCase):
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertIn("no ruling", pg.evaluate("document.getElementById('paper').textContent"))
         pg.uncheck("#hasW"); pg.select_option("#du0", "a"); self.assertIn("170,000", pg.inner_text("#res")); self.assertIn("no gift tax", pg.inner_text("#tax")); self.assertNotIn("NaN", pg.inner_text("main") + pg.inner_text("#dock")); self.assertIn("not of the money", pg.inner_text("#why"))
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertIn("home bought in this person's name", pg.evaluate("document.getElementById('paper').textContent"))
-        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.is_checked("#de0"), pg.input_value("#du0")), (True, "a")); pg.click("#jFR"); self.assertIn("art. 751 CGI", pg.inner_text("#tax")); self.assertTrue(pg.is_checked("#de0"))
+        pg.reload(); self.again(pg); self.assertEqual((pg.is_checked("#de0"), pg.input_value("#du0")), (True, "a")); pg.select_option("#law", "FR"); self.assertIn("art. 751 CGI", pg.inner_text("#tax")); self.assertTrue(pg.is_checked("#de0"))
         self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 390); self.assertEqual(self.errors, [])
 
     def test_private_mode_writes_nothing(self):
@@ -104,39 +142,39 @@ class Page(unittest.TestCase):
         legal = {"IT": "legittima", "LU": "réserve", "FR": "réserve", "DE": "Pflichtteil", "ES": "legítima", "PT": "legítima"}
         pg = self.open("en"); self.new(pg, law="IT"); pg.click("#p-kids"); lang = lambda: pg.evaluate("document.documentElement.lang")
         for law in LAWS:
-            pg.click(f"#j{law}"); self.assertEqual(lang(), "en"); self.assertIn("Estate after debts", pg.inner_text("#key"))
+            pg.select_option("#law", law); self.assertEqual(lang(), "en"); self.assertIn("Estate after debts", pg.inner_text("#key"))
             # the legal name in the language of the country stays next to the plain words
             if law in legal: self.assertIn(legal[law].lower(), pg.inner_text("#key").lower(), law)
-        pg.click("header [data-lang=it]"); pg.click("#jFR"); self.assertEqual(lang(), "it")
-        pg.click("#back"); pg.click("#pDE"); self.assertEqual(lang(), "it"); pg.click("#plist [data-a=open]"); self.assertEqual(lang(), "it")
+        pg.select_option("#langB", "it"); pg.select_option("#law", "FR"); self.assertEqual(lang(), "it")
+        pg.click("#back"); pg.click("#pDE"); self.assertEqual(lang(), "it"); self.again(pg); self.assertEqual(lang(), "it")
         # a language chosen by hand is remembered with the saved families, and forgotten with the last one
         pg.reload(); self.assertEqual(lang(), "it"); pg.click("#plist [data-a=del]"); pg.click("#plist [data-a=del]"); pg.reload(); self.assertEqual(lang(), "en")
         self.assertIsNone(pg.evaluate("localStorage.getItem('inheritance-language')"))
-        pg.click("#start [data-lang=de]"); pg.click("#pIT"); pg.click("#ppriv"); pg.click("header [data-lang=fr]"); self.assertEqual(lang(), "fr"); self.assertIsNone(pg.evaluate("localStorage.getItem('inheritance-language')"))
+        pg.select_option("#langA", "de"); pg.click("#pIT"); pg.click("#ppriv"); pg.select_option("#langB", "fr"); self.assertEqual(lang(), "fr"); self.assertIsNone(pg.evaluate("localStorage.getItem('inheritance-language')"))
 
     def test_profiles_saved_under_the_old_name_survive(self):
         pg = self.open()
         pg.evaluate("""localStorage.setItem('eredita-profili-v2', JSON.stringify([{id:'a',name:'Old',s:{J:'LU',kids:2},t:1}]))""")
-        pg.reload(); self.assertIn("Old", pg.inner_text("#plist")); pg.click("#plist [data-a=open]")
-        self.assertEqual(pg.get_attribute("#jLU", "aria-pressed"), "true")
+        pg.reload(); self.assertIn("Old", pg.inner_text("#plist")); self.again(pg)
+        self.assertEqual(pg.input_value("#law"), "LU")
         self.assertIsNone(pg.evaluate("localStorage.getItem('eredita-profili-v2')"))
 
     def test_every_example_opens_and_gives_the_data_back(self):
-        pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb button").count()
+        pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb option").count() - 1
         self.assertEqual(n, 16)
         for law in LAWS:
-            pg.click(f"#j{law}")
+            pg.select_option("#law", law)
             for i in range(n):
-                pg.click(f"#c{i}"); self.assertGreater(len(pg.inner_text("#cn")), 60); self.assertGreater(len(pg.inner_text("#res")), 20)
-        pg.click("#cx"); pg.click("#jIT"); self.assertEqual(pg.input_value("#home"), "123.456"); self.assertEqual(self.errors, [])
+                pg.select_option("#cb", str(i)); self.assertGreater(len(pg.inner_text("#cn")), 60); self.assertGreater(len(pg.inner_text("#res")), 20)
+        pg.click("#cx"); pg.select_option("#law", "IT"); self.assertEqual(pg.input_value("#home"), "123.456"); self.assertEqual(self.errors, [])
 
     def test_the_ai_and_responsibility_notes_are_there_in_every_language(self):
         words = {"it": ("intelligenza artificiale", "non risponde"), "en": ("written by an AI", "not responsible"), "fr": ("intelligence artificielle", "pas responsable"), "de": ("KI", "haftet"), "es": ("IA", "no responde"), "pt": ("IA", "não é responsável")}
         for lang, (ai, resp) in words.items():
             pg = self.open(lang); self.assertIn(ai if lang != "en" else "Made with AI", pg.inner_text("#start"))
-            self.new(pg); pg.click(f"header [data-lang={lang}]"); t = pg.inner_text("#about")
+            self.new(pg); pg.select_option("#langB", lang); t = pg.inner_text("#about")
             self.assertIn(ai, t); self.assertIn(resp, t)
-            self.assertEqual(pg.locator("#about a:visible").count(), 4)
+            self.assertEqual(pg.locator("#about a:visible").count(), 5)
 
     def test_choice_of_law_needs_the_nationality(self):
         pg = self.open(); self.new(pg); pg.click("#lawB"); pg.select_option("#resi", "FR"); pg.select_option("#sc", "GB")
@@ -144,24 +182,24 @@ class Page(unittest.TestCase):
         self.assertIn("legge inglese", pg.inner_text("#lex"))
 
     def test_the_law_section_changes_the_numbers_above(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "900000")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "900000")
         # lives in France, chose Italian law: one third each, French tax
-        pg.click("#lawB"); pg.select_option("#resi", "FR"); pg.click("header [data-lang=en]"); before = pg.inner_text("#tax"); pg.check("#nIT"); pg.select_option("#sc", "IT")
+        pg.click("#lawB"); pg.select_option("#resi", "FR"); pg.select_option("#langB", "en"); before = pg.inner_text("#tax"); pg.check("#nIT"); pg.select_option("#sc", "IT")
         self.assertIn("300,000", pg.inner_text("#res")); self.assertIn("38,194", pg.inner_text("#tax")); self.assertNotEqual(before, pg.inner_text("#tax")); self.assertIn("Italian law", pg.inner_text("#lex"))
         # a country that is not in the app: no shares; living there with Italian law: shares, no tax
         pg.check("#nZZ"); pg.select_option("#sc", "ZZ"); self.assertIn("not in the app", pg.inner_text("#alerts")); self.assertNotIn("300,000", pg.inner_text("#res"))
         pg.select_option("#sc", "IT"); pg.select_option("#resi", "ZZ"); self.assertIn("300,000", pg.inner_text("#res")); self.assertIn("Not calculated", pg.inner_text("#tax"))
-        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.input_value("#resi"), pg.input_value("#sc"), pg.is_checked("#nZZ")), ("ZZ", "IT", True)); self.assertEqual(self.errors, [])
+        pg.reload(); self.again(pg); self.assertEqual((pg.input_value("#resi"), pg.input_value("#sc"), pg.is_checked("#nZZ")), ("ZZ", "IT", True)); self.assertEqual(self.errors, [])
 
     def test_a_gift_to_the_spouse_shows_a_warning_in_france_and_luxembourg(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "50000"); pg.select_option("#opt", "part") if pg.is_visible("#opt") else None
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "50000"); pg.select_option("#opt", "part") if pg.is_visible("#opt") else None
         for law, there in (("IT", False), ("FR", True), ("LU", True)):
-            pg.click(f"#j{law}"); pg.click("header [data-lang=en]"); pg.select_option("#dt0", "C")
+            pg.select_option("#law", law); pg.select_option("#langB", "en"); pg.select_option("#dt0", "C")
             self.assertEqual("already made a gift to the spouse" in pg.inner_text("#alerts") + pg.inner_text("#res"), there, law)
         self.assertEqual(self.errors, [])
 
     def test_an_amount_in_another_currency(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#p-kids"); pg.click("#addD"); pg.click("#addD")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.click("#p-kids"); pg.click("#p-kids"); pg.click("#addD"); pg.click("#addD")
         # lire: the rate is fixed by law, 1,936.27 for one euro
         pg.click("[data-fx=dv1]"); pg.select_option("#fxc", "ITL"); pg.fill("#fxv", "100.000.000"); self.assertEqual(pg.input_value("#dv1"), "51,646"); self.assertEqual(pg.locator("#fxp").count(), 0)
         # dollars: either rate can be typed, with a comma or a point
@@ -170,15 +208,15 @@ class Page(unittest.TestCase):
         self.assertIn("500,000 USD · 1 € = 2 USD (12 March 2015)", pg.inner_text("#estR"))
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.evaluate("document.getElementById('paper').textContent"); self.assertIn("250,000\u00a0€ (500,000 USD", t); self.assertIn("51,646\u00a0€ (100,000,000 ITL", t)
         # deleting the first gift keeps the entry with its own gift, also after a reload
-        pg.click("[data-del='0']"); pg.reload(); pg.click("#plist [data-a=open]"); pg.click("header [data-lang=en]"); self.assertIn("100,000,000 ITL", pg.inner_text("#dons")); self.assertIn("500,000 USD", pg.inner_text("#estR"))
+        pg.click("[data-del='0']"); pg.reload(); self.again(pg); pg.select_option("#langB", "en"); self.assertIn("100,000,000 ITL", pg.inner_text("#dons")); self.assertIn("500,000 USD", pg.inner_text("#estR"))
         # typed over by hand: the old entry goes away
         pg.fill("#mov", "300000"); self.assertNotIn("USD", pg.inner_text("#estR"))
         for lang in ("it", "fr", "de", "es", "pt"):
-            pg.click(f"header [data-lang={lang}]"); pg.click("[data-fx=deb]"); pg.select_option("#fxc", "CHF"); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), pg.evaluate("innerWidth")); pg.click(".fx .btn:not(.cu)")
+            pg.select_option("#langB", lang); pg.click("[data-fx=deb]"); pg.select_option("#fxc", "CHF"); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), pg.evaluate("innerWidth")); pg.click(".fx .btn:not(.cu)")
         self.assertEqual(self.errors, [])
 
     def test_english_law_with_amounts_in_euros_asks_for_a_rate(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#mov", "600000"); self.assertFalse(pg.is_visible("#gp"))
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#mov", "600000"); self.assertFalse(pg.is_visible("#gp"))
         pg.click("#lawB"); pg.check("#nGB"); pg.select_option("#sc", "GB"); pg.click("#lawD"); self.assertIn("type the exchange rate", pg.inner_text("#alerts")); pg.click("#gbB"); pg.fill("#gp", "0.8")
         self.assertIn("402,500", pg.inner_text("#gpS")); self.assertIn("501,250", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
@@ -206,21 +244,23 @@ class Page(unittest.TestCase):
             (web / "sw.js").write_text(good); pg.click("#verB"); until("document.getElementById('vst').textContent.includes('could not be saved')"); self.assertTrue(pg.locator("#upd").is_hidden())
             (web / "index.html").write_bytes(new); pg.click("#verB"); until("document.getElementById('updT').textContent.includes('9.9.9')")
             with pg.expect_navigation(): pg.click("#updB")
+            pg.wait_for_selector("#done:not([hidden])"); self.assertIn("9.9.9", pg.inner_text("#doneT")); pg.click("#doneX"); self.assertFalse(pg.is_visible("#done"))
+            pg.reload(); pg.wait_for_selector("#off:not([hidden])"); pg.wait_for_timeout(300); self.assertFalse(pg.is_visible("#done"))  # said once
             pg.wait_for_selector("#off:not([hidden])"); srv.shutdown(); srv.server_close()
             # no connection at all: it opens, works, and says that it could not check
-            pg.goto(url); pg.click("#pIT"); pg.click("#ppriv"); pg.click("header [data-lang=en]"); self.assertIn("9.9.9", pg.text_content("#srcd")); self.assertIn("Spouse", pg.inner_text("#part"))
+            pg.goto(url); pg.click("#pIT"); pg.click("#ppriv"); pg.select_option("#langB", "en"); self.assertIn("9.9.9", pg.text_content("#srcd")); self.assertIn("Spouse", pg.inner_text("#part"))
             self.assertEqual((errors, outside), ([], [])); self.assertEqual(sorted(set(asked) - {"/tool/", "/tool/sw.js", "/tool/manifest.webmanifest", "/tool/icon-180.png", "/tool/icon-192.png", "/tool/icon-512.png"}), [])
         finally: ctx.close()
 
     def test_the_value_of_the_use_for_life_comes_from_the_age(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#addP"); pg.fill("#pv0", "200000"); self.assertFalse(pg.is_visible("#pa0"))
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.click("#p-kids"); pg.click("#addP"); pg.fill("#pv0", "200000"); self.assertFalse(pg.is_visible("#pa0"))
         pg.check("#pn0"); pg.fill("#pa0", "70"); self.assertIn("120,000", pg.inner_text("#uv")); self.assertIn("120,000", pg.inner_text("#res"))
         pg.fill("#uvV", "100000"); pg.fill("#uvA", "80"); self.assertIn("75,000", pg.inner_text("#uvO")); self.assertEqual(self.errors, [])
 
     def test_hostile_file_is_cleaned(self):
         f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
         f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>', "aS": {'"><img>': 50}, "nat": ['"><img>'], "sc": '"><img>', "res": '"><img>', "own2": '<img>', "px": {'"><img>': {"d": True, "p": '<img>'}}, "two": True, "fx": {"mov": {"c": '"><img>', "v": 1, "p": 1}, "home": {"c": "USD", "v": '<img>', "p": 2, "d": '"><img>', "m": '<img>'}}, "gp": '<img>', "gd": '"><img>', "items": [{"k": '"><img>', "v": '<img>', "to": '"><img>', "sp": {'"><img>': 5}, "w": '"><img>'}], "ins": [{"to": '"><img>', "val": '<img>', "prem": '<img>'}], "props": [{"v": 1000, "n": True, "a": '"><img>', "to": "*", "sp": {'"><img>': 5}}]}}))
-        pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); pg.click("#plist [data-a=open]")
+        pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); self.again(pg)
         self.assertEqual(pg.locator("img").count(), 0); self.assertEqual(self.errors, [])
 
     def test_security_the_browser_refuses_other_sites_and_foreign_scripts(self):
@@ -240,37 +280,37 @@ class Page(unittest.TestCase):
         s.update(dons=[{"to": "F1", "val": bad, "mode": bad, "y": bad, "a": bad, "nuda": True}, {"to": bad, "val": 1}], will={bad: 50, "__proto__": 5}, hasW=True, kids=2, props=[{"v": bad, "cad": bad, "w": bad, "to": bad}, bad])
         f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": bad, "s": s}))
         pg = self.open("en"); before = pg.locator("script").count(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf")
-        pg.click("#plist [data-a=ren]"); pg.click("#plist [data-a=rs]"); pg.click("#plist [data-a=open]")
-        for law in reversed(LAWS): pg.click(f"#j{law}")
+        pg.click("#plist [data-a=ren]"); pg.click("#plist [data-a=rs]"); self.again(pg)
+        for law in reversed(LAWS): pg.select_option("#law", law)
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.wait_for_timeout(100)
         self.assertEqual((pg.locator("img").count(), pg.locator("script").count(), pg.evaluate("window.bad ?? null")), (0, before, None)); self.assertEqual(self.errors, [])
 
     def test_a_gift_of_the_bare_ownership_in_italy(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "200000")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "200000")
         pg.check("#db0"); self.assertTrue(pg.is_checked("#di0")); pg.fill("#da0", "80")
         t = pg.inner_text("#tax"); self.assertIn("taxed on 75%", t); self.assertIn("4,500", t); self.assertIn("full value of the property", pg.inner_text("#why"))
         pg.click("#uv summary"); self.assertEqual(pg.locator("#uv tbody tr").count(), 18)
         self.assertTrue(pg.evaluate("document.querySelector('#uv table').scrollWidth<=document.querySelector('#uv').clientWidth"))
-        pg.click("#back"); pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#da0"), "80")
-        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.click("header [data-lang=en]"); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
-        self.assertIn("giver aged 80", pg.text_content("#paper")); pg.click("#jFR"); self.assertEqual(pg.locator("#db0").count(), 1); pg.click("#jDE"); self.assertEqual(pg.locator("#db0").count(), 0); self.assertEqual(self.errors, [])
+        pg.click("#back"); self.again(pg); self.assertEqual(pg.input_value("#da0"), "80")
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.select_option("#langB", "en"); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
+        self.assertIn("giver aged 80", pg.text_content("#paper")); pg.select_option("#law", "FR"); self.assertEqual(pg.locator("#db0").count(), 1); pg.select_option("#law", "DE"); self.assertEqual(pg.locator("#db0").count(), 0); self.assertEqual(self.errors, [])
 
     def test_whose_child_each_one_is(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.fill("#home", "0"); pg.fill("#mov", "600000")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.fill("#home", "0"); pg.fill("#mov", "600000")
         for _ in range(2): pg.click("#p-kids")
         self.assertEqual(pg.locator("[data-o]").count(), 0)  # nobody to be the other parent
         pg.select_option("#part", "spouse"); self.assertEqual(pg.locator("[data-o=ori]").count(), 2)
         pg.select_option("#ori-1", "s"); t = pg.inner_text("#res"); self.assertIn("300,000", t); self.assertNotIn("Child 2", t)
         self.assertIn("did not adopt", pg.inner_text("#why"))
         pg.select_option("#ori-1", "b"); self.assertIn("Child 2", pg.inner_text("#res"))
-        pg.select_option("#ori-1", "s"); pg.click("#back"); pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#ori-1"), "s")
+        pg.select_option("#ori-1", "s"); pg.click("#back"); self.again(pg); self.assertEqual(pg.input_value("#ori-1"), "s")
         pg.select_option("#part", "none"); self.assertEqual(pg.input_value("#ori-1"), "s")  # never turned into an heir in silence
         pg.click("#m-kids"); pg.click("#p-kids"); self.assertEqual(pg.locator("[data-o]").count(), 0)
         self.assertEqual(self.errors, [])
 
     def test_the_old_tick_about_another_relationship_is_kept(self):
         pg = self.open("en"); pg.evaluate("localStorage.setItem('inheritance-profiles', JSON.stringify([{id:'a',name:'Old',s:{J:'FR',part:'spouse',kids:2,mix:true},t:1}]))")
-        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.input_value("#ori-0"), pg.input_value("#ori-1")), ("d", "b")); self.assertFalse(pg.is_visible("#optR"))
+        pg.reload(); self.again(pg); self.assertEqual((pg.input_value("#ori-0"), pg.input_value("#ori-1")), ("d", "b")); self.assertFalse(pg.is_visible("#optR"))
 
     def test_report_leaves_the_profile_name_out(self):
         pg = self.open(); self.new(pg, "SecretName"); pg.fill("#rmsg", "test"); pg.click("#rinc")
@@ -278,7 +318,7 @@ class Page(unittest.TestCase):
 
     def test_the_paper_copy_holds_the_case_and_nothing_else(self):
         for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£"), ("IE", "Child 1", "€"), ("DE", "Kind 1", "€"), ("ES", "Hijo 1", "€"), ("PT", "Filho 1", "€")):
-            pg = self.open({"IT": "it", "LU": "fr", "FR": "fr", "DE": "de", "ES": "es", "PT": "pt"}.get(law, "en")); self.new(pg, "SecretName", law); pg.click("#c10")
+            pg = self.open({"IT": "it", "LU": "fr", "FR": "fr", "DE": "de", "ES": "es", "PT": "pt"}.get(law, "en")); self.new(pg, "SecretName", law); pg.select_option("#cb", "10")
             pg.evaluate("window.print=()=>{window.printed=true}"); pg.click("#print")
             self.assertTrue(pg.evaluate("window.printed")); self.assertFalse(pg.is_visible("#paper"))
             pg.emulate_media(media="print"); self.assertTrue(pg.is_visible("#paper")); self.assertFalse(pg.is_visible("#f"))
@@ -295,44 +335,44 @@ class Page(unittest.TestCase):
         pg = self.open("en"); self.new(pg)
         def urls(): pg.evaluate("dispatchEvent(new Event('beforeprint'))"); return set(pg.locator("#paper .url").all_text_contents())
         for law in LAWS:
-            pg.click(f"#j{law}"); got = urls(); others = {x["url"] for x in src if x["J"] not in (law, "*") and x.get("url")} - {x["url"] for x in src if x["J"] in (law, "*") and x.get("url")}
+            pg.select_option("#law", law); got = urls(); others = {x["url"] for x in src if x["J"] not in (law, "*") and x.get("url")} - {x["url"] for x in src if x["J"] in (law, "*") and x.get("url")}
             self.assertTrue(got); self.assertEqual(got & others, set(), law)
             uk = any("rdrm20050" in x for x in got); self.assertEqual(uk, law == "GB"); self.assertEqual(any("succession/ie_en" in x for x in got), law == "IE")
-        pg.click("#jES"); pg.select_option("#ca", "CT"); pg.select_option("#cl", "CT"); t = urls()
+        pg.select_option("#law", "ES"); pg.select_option("#ca", "CT"); pg.select_option("#cl", "CT"); t = urls()
         self.assertTrue(any("BOE-A-2008-13533" in x for x in t)); self.assertTrue(any("BOE-A-2024-6951" in x for x in t)); self.assertFalse(any("bizkaia" in x or "BOCM" in x for x in t))
         pg.select_option("#ca", "BI"); self.assertTrue(any("bizkaia" in x for x in urls())); self.assertEqual(self.errors, [])
 
     def test_which_country_to_choose_is_said_before_and_after_the_choice(self):
-        pg = self.open("en"); self.assertIn("had their habitual residence", pg.inner_text("#start")); self.new(pg, law="PT"); pg.click("header [data-lang=en]")
+        pg = self.open("en"); self.assertIn("had their habitual residence", pg.inner_text("#start")); self.new(pg, law="PT"); pg.select_option("#langB", "en")
         self.assertIn("Country chosen: Portugal", pg.inner_text("#whereR")); pg.click("#whereR .tip"); self.assertIn("Choose Italy", pg.inner_text(".help")); self.assertEqual(pg.get_attribute("#whereR .tip", "aria-expanded"), "true")
         pg.click("#whereR .tip"); self.assertEqual(pg.locator(".help").count(), 0)
 
     def test_before_and_after_the_wedding_and_separate_properties(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); self.assertFalse(pg.is_visible("#reg"))
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); self.assertFalse(pg.is_visible("#reg"))
         pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.select_option("#reg", "com"); pg.fill("#home", "200000"); pg.fill("#mov", "0")
         self.assertIn("100,000", pg.inner_text("#key")); pg.select_option("#wh", "pre"); self.assertIn("200,000", pg.inner_text("#key"))
         for i, v in enumerate(("80000", "60000")): pg.click("#addP"); pg.fill(f"#pv{i}", v)
         self.assertIn("270,000", pg.inner_text("#key")); pg.check("#hasW"); self.assertEqual(pg.locator("#will [data-k=to]").count(), 2)
         pg.locator("[data-pdel]").first.click(); self.assertEqual(pg.input_value("#pv0"), "60,000"); self.assertIn("230,000", pg.inner_text("#key"))
-        pg.click("#back"); pg.click("#plist [data-a=open]"); self.assertEqual((pg.input_value("#wh"), pg.input_value("#reg")), ("pre", "com")); self.assertEqual(self.errors, [])
+        pg.click("#back"); self.again(pg); self.assertEqual((pg.input_value("#wh"), pg.input_value("#reg")), ("pre", "com")); self.assertEqual(self.errors, [])
 
     def test_the_will_shows_the_protected_minimum_and_can_be_brought_back_to_it(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.check("#hasW")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.check("#hasW")
         self.assertIn("at least 33.34%", pg.inner_text("#will [data-m=C]")); self.assertEqual(pg.inner_text("#wmsg"), "")
         pg.fill("#w-C", "50"); pg.fill("#w-F1", "10"); pg.fill("#w-E", "40"); self.assertIn("below a protected share", pg.inner_text("#wmsg")); self.assertIn("low", pg.get_attribute("#will [data-m=F1]", "class"))
         pg.click("[data-w=fix]"); self.assertEqual(pg.inner_text("#wmsg"), ""); self.assertGreaterEqual(float(pg.input_value("#w-F1")), 33.33); self.assertFalse(pg.is_visible("#actR"))
-        pg.click("#jGB"); pg.click("header [data-lang=en]"); self.assertEqual(pg.inner_text("#will [data-m=F1]"), ""); self.assertEqual(self.errors, [])
+        pg.select_option("#law", "GB"); pg.select_option("#langB", "en"); self.assertEqual(pg.inner_text("#will [data-m=F1]"), ""); self.assertEqual(self.errors, [])
 
     def test_the_chart_shows_friends_charities_and_the_state(self):
         pg = self.open("en"); self.new(pg); pg.fill("#home", "300000"); pg.check("#hasW")
         for law in LAWS:
-            pg.click(f"#j{law}"); pg.click("header [data-lang=en]"); pg.fill("#w-T", "30"); pg.fill("#w-E", "20"); t = pg.text_content("#tree")
+            pg.select_option("#law", law); pg.select_option("#langB", "en"); pg.fill("#w-T", "30"); pg.fill("#w-E", "20"); t = pg.text_content("#tree")
             for x in ("Friend", "Charity", "State", "30%", "20%", "50%"): self.assertIn(x, t, law)
             self.assertIn("State", pg.inner_text("#res"))
         pg.uncheck("#hasW"); self.assertIn("State100%", pg.text_content("#tree")); pg.click("#rel"); self.assertIn("Relatives100%", pg.text_content("#tree")); self.assertNotIn("State", pg.text_content("#tree")); self.assertEqual(self.errors, [])
 
     def test_the_chart_stays_on_top_while_scrolling(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.check("#hasW")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.check("#hasW")
         for size in ({"width": 360, "height": 780}, {"width": 1200, "height": 800}):
             pg.set_viewport_size(size); pg.evaluate("scrollTo(0,0)"); pg.wait_for_timeout(120); self.assertFalse(pg.is_visible("#pin"))
             pg.locator("#w-E").scroll_into_view_if_needed(); pg.wait_for_timeout(120); self.assertTrue(pg.is_visible("#pin")); self.assertLess(pg.locator("#pin").bounding_box()["height"], size["height"] * .3)
@@ -349,10 +389,10 @@ class Page(unittest.TestCase):
     def walk(self, lang, part=1):  # in two halves, so that they run side by side
         random.seed(3 + part); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
-        for i in range(16): pg.click(f"#c{i}")
+        for i in range(16): pg.select_option("#cb", str(i))
         pg.click("#cx")
         for _ in range(100):
-            pg.click("#j" + random.choice(LAWS)); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
+            pg.select_option("#law", random.choice(LAWS)); pg.select_option("#langB", lang); pg.select_option("#part", index=random.randrange(3))
             for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
             if pg.locator("[data-o]").count(): pg.locator("[data-o]").last.select_option(index=random.randrange(2)); pg.locator("[data-o=ori]").count() and pg.locator("[data-o=ori]").first.select_option(index=random.randrange(3))
             if random.random() < .3: pg.click("#rel")
@@ -383,27 +423,27 @@ class Page(unittest.TestCase):
             for x in ("#act", "#tnrb", "#wusu", "#two", "#lo0", "#dc0"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
         for law in LAWS if part == 1 else ():
-            pg.click(f"#j{law}"); pg.click(f"header [data-lang={lang}]"); pg.evaluate("document.getElementById('which').open=true"); pg.select_option("#resi", law)
+            pg.select_option("#law", law); pg.select_option("#langB", lang); pg.evaluate("document.getElementById('which').open=true"); pg.select_option("#resi", law)
             for c in ("", *LAWS):
                 pg.select_option("#sc", c)
                 if c: pg.set_checked(f"#n{c}", True); pg.set_checked(f"#n{c}", False)
         pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy"); pg.click("#copy")
         pg.click("#back"); pg.click("[data-a=ren]"); pg.click("[data-a=rs]"); pg.click("[data-a=del]")
-        pg.click("#ppriv"); pg.click(f"header [data-lang={lang}]"); pg.click("#back"); pg.click("#back")
+        pg.click("#ppriv"); pg.select_option("#langB", lang); pg.click("#back"); pg.click("#back")
         self.assertEqual(pg.evaluate("[...__miss]"), []); self.assertEqual(self.errors, [])
         self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 390)
 
     def test_every_amount_shows_its_currency_and_the_new_parts_work(self):
-        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids")
+        pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids")
         pg.fill("#home", "300000"); pg.fill("#mov", "100000"); pg.click("#addI"); pg.fill("#iv0", "10000"); pg.click("#addL"); pg.fill("#lv0", "50000"); pg.click("#addD"); pg.click("#addP")
         for law, sign in (("IT", "€"), ("GB", "£")):
-            pg.click(f"#j{law}"); pg.click("header [data-lang=en]")
+            pg.select_option("#law", law); pg.select_option("#langB", "en")
             for x in ("home", "mov", "deb", "pv0", "iv0", "dv0", "lv0", "own2"): self.assertEqual(pg.evaluate(f"document.getElementById('{x}').parentNode.dataset.u"), sign, x)
-        pg.click("#jIT"); pg.click("header [data-lang=en]"); pg.click("[data-del='0']"); pg.check("#hasW"); pg.select_option("#aH", "*"); pg.fill("#z-aH-F1", "50"); pg.fill("#z-aH-F2", "30"); pg.fill("#z-aH-T", "20")
+        pg.select_option("#law", "IT"); pg.select_option("#langB", "en"); pg.click("[data-del='0']"); pg.check("#hasW"); pg.select_option("#aH", "*"); pg.fill("#z-aH-F1", "50"); pg.fill("#z-aH-F2", "30"); pg.fill("#z-aH-T", "20")
         self.assertIn("60,000", pg.inner_text("#res")); self.assertIn("50,000\u00a0€ from life insurance", pg.inner_text("#res"))
         pg.check("#two"); pg.fill("#own2", "100000"); self.assertIn("Second death", pg.inner_text("#second")); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
         t = pg.evaluate("document.getElementById('paper').textContent"); [self.assertIn(x, t) for x in ("If the survivor dies later", "What the survivor already owns: 100,000", "Life insurance", "Second death")]
-        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#z-aH-F2"), "30"); self.assertEqual(self.errors, [])
+        pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#z-aH-F2"), "30"); self.assertEqual(self.errors, [])
 
     def test_every_sentence_in_italian(self): self.walk("it")
     def test_every_sentence_in_italian_second_half(self): self.walk("it", 2)

@@ -14,7 +14,7 @@ Escolha o país de residência habitual do falecido, ou seja, onde vivia normalm
 - Também não contam o país dos herdeiros, a nacionalidade nem o lugar dos bens.
 - Em Espanha, escolha também a região.
 
-Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A página fica na sua língua. Pode mudá-la em cima.
+Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A página fica na sua língua. Pode mudá-la em cima. Aí escolhe também o “Aspeto”: automático (como no seu dispositivo), claro ou escuro.
 
 ## 2. Guarde a família, ou não
 
@@ -23,7 +23,7 @@ Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A pá
 
 ## 3. Descreva a família e a herança
 
-Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. O botão **?** ao lado de uma palavra explica-a com um exemplo.
+Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o formulário. Carregue no título de uma parte para a abrir ou fechar: uma parte fechada mostra em poucas palavras o que contém. O botão **?** ao lado de uma palavra explica-a com um exemplo.
 
 - “A família”: o parceiro, os filhos, os pais, os irmãos. Os pais, avós e irmãos são os do falecido. Se há um parceiro, indique para cada filho: “Dos dois”, “Só do falecido” ou “Só do cônjuge sobrevivo”.
 - “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra.
@@ -73,7 +73,7 @@ Abra a [aplicação](https://giopas.github.io/inheritance-calculator-tool/) uma 
 
 Num iPhone, iPad ou Mac, a aplicação instalada não vê as famílias guardadas no Safari. Exporte-as primeiro e depois abra o ficheiro na aplicação instalada.
 
-Quando sai uma nova versão, aparece uma mensagem na próxima vez que abrir a aplicação com ligação. Carregue em “Atualizar agora” para mudar, ou em “Mais tarde” para continuar o que estava a fazer. As famílias guardadas ficam. Em modo privado, o que escreveu perde-se ao atualizar. Também pode carregar em “Procurar uma nova versão” no fim da primeira página.
+Quando sai uma nova versão, aparece uma mensagem na próxima vez que abrir a aplicação com ligação. Carregue em “Atualizar agora” para mudar, ou em “Mais tarde” para continuar o que estava a fazer. As famílias guardadas ficam. Depois de atualizar, a aplicação diz-lhe uma vez que versão tem. A versão também está escrita na primeira página. Em modo privado, o que escreveu perde-se ao atualizar. Também pode carregar em “Procurar uma nova versão” no fim da primeira página.
 
 Quando há ligação, o navegador pergunta ao endereço da aplicação se há uma nova versão. Nada do que escreveu é enviado.
 

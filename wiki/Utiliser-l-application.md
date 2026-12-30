@@ -14,7 +14,7 @@ Choisissez le pays de résidence habituelle du défunt, c'est-à-dire celui où 
 - Le pays des héritiers, la nationalité et le lieu des biens ne comptent pas non plus.
 - Pour l'Espagne, choisissez aussi la région.
 
-Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en anglais). La page reste dans votre langue. Vous pouvez en changer en haut.
+Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en anglais). La page reste dans votre langue. Vous pouvez en changer en haut. Vous y choisissez aussi l'“Apparence” : automatique (comme sur votre appareil), claire ou sombre.
 
 ## 2. Enregistrez la famille, ou non
 
@@ -23,7 +23,7 @@ Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en ang
 
 ## 3. Décrivez la famille et le patrimoine
 
-Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire. Le bouton **?** à côté d'un mot l'explique avec un exemple.
+Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplissez le formulaire. Appuyez sur le titre d'une partie pour l'ouvrir ou la fermer : une partie fermée montre en quelques mots ce qu'elle contient. Le bouton **?** à côté d'un mot l'explique avec un exemple.
 
 - “La famille” : le partenaire, les enfants, les parents, les frères et sœurs. Les parents, grands-parents, frères et sœurs sont ceux de la personne décédée. S'il y a un partenaire, indiquez pour chaque enfant : “Des deux”, “Du défunt seulement” ou “Du conjoint survivant seulement”.
 - “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne.
@@ -73,7 +73,7 @@ Ouvrez l'[application](https://giopas.github.io/inheritance-calculator-tool/) un
 
 Sur iPhone, iPad ou Mac, l'application installée ne voit pas les familles enregistrées dans Safari. Exportez-les d'abord, puis ouvrez le fichier dans l'application installée.
 
-Quand une nouvelle version sort, un message apparaît la prochaine fois que vous ouvrez l'application avec une connexion. Cliquez sur “Mettre à jour” pour en changer, ou sur “Plus tard” pour continuer. Les familles enregistrées restent. En mode privé, ce que vous avez saisi est perdu lors de la mise à jour. Vous pouvez aussi cliquer sur “Chercher une nouvelle version” en bas de la première page.
+Quand une nouvelle version sort, un message apparaît la prochaine fois que vous ouvrez l'application avec une connexion. Cliquez sur “Mettre à jour” pour en changer, ou sur “Plus tard” pour continuer. Les familles enregistrées restent. Après la mise à jour, l'application vous dit une fois quelle version vous avez. La version est aussi écrite sur la première page. En mode privé, ce que vous avez saisi est perdu lors de la mise à jour. Vous pouvez aussi cliquer sur “Chercher une nouvelle version” en bas de la première page.
 
 Quand il y a une connexion, le navigateur demande à l'adresse de l'application si une nouvelle version est sortie. Rien de ce que vous avez saisi n'est envoyé.
 

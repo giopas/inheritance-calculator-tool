@@ -14,7 +14,7 @@ Wählen Sie das Land, in dem die verstorbene Person ihren gewöhnlichen Aufentha
 - Auch das Land der Erben, die Staatsangehörigkeit und der Ort des Vermögens zählen nicht.
 - Für Spanien wählen Sie auch die Region.
 
-Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch). Die Seite bleibt in Ihrer Sprache. Oben können Sie sie ändern.
+Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch). Die Seite bleibt in Ihrer Sprache. Oben können Sie sie ändern. Dort wählen Sie auch die “Darstellung”: automatisch (wie auf Ihrem Gerät), hell oder dunkel.
 
 ## 2. Die Familie speichern oder nicht
 
@@ -23,7 +23,7 @@ Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch)
 
 ## 3. Familie und Nachlass beschreiben
 
-Beginnen Sie mit einem der Beispiele unter “Beispiele” und ändern Sie es, oder füllen Sie das Formular aus. Die Schaltfläche **?** neben einem Wort erklärt es mit einem Beispiel.
+Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie sie, oder füllen Sie das Formular aus. Drücken Sie auf den Titel eines Teils, um ihn zu öffnen oder zu schließen: Ein geschlossener Teil zeigt in wenigen Worten, was er enthält. Die Schaltfläche **?** neben einem Wort erklärt es mit einem Beispiel.
 
 - “Die Familie”: Partner, Kinder, Eltern, Geschwister. Gemeint sind Eltern, Großeltern und Geschwister der verstorbenen Person. Gibt es einen Partner, geben Sie für jedes Kind an: “Von beiden”, “Nur der verstorbenen Person” oder “Nur des überlebenden Ehegatten”.
 - “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen.
@@ -73,7 +73,7 @@ Jeder, der die Datei öffnet, kann sie lesen.
 
 Auf iPhone, iPad oder Mac sieht die installierte App die in Safari gespeicherten Familien nicht. Exportieren Sie sie zuerst und öffnen Sie dann die Datei in der installierten App.
 
-Wenn es eine neue Version gibt, erscheint eine Meldung, sobald Sie die App das nächste Mal mit Verbindung öffnen. Drücken Sie “Jetzt aktualisieren”, um zu wechseln, oder “Später”, um weiterzumachen. Gespeicherte Familien bleiben erhalten. Im privaten Modus gehen Ihre Eingaben beim Aktualisieren verloren. Sie können auch unten auf der ersten Seite “Nach neuer Version suchen” drücken.
+Wenn es eine neue Version gibt, erscheint eine Meldung, sobald Sie die App das nächste Mal mit Verbindung öffnen. Drücken Sie “Jetzt aktualisieren”, um zu wechseln, oder “Später”, um weiterzumachen. Gespeicherte Familien bleiben erhalten. Nach dem Aktualisieren sagt die App einmal, welche Version Sie haben. Die Version steht auch auf der ersten Seite. Im privaten Modus gehen Ihre Eingaben beim Aktualisieren verloren. Sie können auch unten auf der ersten Seite “Nach neuer Version suchen” drücken.
 
 Bei bestehender Verbindung fragt der Browser an der Adresse der App nach, ob es eine neue Version gibt. Ihre Eingaben werden nicht gesendet.
 

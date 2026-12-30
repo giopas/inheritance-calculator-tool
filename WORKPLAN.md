@@ -4,21 +4,18 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released and checked: v0.4.0 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
-- Released and checked: v0.4.1 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
-- Ready, waiting for giopas to push: v0.4.2 and v0.4.3 (see `CHANGELOG.md`). Next: v0.4.4, the layout and working-method review, then v0.4.5, tax in a second country. Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
-- v0.3.1 and v0.3.0 were checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, and the wiki matches `wiki/`.
-- v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app shows the new texts, and the wiki matches `wiki/`.
-- v0.1.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
-- Before the first release the drafts were numbered 0.1 to 0.5. They were never published; the numbers in old commits mean nothing.
+- Released and checked: every version from v0.1.0 to v0.4.3 (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, waiting for giopas to push: v0.4.4, the clearer page. No result changes. Next: v0.4.5, tax in a second country.
 
 ## What is left
 
-Link check of 30 December 2026, on giopas's Mac: every page answered except three on bofip.impots.gouv.fr, which timed out twice. Those rules now point to Service-Public (two) and to LégiFiscal (the value of the use for life, whose table is the one the app uses). Three rules on notaires.fr refused even a normal browser and now point to other pages. One page on lawscot.org.uk turns scripts away: giopas opened it in a browser, and it supports the rule.
+Reading the sources:
 
-Link check of v0.4.0, same day and same Mac: six German pages on gesetze-im-internet.de cut the connection, although they open in a browser. The check now asks each site for two pages at a time, waits and tries again. giopas sent their text (BGB 2247, 2325, 2329; ErbStG 5, 13d; BewG 14), compared with the app: nothing contradicts it. One Spanish page refused even a normal browser and now points to the Civil Code on boe.es, arts. 1344 to 1357, reread there. The Portuguese dissertation was read too: writers hold three views on gifts to the spouse; the app follows the first (not evened out, counted on the free part), and gives the same result as its worked example.
-
-Link check of v0.4.1, same day and same Mac: two Luxembourg court rulings on download.data.public.lu are gone (404), so files there should not be used as sources. Both rules now point to ruling 161/2020 on Juricaf, reread for this: it values the assets on the day of the death (art. 922), and applies arts. 1094 and 1527 to children of an earlier marriage. giopas then sent the text of arts. 922 and 1527 and the address of the Civil Code on Legilux (version of 1 January 2020, which the app now links to; check whether a newer one exists), which replaces the ruling as a source and confirms both rules. Art. 1527 covers children one spouse already had on the wedding day, born inside or outside a marriage. Art. 922: a gift sold before the death counts at its value on the day of the sale, or at the value of what was bought with the money: the form now says so for Luxembourg. One point still has no page that opens: that a property counts at its full value when only the use was given (Cour d'appel, 7.12.2016, no 42780). Look for a lasting page. Six other pages refuse the script and open in giopas's browser.
+- Refuse automatic reading, giopas opens them and pastes the text: Legilux, Legifrance. The Civil Code of Luxembourg linked in the app is the version of 1 January 2020: check whether a newer one exists.
+- Refuse even a normal browser: notaires.fr, noticias.juridicas.com. Do not use them as sources.
+- Luxembourg court rulings on download.data.public.lu disappear: do not use them as sources.
+- bofip.impots.gouv.fr and gesetze-im-internet.de sometimes cut the connection: the link check tries again.
+- Portugal, gifts to the spouse: writers hold three views. The app follows the first (not evened out, counted on the free part).
 
 Still "to be confirmed" (`D`):
 
@@ -94,18 +91,22 @@ Checks waiting for giopas:
 - Print or save as PDF on a real iPhone, on Android and in Safari on the Mac. Claude tested it only in Chromium.
 - The web address on a real iPhone and Android phone: is a profile still there after closing the browser?
 - Export on one device, import on another.
-- v0.4.3 installed on a real iPhone and a real Android phone: does it open in airplane mode? Claude tested installing and updating only in Chromium on a computer.
+- v0.4.3 installed on a real phone: does it open in airplane mode, and does it offer v0.4.4 and then say that the update arrived? Claude tried this only in Chromium on a computer.
+- v0.4.4 with larger text set in the phone, and with a screen reader (VoiceOver or TalkBack).
 
 ## Decisions
 
 | Date | Decision |
 |---|---|
-| 30 Dec 2026 | The home bought in a child's name, with the use for life kept by the couple, goes into v0.4.3. Decided by giopas. Italy only for now. |
-| 30 Dec 2026 | v0.4.4 is the whole layout and working-method review; tax in a second country moves to v0.4.5. Decided by giopas. |
+| 30 Dec 2026 | v0.4.4: all twelve points of the layout and working-method review. The start page follows the look, the menus replace the buttons for country and language at every width, and the chosen look is kept like the language, only next to saved families. The points by giopas, the details by Claude, giopas to confirm. |
+| 30 Dec 2026 | Next: v0.4.5 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will: always written, with a warning where the law wants it by hand, in two columns if another language is chosen. Decided by giopas. |
+| 30 Dec 2026 | A home bought in a child's name is calculated for Italy only. Decided by giopas. |
+| 30 Dec 2026 | The person types the exchange rate and its date; nothing is fetched. An optional lookup of past rates may come later. Decided by giopas. |
+| 30 Dec 2026 | The printed copy leaves out the profile name. Proposed by Claude, giopas to confirm. |
+| 30 Dec 2026 | Code and comments are in English. |
 | 30 Dec 2026 | "Which law applies?" opens at the top of the form instead of far down the page. Asked for by giopas (a way back to the amounts on the phone), the place chosen by Claude. |
 | 30 Dec 2026 | The app starts in the person's own language and keeps it when a country is chosen. Replaces "choosing a law sets its language". Decided by giopas. |
 | 30 Dec 2026 | The phone app looks for a new version at its own address and changes only when the person presses the button. The release keeps a single .html file, which never looks. The first by giopas, the second proposed by Claude, giopas to confirm. |
-| 30 Dec 2026 | Order of the next versions: v0.4.2 currencies, v0.4.3 the phone app, which can check for a new version, v0.4.4 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will. Decided by giopas. |
 | 30 Dec 2026 | "Which law applies?" feeds the result: shares by the law chosen in the will, taxes by the country of habitual residence. Another country can be entered; then no shares are shown. Decided by giopas. |
 | 30 Dec 2026 | The value of the use for life is worked out from the age, asked only when it is needed. Decided by giopas. |
 | 30 Dec 2026 | Company shares are divided and taxed at full value; the app explains the relief and does not calculate it. Decided by giopas. |
@@ -114,38 +115,21 @@ Checks waiting for giopas:
 | 30 Dec 2026 | The percentages of a will describe what is written, so a will below a protected share can be entered. A warning appears next to the percentage, with a button to correct it. Decided by giopas; the button proposed by Claude. |
 | 30 Dec 2026 | The chart shows everyone who receives something, also friends, charities and the State, and stays at the top while scrolling. Decided by giopas. |
 | 30 Dec 2026 | The printed copy lists only the sources of the chosen country, and for Spain of the chosen region. Decided by giopas. |
-| 30 Dec 2026 | Countries first: v0.4.0 has Germany, Spain and Portugal. Tax steps are v0.4.1, currencies v0.4.2, the phone app v0.4.3. Replaces the earlier plan. Decided by giopas. |
-| 30 Dec 2026 | v0.4.1 has the tax steps and nine more cases, v0.5.0 the check of the sources and the draft will (see `ROADMAP.md`). The app always writes the draft, with a warning where the law wants a will written by hand, and in two columns if another language is chosen. Decided by giopas. |
 | 30 Dec 2026 | Documents fill the window: one line for each paragraph. Decided by giopas. |
 | 30 Dec 2026 | All of Spain is covered: regional inheritance laws and every regional tax. What cannot be found is shown as missing information. Decided by giopas. |
 | 30 Dec 2026 | v0.5.0: every two weeks a job on GitHub rereads all sources and reports. Nothing changes without giopas's approval. Decided by giopas. |
-| 30 Dec 2026 | v0.3.1 asks whose child each one is, and says that parents and grandparents are those of the deceased. Decided by giopas. |
-| 30 Dec 2026 | v0.3.2 shows for each person the tax table that applies, the tax-free amount, the rate and the steps. Taxes due after inheriting are not part of it. Decided by giopas. |
 | 30 Dec 2026 | A new 0.x version is only for a new country or a major change to the engine, which could also be x.0.0. The rest is 0.x.y. There is no 1.0.0 in the roadmap. Decided by giopas. |
-| 30 Dec 2026 | v0.4.0 adds Germany, Spain and Portugal, with languages and sources. The United States, Argentina and Brazil come later, if enough can be found. Decided by giopas. |
 | 30 Dec 2026 | A security check is part of the tests of every release, and is reported in the README and the changelog. Decided by giopas. |
-| 30 Dec 2026 | Ireland (the Republic) joins v0.3.0. It goes out without a legal reader, like the other countries, and the app says so. Decided by giopas. |
-| 30 Dec 2026 | Other currencies come in v0.4.0. The person types the rate and its date; nothing is fetched. An optional lookup of past rates may come later. Decided by giopas. |
-| 30 Dec 2026 | The printed copy comes before the phone version. Decided by giopas. It leaves out the profile name, proposed by Claude, giopas to confirm. |
 | 30 Dec 2026 | Italy, donated cash: face value stays, both for the protected share and for the advance on a share. Art. 751, Cass. 12919/2012 and 26486/2019. The page that said otherwise quotes Cass. 13003/2018, which could not be found. Proposed by Claude, giopas to confirm. |
-| 29 Dec 2026 | Italian and Luxembourg law are handled separately. |
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
-| 29 Dec 2026 | Usable by chosen people without publishing it. |
-| 29 Dec 2026 | English and French added; sources and error reports in the app. |
 | 30 Dec 2026 | The app is a small public service. It says that it is made with AI, that there is no guarantee, and invites cases and new countries. |
 | 30 Dec 2026 | The wiki lives in `wiki/`, is up to date at every commit, and is published from `main`. |
-| 30 Dec 2026 | The first release is v0.1.0. |
 | 30 Dec 2026 | Everything people read is in plain language: the app in all its languages, the release notes and the documents. |
 | 30 Dec 2026 | No reference to the podcast. The app has example families instead. |
 | 30 Dec 2026 | The licence is GNU GPL v3, chosen by giopas on GitHub (before: MIT). |
-| 30 Dec 2026 | All code and comments in English. Choosing a law sets its language: Italy Italian, Luxembourg and France French, England English. |
-| 30 Dec 2026 | The repository is called `inheritance-calculator-tool` (before: `chi-eredita`). |
-| 30 Dec 2026 | French law and the law of England and Wales added; the repository and the app are public. |
-| 29 Dec 2026 | Same way of working as the other projects: tests, roadmap, work plan, releases from the changelog. |
 
 Readings taken by Claude, giopas to confirm:
 
 - "English law" means England and Wales. Scotland and Northern Ireland are left out and the app says so.
 - "Ireland" means the Republic of Ireland.
 - English amounts are in pounds, with no currency conversion.
-- The language buttons stay, so a person can read a law in another language. The choice lasts until another law is chosen.

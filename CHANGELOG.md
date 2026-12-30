@@ -6,6 +6,40 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.4.4] — 2026-12-30 — A clearer page
+
+The form is shorter and opens in parts, you choose a light or dark look, and the text follows the size set in your browser. No result changes.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Easier to use
+
+- **The form opens and closes in parts.** “The family” and “The estate” are open when you start. Press a title to open gifts, life insurance, the will and the rest. A closed part says in a few words what it holds, for example the number of gifts and their total.
+- **Examples in one list.** The sixteen example families are now one menu, “Start from an example”. “Back to my data” still brings back what you had entered.
+- **Country and language are two menus** at the top of the page. On a phone they take the place of several rows of buttons.
+- **Light or dark.** Under “Look”, choose automatic, light or dark. Automatic follows your device, as before. The first page now follows the look too: until now it was always dark. Your choice is remembered together with your saved families, never in private mode.
+- **Sources by topic.** The list is closed at first and grouped: who inherits, the couple and the home, the will, gifts, taxes, and so on. Each group says how many sources it has, and how many still have to be confirmed.
+
+### Easier to read
+
+- **The text follows the size set in your browser.** Before, that setting had no effect. The words inside the family chart keep their size.
+- **Clearer borders** around fields and buttons, and a darker red for links on a light page.
+- **Screen readers** now hear one short sentence when the result changes, not the whole result again.
+
+### On your phone
+
+- **You see which version you have,** on the first page and at the bottom, with a link to what is new.
+- **After an update, the app says so once.** Saved families stay.
+
+### Is it safe?
+
+The security check passed. The page still contacts no other site and sends nothing you enter. The app looks for a new version in the same way as 0.4.3, at its own address.
+
+### Good to know
+
+- We tried the page in Chromium only, at the size of a phone and of a computer. We have not tried it on a real iPhone or Android phone, or with a real screen reader.
+- So far no inheritance expert has checked the rules or the results of any country. We do our best, without liability. Comments and corrections are welcome.
+
 ## [0.4.3] — 2026-12-30 — On your phone, also without internet
 
 You can install the app on a phone or a computer. It opens without internet, and tells you when a new version is out. It also starts, and stays, in your own language.

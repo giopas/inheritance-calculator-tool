@@ -60,7 +60,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 
 - **Eight countries.** Choose one when you start and switch whenever you like. One view compares the same family under all eight laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region.
 - **A chart that stays in sight.** It shows what each person receives, also a friend, a charity or the State, and changes as you type.
-- **Example families.** Fifteen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
+- **Example families.** Sixteen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a ready-made will such as "as much as possible to the spouse". Next to each person you see the least the law protects, and a warning if the will goes below.
 - **Before or after the wedding.** Choose the couple's property regime, and say for each home, piece of land or savings whether it came before or after. Where it makes no difference, the app says so.
 - **As many properties as you need**, each with its own value and its own heir.
@@ -73,6 +73,8 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.
 - **How each tax is worked out**, step by step, under each person.
 - **Six languages.** The first page starts in the language of your browser. It can be Italian, French, German, Spanish, Portuguese or English, and it stays the same when you choose a country. You can switch at any time. The legal name of a rule stays next to the plain words, so you can look it up.
+- **A form in parts.** Open only what you need. A closed part says in a few words what it holds.
+- **Light or dark.** The page follows your device, or the look you choose. The text follows the size set in your browser.
 - **Saved families.** They stay in your browser. You can move one to another device with a file. In private mode nothing is saved.
 - **Sources.** Each rule names its source and says whether it has been fully checked. The printed copy lists only those of the country you chose.
 - **What we could not find is said.** Where a rule or a rate is missing, the app writes "not calculated: information missing" and does not guess.

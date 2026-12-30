@@ -35,7 +35,9 @@ const load=o=>{const n=clean(o);if(n)s=n};
 let cur=null,priv=false,country='',mem=null;
 const read=()=>{try{const l=JSON.parse(localStorage.getItem(PK));return Array.isArray(l)?l.filter(p=>p&&typeof p.id==='string'&&typeof p.name==='string'):[]}catch{return mem||[]}};
 // a language chosen by hand is remembered only next to saved families: never in private mode, and it goes away with the last family
-const LK='inheritance-language';let picked=false;const keepLang=l=>{try{if(!l.length)localStorage.removeItem(LK);else if(picked)localStorage.setItem(LK,lang)}catch{}};
+// the language and the look a person picked are kept only next to saved families, never in private mode
+const LK='inheritance-language',TK='inheritance-look';let picked=false,look='';const keepLang=l=>{try{for(const[k,v]of[[LK,picked?lang:''],[TK,look]])if(l.length&&v)localStorage.setItem(k,v);else localStorage.removeItem(k)}catch{}};
+const setLook=v=>{look=v==='light'||v==='dark'?v:'';if(look)document.documentElement.dataset.theme=look;else delete document.documentElement.dataset.theme;document.querySelectorAll('[data-looks]').forEach(x=>x.value=look)};
 const write=l=>{keepLang(l);try{localStorage.setItem(PK,JSON.stringify(l));mem=null;return true}catch{mem=l;return false}};
 let okSave=true;
 const save=()=>{if(priv||!cur)return;const l=read(),p=l.find(x=>x.id===cur);if(p){p.s=s;p.t=Date.now();okSave=write(l)}who()};
@@ -80,7 +82,7 @@ const HELP={
  reg:['Registered or stable partner','A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.'],
  civil:['Inheritance rules inside Spain','Spain has several sets of rules. Which one applies depends on the person\'s regional civil status (vecindad civil). It usually follows the parents, and changes after ten years of living elsewhere, or after two years with a declaration. Example: someone from Barcelona who moved to Madrid three years ago normally still follows Catalan rules.']};
 const why=k=>`<button type="button" class="tip" data-h="${k}" aria-expanded="false" aria-label="${_('What does this mean?')} ${_(HELP[k][0])}">?</button>`;
-function tip(b){const at=b.closest('.r,.ck,legend,h2,h3,.don,.kb')||b,n=at.nextElementSibling;if(n?.classList.contains('help')&&n.dataset.for===b.dataset.h){n.remove();b.setAttribute('aria-expanded','false');return}
+function tip(b){const at=b.closest('.r,.ck,h2,h3,.don,.kb')||b,n=at.nextElementSibling;if(n?.classList.contains('help')&&n.dataset.for===b.dataset.h){n.remove();b.setAttribute('aria-expanded','false');return}
  const p=document.createElement('p');p.className='s help';p.dataset.for=b.dataset.h;p.setAttribute('role','note');p.textContent=_(HELP[b.dataset.h][1]);at.after(p);b.setAttribute('aria-expanded','true')}
 const STEP=[['kids','Living children',8],['dk','Children who have died, leaving children',4],['par','Living parents of the deceased',2],['gra','Living grandparents of the deceased',4],['sib','Brothers and sisters of the deceased',6],['half','Half-siblings',4],['ds','Siblings who have died, leaving children',3]];
 const stp=(id,l,v,sub)=>`<div class="r"><span>${sub?`<small>${l}</small>`:l}</span><div class="st"><button type="button" id="m-${id}" data-s="${id}" data-d="-1" aria-label="${_('Less')}: ${l}">−</button><output>${v}</output><button type="button" id="p-${id}" data-s="${id}" data-d="1" aria-label="${_('More')}: ${l}">+</button></div></div>`;
@@ -278,7 +280,14 @@ const CASES=[
  ['Children of one, of the other and of both','Child 1 is of both, Child 2 only of the person who died, Child 3 only of the surviving spouse. Without a will Child 1 and Child 2 inherit in the same way, and Child 3 gets nothing. Tick “There is a will” to leave them something, or change Child 3 to “Of both” to see what happens if the deceased had adopted them.',{part:'spouse',kids:3,ori:['b','d','s'],home:300000,mov:200000}],
  ['Home bought before the wedding, seaside house after','The couple shares what they buy. The home was the deceased\'s before the wedding, so it counts in full. The seaside house and the savings came during the marriage, so only half counts. In Germany, England and Ireland the date makes no difference: say who owned each one. Change the dates to see what moves.',{part:'spouse',kids:2,reg:'com',home:300000,wh:'pre',props:[{v:200000,cad:0,w:'post',to:''}],mov:100000}]
 ].map(([t,n,s])=>({t,n,s}));
-function cases(){$('cb').innerHTML=CASES.map((c,i)=>`<button type="button" id="c${i}" data-c="${i}" aria-pressed="${s.ex===i}">${_(c.t)}</button>`).join('');$('cn').innerHTML=s.ex>=0&&CASES[s.ex]?`<div class="msg">${_(CASES[s.ex].n)}</div>${s.prev?`<button type="button" class="btn" id="cx" data-c="-1">${_('Back to my data')}</button>`:''}`:''}
+function cases(){$('cb').innerHTML=opts([['','Choose an example'],...CASES.map((c,i)=>[i,c.t])],s.ex>=0&&CASES[s.ex]?s.ex:'');$('cn').innerHTML=s.ex>=0&&CASES[s.ex]?`<div class="msg">${_(CASES[s.ex].n)}</div>${s.prev?`<button type="button" class="btn" id="cx">${_('Back to my data')}</button>`:''}`:''}
+// an example fills in the form and keeps what the person had entered, to go back to it
+const pick=n=>{if(n<0){if(s.prev)s={...structuredClone(DEF),...s.prev};else s.ex=-1}else{const prev=s.prev||(({prev,...o})=>o)(structuredClone(s));s={...structuredClone(DEF),dons:[],J:s.J,...structuredClone(CASES[n].s),ex:n,prev}}all()};
+// what a closed section holds, said in its title
+const sums=c=>{const n=(a)=>a.length?a.length+' · '+eur(a.reduce((x,d)=>x+(d.val||0),0)):'',on=v=>v?_('Filled in'):'';for(const[k,v]of Object.entries({fam:$('part').selectedOptions[0].text+' · '+_('Living children')+': '+s.kids,est:c?_('Estate after debts')+': '+eur(c.net):'',don:n(s.dons),ins:n(s.ins),px:on(Object.values(s.px).some(x=>x.d||x.h||x.p)),wil:s.hasW?_('There is a will'):_('No will'),two:on(s.two)}))$(k+'RN').textContent=v};
+const secs=()=>[...document.querySelectorAll('.sec')],openAt=x=>{const d=x?.closest('.sec');if(d)d.open=true};
+// one short sentence for screen readers, once the person stops typing
+let sayT=0;const tell=t=>{clearTimeout(sayT);sayT=setTimeout(()=>{if($('say').textContent!==t)$('say').textContent=t},900)};
 let txt='',last=null;const LAWOF={IT:'Italian law',LU:'Luxembourg law',FR:'French law',DE:'German law',ES:'Spanish law',PT:'Portuguese law',GB:'English law',IE:'Irish law'},limits=(J,H)=>[...new Set([...LIM[J],...LIM[H]])];
 // the calculation of one tax, from the lines written by tax() in engine.js, with a link to the pages the rates come from
 const RATES={IT:['Rates and tax-free amounts'],LU:['Inheritance tax: base rates','Inheritance tax: surcharges'],FR:['Inheritance tax: thresholds and rates'],GB:['Inheritance tax: thresholds and rates'],IE:['Inheritance tax: tax-free amounts','Inheritance tax: the rate'],DE:['Tax classes, stepchildren included','Allowances','Tax rates'],PT:['Stamp duty rates','Who is exempt']},GIFTRATES={LU:['Gift tax and value of the use for life'],FR:['Gift tax: thresholds and rates']};
@@ -287,7 +296,7 @@ function how(L,J,i){if(!L)return'';const num=x=>x&&x.e!==undefined?eur(x.e):x&&x
  return`<details class="how"><summary>${_('How this tax is worked out')}</summary><table><tbody>${L.map(([p,k,v,...a])=>`<tr class="${p}"><td>${_(k,...a.map(num))}</td><td class="n">${v===null?'':(v<-.5?'−':'')+eur(Math.abs(v))}</td></tr>`).join('')}</tbody></table><small>${_('Rates and tables:')} ${ratesOf(J,i).map(x=>x.url?`<a href="${esc(x.url)}">${esc(x.ref)}</a>`:esc(x.ref)).join(' · ')}</small></details>`}
 function out(){const J=s.J,{H,S}=under(s),X=H!==J,open=[...$('tax').querySelectorAll('.how')].map(x=>x.open),c=calc(S,H),nl=Object.keys(c.les).length,A=s.act&&nl?c.fin:c.est,t=taxFor(s,H,c,A),cutTo={};if(X)c.all=t.K.all;
  if(s.act)c.dons.forEach((d,i)=>cutTo[d.to]=(cutTo[d.to]||0)+c.cut[i]);
- for(const j of LAWS)$('j'+j).setAttribute('aria-pressed',J===j);
+ $('law').value=J;sums(c);
  tree(c,A);if(!$('pin').hidden)tree(c,A,$('pinT'),true);if(s.hasW){least(c);usedWill()}const nm=_({IT:'Protected share (legittima)',GB:'Protected share',IE:'Protected share (legal right share)',DE:'Protected share (Pflichtteil)',ES:'Protected share (legítima)',PT:'Protected share (legítima)'}[H]||'Reserved share (réserve)');
  $('key').innerHTML=[[eur(c.net),_('Estate after debts')],[eur(c.M-c.disp),nm+(c.dispF<1?' · '+frac(1-c.dispF):'')],[eur(c.disp),_('Free to leave')+' · '+frac(c.dispF)]].map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
  $('rT').textContent=_(c.all?.v&&!s.dons.length?(c.all.open?'Not calculated: information missing':'Everything goes to the survivor'):!c.net&&!c.D?'Describe the family and the estate':nl?(s.act?'After the claim, everyone has their share':'Someone gets less than the law protects'):s.hasW?(H==='GB'?'This is what the will says':'The will respects the protected shares'):'This is how the law divides it');
@@ -318,10 +327,11 @@ function out(){const J=s.J,{H,S}=under(s),X=H!==J,open=[...$('tax').querySelecto
  useful(J,S,c);
  $('lim').innerHTML=limits(J,H).map(x=>`<li>${_(x)}</li>`).join('');
  $('dk').textContent=(nl?_('Protected share not respected')+' · ':'')+_('Free share')+' '+eur(c.disp)+(s.res?'':' · '+_('Taxes')+' '+eur(sum));
+ tell($('rT').textContent+'. '+$('dk').textContent);
  txt=[_({IT:'Simulation, Italian law',LU:'Simulation, Luxembourg law',FR:'Simulation, French law',GB:'Simulation, English law',IE:'Simulation, Irish law',DE:'Simulation, German law',ES:'Simulation, Spanish law',PT:'Simulation, Portuguese law'}[H])+(X?' · '+_('Taxes')+': '+_(NAME[J]):'')+(H==='ES'?' ('+_(ES_CIVIL[s.cl])+')':''),_('Estate after debts')+': '+eur(c.net),_('Free to leave')+': '+eur(c.disp)+' ('+frac(c.dispF)+')',...list.map(p=>_(p.label)+': '+eur(A[p.id]||0)+(c.R[p.id]?' ('+_('protected share {0}',eur(c.R[p.id]))+')':'')),_('Estimated taxes')+': '+(s.res?_('not calculated: information missing'):eur(sum))].join('\n');if(deciding(s)==='ZZ')unknown();else if(H==='IT'&&s.part==='spouse'&&c.dons.some(d=>d.buy&&d.nuda&&d.hf))unknown(2);else if(X&&H==='GB'&&s.part==='spouse'&&c.n&&!s.gp&&c.restN>LEGACY&&c.sumW<.9999)unknown(1);save()}
 // the law of a country the app does not know decides: nothing is worked out, and the reason is given
 // pounds: English law gives the spouse a fixed sum in pounds, and the amounts here are in euros
-function unknown(what){const pounds=what===1;for(const i of['tree','pinT','key','res','tax','second','why','uv'])$(i).innerHTML='';$('tree').setAttribute('height',0);$('rT').textContent=_('Not calculated: information missing');$('actR').style.display='none';$('dk').textContent=_('Not calculated: information missing');
+function unknown(what){const pounds=what===1;$('law').value=s.J;sums(null);tell(_('Not calculated: information missing'));for(const i of['tree','pinT','key','res','tax','second','why','uv'])$(i).innerHTML='';$('tree').setAttribute('height',0);$('rT').textContent=_('Not calculated: information missing');$('actR').style.display='none';$('dk').textContent=_('Not calculated: information missing');
  if(what===2){for(const x of document.querySelectorAll('#will [data-m],#wmsg'))x.textContent='';for(const b of document.querySelectorAll('#will .pre button')){b.disabled=true;b.setAttribute('aria-pressed',false)}
   $('alerts').innerHTML=`<div class="msg bad">${_('The spouse keeps their own half of the use for life. We found no ruling on how much the gift of the home then counts, so the app shows no shares and no taxes.')}</div><p>${_('Without a clause in the deed that passes the use to the survivor, the half of the deceased ends at death and the spouse keeps only their own half (Cassazione 21569/2026). Ask a notary what the gift is worth. The other two answers under the gift are calculated.')}</p>`}
  else if(pounds){$('alerts').innerHTML=`<div class="msg bad">${_('English law gives the spouse the first £322,000. Your amounts are in euros: type the exchange rate, and the app shows the result.')} <button type="button" class="btn" id="gbB">${_('Type the rate')}</button></div>`;$('gbB').onclick=()=>{$('which').open=true;$('gp').scrollIntoView({block:'center'});$('gp').focus()}} else $('alerts').innerHTML=`<div class="msg bad">${_('The law of a country that is not in the app decides who inherits. The app does not know its rules, so it shows no shares and no taxes.')}</div><p>${_(s.sc==='ZZ'&&s.nat.includes('ZZ')?'The will chooses that law, and the person holds that nationality: the choice is valid in the countries of the EU Regulation.':'The deceased lived there and the will makes no valid choice. That country\'s own rules can send the case back to a country in the app, for example because of the nationality or of where a building is (Reg. (EU) 650/2012, art. 34). Ask a notary.')}</p>`;txt=_('Not calculated: information missing')+'\n'+$('alerts').textContent;last.none=true}
@@ -336,7 +346,8 @@ const entered=f=>[...f.querySelectorAll('.r,.ck')].filter(x=>x.offsetParent&&!x.
  return i.dataset.p?s.will[i.dataset.p]?l+': '+pct(s.will[i.dataset.p]/100):'':s[i.id]?l+': '+(i.id==='age'||i.id==='wua'?s[i.id]:amt(s[i.id],s,i.id)):''}).filter(Boolean);
 // on paper, only the sources behind this result: the chosen country and, in Spain, the chosen region and its inheritance rules
 const usedBy=J=>SOURCES.filter(x=>x.J===J&&(J!=='ES'||(!x.ca||x.ca.includes(s.ca))&&(!x.cl||x.cl.includes(s.cl)))||x.J==='*'&&x.by.includes(J));
-function paper(){if(last.none){$('paper').innerHTML=`<h1>${_('Who inherits, and how much')}</h1><h2>${esc($('rT').textContent)}</h2>${$('alerts').innerHTML}`;return}const{H,c,A,list,dn,cutTo,nm}=last,J=s.J,li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,given=Object.keys(dn).length>0;
+function paper(){const shut=secs().filter(x=>!x.open);for(const x of shut)x.open=true;try{sheet()}finally{for(const x of shut)x.open=false}}
+function sheet(){if(last.none){$('paper').innerHTML=`<h1>${_('Who inherits, and how much')}</h1><h2>${esc($('rT').textContent)}</h2>${$('alerts').innerHTML}`;return}const{H,c,A,list,dn,cutTo,nm}=last,J=s.J,li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,given=Object.keys(dn).length>0;
  const[fam,est,will]=['famR','estR','wilR'].map($),pol=s.ins.filter(d=>d.val>0&&c.by[d.to]).map(d=>_(c.by[d.to].label)+': '+amt(d.val,d,'val')+(J==='FR'&&d.o70?' · '+_('premiums paid after 70: {0}',amt(d.prem,d,'prem')):''));
  const gifts=s.dons.filter(d=>d.val>0&&c.by[d.to]).map((d,i)=>{const m=$('dm'+s.dons.indexOf(d));return[_(c.by[d.to].label)+': '+amt(d.val,d,'val'),m?esc(m.options[m.selectedIndex].text):'',d.imm?_('real estate'):'',d.buy?_('home bought in this person\'s name'):'',(J==='IT'||CIVIL(J))&&d.nuda?(d.buy&&J==='IT'?_('Bare ownership'):_('bare ownership, giver aged {0}',d.a||0)):'',d.buy&&d.nuda&&s.part==='spouse'&&H==='IT'?_(d.rev?'All of it: the deed says it passes to the survivor':d.hf?'Their own half: the couple had it together':'Nothing: only the deceased had it'):'',J!=='IT'&&J!=='LU'&&J!=='PT'?_('{0} full years before death',d.y||0):''].filter(Boolean).join(' · ')});
  const part=(t,a)=>a.length?`<h2>${_(t)}</h2>${li(a)}`:'';
@@ -368,12 +379,12 @@ const lawful=()=>{const{H,S}=under(s);return Object.fromEntries(Object.entries(c
 const all=()=>{form();out();srcs();lex()};
 // choosing a law keeps the person's language
 const setJ=j=>{s.J=j;s.res='';try{history.replaceState(null,'',HASH[j])}catch{}setLang(lang)};
-for(const j of LAWS)$('j'+j).onclick=()=>setJ(j);
+$('law').onchange=()=>setJ($('law').value);
 $('go').onclick=e=>{e.preventDefault();$('rT').scrollIntoView({block:'start'})};
 // from the result back to the field used last, so a person on a phone never has to look for the form
 let spot='';$('f').addEventListener('focusin',e=>{if(e.target.id&&!e.target.closest('#which'))spot=e.target.id});
-$('goF').onclick=e=>{e.preventDefault();const x=spot&&$(spot);if(x?.offsetParent){x.scrollIntoView({block:'center'});x.focus({preventScroll:true})}else $('famR').scrollIntoView({block:'start'})};
-$('lawD').onclick=()=>{$('which').open=false;$('famR').tabIndex=-1;$('famR').focus({preventScroll:true});$('famR').scrollIntoView({block:'start'})};
+$('goF').onclick=e=>{e.preventDefault();const x=spot&&$(spot);openAt(x);if(x?.offsetParent){x.scrollIntoView({block:'center'});x.focus({preventScroll:true})}else $('famR').scrollIntoView({block:'start'})};
+$('lawD').onclick=()=>{$('which').open=false;$('famR').open=true;$('famR').firstElementChild.focus({preventScroll:true});$('famR').scrollIntoView({block:'start'})};
 $('f').addEventListener('click',e=>{if(e.target.closest('#which'))return;const b=e.target.closest('button');if(!b)return;const q=b.dataset;
  if(q.fx){const was=fxo===q.fx;fxo=was?'':q.fx;money();whole();const n=was?$(q.fx)?.parentNode.querySelector('.cu'):$('fxc');n?.focus();return}
  if(q.s){const[k,i]=q.s.split('-'),d=+q.d;if(i!==undefined)s[k][i]=Math.min(5,Math.max(1,s[k][i]+d));else{const m=STEP.find(x=>x[0]===k)[2];if(Array.isArray(s[k])){if(d>0&&s[k].length<m)s[k].push(1);if(d<0)s[k].pop()}else s[k]=Math.min(m,Math.max(0,s[k]+d))}s.ori=s.ori.slice(0,s.kids);s.dko=s.dko.slice(0,s.dk.length);all()}
@@ -382,16 +393,18 @@ $('f').addEventListener('click',e=>{if(e.target.closest('#which'))return;const b
  else if(q.tdel){s.items.splice(+q.tdel,1);all()}
  else if(q.ldel){s.ins.splice(+q.ldel,1);all()}
  else if(q.pdel){s.props.splice(+q.pdel,1);all()}
- else if(q.c){const n=+q.c;if(n<0){s={...structuredClone(DEF),...s.prev}}else{const prev=s.prev||(({prev,...o})=>o)(structuredClone(s));s={...structuredClone(DEF),dons:[],J:s.J,...structuredClone(CASES[n].s),ex:n,prev}}all();if(n>=0)$('cn').scrollIntoView({block:'center'})}
+ else if(b.id==='cx')pick(-1)
  else if(q.w==='fix'){const{H,S}=under(s),w=mend(S,H);if(w)s.will=w;all()}
  else if(q.w){preset=q.w;s.aH='';for(const x of[...s.props,...s.items])x.to='';s.will=q.w==='law'?lawful():maxTo(under(s).S,lawOf(s),q.w);if(q.w==='C'&&CIVIL(lawOf(s)))s.wusu=true;all()}});
 $('f').onsubmit=e=>e.preventDefault();
+// the full text under a menu is measured when its section is on the screen
+$('f').addEventListener('toggle',e=>{if(e.target.open)whole()},true);
 $('addD').onclick=()=>{s.dons.push({to:s.kids?'F1':'T',val:50000,mode:'ord',imm:false});all()};
 $('addP').onclick=()=>{s.props.push({v:0,cad:0,w:'post',to:''});all();$('pv'+(s.props.length-1)).focus()};
 $('addI').onclick=()=>{s.items.push({k:'ob',v:0,w:'post',to:'',sp:{}});all();$('iv'+(s.items.length-1)).focus()};
 $('addL').onclick=()=>{s.ins.push({to:s.part==='spouse'?'C':s.part!=='none'?'P':s.kids?'F1':'T',val:0,o70:false,prem:0});all();$('lv'+(s.ins.length-1)).focus()};
 $('reset').onclick=()=>{s={...structuredClone(DEF),J:s.J,...structuredClone(EMPTY)};all()};
-$('f').addEventListener('input',e=>{if(e.target.closest('#which'))return;const x=e.target,q=x.dataset;if(/^fx[cvpqd]$/.test(x.id))return fxSet(e);
+$('f').addEventListener('input',e=>{if(e.target.closest('#which'))return;const x=e.target,q=x.dataset;if(x.id==='cb'){pick(x.value===''?-1:+x.value);return}if(/^fx[cvpqd]$/.test(x.id))return fxSet(e);
  // typed over by hand: the entry in the other currency no longer holds
  if(x.inputMode==='numeric'){const[h,k]=fxAt(x);if(h?.fx?.[k]){delete h.fx[k];money()}}
  if(q.x!==undefined){const d=s.px[q.x]=s.px[q.x]||{};d[q.k]=q.k==='p'?num(x.value):x.checked}
@@ -417,7 +430,7 @@ $('resi').onchange=()=>{const v=$('resi').value;if(v==='ZZ')s.res=v;else{s.res='
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),warn=t=>$('warn').textContent=t&&_(t);
 const flag=j=>{country=j;for(const k of LAWS)$('p'+k).setAttribute('aria-pressed',j===k);if(j)warn('')};
 for(const j of LAWS)$('p'+j).onclick=()=>flag(j);
-const enter=()=>{$('which').open=false;document.body.classList.remove('starting');try{history.replaceState(null,'',HASH[s.J])}catch{}setLang(lang);scrollTo(0,0)};
+const enter=()=>{$('which').open=false;for(const x of secs())x.open=x.id==='famR'||x.id==='estR';document.body.classList.remove('starting');try{history.replaceState(null,'',HASH[s.J])}catch{}setLang(lang);scrollTo(0,0)};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const add=(name,st)=>{const l=read(),n={id:uid(),name,s:st,t:Date.now()};l.push(n);const ok=write(l);return{n,ok}};
 const free=n=>{const l=read().map(p=>p.name);let x=n,i=2;while(l.includes(x))x=n+' '+i++;return x};
@@ -445,7 +458,12 @@ $('pfile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.si
 // Sources: each line of sources.json with its verification state
 const law=(x,J)=>{const l=sourceOf(x,J,SOURCES)?.url;return l?` <a href="${l}">${_('source')}</a>`:''};
 const KIND={L:'Legal text',U:'Official source',S:'Secondary source',D:'To be confirmed'};
-function srcs(){$('srcs').innerHTML=SOURCES.filter(x=>x.J===s.J||x.J===lawOf(s)||x.J==='*').map(x=>`<div class="pv ${x.k==='D'?'x':''}"><div><b>${_(x.t)}</b><p>${esc(x.ref)}${x.url?` · <a href="${esc(x.url)}">${_('Open the source')}</a>`:''}</p></div><span class="tag">${_(KIND[x.k])}</span></div>`).join('');$('srcd').textContent=_('Last checked: {0}. Version {1}.',new Date(CHECKED+'T12:00').toLocaleDateString(LOC[lang]),VERSION)}
+const FIRST=/(no|without a) will$|without a will|£322|spouse alone$|parents or siblings|children and spouse|survive 28/i,TOPICS=[['Which law applies?',/applicable law|regulation|abroad|foreign law|buildings, land|euro$|only what is in Italy/i],['Life insurance and company shares',/insurance|company shares|business assets|companies/i],
+ ['Taxes',/tax|stamp|rates|allowance|exempt|budget|threshold|severe|andalusia 2027|castile and león 2027|aragon 2027|galicia and castile-la mancha 2027|all regions|7 year|36%|20%|€3,000|homes? given|value of (a|the) (use|life)|life use table|repeated|within (five|ten)|who is taxable|scope, territory|state, towns|company|flat costs|let homes/i],
+ ['Gifts',/gift|advance|gives back|bare ownership|bought in someone|cash|no longer owned|giver/i],['The will',/\bwill\b|legac|legatee|waiver|taking away|items, shares|left by|choice compares/i],['The couple and the home',/spouse|couple|partner|home|wedding|marriage|property|survivor|use (for|of|that)|household/i],['Who inherits and the protected shares',/./]];
+const topicOf=t=>FIRST.test(t)?6:TOPICS.findIndex(x=>x[1].test(t));
+function srcs(){const was=[...$('srcs').querySelectorAll('details')].filter(x=>x.open).map(x=>x.dataset.g),by=TOPICS.map(()=>[]);for(const x of SOURCES)if(x.J===s.J||x.J===lawOf(s)||x.J==='*')by[topicOf(x.t)].push(x);
+ $('srcs').innerHTML=[6,5,4,3,2,1,0].filter(g=>by[g].length).map(g=>{const d=by[g].filter(x=>x.k==='D').length;return`<details data-g="${g}"${was.includes(''+g)?' open':''}><summary>${_(TOPICS[g][0])} (${by[g].length})${d?` <span class="tag">· ${_('To be confirmed')}: ${d}</span>`:''}</summary>`+by[g].map(x=>`<div class="pv ${x.k==='D'?'x':''}"><div><b>${_(x.t)}</b><p>${esc(x.ref)}${x.url?` · <a href="${esc(x.url)}">${_('Open the source')}</a>`:''}</p></div><span class="tag">${_(KIND[x.k])}</span></div>`).join('')+'</details>'}).join('');$('srcd').textContent=_('Last checked: {0}. Version {1}.',new Date(CHECKED+'T12:00').toLocaleDateString(LOC[lang]),VERSION)}
 const repText=()=>{const o=$('rtype');return['['+o.options[o.selectedIndex].text+'] '+$('rmsg').value.trim(),'','v'+VERSION+' · '+s.J+' · '+lang,...($('rinc').checked?['```json',JSON.stringify((({prev,...o})=>o)(s)),'```']:[])].join('\n')};
 $('rcopy').onclick=async()=>{if(!$('rmsg').value.trim()){$('rst').textContent=_('First write what looks wrong.');return $('rmsg').focus()}try{await navigator.clipboard.writeText(repText());$('rst').textContent=_('Copied. Now paste it into a message to whoever runs the app.')}catch{$('rout').hidden=false;$('rout').value=repText();$('rout').select();$('rst').textContent=_('Copy this text and send it to whoever runs the app.')}};
 if(REPO){document.querySelectorAll('.gh-link').forEach(a=>{a.hidden=false;a.href=REPO+a.dataset.path});$('rgh').hidden=false;$('rgh').href=REPO+'/issues/new/choose'}
@@ -453,13 +471,14 @@ if(REPO){document.querySelectorAll('.gh-link').forEach(a=>{a.hidden=false;a.href
 const fixed=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(w.nextNode()){const n=w.currentNode,k=n.data.trim();if(k&&!/SCRIPT|STYLE/.test(n.parentNode.nodeName)&&!n.parentNode.closest('[data-raw]'))fixed.push([v=>n.data=n0.replace(k,()=>v),k]);const n0=n.data}
  document.querySelectorAll('[placeholder],[aria-label]').forEach(x=>{for(const a of['placeholder','aria-label'])if(x.hasAttribute(a)&&x.getAttribute(a)!=='0')fixed.push([v=>x.setAttribute(a,v),x.getAttribute(a)])})}
 function setLang(l){lang=LOC[l]?l:'en';document.documentElement.lang=lang;for(const x of document.querySelectorAll('.help')){x.remove()}for(const b of document.querySelectorAll('.tip'))b.setAttribute('aria-expanded','false');for(const[f,k]of fixed)f(_(k));document.title=_('Inheritance calculator');
- document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+ document.querySelectorAll('[data-langs]').forEach(x=>x.value=lang);document.querySelectorAll('[data-ver]').forEach(x=>x.textContent=_('Version {0}',VERSION)+' ·');
  if(document.body.classList.contains('starting')){plist();warn('')}else{all();who()}}
-document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{picked=true;setLang(b.dataset.lang);if(!priv)keepLang(read())});
+document.querySelectorAll('[data-langs]').forEach(x=>x.onchange=()=>{picked=true;setLang(x.value);if(!priv)keepLang(read())});
+document.querySelectorAll('[data-looks]').forEach(x=>x.onchange=()=>{setLook(x.value);if(!priv)keepLang(read())});
 // the first language: one the browser asks for, if the app has it. Otherwise the clock setting of the device hints at the country (nothing is asked or sent). Otherwise English
 const NEAR={it:'Europe/Rome Europe/Vatican Europe/San_Marino',fr:'Europe/Luxembourg Europe/Paris Europe/Monaco Europe/Brussels',de:'Europe/Berlin Europe/Busingen Europe/Vienna Europe/Vaduz Europe/Zurich',es:'Europe/Madrid Africa/Ceuta Atlantic/Canary',pt:'Europe/Lisbon Atlantic/Madeira Atlantic/Azores America/Sao_Paulo'};
 const first=()=>{try{const k=localStorage.getItem(LK);if(k&&LOC[k]){picked=true;return k}}catch{}const l=(navigator.languages?.length?navigator.languages:[navigator.language||'']).map(x=>x.slice(0,2).toLowerCase()).find(x=>LOC[x]);if(l)return l;let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch{}return Object.keys(NEAR).find(k=>NEAR[k].split(' ').includes(z))||'en'};
-const boot=d=>{setLang(d?.lang||first());try{const o=localStorage.getItem(OLD_PK);if(o&&!localStorage.getItem(PK))localStorage.setItem(PK,o);localStorage.removeItem(OLD_PK);localStorage.removeItem('eredita-lingua')}catch{}try{const old=localStorage.getItem(KEY);if(old){const c=clean(JSON.parse(old));if(!c||add(free(_('My data')),c).ok)localStorage.removeItem(KEY)}}catch{}
+const boot=d=>{try{setLook(localStorage.getItem(TK))}catch{}setLang(d?.lang||first());try{const o=localStorage.getItem(OLD_PK);if(o&&!localStorage.getItem(PK))localStorage.setItem(PK,o);localStorage.removeItem(OLD_PK);localStorage.removeItem('eredita-lingua')}catch{}try{const old=localStorage.getItem(KEY);if(old){const c=clean(JSON.parse(old));if(!c||add(free(_('My data')),c).ok)localStorage.removeItem(KEY)}}catch{}
  if(d?.s&&d.in&&(d.priv||read().some(p=>p.id===d.cur))){load(d.s);priv=!!d.priv;cur=priv?null:d.cur;enter();if(d.lang)setLang(d.lang);return}
  country=d?.country||byHash()||'';show();if(d?.nm)$('pname').value=d.nm};
 addEventListener('hashchange',()=>{const j=byHash();if(!document.body.classList.contains('starting')&&j)setJ(j)});

@@ -14,7 +14,7 @@ Scegli il Paese di residenza abituale del defunto, cioè dove viveva di norma. S
 - Non contano nemmeno il Paese degli eredi, la nazionalità o il luogo dei beni.
 - In Spagna scegli anche la regione.
 
-Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in inglese). La pagina resta nella tua lingua. Puoi cambiarla in alto.
+Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in inglese). La pagina resta nella tua lingua. Puoi cambiarla in alto. Lì scegli anche l'“Aspetto”: automatico (come sul tuo dispositivo), chiaro o scuro.
 
 ## 2. Salva la famiglia, oppure no
 
@@ -23,7 +23,7 @@ Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in 
 
 ## 3. Descrivi la famiglia e il patrimonio
 
-Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo. Il pulsante **?** accanto a una parola la spiega con un esempio.
+Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila il modulo. Premi il titolo di una parte per aprirla o chiuderla: una parte chiusa mostra in poche parole che cosa contiene. Il pulsante **?** accanto a una parola la spiega con un esempio.
 
 - “La famiglia”: il partner, i figli, i genitori, i fratelli. Genitori, nonni e fratelli sono quelli di chi è morto. Se c'è un partner, indica per ogni figlio: “Di entrambi”, “Solo del defunto” o “Solo del coniuge superstite”.
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna.
@@ -73,7 +73,7 @@ Apri l'[app](https://giopas.github.io/inheritance-calculator-tool/) una volta co
 
 Su iPhone, iPad o Mac, l'app installata non vede le famiglie salvate in Safari. Prima esportale, poi apri il file nell'app installata.
 
-Quando esce una nuova versione, un messaggio appare la volta dopo che apri l'app con la connessione. Premi “Aggiorna ora” per passare alla nuova, oppure “Più tardi” per continuare ciò che stavi facendo. Le famiglie salvate restano. In modalità privata, ciò che hai inserito si perde con l'aggiornamento. Puoi anche premere “Cerca una nuova versione” in fondo alla prima pagina.
+Quando esce una nuova versione, un messaggio appare la volta dopo che apri l'app con la connessione. Premi “Aggiorna ora” per passare alla nuova, oppure “Più tardi” per continuare ciò che stavi facendo. Le famiglie salvate restano. Dopo l'aggiornamento, l'app ti dice una volta quale versione hai. La versione è scritta anche nella prima pagina. In modalità privata, ciò che hai inserito si perde con l'aggiornamento. Puoi anche premere “Cerca una nuova versione” in fondo alla prima pagina.
 
 Quando c'è connessione, il browser chiede all'indirizzo dell'app se è uscita una nuova versione. Niente di ciò che hai inserito viene inviato.
 

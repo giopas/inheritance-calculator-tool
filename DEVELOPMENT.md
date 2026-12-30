@@ -35,7 +35,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | `src/pwa.js`, `src/sw.js`, `src/icons/` | Only at the web address: installing the app, the copy kept on the device, new versions. `tools/icons.py` draws the icons. |
 | `src/i18n.json` | English sentence, then Italian, French, German, Spanish and Portuguese, in this order. |
 | `tools/wiki-words.json` | The words only the wiki uses, in the same languages. |
-| `sources.json` | Each rule's source and its state. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
+| `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
 | `build.mjs` | Joins everything. `dist/` is what the web address serves: the page, `sw.js`, the manifest and the icons. `build/inheritance-calculator-tool.html` is the single file in each release, with none of these. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
 | `tests/` | Rules, golden cases, translations, browser. |
@@ -53,7 +53,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 
 ## Testing
 
-- `npm test` runs the rules, the golden cases and the translations.
+- `npm test` runs the rules, the golden cases and the translations. The commit hook runs it too.
 - Documents have one line for each paragraph, never cut at a fixed width. `node tools/unwrap.mjs` puts them right, and `npm test` fails if a paragraph is cut.
 - `npm run build && python3 tests/test_browser.py --parallel` runs the page in Chromium.
 - `tests/golden/cases.json` holds approved results. Change it only on purpose, with `node tools/make-golden.mjs`, and read every changed figure.
@@ -79,8 +79,9 @@ Before each release Claude also does by hand what a test cannot:
 
 1. read the changes since the last release and ask what a hostile file, link or contributor could do with them: every text from a profile goes through `clean()` and `esc()`;
 2. look for secrets and personal data in the whole git history, not only in the current files;
-3. see whether the actions and Playwright have a newer version. To move one, put the new commit and its version in every workflow;
-4. write the result in the release note, in plain words, with what was found and what was not checked. Update "Is it safe?" in the README.
+3. have the changes read by a Claude that did not write them, with only the diff and these rules, and settle each finding before the hand-over;
+4. see whether the actions and Playwright have a newer version. To move one, put the new commit and its version in every workflow;
+5. write the result in the release note, in plain words, with what was found and what was not checked. Update "Is it safe?" in the README.
 
 Known and accepted: saved families are not encrypted in the browser, and any other page published at giopas.github.io shares the same browser storage. So nothing by someone else is ever published there. The policy cannot stop another site from showing the app inside a frame, because GitHub Pages does not allow that setting.
 
@@ -106,7 +107,7 @@ Known and accepted: saved families are not encrypted in the browser, and any oth
 
 It is up to date at every commit, in three ways:
 
-- The pages with rules, examples and sources are made from the app's own code by `npm run wiki`. The commit hook in `.githooks` runs it. Turn it on once per clone: `git config core.hooksPath .githooks`.
+- The pages with rules, examples and sources are made from the app's own code by `npm run wiki`. The commit hook in `.githooks` runs it, then `npm test`: a commit that fails is refused. Turn it on once per clone: `git config core.hooksPath .githooks`.
 - `npm test` fails if one of those pages does not match the code, if a link between pages leads nowhere, or if a guide names a button the app does not have.
 - The guides, definitions and feedback pages are written by hand. A commit that changes how the app works also changes them, in all six languages.
 

@@ -1,5 +1,6 @@
 #!/bin/sh
-# Keeps the wiki in step with the rules on every commit.
+# Keeps the wiki in step with the rules and runs the tests on every commit. A commit that fails a test is refused.
 # Turn it on once per clone:  git config core.hooksPath .githooks
-command -v node >/dev/null || { echo "Node.js is missing: the wiki was not refreshed. npm test will check it."; exit 0; }
-node tools/make-wiki.mjs && git add wiki
+command -v node >/dev/null || { echo "Node.js is missing: the wiki was not refreshed and the tests did not run. Run npm test before you push."; exit 0; }
+node tools/make-wiki.mjs && git add wiki || exit 1
+out=$(npm test 2>&1) || { echo "$out" | grep -A8 "^not ok" | head -60; echo "The tests fail: nothing was committed."; exit 1; }
