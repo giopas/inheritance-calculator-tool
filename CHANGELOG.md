@@ -33,6 +33,7 @@ not see its own case, and nobody could open the app without being sent it.
 
 ### Changed
 
+- The licence is GNU GPL v3 instead of MIT.
 - The source sentences in the code are in English; Italian and French are
   translations. Profiles saved before are kept.
 - The golden cases run under four laws, with four new families. No Italian or

@@ -64,6 +64,6 @@ the app, under Limits.
 ## About
 
 Made by giopas with Claude. The first set of cases comes from an episode of
-the Italian podcast *Grano*, checked against the law. Free, MIT licence.
+the Italian podcast *Grano*, checked against the law. Free, under the GNU GPL v3 licence.
 [Changelog](CHANGELOG.md), [roadmap](ROADMAP.md),
 [how to contribute](CONTRIBUTING.md).

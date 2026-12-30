@@ -46,6 +46,7 @@ Checks waiting for giopas:
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
 | 29 Dec 2026 | Usable by chosen people without publishing it. |
 | 29 Dec 2026 | English and French added; sources and error reports in the app. |
+| 30 Dec 2026 | The licence is GNU GPL v3, chosen by giopas on GitHub (before: MIT). |
 | 30 Dec 2026 | All code and comments in English. Choosing a law sets its language: Italy Italian, Luxembourg and France French, England English. |
 | 30 Dec 2026 | The repository is called `inheritance-calculator-tool` (before: `chi-eredita`). |
 | 30 Dec 2026 | French law and the law of England and Wales added; the repository and the app are public. |
@@ -56,6 +57,5 @@ Readings taken by Claude, giopas to confirm:
 - "English law" means England and Wales. Scotland and Northern Ireland are
   left out and the app says so.
 - English amounts are in pounds, with no currency conversion.
-- MIT licence, author giopas.
 - The language buttons stay, so a person can read a law in another language.
   The choice lasts until another law is chosen.
