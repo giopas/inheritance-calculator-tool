@@ -1,7 +1,8 @@
 # Send feedback
 
-You can write in English, Italian or French. Scrivi pure in italiano. Vous
-pouvez écrire en français.
+You can write in English, Italian, French, German, Spanish or Portuguese. Scrivi
+pure in italiano. Vous pouvez écrire en français. Schreiben Sie gern auf Deutsch.
+Puedes escribir en español. Pode escrever em português.
 
 **What you write on GitHub is public.** Never write real names or real amounts.
 Invent them: the rules work the same way.

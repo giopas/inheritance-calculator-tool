@@ -1,7 +1,8 @@
 # Inheritance Calculator Tool
 
 When someone dies, who gets what? The app gives you a first idea in a few
-minutes, for Italy, Luxembourg, France, England and Wales, and Ireland.
+minutes, for Italy, Luxembourg, France, Germany, Spain, Portugal, England and
+Wales, and Ireland.
 
 **[Open the app](https://giopas.github.io/inheritance-calculator-tool/)**
 
@@ -14,9 +15,19 @@ minutes, for Italy, Luxembourg, France, England and Wales, and Ireland.
 ## Use it
 
 - [[How to use the app|How-to-use-the-app]]
-  ([italiano](Come-usare-l-app), [français](Utiliser-l-application))
-- [[Example families|Example-families]]: fourteen families under the five laws
+  ([italiano](Come-usare-l-app), [français](Utiliser-l-application),
+  [Deutsch](App-benutzen), [español](Usar-la-aplicacion),
+  [português](Usar-a-aplicacao))
+- [[Example families|Example-families]]: fifteen families under the eight laws
 - [[Definitions]]: the legal words, explained simply
+
+## Which country to choose
+
+The country where the person who died had their habitual residence, that is
+where they normally lived. The place of death does not count, and neither do the
+country of the heirs, the nationality or the place of the assets. In Spain, choose
+the region too. There are a few exceptions:
+[[Which law applies|Which-law-applies]].
 
 ## The rules
 
@@ -25,6 +36,9 @@ minutes, for Italy, Luxembourg, France, England and Wales, and Ireland.
 | Italy | [Rules](Rules-Italy) | [Regole](Regole-Italia) |
 | Luxembourg | [Rules](Rules-Luxembourg) | [Règles](Regles-Luxembourg) |
 | France | [Rules](Rules-France) | [Règles](Regles-France) |
+| Germany | [Rules](Rules-Germany) | [Regeln](Regeln-Deutschland) |
+| Spain, region by region | [Rules](Rules-Spain) | [Reglas](Reglas-Espana) |
+| Portugal | [Rules](Rules-Portugal) | [Regras](Regras-Portugal) |
 | England and Wales | [Rules](Rules-England-and-Wales) | |
 | Ireland | [Rules](Rules-Ireland) | |
 

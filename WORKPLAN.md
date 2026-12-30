@@ -6,13 +6,15 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- Released: v0.3.1 (30 December 2026), once giopas pushes the tag. It adds whose
-  child each one is (both, the deceased's, the other partner's),
-  gifts of the bare ownership in Italy, the table of the use for life, and the
-  security check. No earlier approved result has changed.
-- v0.3.0 was checked on 30 December 2026: every workflow passed, the file in the
-  release is the one the code builds, the app shows Ireland, and the wiki
-  matches `wiki/`.
+- Ready: v0.4.0 (30 December 2026), released once giopas pushes the tag. Germany,
+  Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal;
+  property regimes and assets from before or after the wedding; separate
+  properties; "?" explanations shared with the wiki; the protected minimum next to
+  each percentage of a will; everyone in the chart, which stays in sight; the
+  country chosen by habitual residence; only the relevant sources in the printed
+  copy. No approved result of the five earlier laws has changed.
+- v0.3.1 and v0.3.0 were checked on 30 December 2026: every workflow passed, the
+  file in the release is the one the code builds, and the wiki matches `wiki/`.
 - v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the
   release is the one the code builds, the app shows the new texts, and the wiki
   matches `wiki/`.
@@ -85,6 +87,23 @@ Italy, bare ownership and use for life:
 - The tax is worked out with the percentages of the table. With the official
   number, which is cut to two decimals, it can differ by a few euros.
 
+Germany, Spain and Portugal, information not found (the app says so):
+
+- Portugal: whether the child of a spouse or partner, not adopted, pays the 10%.
+- Portugal: whether gifts to the spouse are evened out. Legal writers disagree. The
+  app counts them on the free part. The press reports that the 0.8% on homes given
+  from the age of 60 ends in 2027: the published text was not read, so 0.8% stays.
+- Spain: the tax on gifts made in life, region by region, and the tax of a
+  registered partner where the region's rule was not found.
+- Spain, Navarre: how the band above 7,813.16 applies to siblings and further
+  relatives.
+- Spain, Balearics: the tax of the spouse's child.
+- Aragon and Castile and León: the 2027 laws were read on a tax news site, not in
+  the official bulletins.
+- Germany: the 2027 table for the value of a use for life on the ministry's own
+  site, and the outcome of the case on the inheritance tax (1 BvR 804/22).
+- Germany, § 2327 BGB: how a person's own gifts count is our reading of the text.
+
 For Ireland, points for that reader:
 
 - With only grandchildren left, the spouse's legal right share is taken as 1/2:
@@ -100,7 +119,14 @@ For Ireland, points for that reader:
   Act that confirms the amounts of 7 October 2026 was not read.
 - Stamp duty rates: Revenue's page did not open, so no rate is given.
 
+GitHub's own steps in the workflows are fixed to versions that work. Newer major
+versions exist (setup-node v7, upload-pages-artifact v5, deploy-pages v5,
+configure-pages v6): read what changed and move them in a small release.
+
 Checks waiting for giopas:
+
+- The chart that stays on top, on a real iPhone and Android phone, with the keyboard
+  open.
 
 - Print or save as PDF on a real iPhone, on Android and in Safari on the Mac.
   Claude tested it only in Chromium.
@@ -112,6 +138,13 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | The country to choose is that of habitual residence, not the place of death. Said on the first page, in the form, in the wiki and in the README. Decided by giopas. |
+| 30 Dec 2026 | The percentages of a will describe what is written, so a will below a protected share can be entered. A warning appears next to the percentage, with a button to correct it. Decided by giopas; the button proposed by Claude. |
+| 30 Dec 2026 | The chart shows everyone who receives something, also friends, charities and the State, and stays at the top while scrolling. Decided by giopas. |
+| 30 Dec 2026 | The printed copy lists only the sources of the chosen country, and for Spain of the chosen region. Decided by giopas. |
+| 30 Dec 2026 | Countries first: v0.4.0 has Germany, Spain and Portugal. Tax steps are v0.4.1, currencies v0.4.2, the phone app v0.4.3. Replaces the earlier plan. Decided by giopas. |
+| 30 Dec 2026 | All of Spain is covered: regional inheritance laws and every regional tax. What cannot be found is shown as missing information. Decided by giopas. |
+| 30 Dec 2026 | v0.5.0: every two weeks a job on GitHub rereads all sources and reports. Nothing changes without giopas's approval. Decided by giopas. |
 | 30 Dec 2026 | v0.3.1 asks whose child each one is, and says that parents and grandparents are those of the deceased. Decided by giopas. |
 | 30 Dec 2026 | v0.3.2 shows for each person the tax table that applies, the tax-free amount, the rate and the steps. Taxes due after inheriting are not part of it. Decided by giopas. |
 | 30 Dec 2026 | A new 0.x version is only for a new country or a major change to the engine, which could also be x.0.0. The rest is 0.x.y. There is no 1.0.0 in the roadmap. Decided by giopas. |
@@ -128,7 +161,7 @@ Checks waiting for giopas:
 | 30 Dec 2026 | The app is a small public service. It says that it is made with AI, that there is no guarantee, and invites cases and new countries. |
 | 30 Dec 2026 | The wiki lives in `wiki/`, is up to date at every commit, and is published from `main`. |
 | 30 Dec 2026 | The first release is v0.1.0. |
-| 30 Dec 2026 | Everything people read is in plain language: the app in its three languages, the release notes and the documents. |
+| 30 Dec 2026 | Everything people read is in plain language: the app in all its languages, the release notes and the documents. |
 | 30 Dec 2026 | No reference to the podcast. The app has example families instead. |
 | 30 Dec 2026 | The licence is GNU GPL v3, chosen by giopas on GitHub (before: MIT). |
 | 30 Dec 2026 | All code and comments in English. Choosing a law sets its language: Italy Italian, Luxembourg and France French, England English. |

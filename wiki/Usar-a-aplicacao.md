@@ -1,0 +1,62 @@
+# Usar a aplicação
+
+[English](How-to-use-the-app) · [Italiano](Come-usare-l-app) · [Français](Utiliser-l-application) · [Deutsch](App-benutzen) · [Español](Usar-la-aplicacion)
+
+A aplicação é uma página web. Não há nada para instalar nem conta para criar. O que escreve não é enviado a ninguém.
+
+> Feita com inteligência artificial. Dá uma ideia aproximada, não aconselhamento jurídico. Antes de agir, consulte um notário ou um advogado.
+
+## 1. Escolha o país
+
+Escolha o país de residência habitual do falecido, ou seja, onde vivia normalmente. Se a pessoa ainda está viva, escolha o país onde vive normalmente agora.
+
+- O lugar da morte não conta. Alguém vivia em Portugal e morreu de férias em Espanha: escolha Portugal.
+- Também não contam o país dos herdeiros, a nacionalidade nem o lugar dos bens.
+- Em Espanha, escolha também a região.
+
+Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A página passa para a língua dessa lei. Pode mudar de língua em cima.
+
+## 2. Guarde a família, ou não
+
+- Escreva um nome e carregue em “Criar e guardar aqui”. A família fica neste navegador, neste dispositivo.
+- Ou carregue em “Usar o modo privado”. Nada é guardado, e tudo desaparece quando fecha a página.
+
+## 3. Descreva a família e a herança
+
+Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. O botão **?** ao lado de uma palavra explica-a com um exemplo.
+
+- “A família”: o parceiro, os filhos, os pais, os irmãos. Os pais, avós e irmãos são os do falecido. Se há um parceiro, indique para cada filho: “Dos dois”, “Só do falecido” ou “Só do cônjuge sobrevivo”.
+- “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra.
+- “Regime de bens do casal”: para um casal casado, escolha o que era comum. Onde faz diferença, a aplicação pergunta se cada bem foi comprado antes ou depois do casamento. Se não tem a certeza, deixe “Indico só a parte do falecido” e escreva só o que era do falecido.
+- Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
+- “Doações já feitas”: as doações importantes do passado. Muitas vezes contam como um adiantamento.
+- “O testamento”: marque “Há um testamento” para experimentar um. Indique quem recebe cada imóvel e divida o resto em percentagem. Ao lado de cada pessoa protegida lê o mínimo que a lei lhe reserva. Pode escrever menos: um testamento assim continua válido até alguém reclamar. A aplicação marca então a percentagem a vermelho e diz quanto falta. “Respeitar as partes protegidas” corrige as percentagens.
+
+## 4. Leia o resultado
+
+- O **gráfico** em cima mostra o que cada um recebe, também um amigo, uma instituição ou o Estado. Fica à vista enquanto percorre a página, e assim vê logo o efeito de cada alteração. O × esconde-o. Uma moldura vermelha marca quem recebe menos do que a lei protege.
+- Cada **barra** mostra o que uma pessoa recebe. O entalhe marca a parte que a lei protege.
+- “Impostos estimados” dá uma ideia do imposto de cada um. Se ler “não calculado: falta informação”, não encontrámos uma regra ou uma taxa fiável, e a aplicação não a inventa.
+- “Porquê este resultado” indica a regra, com uma ligação quando existe.
+
+Mais abaixo pode comparar “A mesma família segundo oito leis” e ver “Que lei se aplica?”.
+
+## 5. Imprima o resultado ou guarde-o em PDF
+
+Carregue em “Imprimir ou guardar como PDF” por baixo do resultado. Obtém uma cópia limpa para levar ao notário: o que escreveu, o resultado, os impostos, as regras e só as fontes do país escolhido.
+
+Para ter um ficheiro em vez de papel, escolha guardar como PDF na janela de impressão. A cópia não leva o nome do perfil, mas contém os seus valores.
+
+No fim da cópia estão a data, a versão da aplicação e o seu endereço, com o aviso de que é feita com IA e não é aconselhamento jurídico.
+
+## 6. Passe uma família para outro dispositivo
+
+1. Carregue em “Perfis e país”.
+2. Carregue em “Exportar” ao lado da família. Obtém um ficheiro.
+3. No outro dispositivo, abra a aplicação e escolha esse ficheiro em “Alguém lhe enviou um perfil?”.
+
+Quem abrir o ficheiro pode lê-lo.
+
+## Se algo não bate certo
+
+No fim da aplicação está “Comunicar um erro ou sugerir algo”. Ou [escreva no GitHub](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose), também em português. A página é pública: nunca escreva nomes nem valores reais.

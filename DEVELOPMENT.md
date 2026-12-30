@@ -40,10 +40,13 @@ wait for it: do not fall back to a zip.
 
 | Path | What it is |
 |---|---|
-| `src/engine.js` | The rules. Pure functions, no access to the page. |
+| `src/engine.js` | The rules of Italy, Luxembourg, France, England and Wales and Ireland, and what all laws share. Pure functions, no access to the page. |
+| `src/law-de.js`, `src/law-pt.js`, `src/law-es.js` | The rules of Germany, Portugal and Spain. |
+| `src/law-es-tables.js` | The tax of each Spanish region. |
 | `src/ui.js`, `src/page.html` | The page. |
-| `src/i18n.json` | English sentence, then Italian and French. |
-| `sources.json` | Each rule's source and its state. |
+| `src/i18n.json` | English sentence, then Italian, French, German, Spanish and Portuguese, in this order. |
+| `tools/wiki-words.json` | The words only the wiki uses, in the same languages. |
+| `sources.json` | Each rule's source and its state. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
 | `build.mjs` | Joins everything into `dist/index.html`. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
 | `tests/` | Rules, golden cases, translations, browser. |
@@ -53,16 +56,19 @@ wait for it: do not fall back to a zip.
 1. **No rule without a source.** A rule goes into `sources.json`. States:
    `L` legal text, `U` official source, `S` secondary source, `D` to be
    confirmed. `D` is shown to the reader; it is never hidden.
-2. **The five laws stay apart.** No rule of one country is reused for the
+2. **The eight laws stay apart.** No rule of one country is reused for the
    other because it looks the same.
+   What cannot be found is shown as missing information, never as an invented
+   figure.
 3. **Same input, same output.** No dates or network in the engine.
 4. **Nothing leaves the page.** No requests, analytics or remote fonts.
    Private mode writes nothing.
 5. **Loaded data is not trusted.** Every profile goes through `clean()`.
-6. **All three languages in the same commit.** Code, comments and source
-   sentences are in English; Italian and French live in `src/i18n.json`.
+6. **All six languages in the same commit.** Code, comments and source
+   sentences are in English; the other five languages live in `src/i18n.json`.
    Choosing a law sets its language: Italian for Italy, French for Luxembourg
-   and France, English for England and Wales and for Ireland. Names of legal institutions and
+   and France, German for Germany, Spanish for Spain, Portuguese for Portugal, English
+   for England and Wales and for Ireland. Names of legal institutions and
    citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.
 8. The version lives in `package.json`, and nowhere else. `config.checked`
@@ -162,7 +168,7 @@ It is up to date at every commit, in three ways:
   between pages leads nowhere, or if a guide names a button the app does not
   have.
 - The guides, definitions and feedback pages are written by hand. A commit that
-  changes how the app works also changes them, in all three languages.
+  changes how the app works also changes them, in all six languages.
 
 The same holds for `README.md`. Before every hand-over, read the README and the
 wiki from top to bottom as someone new to the app: they describe the version
@@ -171,7 +177,7 @@ fails if the README or the first page of the wiki leaves out a country.
 
 ## Plain language
 
-Everything people read is in plain language: the app in all three languages,
+Everything people read is in plain language: the app in all six languages,
 the release notes and the documents.
 
 - Say what happens to whom. "Everything goes to the children", not "the

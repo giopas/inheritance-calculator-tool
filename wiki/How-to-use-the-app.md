@@ -1,66 +1,57 @@
 # How to use the app
 
-[Italiano](Come-usare-l-app) · [Français](Utiliser-l-application)
+[Italiano](Come-usare-l-app) · [Français](Utiliser-l-application) · [Deutsch](App-benutzen) · [Español](Usar-la-aplicacion) · [Português](Usar-a-aplicacao)
 
-The app is a web page. There is nothing to install and no account to create.
-Nothing you enter is sent anywhere.
+The app is a web page. There is nothing to install and no account to create. Nothing you enter is sent anywhere.
 
 ## 1. Choose the country
 
-Choose the country whose law you want to use. Normally it is the one where the
-person last lived: see [[Which law applies|Which-law-applies]]. The page then
-switches to the language of that law. You can change the language at the top.
+Choose the country where the deceased had their habitual residence, that is where they normally lived. If the person is still alive, choose the country where they normally live now.
+
+- The place of death does not count. Someone who lived in Italy and died on holiday in Spain: choose Italy.
+- The country of the heirs, the nationality and the place of the assets do not count either.
+- In Spain, choose the region too.
+
+There are exceptions: see [[Which law applies|Which-law-applies]]. The page then switches to the language of that law. You can change the language at the top.
 
 ## 2. Save your family, or not
 
-- Write a name and press “Create and save here”. The family stays in this
-  browser, on this device.
-- Or press “Use private mode”. Nothing is saved, and everything disappears when
-  you close the page.
+- Write a name and press “Create and save here”. The family stays in this browser, on this device.
+- Or press “Use private mode”. Nothing is saved, and everything disappears when you close the page.
 
-## 3. Describe the family
+## 3. Describe the family and the estate
 
-Start from one of the “Example cases” and change it, or fill in the form:
+Start from one of the “Example cases” and change it, or fill in the form. A **?** button next to a word explains it with an example. The same explanations are in [[Definitions]].
 
-- “The family”: the partner, children, parents, brothers and sisters. Parents,
-  grandparents and siblings are those of the person who died. If there is a
-  partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
-- “The estate”: the home, other property, cash and debts. Rough amounts are
-  enough.
-- “Gifts already made”: large gifts from the past. In some countries they count
-  as an advance. In Italy, if a home was given while keeping the right to live in
-  it, tick “Only the bare ownership: the giver kept the use for life (nuda proprietà)”.
-- “The will”: tick “There is a will” to try one.
+- “The family”: the partner, children, parents, brothers and sisters. Parents, grandparents and siblings are those of the person who died. If there is a partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
+- “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains.
+- “Property regime of the couple”: for a married couple, choose what the couple shared. Where it matters, the app then asks whether each thing was bought before or after the wedding. If you are not sure, leave “I enter only the deceased's part” and write only what belonged to the deceased.
+- For Spain, choose “Region of habitual residence of the deceased” and “Inheritance rules”.
+- “Gifts already made”: large gifts from the past. In some countries they count as an advance. In Italy, if a home was given while keeping the right to live in it, tick “Only the bare ownership: the giver kept the use for life (nuda proprietà)”.
+- “The will”: tick “There is a will” to try one. Say who gets each property, and split the rest by percentage. Next to each protected person you read the least the law keeps for them. You can write less: a will like that stands until someone claims. The app then marks the percentage in red and says how much is missing. “Respect the protected shares” corrects the percentages.
 
 ## 4. Read the result
 
-- The **family tree** at the top shows each person's share.
-- Each **bar** shows what a person receives. The notch marks the part the law
-  protects.
-- “Estimated taxes” gives a rough idea of the tax for each person.
+- The **chart** at the top shows what each person receives, also a friend, a charity or the State. It stays in sight while you scroll, so you see at once what a change does. The × hides it. A red frame marks someone who gets less than the law protects.
+- Each **bar** shows what a person receives. The notch marks the part the law protects.
+- “Estimated taxes” gives a rough idea of the tax for each person. If you read “not calculated: information missing”, we did not find a reliable rule or rate, and the app does not invent one.
 - “Why this result” names the rule behind it, with a link when there is one.
-- If someone gets less than the law protects, a red box says so.
 
-Lower on the page you can compare “The same family under five laws” and see
-“Which law applies?”.
+Lower on the page you can compare “The same family under eight laws” and see “Which law applies?”.
 
 ## 5. Print it, or save it as a PDF
 
-Press “Print or save as PDF” under the result. You get a clean copy to take to a
-notary: what you entered, the result, the taxes, the rules and their sources.
+Press “Print or save as PDF” under the result. You get a clean copy to take to a notary: what you entered, the result, the taxes, the rules, and the sources of the chosen country only. For Spain, only those of the chosen region.
 
-To get a file instead of paper, choose the option to save as PDF in the print window. The
-copy leaves out the name of the profile, but it holds your figures.
+To get a file instead of paper, choose the option to save as PDF in the print window. The copy leaves out the name of the profile, but it holds your figures.
 
-At the foot of the copy you find the date, the version of the app and its
-address, with a reminder that it was made with AI and is not legal advice.
+At the foot of the copy you find the date, the version of the app and its address, with a reminder that it was made with AI and is not legal advice.
 
 ## 6. Move a family to another device
 
 1. Press “Profiles and country”.
 2. Press “Export” next to the family. You get a file.
-3. On the other device, open the app and choose that file under “Has someone
-   sent you a profile?”.
+3. On the other device, open the app and choose that file under “Has someone sent you a profile?”.
 
 Anyone who opens the file can read it.
 

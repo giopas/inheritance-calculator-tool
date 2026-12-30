@@ -1,0 +1,62 @@
+# Usar la aplicación
+
+[English](How-to-use-the-app) · [Italiano](Come-usare-l-app) · [Français](Utiliser-l-application) · [Deutsch](App-benutzen) · [Português](Usar-a-aplicacao)
+
+La aplicación es una página web. No hay nada que instalar ni cuenta que crear. Lo que escribes no se envía a nadie.
+
+> Hecha con inteligencia artificial. Da una idea aproximada, no asesoramiento jurídico. Antes de actuar, consulta a un notario o a un abogado.
+
+## 1. Elige el país
+
+Elige el país de residencia habitual de la persona fallecida, es decir, donde vivía normalmente. Si la persona aún vive, elige el país donde vive normalmente ahora.
+
+- El lugar de la muerte no cuenta. Alguien vivía en España y murió de vacaciones en Italia: elige España.
+- Tampoco cuentan el país de los herederos, la nacionalidad ni el lugar de los bienes.
+- En España, elige también la comunidad.
+
+Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La página pasa al idioma de esa ley. Puedes cambiar de idioma arriba.
+
+## 2. Guarda la familia, o no
+
+- Escribe un nombre y pulsa “Crear y guardar aquí”. La familia se queda en este navegador, en este dispositivo.
+- O pulsa “Usar el modo privado”. No se guarda nada, y todo desaparece al cerrar la página.
+
+## 3. Describe la familia y la herencia
+
+Empieza por uno de los “Casos de ejemplo” y cámbialo, o rellena el formulario. El botón **?** junto a una palabra la explica con un ejemplo.
+
+- “La familia”: la pareja, los hijos, los padres, los hermanos. Los padres, abuelos y hermanos son los de la persona fallecida. Si hay pareja, indica para cada hijo: “De los dos”, “Solo de la persona fallecida” o “Solo del cónyuge superviviente”.
+- “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña.
+- “Comunidad de residencia habitual de la persona fallecida” fija los impuestos. “Reglas de herencia” fija quién hereda: normalmente dependen de la vecindad civil, y pueden ser de otra comunidad.
+- “Régimen económico del matrimonio”: para un matrimonio, elige qué era común. Donde importa, la aplicación pregunta si cada bien se compró antes o después de la boda. Si no estás seguro, deja “Indico solo la parte de la persona fallecida” y escribe solo lo que era de la persona fallecida.
+- “Donaciones ya hechas”: las donaciones importantes del pasado. A menudo cuentan como un anticipo.
+- “El testamento”: marca “Hay testamento” para probar uno. Indica quién recibe cada inmueble y reparte el resto por porcentajes. Junto a cada persona protegida lees el mínimo que la ley le reserva. Puedes escribir menos: un testamento así sigue siendo válido hasta que alguien reclame. La aplicación marca entonces el porcentaje en rojo y dice cuánto falta. “Respetar las partes protegidas” corrige los porcentajes.
+
+## 4. Lee el resultado
+
+- El **gráfico** de arriba muestra lo que recibe cada uno, también un amigo, una entidad benéfica o el Estado. Sigue a la vista mientras te desplazas, así ves enseguida el efecto de cada cambio. La × lo oculta. Un borde rojo marca a quien recibe menos de lo que la ley protege.
+- Cada **barra** muestra lo que recibe una persona. La muesca marca la parte que la ley protege.
+- “Impuestos estimados” da una idea del impuesto de cada uno. Si lees “sin calcular: falta información”, no encontramos una regla o un tipo fiable, y la aplicación no lo inventa.
+- “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
+
+Más abajo puedes ver “La misma familia con ocho leyes” y “¿Qué ley se aplica?”.
+
+## 5. Imprime el resultado o guárdalo en PDF
+
+Pulsa “Imprimir o guardar como PDF” debajo del resultado. Obtienes una copia clara para llevar al notario: lo que has escrito, el resultado, los impuestos, las reglas y solo las fuentes del país elegido. Para España, solo las de la comunidad elegida.
+
+Para tener un archivo en lugar de papel, elige guardar como PDF en la ventana de impresión. La copia no lleva el nombre del perfil, pero contiene tus cifras.
+
+Al pie de la copia están la fecha, la versión de la aplicación y su dirección, con el aviso de que está hecha con IA y no es asesoramiento jurídico.
+
+## 6. Pasa una familia a otro dispositivo
+
+1. Pulsa “Perfiles y país”.
+2. Pulsa “Exportar” junto a la familia. Obtienes un archivo.
+3. En el otro dispositivo, abre la aplicación y elige ese archivo en “¿Alguien te ha enviado un perfil?”.
+
+Cualquiera que abra el archivo puede leerlo.
+
+## Si algo no cuadra
+
+Al final de la aplicación está “Avisar de un error o sugerir algo”. O [escribe en GitHub](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose), también en español. La página es pública: no escribas nunca nombres ni importes reales.

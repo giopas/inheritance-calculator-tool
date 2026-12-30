@@ -7,6 +7,7 @@ a lawyer understands their own case, and can check every rule behind it.
 
 | Version | Highlights |
 |---|---|
+| **v0.4.0** | **Germany, Spain with all its regions, and Portugal, in their languages. Homes bought before or after the wedding, separate properties, explanations in the form, and the chart always in sight** |
 | **v0.3.1** | **Whose child each one is, in all five countries. Italy: homes given with the use kept for life, with the table of values, and a security check for every release** |
 | **v0.3.0** | **Ireland, and the result on paper or as a PDF, to take to the notary** |
 | **v0.2.0** | **Twenty more rules with a page to check them, and how cash gifts count in Italy** |
@@ -17,20 +18,24 @@ a lawyer understands their own case, and can check every rule behind it.
 A new 0.x version is for a new country or a major change to how results are
 worked out. Everything else is a 0.x.y version.
 
-- **0.3.2, how each tax is worked out.** Next to the result, for each person: the
+- **0.4.1, how each tax is worked out.** Next to the result, for each person: the
   national or local table that applies, the tax-free amount, the rate and the
   calculation step by step.
-- **0.3.x, the last sources.** The final 2027 budget laws of Italy and France
-  are read once they are published, and the legal text or an official page
-  replaces the other sources where one exists.
-- **0.4.0, Germany, Spain and Portugal.** Each with its own rules, taxes,
-  sources, approved results and example families, and the app in German,
-  Spanish and Portuguese. In Spain some regions have their own inheritance law
-  and most set their own taxes: what is covered will be said clearly.
-- **Also in 0.4.0, on the phone and in other currencies.** The web address can be
-  installed on the home screen and works offline. An amount, a past gift above
-  all, can be entered in another currency: you type the exchange rate and the
-  date it refers to, and the app shows both. No rate is fetched.
+- **0.4.2, other currencies.** An amount, a past gift above all, can be entered in
+  another currency: you type the exchange rate and the date it refers to, and the
+  app shows both. No rate is fetched.
+- **0.4.3, on the phone.** The web address can be installed on the home screen and
+  works offline.
+- **0.4.x, the last sources.** The final 2027 budget laws of Italy, France and
+  Portugal and the 2027 laws of some Spanish regions are read once they are
+  published, and the legal text or an official page replaces the other sources
+  where one exists. So is the information the app now shows as missing.
+- **0.5.0, a check of the sources every two weeks.** A scheduled job on GitHub,
+  outside the app, reads again every linked source of every country. It looks for
+  changes and for newer or better sources, and writes a report. It never changes a
+  rule or a figure: giopas approves each change first. Some sites refuse automatic
+  reading: the report lists them, giopas opens them and passes on the text or a
+  picture. The app itself still has no server and contacts no one.
 - **Cases and countries from users.** What people send decides what comes
   first.
 
@@ -64,7 +69,9 @@ Later:
   survivor.
 - Life insurance and company shares.
 - The Italian allowance for heirs with a severe disability.
-- Single items, not only the home and the other property as a block.
+- In a will, a home split between several people, and single items such as a car or
+  a painting.
+- Leaving something to the State or a town by will, as an entry of its own.
 - Two deaths in a row: what the children receive after both parents.
 - For Ireland: the tax exemption for the home, the €3,000 a year for gifts, and
   gifts received from other people in the same group.

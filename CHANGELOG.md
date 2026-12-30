@@ -10,6 +10,104 @@ out. Everything else is a 0.x.y version.
 
 ## [Unreleased]
 
+## [0.4.0] — 2026-12-30 — Germany, Spain and Portugal
+
+Three new countries, each in its own language. The app also asks what the couple
+owned before and after the wedding, takes as many properties as you need, and
+keeps the chart in sight while you try things out.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### New countries
+
+- **Germany.** Who inherits, the share close family can claim in money
+  (Pflichtteil), gifts of the last ten years, and the inheritance tax.
+- **Spain, all of it.** The Civil Code, and the separate rules of Catalonia,
+  Aragon, Navarre, the Basque Country, Galicia, Mallorca and Menorca, and Ibiza and
+  Formentera. Choose the region for the tax: every region is there.
+- **Portugal.** Who inherits, the protected shares, and the tax (imposto do selo).
+- **The app now speaks German, Spanish and Portuguese too.** The wiki has a guide
+  in each language.
+
+### Which country to choose
+
+- The country where the person who died had their **habitual residence**, that is
+  where they normally lived. The place of death does not count. The app now says so on the
+  first page and next to the form.
+
+### New in the form
+
+- **Before or after the wedding.** Choose the couple's property regime (in Italy,
+  regime patrimoniale). Where it makes a difference, say for each thing whether it
+  was bought during the marriage, owned before it, inherited or received as a gift.
+- **Separate properties.** Add one line for each home or piece of land, with its
+  own value. In a will, each can go to a different person.
+- **"?" buttons.** They explain the difficult words with examples, such as a house
+  by the sea or in the mountains. The wiki has the same explanations.
+- **The least the law protects, next to each percentage of a will.** If you go
+  below it, a warning on that line says how much is missing. The will still stands
+  until someone claims, so the app lets you write it. One button corrects the
+  percentages.
+- Long choices are no longer cut off on a phone.
+
+### New in the result
+
+- **The chart shows everyone**: also a friend, a charity, other relatives or the
+  State. A red frame marks whoever gets too little.
+- **The chart stays on top while you scroll**, smaller, so you see at once what a
+  change does. You can close it.
+- **The printed copy lists only the sources of the country you chose.** For Spain,
+  only those of the region.
+- **A new example family**, "Home bought before the wedding, seaside house after".
+
+### What we could not find
+
+Where a rule or a rate is missing, the app writes "not calculated: information
+missing" and leaves it out of the total. It does not guess. This is the case for:
+
+- Portugal: the tax of a child of the spouse or partner who was not adopted;
+- Spain: the tax on gifts made in life, and the tax of a registered partner. Both
+  change from region to region, and we have not confirmed each one;
+- the Balearics: the tax of the spouse's child.
+
+Three more points are less certain, and the app says so:
+
+- Navarre: how the higher rates apply to siblings and more distant relatives;
+- Aragon, and Castile and León: the 2027 tax rules come from a tax news site,
+  because we have not read the official text;
+- Portugal: legal writers disagree on how gifts to the spouse count.
+
+### Security
+
+- We read all the changes and searched the whole history of the project for
+  passwords and personal data. We found nothing dangerous.
+- The app still sends nothing out, has no server and needs no code from others. A
+  profile file made to do harm does nothing in the new fields either.
+- These checks are made by the AI that writes the app, not by an outside security
+  expert.
+
+### Good to know
+
+- The results for the families we had already tested in the first five countries are
+  the same.
+- If you had saved a family with "other property", it is now "Property 1".
+- In Spain the app takes each heir as aged 21 or over, with little property of their
+  own. Otherwise the tax can change.
+- Germany's Constitutional Court is looking at the inheritance tax. We found no
+  decision on 30 December 2026.
+- We tested printing only in one browser on a computer, not on a real phone.
+- **Made with AI.** The code, the texts and the translations were written by an
+  AI (Claude, by Anthropic), guided by one person.
+- **Not checked by an expert.** So far no inheritance expert has looked at the
+  rules or the results of any country. We do our best, without liability, and
+  comments and corrections are welcome.
+- **A first idea, not legal advice.** A result may be wrong, incomplete or out
+  of date, and there is no guarantee. Before you act, ask a notary or a lawyer.
+
+Did you find a mistake, or is your kind of family missing?
+[Write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose),
+with invented names and amounts, because everyone can read it.
+
 ## [0.3.1] — 2026-12-30 — Whose child is it, and homes given with the use kept for life
 
 Many families have children from more than one couple. The app now asks whose

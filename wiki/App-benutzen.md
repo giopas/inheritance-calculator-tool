@@ -1,0 +1,62 @@
+# Die App benutzen
+
+[English](How-to-use-the-app) · [Italiano](Come-usare-l-app) · [Français](Utiliser-l-application) · [Español](Usar-la-aplicacion) · [Português](Usar-a-aplicacao)
+
+Die App ist eine Webseite. Sie müssen nichts installieren und kein Konto anlegen. Was Sie eingeben, wird an niemanden gesendet.
+
+> Mit künstlicher Intelligenz erstellt. Die App gibt eine grobe Vorstellung, keine Rechtsberatung. Fragen Sie einen Notar oder Anwalt, bevor Sie handeln.
+
+## 1. Das Land wählen
+
+Wählen Sie das Land, in dem die verstorbene Person ihren gewöhnlichen Aufenthalt hatte, also normalerweise lebte. Lebt die Person noch, wählen Sie das Land, in dem sie jetzt normalerweise lebt.
+
+- Der Sterbeort zählt nicht. Jemand lebte in Deutschland und starb im Urlaub in Spanien: Wählen Sie Deutschland.
+- Auch das Land der Erben, die Staatsangehörigkeit und der Ort des Vermögens zählen nicht.
+- Für Spanien wählen Sie auch die Region.
+
+Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch). Die Seite wechselt zur Sprache dieses Rechts. Oben können Sie die Sprache ändern.
+
+## 2. Die Familie speichern oder nicht
+
+- Schreiben Sie einen Namen und drücken Sie “Hier anlegen und speichern”. Die Familie bleibt in diesem Browser, auf diesem Gerät.
+- Oder drücken Sie “Privaten Modus nutzen”. Nichts wird gespeichert, und alles verschwindet, wenn Sie die Seite schließen.
+
+## 3. Familie und Nachlass beschreiben
+
+Beginnen Sie mit einem der Beispiele unter “Beispiele” und ändern Sie es, oder füllen Sie das Formular aus. Die Schaltfläche **?** neben einem Wort erklärt es mit einem Beispiel.
+
+- “Die Familie”: Partner, Kinder, Eltern, Geschwister. Gemeint sind Eltern, Großeltern und Geschwister der verstorbenen Person. Gibt es einen Partner, geben Sie für jedes Kind an: “Von beiden”, “Nur der verstorbenen Person” oder “Nur des überlebenden Ehegatten”.
+- “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen.
+- “Güterstand des Paares”: Wählen Sie bei einem Ehepaar, was gemeinsam war. In Deutschland macht es keinen Unterschied, ob etwas vor oder nach der Hochzeit gekauft wurde: Es zählt, wem es gehört.
+- Für Spanien wählen Sie “Region des gewöhnlichen Aufenthalts der verstorbenen Person” und “Erbregeln”.
+- “Frühere Schenkungen”: größere Schenkungen aus der Vergangenheit. Sie können den Pflichtteil erhöhen oder als Vorschuss zählen.
+- “Das Testament”: Kreuzen Sie “Es gibt ein Testament” an, um eines auszuprobieren. Geben Sie an, wer jede Immobilie bekommt, und teilen Sie den Rest in Prozent auf. Neben jeder geschützten Person steht, was ihr mindestens zusteht. Sie können weniger eintragen: Ein solches Testament bleibt gültig, bis jemand seinen Teil verlangt. Die App markiert den Prozentsatz dann rot und sagt, wie viel fehlt. “Pflichtteile einhalten” korrigiert die Prozentsätze.
+
+## 4. Das Ergebnis lesen
+
+- Die **Grafik** oben zeigt, was jeder bekommt, auch ein Freund, eine gemeinnützige Organisation oder der Staat. Sie bleibt beim Scrollen sichtbar, sodass Sie die Wirkung jeder Änderung sofort sehen. Mit × blenden Sie sie aus. Ein roter Rahmen zeigt, wer weniger als den Pflichtteil bekommt.
+- Jeder **Balken** zeigt, was eine Person bekommt. Die Kerbe markiert den Pflichtteil.
+- “Geschätzte Steuern” gibt eine ungefähre Vorstellung der Steuer für jede Person. Steht dort “nicht berechnet: Information fehlt”, haben wir keine verlässliche Regel oder keinen Steuersatz gefunden, und die App erfindet nichts.
+- “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
+
+Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen” und “Welches Recht gilt?”.
+
+## 5. Drucken oder als PDF speichern
+
+Drücken Sie “Drucken oder als PDF speichern” unter dem Ergebnis. Sie bekommen eine saubere Kopie für den Notar: Ihre Eingaben, das Ergebnis, die Steuern, die Regeln und nur die Quellen des gewählten Landes.
+
+Für eine Datei statt Papier wählen Sie im Druckfenster das Speichern als PDF. Die Kopie enthält nicht den Namen des Profils, aber Ihre Zahlen.
+
+Unten auf der Kopie stehen das Datum, die Version der App und ihre Adresse, dazu der Hinweis, dass sie mit KI erstellt wurde und keine Rechtsberatung ist.
+
+## 6. Eine Familie auf ein anderes Gerät übertragen
+
+1. Drücken Sie “Profile und Land”.
+2. Drücken Sie “Exportieren” neben der Familie. Sie bekommen eine Datei.
+3. Öffnen Sie die App auf dem anderen Gerät und wählen Sie die Datei unter “Hat Ihnen jemand ein Profil geschickt?”.
+
+Jeder, der die Datei öffnet, kann sie lesen.
+
+## Wenn etwas nicht stimmt
+
+Unten in der App finden Sie “Fehler melden oder etwas vorschlagen”. Oder [schreiben Sie auf GitHub](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose), gern auf Deutsch. Die Seite ist öffentlich: Schreiben Sie nie echte Namen oder Beträge.
