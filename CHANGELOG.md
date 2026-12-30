@@ -9,14 +9,21 @@ Versions follow semver (MAJOR.MINOR.PATCH).
 
 ## [Unreleased]
 
-## [0.3.0] — 2026-12-30 — A copy for the notary
+## [0.3.0] — 2026-12-30 — Ireland, and a copy for the notary
 
-You can now take the result with you, on paper or as a PDF.
+The app now covers a fifth country, Ireland, and you can take the result with
+you, on paper or as a PDF.
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
 
 ### What is new
 
+- **Ireland.** Choose it like the other countries. You see who inherits with
+  and without a will, the share the law keeps for the spouse, how gifts to
+  children count, and the tax for each person, with the tax-free amounts in
+  force since 7 October 2026. Every rule has a page where you can read it.
+- **Five laws side by side.** The comparison, the example families and the
+  "Which law applies?" section now include Ireland too.
 - **Print the result, or save it as a PDF.** Press "Print or save as PDF" under
   the result. You get a clean copy with the family and the amounts you entered,
   who receives what, the protected shares, the taxes, the reason for each
@@ -31,10 +38,14 @@ You can now take the result with you, on paper or as a PDF.
 - The copy leaves out the name you gave to the family, but it holds your
   figures. Think about who you give it to.
 - Nothing is sent anywhere: the copy is made on your device.
-- The results are the same as before.
+- This is the Republic of Ireland. Northern Ireland has its own rules and is not
+  covered.
+- For Ireland the app leaves out some tax reliefs, such as the one for a home
+  you already lived in. The full list is in the app, under Limits.
+- The results for the other four countries are the same as before.
 - **Made with AI.** The code, the texts and the translations were written by an
   AI (Claude, by Anthropic), guided by one person. No lawyer or notary has
-  checked the rules.
+  checked the rules of any country.
 - **A first idea, not legal advice.** A result may be wrong, incomplete or out
   of date, and there is no guarantee. Before you act, ask a notary or a lawyer.
 
