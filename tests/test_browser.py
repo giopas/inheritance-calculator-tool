@@ -8,8 +8,9 @@ Covers the start screen, profiles, private mode, export and import, a hostile
 profile file, and a long random walk in every language that fails if any
 sentence has no translation.
 """
-import json, os, pathlib, random, tempfile, unittest
+import datetime, json, os, pathlib, random, tempfile, unittest
 from playwright.sync_api import sync_playwright
+VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
 URL = (pathlib.Path(__file__).resolve().parent.parent / "dist/index.html").as_uri()
 STEPS = ["kids", "dk", "par", "gra", "sib", "half", "ds"]
@@ -122,7 +123,8 @@ class Page(unittest.TestCase):
             self.assertTrue(pg.evaluate("window.printed")); self.assertFalse(pg.is_visible("#paper"))
             pg.emulate_media(media="print"); self.assertTrue(pg.is_visible("#paper")); self.assertFalse(pg.is_visible("#f"))
             t = pg.inner_text("#paper")
-            for x in (name, "100%", sign, "https://giopas.github.io/inheritance-calculator-tool/"): self.assertIn(x, t)
+            for x in (name, "100%", sign, "https://giopas.github.io/inheritance-calculator-tool/", "Inheritance Calculator Tool", VERSION): self.assertIn(x, t)
+            foot = pg.inner_text("#paper tfoot"); self.assertIn(VERSION, foot); self.assertIn(str(datetime.date.today().year), foot); self.assertRegex(foot, "(?i)AI|artifici")
             self.assertNotIn("SecretName", t); self.assertNotIn("undefined", t); self.assertNotIn("NaN", t)
             self.assertEqual(pg.locator("#paper ol li").count(), pg.locator("#why li").count())
             pg.emulate_media(media="screen"); pg.click("#back"); self.assertEqual(pg.inner_html("#paper"), "")

@@ -27,7 +27,9 @@ you, on paper or as a PDF.
 - **Print the result, or save it as a PDF.** Press "Print or save as PDF" under
   the result. You get a clean copy with the family and the amounts you entered,
   who receives what, the protected shares, the taxes, the reason for each
-  result, what the app leaves out, and where to read every rule.
+  result, what the app leaves out, and where to read every rule. At the foot
+  of every page you find the date, the version and the address of the app, and
+  a reminder that it was made with AI and is not legal advice.
 - **In your language.** The copy is in the language you are using: Italian,
   French or English.
 
@@ -42,10 +44,13 @@ you, on paper or as a PDF.
   covered.
 - For Ireland the app leaves out some tax reliefs, such as the one for a home
   you already lived in. The full list is in the app, under Limits.
-- The results for the other four countries are the same as before.
+- The results for the other four countries are the same as before. Three French
+  tax rules now point to pages that open more easily.
 - **Made with AI.** The code, the texts and the translations were written by an
-  AI (Claude, by Anthropic), guided by one person. No lawyer or notary has
-  checked the rules of any country.
+  AI (Claude, by Anthropic), guided by one person.
+- **Not checked by an expert.** So far no inheritance expert has looked at the
+  rules or the results of any country. We do our best, without liability, and
+  comments and corrections are welcome.
 - **A first idea, not legal advice.** A result may be wrong, incomplete or out
   of date, and there is no guarantee. Before you act, ask a notary or a lawyer.
 

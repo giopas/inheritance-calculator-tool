@@ -20,9 +20,11 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## What is left
 
-Link check of 30 December 2026: three pages on bofip.impots.gouv.fr did not
-answer in time, on giopas's Mac. Run `python3 tools/check_links.py` again when
-the site is back.
+Link check of 30 December 2026, on giopas's Mac: every page answered except
+three on bofip.impots.gouv.fr, which timed out twice. Those rules now point to
+Service-Public (two) and to LégiFiscal (the value of the use for life, whose
+table is the one the app uses). Three pages on notaires.fr and one on
+lawscot.org.uk turn scripts away: open them in a browser.
 
 For 0.3.1, still "to be confirmed" (`D`):
 

@@ -75,7 +75,8 @@ wait for it: do not fall back to a zip.
 - `tests/golden/cases.json` holds approved results. Change it only on
   purpose, with `node tools/make-golden.mjs`, and read every changed figure.
 - `python3 tools/check_links.py` opens every source address. Run it before a
-  release; it needs the network, so the tests leave it out.
+  release; it needs the network, so the tests leave it out. It ends with a
+  summary by country and the rules whose page did not open.
 - A bug found in use gets a test that reproduces it.
 - Test families are invented.
 
@@ -119,6 +120,11 @@ It is up to date at every commit, in three ways:
 - The guides, definitions and feedback pages are written by hand. A commit that
   changes how the app works also changes them, in all three languages.
 
+The same holds for `README.md`. Before every hand-over, read the README and the
+wiki from top to bottom as someone new to the app: they describe the version
+being released, in the same plain language as the release notes. `npm test`
+fails if the README or the first page of the wiki leaves out a country.
+
 ## Plain language
 
 Everything people read is in plain language: the app in all three languages,
@@ -133,6 +139,14 @@ the release notes and the documents.
 - A release note is written for someone who uses the app and has never seen the
   code: what they can do now, what was wrong and is fixed, what to watch out
   for. Tests, file names and workflows stay out of it.
+
+## What we say about checks
+
+So far no inheritance expert has looked at the rules or the results of any
+country. The work is done on a best-effort basis, without liability, and
+comments and corrections are welcome. The app, the printed copy, the README,
+the wiki and the release notes say so. Change it for a country only when an
+expert has really read it.
 
 ## Writing style
 

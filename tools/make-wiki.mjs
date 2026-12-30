@@ -14,7 +14,7 @@ const LOC={en:'en-GB',it:'it-IT',fr:'fr-FR'},NAME={IT:'Italy',LU:'Luxembourg',FR
 const W={
 'Inheritance rules':['Regole sull\'eredità','Règles de succession'],
 'This page is made from the app\'s own code, so it always shows the rules the app uses.':['Questa pagina è ricavata dal codice dell\'app, quindi mostra sempre le regole che l\'app usa.','Cette page est tirée du code de l\'application : elle montre donc toujours les règles utilisées.'],
-'A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.':['Un\'idea approssimativa, non un parere legale. Fatto con l\'intelligenza artificiale, non controllato da un avvocato o un notaio.','Une idée approximative, pas un avis juridique. Fait avec l\'intelligence artificielle, non vérifié par un avocat ou un notaire.'],
+'A rough idea, not legal advice. Made with AI, not checked by an inheritance expert. Comments and corrections are welcome.':['Un\'idea approssimativa, non un parere legale. Fatto con l\'intelligenza artificiale, non controllato da un esperto di successioni. Commenti e correzioni sono benvenuti.','Une idée approximative, pas un avis juridique. Fait avec l\'intelligence artificielle, non vérifié par un expert en successions. Commentaires et corrections sont les bienvenus.'],
 'Who inherits without a will':['Chi eredita senza testamento','Qui hérite sans testament'],
 'What the law protects':['Che cosa la legge protegge','Ce que la loi protège'],
 'What a will cannot take away from close family, and what can be left to anyone.':['Ciò che un testamento non può togliere ai familiari stretti, e ciò che si può lasciare a chiunque.','Ce qu\'un testament ne peut pas retirer aux proches, et ce qu\'on peut laisser à n\'importe qui.'],
@@ -37,6 +37,7 @@ const W={
 };
 W['State of the check']=W['State'];delete W['State'];
 const FAM=[['Spouse and one child',{part:'spouse',kids:1}],['Spouse and two children',{part:'spouse',kids:2}],['Spouse and three children',{part:'spouse',kids:3}],['Spouse and two children, one from before',{part:'spouse',kids:2,mix:true}],['Spouse, no children, both parents',{part:'spouse',par:2}],['Spouse, no children, one parent',{part:'spouse',par:1}],['Spouse, no children, one brother or sister',{part:'spouse',sib:1}],['Spouse only',{part:'spouse'}],['One child',{kids:1}],['Two children',{kids:2}],['Three children',{kids:3}],['Unmarried partner and two children',{part:'p3',kids:2}],['Unmarried partner and one brother or sister',{part:'p3',sib:1}],['Both parents, one brother or sister',{par:2,sib:1}],['Brother or sister and a half-sibling',{sib:1,half:1}],['Nobody',{}]];
+export {NAME};
 export function pages(){
  const out={},made='<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->\n';
  const page=(J,lang,file)=>{
@@ -48,7 +49,7 @@ export function pages(){
   const G=[['Spouse',['spouse']],['Children',['child','gchild']],['Parents or grandparents',['parent','grand']],['Siblings',['sib','half','nephew']]];
   const split=(p,m)=>G.map(([l,ks])=>[l,p.filter(x=>ks.includes(x.kind)).reduce((a,x)=>a+(m[x.id]||0),0)]).filter(x=>x[1]>1e-9).map(x=>`${t(x[0])}${lang==='fr'?' : ':': '}${frac(x[1])}`).join('<br>');
   const net=6e5,fam=FAM.map(([l,o])=>{const s={...BASE,...o,mov:net},p=E.people(s,J);return[l,s,p,E.legal(p,J,s.opt,net,s.mix),E.reserve(p,J)]}).filter(f=>!(f[1].mix&&J!=='FR'));
-  let o=made+`# ${t('Inheritance rules')}: ${t(NAME[J])}\n\n> ${t('A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.')}\n\n${t('This page is made from the app\'s own code, so it always shows the rules the app uses.')}\n\n`;
+  let o=made+`# ${t('Inheritance rules')}: ${t(NAME[J])}\n\n> ${t('A rough idea, not legal advice. Made with AI, not checked by an inheritance expert. Comments and corrections are welcome.')}\n\n${t('This page is made from the app\'s own code, so it always shows the rules the app uses.')}\n\n`;
   o+=`## ${t('Who inherits without a will')}\n\n${J==='GB'?t('The shares in the table are for an estate of {0}.',eur(net))+'\n\n':''}`+tab([t('Family'),t('Who gets what'),t('The rule')],fam.map(([l,,p,L])=>[t(l),[(J==='LU'||J==='FR')&&p.some(x=>x.id==='C')&&!L.sh.C?t(J==='FR'?'The spouse can use the whole estate for life.':'The spouse can use the shared home for life.'):'',split(p,L.sh)].filter(Boolean).join('<br>')||'–',L.why.map(say).join('<br>')]))+'\n';
   o+=`## ${t('What the law protects')}\n\n${t('What a will cannot take away from close family, and what can be left to anyone.')}\n\n`;
   o+=J==='GB'?`${t('In England and Wales nobody has a protected share: a will can leave everything to anyone.')} ${t('Anyone left too little can ask a court for a fair part: spouse, children, a partner of at least two years, and people the deceased supported. Normally within six months of the grant, the document that opens the estate (Inheritance Act 1975).')}\n\n`:tab([t('Family'),t('Protected'),t('Free to leave'),t('The rule')],fam.filter(f=>!/from before|half-sibling/.test(f[0])).map(([l,,p,,R])=>[t(l),split(p,R.r)||t('nothing'),frac(1-Object.values(R.r).reduce((a,b)=>a+b,0)),say(R.why)]))+'\n';

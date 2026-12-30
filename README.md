@@ -23,7 +23,10 @@ made in the past, and the will if there is one. The app shows:
 
 - **Made with AI.** The code, the texts, the translations and the tests were
   written by an AI (Claude, by Anthropic), guided by one person. AI makes
-  mistakes. No lawyer or notary has checked the rules.
+  mistakes.
+- **Not checked by an expert.** So far no inheritance expert has looked at the
+  rules or the results of any country. We do our best, without liability.
+  Comments and corrections are welcome: [write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose).
 - **A first idea, not legal advice.** Use it to understand and to prepare your
   questions, not to decide. A result may be wrong, incomplete or out of date.
 - **No guarantee.** As far as the law allows, the author is not responsible
