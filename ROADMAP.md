@@ -7,15 +7,16 @@ a lawyer understands their own case, and can check every rule behind it.
 
 | Version | Highlights |
 |---|---|
+| **v0.3.0** | **The result on paper or as a PDF, to take to the notary** |
 | **v0.2.0** | **Twenty more rules with a page to check them, and how cash gifts count in Italy** |
 | **v0.1.0** | **First version: who inherits and how much under four laws, wills, gifts, taxes, example families, saved profiles** |
 
 ## Next
 
-- **0.2.1, the last sources.** The final 2027 budget laws of Italy and France
+- **0.3.1, the last sources.** The final 2027 budget laws of Italy and France
   are read, and the legal text or an official page replaces the other sources
   where one exists.
-- **0.3.0, on the phone.** The web address can be installed on the home
+- **0.4.0, on the phone.** The web address can be installed on the home
   screen and works offline.
 - **1.0.0.** The rules and the French and English legal terms have been read
   by a notary or a lawyer for each country.
@@ -27,9 +28,6 @@ a lawyer understands their own case, and can check every rule behind it.
 
 In the order they build on each other.
 
-- **Export the result.** One clean page to print or save as a PDF, with the
-  family, the shares, the taxes, the sources and the warnings, to take to the
-  notary.
 - **How to make a will.** For each country: which kinds of will exist, what
   makes one valid or void, who can be a witness, where to keep it and how to
   change it. Every rule with its source, like the others.

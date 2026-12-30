@@ -9,6 +9,39 @@ Versions follow semver (MAJOR.MINOR.PATCH).
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-30 — A copy for the notary
+
+You can now take the result with you, on paper or as a PDF.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### What is new
+
+- **Print the result, or save it as a PDF.** Press "Print or save as PDF" under
+  the result. You get a clean copy with the family and the amounts you entered,
+  who receives what, the protected shares, the taxes, the reason for each
+  result, what the app leaves out, and where to read every rule.
+- **In your language.** The copy is in the language you are using: Italian,
+  French or English.
+
+### Good to know
+
+- To get a file, choose the option to save as PDF in the print window of your
+  phone or computer.
+- The copy leaves out the name you gave to the family, but it holds your
+  figures. Think about who you give it to.
+- Nothing is sent anywhere: the copy is made on your device.
+- The results are the same as before.
+- **Made with AI.** The code, the texts and the translations were written by an
+  AI (Claude, by Anthropic), guided by one person. No lawyer or notary has
+  checked the rules.
+- **A first idea, not legal advice.** A result may be wrong, incomplete or out
+  of date, and there is no guarantee. Before you act, ask a notary or a lawyer.
+
+Did you find a mistake, or is your kind of family missing?
+[Write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose),
+with invented names and amounts, because everyone can read it.
+
 ## [0.2.0] — 2026-12-30 — Rules you can check yourself
 
 This version is about trust: almost every rule in the app now leads to a page

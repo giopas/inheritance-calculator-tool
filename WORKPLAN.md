@@ -6,8 +6,11 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- Released: v0.2.0 (30 December 2026), once giopas pushes the tag. No result
-  has changed since v0.1.0.
+- Released: v0.3.0 (30 December 2026), once giopas pushes the tag. It adds the
+  printed copy. No result has changed since v0.1.0.
+- v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the
+  release is the one the code builds, the app shows the new texts, and the wiki
+  matches `wiki/`.
 - v0.1.0 was checked on 30 December 2026: every workflow passed, the file in
   the release is the one the code builds, the app opens at its address, and the
   wiki matches `wiki/`.
@@ -20,14 +23,14 @@ Link check of 30 December 2026: three pages on bofip.impots.gouv.fr did not
 answer in time, on giopas's Mac. Run `python3 tools/check_links.py` again when
 the site is back.
 
-For 0.2.1, still "to be confirmed" (`D`):
+For 0.3.1, still "to be confirmed" (`D`):
 
 - The French budget law for 2027: adopted on 18 December 2026, before the
   Conseil constitutionnel (2026-919 DC) when read on 30 December.
 - The Italian budget law for 2027: approved on 29 December 2026, not yet in
   the Gazzetta Ufficiale when read. Read its final text on inheritance rates.
 
-For 0.2.1, sources with a link that should become legal text (`L`):
+For 0.3.1, sources with a link that should become legal text (`L`):
 
 - The French articles. Legifrance shows a check for robots, so Claude read
   the rules on public and notaries' pages instead. giopas can open them in a
@@ -46,6 +49,8 @@ For 0.2.1, sources with a link that should become legal text (`L`):
 
 Checks waiting for giopas:
 
+- Print or save as PDF on a real iPhone, on Android and in Safari on the Mac.
+  Claude tested it only in Chromium.
 - The web address on a real iPhone and Android phone: is a profile still
   there after closing the browser?
 - Export on one device, import on another.
@@ -54,6 +59,7 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | The printed copy comes before the phone version. It leaves out the profile name. Proposed by Claude, giopas to confirm. |
 | 30 Dec 2026 | Italy, donated cash: face value stays, both for the protected share and for the advance on a share. Art. 751, Cass. 12919/2012 and 26486/2019. The page that said otherwise quotes Cass. 13003/2018, which could not be found. Proposed by Claude, giopas to confirm. |
 | 29 Dec 2026 | Italian and Luxembourg law are handled separately. |
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
