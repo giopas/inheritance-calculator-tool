@@ -1,4 +1,4 @@
-// Invented families, each solved under both laws. The approved results are in golden/cases.json.
+// Invented families, each solved under every law. The approved results are in golden/cases.json.
 import {calc,tax,BASE} from './helpers.mjs';
 const est={home:300000,mov:200000};
 export const CASES={
@@ -20,6 +20,10 @@ export const CASES={
  'half to a charity':{...est,kids:3,hasW:true,will:{E:50}},
  'home to the spouse, cash to the children':{home:250000,mov:250000,part:'spouse',kids:2,hasW:true,aH:'C',will:{F1:50,F2:50}},
  'three million to a sibling':{mov:3e6,sib:2,hasW:true,will:{S1:100}},
+ 'children from another union':{...est,part:'spouse',kids:2,mix:true},
+ 'large estate, home to the children':{home:9e5,mov:16e5,kids:2},
+ 'gifts made 4 and 16 years before':{...est,kids:1,sib:1,dons:[{to:'S1',val:2e5,mode:'ord',y:16},{to:'F1',val:4e5,mode:'ord',y:4}]},
+ 'two sets of allowances':{home:6e5,mov:6e5,kids:1,tnrb:true},
  'property abroad':{home:200000,imm:300000,est:300000,part:'none',sib:1}
 };
 const r=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>Math.abs(v)>.005).map(([k,v])=>[k,Math.round(v*100)/100]));

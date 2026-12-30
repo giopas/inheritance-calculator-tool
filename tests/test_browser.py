@@ -58,6 +58,17 @@ class Page(unittest.TestCase):
         pg.set_input_files("#pfile", str(f)); pg.wait_for_function("document.querySelectorAll('.pf').length===2")
         self.assertEqual(json.loads(f.read_text())["s"]["home"], 5000)
 
+    def test_each_law_opens_with_its_own_currency_and_address(self):
+        for law, name, sign in (("IT", "italia", "€"), ("LU", "lussemburgo", "€"), ("FR", "francia", "€"), ("GB", "inghilterra", "£")):
+            pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
+            self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
+            self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
+
+    def test_choice_of_law_needs_the_nationality(self):
+        pg = self.open(); self.new(pg); pg.select_option("#resi", "FR"); pg.select_option("#sc", "GB")
+        self.assertIn("legge francese", pg.inner_text("#lex")); pg.check("#nGB")
+        self.assertIn("legge inglese", pg.inner_text("#lex"))
+
     def test_hostile_file_is_cleaned(self):
         f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
         f.write_text(json.dumps({"app": "eredita", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>'}}))
@@ -73,8 +84,8 @@ class Page(unittest.TestCase):
         self.new(pg)
         for i in range(5): pg.click(f"#c{i}")
         pg.click("#cx")
-        for _ in range(120):
-            pg.click(random.choice(["#jIT", "#jLU"])); pg.select_option("#part", index=random.randrange(3))
+        for _ in range(200):
+            pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB"])); pg.select_option("#part", index=random.randrange(3))
             for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
             if random.random() < .3: pg.click("#rel")
             if random.random() < .4: pg.click("#hasW")
@@ -83,10 +94,13 @@ class Page(unittest.TestCase):
             if n and random.random() < .5: pg.locator("[data-w]").nth(random.randrange(n)).click()
             if pg.is_visible("#opt"): pg.select_option("#opt", index=random.randrange(2))
             if random.random() < .3: pg.fill("#home", random.choice(["0", "300000"]))
-            if pg.is_visible("#act"): pg.click("#act")
-        for a in ("IT", "LU"):
-            for b in ("IT", "LU"):
-                for c in ("", "IT"): pg.select_option("#resi", a); pg.select_option("#naz", b); pg.select_option("#sc", c)
+            for x in ("#act", "#mix", "#tnrb", "#wusu"):
+                if pg.is_visible(x) and random.random() < .5: pg.click(x)
+        for law in ("IT", "LU", "FR", "GB"):
+            pg.click(f"#j{law}"); pg.select_option("#resi", law)
+            for c in ("", "IT", "LU", "FR", "GB"):
+                pg.select_option("#sc", c)
+                if c: pg.set_checked(f"#n{c}", True); pg.set_checked(f"#n{c}", False)
         pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy"); pg.click("#copy")
         pg.click("#back"); pg.click("[data-a=ren]"); pg.click("[data-a=rs]"); pg.click("[data-a=del]")
         pg.click("#ppriv"); pg.click("#back"); pg.click("#back")

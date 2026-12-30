@@ -1,9 +1,15 @@
 {
   "name": "chi-eredita",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
-  "description": "Inheritance calculator for Italian and Luxembourg law",
-  "scripts": {"build": "node build.mjs", "test": "node --test \"tests/*.test.mjs\""},
-  "config": {"checked": "2026-12-29", "issues": ""}
+  "description": "Inheritance calculator for Italy, Luxembourg, France, and England and Wales",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "config": {
+    "checked": "2026-12-30",
+    "issues": "https://github.com/giopas/chi-eredita"
+  }
 }
