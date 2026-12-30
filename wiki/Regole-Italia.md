@@ -132,7 +132,7 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 | La nuda proprietà conta per intero nelle quote protette | [Cassazione 14747/2016 e 20387/2008](https://www.laleggepertutti.it/126910_lesione-di-legittima-e-donazione-con-riserva-di-proprieta) | Fonte secondaria |
 | Usufrutto o nuda proprietà oltre la quota libera | [Codice civile, art. 550](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Testo di legge |
 | Valore fiscale della nuda proprietà | [D.lgs. 346/1990, art. 14; dal 2027 d.lgs. 123/2025](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-ii/sezione-ii/art14.html) | Testo di legge |
-| Valore dell'usufrutto per età, 2026 | [Decreto MEF 24.12.2025](https://www.notaioricciardi.it/PORTALE/Tassazione/Usufrutto%20e%20rendite%20o%20pensioni%20-%20adeguamento%20delle%20modalit%C3%A0%20di%20calcolo%20per%20l%27anno%202026%20-%20normativa%20%28Ricciardi%29.pdf) | Fonte secondaria |
+| Valore dell'usufrutto per età, 2026 | [Decreto MEF 24.12.2025](https://www.studiolegalecastello.it/guida-nuda-proprieta-usufrutto/) | Fonte secondaria |
 | Valore dell'usufrutto per età, dal 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Fonte secondaria |
 | Imposte sulla donazione della nuda proprietà | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Fonte secondaria |
 | Testo finale della manovra 2027 | 29.12.2026 | Da confermare |

@@ -132,7 +132,7 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 | Bare ownership counts in full for the protected shares | [Cassazione 14747/2016 e 20387/2008](https://www.laleggepertutti.it/126910_lesione-di-legittima-e-donazione-con-riserva-di-proprieta) | Secondary source |
 | Use for life or bare ownership beyond the free share | [Codice civile, art. 550](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Legal text |
 | Tax value of the bare ownership | [D.lgs. 346/1990, art. 14; dal 2027 d.lgs. 123/2025](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-ii/sezione-ii/art14.html) | Legal text |
-| Value of the use for life by age, 2026 | [Decreto MEF 24.12.2025](https://www.notaioricciardi.it/PORTALE/Tassazione/Usufrutto%20e%20rendite%20o%20pensioni%20-%20adeguamento%20delle%20modalit%C3%A0%20di%20calcolo%20per%20l%27anno%202026%20-%20normativa%20%28Ricciardi%29.pdf) | Secondary source |
+| Value of the use for life by age, 2026 | [Decreto MEF 24.12.2025](https://www.studiolegalecastello.it/guida-nuda-proprieta-usufrutto/) | Secondary source |
 | Value of the use for life by age, from 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Secondary source |
 | Taxes on a gift of the bare ownership | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Secondary source |
 | Final text of the 2027 Italian budget law | 29.12.2026 | To be confirmed |
