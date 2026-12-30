@@ -205,6 +205,7 @@ class Page(unittest.TestCase):
         pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:async d=>{window.sent=d}})"); pg.click("[data-share] >> visible=true"); [self.assertNotIn(x, json.dumps(pg.evaluate("window.sent"))) for x in ("Anna", "Zoe", "Oak")]
         # saved with the family, in every language; a person who leaves the family takes the name away
         pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#hn"), "Oak Street"); self.assertEqual(pg.input_value("#pm0"), "Lake <b>house</b>"); pg.select_option("#langB", "de"); self.assertIn("ZoeX Kind 2", pg.inner_text("#res"))
+        pg.click("#nmD summary"); pg.fill("#nm-C", "Maria"); pg.select_option("#part", "p3"); self.assertEqual(pg.input_value("#nm-P"), "Maria"); pg.select_option("#part", "spouse"); self.assertIn("Maria", pg.inner_text("#res")); self.assertEqual(pg.locator("#copy").count(), 0)
         pg.click("#m-kids"); pg.click("#p-kids"); self.assertNotIn("ZoeX", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
     def test_the_printed_copy_has_page_numbers(self):

@@ -22,18 +22,19 @@ Say where each home or piece of land is, and the app shows the tax there and wha
 
 ### Names and page numbers
 
-- **Your own names.** You can type a name for each person, and a name or an address for the home, each property and each single item. They take the place of “Child 1” or “Property 1” in the form, the result, the copied summary and the printed copy. In the results and in the table of the printed copy, “Child 1” stays next to the name. The chart shows the names of the people, cut if they are too long.
-- **Where the names go.** Nothing is sent anywhere. But the printed copy, the copied summary, the exported file and the code hold the names you typed. The button to share the app and the reports to the author leave them out.
+- **Your own names.** You can type a name for each person, and a name or an address for the home, each property and each single item. They take the place of “Child 1” or “Property 1” in the form, the result and the printed copy. In the results and in the table of the printed copy, “Child 1” stays next to the name. The chart shows the names of the people, cut if they are too long.
+- **Where the names go.** Nothing is sent anywhere. But the printed copy, the exported file and the code hold the names you typed. The button to share the app and the reports to the author leave them out.
 - **Page numbers.** The printed copy and the PDF show the page and the total, such as 1 / 4. This works in Chrome and Edge, version 131 or later. Firefox and Safari, also on the iPhone, do not support it yet.
 
 ### Share and move
 
 - **Share the app.** A button on the first page and under the results sends the link and a short description in your language, for example with WhatsApp. Nothing you entered is in it. The small preview with the app's icon is made by WhatsApp from the page, and is the same in English for everyone.
 - **A family as a code.** “Copy as a code” gives you a text to paste in the app on another device. It holds the whole family, like the exported file.
-- **With a password, if you want.** The code then opens only with that password. The app does not keep it: if it is forgotten, no one can open the code. Without a password, anyone who has the code can read it.
+- **With a password.** You can leave it empty, but we recommend one. The code then opens only with that password. The app does not keep it: if it is forgotten, no one can open the code. Without a password, anyone who has the code can read it.
 
 ### Changed
 
+- The button “Copy summary” is gone. A result leaves the app only when you choose it, as a PDF or as a family with a password, so that it does not end up in a message by mistake.
 - Italy no longer adds its 3% for passing on property to a home that is in another country, once you say where it is.
 - Luxembourg and Portugal leave out each property abroad, so a will that gives it to one person changes the tax of that person only. In Luxembourg this replaces the field “Of which property outside Luxembourg”, which stays only in families where you had filled it in.
 

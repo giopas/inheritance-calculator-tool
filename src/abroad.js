@@ -15,10 +15,12 @@ function abroad(s,S,H,c,A,t){const J=s.J,out=c.pr.filter(x=>isOut(x,J));if(!out.
  const ids=Object.keys(c.est),move=o=>{const sum=x=>Object.values(x).reduce((a,b)=>a+b,0),was=sum(o),r={};for(const i of ids)r[i]=c.est[i]>.5?o[i]*(A[i]||0)/c.est[i]:c.net?(A[i]||0)*was/c.net:0;const now=sum(r);for(const i of ids)r[i]=now?r[i]*was/now:0;return r};
  const share=(l,f=x=>x.v)=>move(goes(S,c,x=>l.includes(x)?f(x):0,0,0)),items=c.it.reduce((a,x)=>a+x.v,0),own=s.gp>0?s.gp:0,places=[];
  const all=move(goes(S,c,x=>x.v,c.home,c.mov-items));
- for(const F of[...new Set(out.map(x=>x.at))]){const l=out.filter(x=>x.at===F),B=l.reduce((a,x)=>a+x.v,0),got=share(l),r={F,B,got,tax:{},na:{},how:{},imm:0};places.push(r);
-  const none=m=>{for(const i of ids)if(got[i]>.5)r.na[i]=m};if(F==='ZZ'){none(AB.zz);if(l.length)r.why=AB.zz}
+ for(const F of[...new Set(out.map(x=>x.at))]){const l=out.filter(x=>x.at===F),B=l.reduce((a,x)=>a+x.v,0),got=share(l),r={F,B,got,tax:{},na:{},how:{},imm:0},total=Object.values(got).reduce((a,b)=>a+b,0),debts=!c.net||!(c.restN>0)&&l.some(x=>!(x.to&&s.hasW));
+  // nothing left of it, or all of it goes to the State
+  if(B<1||total<1&&!debts)continue;places.push(r);
+  const none=m=>{for(const i of ids)if(got[i]>.5)r.na[i]=m};if(F==='ZZ'){none(AB.zz);r.why=AB.zz}
   // debts take everything that was not left to someone by name: the app cannot say who gets this property
-  if(Object.values(got).reduce((a,b)=>a+b,0)<B-1){r.why=AB.debts;none(AB.debts);continue}if(F==='ZZ')continue;
+  if(debts){r.why=AB.debts;none(AB.debts);continue}if(F==='ZZ')continue;
   // pounds in England, euros elsewhere: k turns an amount of the form into the money of that country
   const k=J==='GB'?(own?1/own:0):F==='GB'?own:1;if(!k){none(AB.rate);continue}
   let ca='';if(F==='ES'){const by={};for(const x of l)by[x.ca||'']=(by[x.ca||'']||0)+x.v;ca=Object.keys(by).sort((a,b)=>by[b]-by[a])[0];if(''in by){none(AB.region);continue}if(FORALS.some(x=>x in by)){none(AB.foral);continue}r.ca=ca}
@@ -34,10 +36,11 @@ function abroad(s,S,H,c,A,t){const J=s.J,out=c.pr.filter(x=>isOut(x,J));if(!out.
      r.tax[i]=q*got[i];r.how[i]=[['v','Property there',got[i]],['b','Taxed value',got[i]],['n','Average rate on everything this person receives: {0}',null,PC(q)],['x','{0} at {1}',q*got[i],EU(got[i]),PC(q)],['t','Tax',q*got[i]]];continue}
    r.tax[i]=(z.heir[i]||0)/k;r.how[i]=k===1?z.how[i]:null}
   r.imm=z.imm/k;r.howI=k===1?z.how.imm:null}
+ if(!places.length)return null;
  // what the country of residence takes off. Luxembourg and Portugal do not tax property abroad at all
  const off={},naOff={},after=J==='FR'?lateFR(c):null,LV=lives(s),occ=LV==='both'&&(s.part==='spouse'||s.part==='p3')||(LV==='both'||LV==='alone')&&s.minor&&s.kids>0;
  if(J!=='LU'&&J!=='PT'){const V=x=>J==='IT'?(UNTAXED.includes(x.k)?0:x.cad??x.v):x.v,g=move(goes(S,c,V,J==='IT'?(S.chome||S.home)*c.k:c.home*(J==='FR'&&occ?.8:1),c.mov-items)),gx=move(goes(S,c,V,0,c.mov-items));
-  for(const i of ids){const T=t.heir[i];if(!(T>.005)||!places.some(r=>r.got[i]>.5||r.why===AB.debts))continue;const free=J==='DE'&&s.hx&&/^(spouse|child|gchild)$/.test(c.by[i].kind)||J==='IE'&&s.px?.[i]?.h,U=J==='IT'&&H===J?c.use:null,G=(free?gx:g)[i]+(J==='DE'||J==='IE'?c.ins[i]?.v||0:J==='FR'?after(i):0)+(U?(U.who===i?(S.chome||S.home)*c.k*U.u:0)-U.u*(g[i]-gx[i]):0);
+  for(const i of ids){const T=t.heir[i];if(!(T>.005)||!places.some(r=>r.got[i]>.5||r.why===AB.debts))continue;const free=J==='DE'&&s.hx&&/^(spouse|child|gchild)$/.test(c.by[i].kind)||J==='IE'&&s.px?.[i]?.h,U=J==='IT'&&H===J?c.use:null,G=(free?gx:g)[i]+(J==='DE'||J==='IE'?c.ins[i]?.v||0:J==='FR'?after(i)/(1-c.usu||1):0)+(U?(U.who===i?(S.chome||S.home)*c.k*U.u:0)-U.u*(g[i]-gx[i]):0);
    if(J==='ES'&&FORALS.includes(s.ca)){naOff[i]=AB.foralJ;continue}
    // Spain: the tax paid abroad comes off before the discount of the region (Law 29/1987, art. 23)
    const cut=J==='ES'?-(t.how[i]||[]).filter(x=>x[1]==='Discount set by the region: {0}').reduce((a,x)=>a+x[2],0):0,full=T+cut,keep=T/full;let o=0;
