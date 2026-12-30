@@ -1,13 +1,31 @@
 # Contributing
 
-A personal project, built step by step with AI assistance. Corrections to
-the law are the most useful contribution.
+This is a small public service, written by an AI (Claude) guided by one
+person. The most useful help comes from people who know the law, or who have a
+family the app does not handle.
 
 ## Reporting a wrong rule
 
 Use the **Wrong rule** issue template, with the article and a link. Use an
 invented family: no real names and no real amounts, because issues can be
 read by others.
+
+## Sharing a case
+
+Use the **Share a case** template. Describe the family, what the app shows and
+what you expected. Invent the names and the amounts.
+
+## Adding a country
+
+Use the **Add a country** template. You do not need to write code. What helps:
+
+- who inherits when there is no will, for the usual families;
+- whether the law protects a share for close family, and how much;
+- the tax rates and the tax-free amounts;
+- where each rule can be read, official pages first.
+
+A country is added only when each rule has a source and someone who knows that
+law has looked at the results.
 
 ## Code
 

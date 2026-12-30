@@ -19,6 +19,9 @@ a lawyer understands their own case, and can check every rule behind it.
 - **1.0.0.** The rules and the French and English legal terms have been read
   by a notary or a lawyer for each country.
 
+- **Cases and countries from users.** What people send decides what comes
+  first.
+
 ## Wish list
 
 - Under Italian law, a will that leaves someone the use of a home for life.

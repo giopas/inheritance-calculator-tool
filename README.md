@@ -17,8 +17,38 @@ made in the past, and the will if there is one. The app shows:
 - roughly how much tax each person would pay;
 - the rule behind each result.
 
-**It is an estimate, not legal advice.** See a notary or a lawyer before you
-sign anything.
+## Please read this first
+
+- **Made with AI.** The code, the texts, the translations and the tests were
+  written by an AI (Claude, by Anthropic), guided by one person. AI makes
+  mistakes. No lawyer or notary has checked the rules.
+- **A first idea, not legal advice.** Use it to understand and to prepare your
+  questions, not to decide. A result may be wrong, incomplete or out of date.
+- **No guarantee.** As far as the law allows, the author is not responsible
+  for decisions taken or losses suffered because of it. Before you act, ask a
+  notary or a lawyer.
+
+## Why it exists
+
+The law on inheritance is hard to read, and it changes at every border. This
+is a small public service for anyone who wants a quick, rough picture before
+talking to a professional: free, no adverts, no account.
+
+It is inspired by
+[Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.com/), an open
+project that explains how public money is spent in Italy and shows the source
+of every number. No code or data comes from it.
+
+## You can help
+
+- **Report a mistake.** A wrong rule, figure or translation.
+- **Share a case.** A family the app does not handle, with invented names and
+  amounts.
+- **Add a country.** You know the rules of another country, or where to read
+  them.
+
+[Write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose).
+It is public: never write real names or real amounts.
 
 ## What it does
 
@@ -64,8 +94,10 @@ Trusts, life insurance, company shares, and marriage contracts where
 everything goes to the survivor. Scotland and Northern Ireland have their own
 rules and are not covered. The full list is in the app, under Limits.
 
-## About
+## Licence
 
-Made by giopas with Claude. Free software under the [GNU GPL v3](LICENSE).
-[Changelog](CHANGELOG.md), [roadmap](ROADMAP.md),
+[GNU GPL v3](LICENSE). Anyone can use, study and change the code. Anyone who
+passes on a changed version must share its code too, under the same licence.
+
+See also the [changelog](CHANGELOG.md), the [roadmap](ROADMAP.md) and
 [how to contribute](CONTRIBUTING.md).

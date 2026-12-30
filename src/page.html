@@ -42,6 +42,7 @@ body{overflow-wrap:break-word}body.starting{background:var(--deep);padding:0}bod
  <p class="s">Your data stays in this browser, on this device. It is not sent to anyone.</p>
  <button type="button" class="gh" id="ppriv">Use private mode</button>
  <p class="s">In private mode your data is not saved: it disappears when you close the page.</p>
+ <p class="s">Made with AI. It gives a rough idea, not legal advice.</p>
  <p id="warn" role="status"></p>
  <div id="plist"></div>
  <h2>Has someone sent you a profile?</h2>
@@ -164,13 +165,22 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
 </style>
 <section class="band"><div class="in"><h2>Sources and verification status</h2><p>Each rule has its source. Those still to be confirmed are highlighted.</p><div id="srcs"></div><p class="s" id="srcd"></p></div></section>
 
-<section class="band soft"><div class="in"><h2>Report an error</h2><div class="rep">
-<p>If a rule, a calculation or a translation looks wrong, write it here. Nothing is sent: you copy the text and send it yourself.</p>
-<select id="rtype" aria-label="Type of error"><option>Legal rule</option><option>Calculation</option><option>Tax</option><option>Translation</option><option>Source</option><option>Other</option></select>
+<section class="band soft"><div class="in"><h2>Report an error or suggest something</h2><div class="rep">
+<p>If a rule, a calculation or a translation looks wrong, or your kind of family is missing, write it here. Nothing is sent: you copy the text and send it yourself.</p>
+<select id="rtype" aria-label="Type of message"><option>Legal rule</option><option>Calculation</option><option>Tax</option><option>Translation</option><option>Source</option><option>A case to add</option><option>Another country</option><option>Other</option></select>
 <textarea id="rmsg" placeholder="What is wrong, and which source shows it?" aria-label="Description of the error"></textarea>
 <label class="ck"><input type="checkbox" id="rinc"> Include the case data (figures and family, without the profile name)</label>
 <div><button type="button" class="btn" id="rcopy">Copy report</button> <a id="rgh" hidden href="#">Open an issue on GitHub</a></div>
 <p id="rst" role="status"></p><textarea id="rout" hidden readonly aria-label="Report text"></textarea>
+</div></div></section>
+
+<section class="band" id="about"><div class="in"><h2>About this project</h2>
+<p>A quick first idea of who inherits, for anyone who wants to understand before asking a professional. It is a small public service: free, no adverts, no account, and your data stays with you.</p>
+<div class="two">
+<div><h3>Made with AI</h3><p>The code, the texts, the translations and the tests were written by an AI (Claude, by Anthropic), guided by one person. AI makes mistakes. No lawyer or notary has checked the rules.</p></div>
+<div><h3>Responsibility</h3><p>Use the app to get an idea and to prepare your questions, not to decide. A result may be wrong, incomplete or out of date. There is no guarantee and, as far as the law allows, the author is not responsible for decisions taken or losses suffered because of it. Before you act, ask a notary or a lawyer.</p></div>
+<div><h3>Help it grow</h3><p>Report a mistake, describe a family the app does not handle, or help add another country. Reports on GitHub are public: never write real names or real amounts.</p><p><a class="gh-link" data-path="/issues/new/choose" hidden href="#">Take part on GitHub</a></p></div>
+<div><h3>Free and open</h3><p>Anyone can read, use and change the code. Anyone who passes on a changed version must share its code too, under the same licence (GNU GPL v3).</p><p><a class="gh-link" data-path="" hidden href="#">See the code</a></p><p>Inspired by <a data-raw href="https://www.dovevannoinostrisoldi.com/">Dove vanno i nostri soldi</a>.</p></div>
 </div></div></section>
 
 <style>#dock{position:fixed;inset:auto 0 0 0;background:var(--deep);color:#fff;padding:8px max(5vw,16px);display:flex;gap:14px;align-items:center;justify-content:space-between;font-size:14px;z-index:5}#dock a{color:#fff;font-weight:700;flex:none;padding:10px 0}</style>

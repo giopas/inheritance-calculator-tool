@@ -92,6 +92,14 @@ class Page(unittest.TestCase):
                 pg.click(f"#c{i}"); self.assertGreater(len(pg.inner_text("#cn")), 60); self.assertGreater(len(pg.inner_text("#res")), 20)
         pg.click("#cx"); pg.click("#jIT"); self.assertEqual(pg.input_value("#home"), "123.456"); self.assertEqual(self.errors, [])
 
+    def test_the_ai_and_responsibility_notes_are_there_in_every_language(self):
+        words = {"it": ("intelligenza artificiale", "non risponde"), "en": ("written by an AI", "not responsible"), "fr": ("intelligence artificielle", "pas responsable")}
+        for lang, (ai, resp) in words.items():
+            pg = self.open(lang); self.assertIn(ai if lang != "en" else "Made with AI", pg.inner_text("#start"))
+            self.new(pg); pg.click(f"header [data-lang={lang}]"); t = pg.inner_text("#about")
+            self.assertIn(ai, t); self.assertIn(resp, t)
+            self.assertEqual(pg.locator("#about a:visible").count(), 3)
+
     def test_choice_of_law_needs_the_nationality(self):
         pg = self.open(); self.new(pg); pg.select_option("#resi", "FR"); pg.select_option("#sc", "GB")
         self.assertIn("legge francese", pg.inner_text("#lex")); pg.check("#nGB")

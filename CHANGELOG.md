@@ -17,8 +17,15 @@ few minutes, in plain words.
 
 **Open it here: https://giopas.github.io/inheritance-calculator-tool/**
 
-It gives an estimate, not legal advice. See a notary or a lawyer before you
-sign anything.
+### Please read this first
+
+- **Made with AI.** The code, the texts, the translations and the tests were
+  written by an AI (Claude, by Anthropic), guided by one person. AI makes
+  mistakes. No lawyer or notary has checked the rules.
+- **A first idea, not legal advice.** A result may be wrong, incomplete or out
+  of date. There is no guarantee and, as far as the law allows, the author is
+  not responsible for decisions taken or losses suffered because of it. Before
+  you act, ask a notary or a lawyer.
 
 ### What you can do
 
@@ -55,8 +62,13 @@ so you can look it up. You can switch language at any time.
 
 - Every rule is listed with its source. Some sources still have to be checked
   again: the app marks them "To be confirmed".
-- No lawyer or notary has reviewed the rules yet.
 - Scotland and Northern Ireland have their own rules and are not covered.
 - Trusts, life insurance and company shares are not calculated. The full list
   is in the app, under Limits.
-- Found a mistake? Use "Report an error" at the bottom of the app.
+
+### Help it grow
+
+This is a small public service: free, no adverts, no account. You can report a
+mistake, describe a family the app does not handle, or help add another
+country. [Write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose),
+with invented names and amounts, because everyone can read it.
