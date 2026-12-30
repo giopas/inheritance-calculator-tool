@@ -153,11 +153,11 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Parts sans testament et choix du conjoint | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html) | Source officielle |
 | Part protégée des enfants | [Guichet.lu; Code civil, art. 913](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) | Source officielle |
 | Ordre des héritiers et accords anticipés | [e-Justice](https://e-justice.europa.eu/pdf-export/2369_fr) | Source officielle |
-| Ce que les époux peuvent se laisser, et demi-frères et demi-sœurs | [Code civil, art. 1094](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
+| Ce que les époux peuvent se laisser, et demi-frères et demi-sœurs | [Code civil, art. 1094](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Texte de loi |
 | Droits de succession : taux de base | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Source officielle |
 | Droits de succession : majorations | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Source officielle |
 | Droits de donation et valeur de l'usage à vie | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
-| Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
+| Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Texte de loi |
 | Donations comme avance, et qui rend en premier | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
 | Enfants du conjoint seulement | [testament.lu](https://testament.lu/blog/devolution-legale/) | Source secondaire |
 | Enfants du conjoint seulement : impôts | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Source officielle |
@@ -169,8 +169,8 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |
 | Biens achetés avant ou après le mariage | [Guichet.lu](https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html) | Source officielle |
 | Donation de la nue-propriété : impôt | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
-| Donations comptées à leur valeur au jour du décès | [Code civil, art. 922](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
-| Tout au survivant : limite avec des enfants d'un seul conjoint | [Code civil, art. 1094 et 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Texte de loi |
+| Donations comptées à leur valeur au jour du décès | [Code civil, art. 922](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Texte de loi |
+| Tout au survivant : limite avec des enfants d'un seul conjoint | [Code civil, art. 1094 et 1527](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Texte de loi |
 | Tout au survivant : la succession est vide | [CSL et ULC, Successions et testaments](https://www.csl.lu/app/uploads/2020/08/20150515_csl-ulc_successionsettestaments_fr.pdf) | Source secondaire |
 | Assurance-vie : impôt | [Allianz Life Luxembourg, 2022](https://www.allianz.lu/content/dam/onemarketing/benelu/azlux/pdf/activite-international/annexes/Fiche-fiscale-Vie-Luxembourg-FR.pdf) | Source secondaire |
 | Assurance-vie et part protégée | [Cour d'appel, 30.1.2019 (Legaloz)](https://www.legaloz.lu/post/assurance-vie-actif-successoral-droits-des-h%C3%A9ritiers-donation-indirecte-non) | Source secondaire |

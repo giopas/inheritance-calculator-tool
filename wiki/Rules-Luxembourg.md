@@ -153,11 +153,11 @@ The same explanations open in the app with the “?” buttons.
 | Shares without a will and the spouse's choice | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/testament/succession-sans-testament.html) | Official source |
 | Protected share of the children | [Guichet.lu; Code civil, art. 913](https://guichet.public.lu/fr/citoyens/famille-education/succession/testament/succession-avec-testament.html) | Official source |
 | Order of heirs and advance agreements | [e-Justice](https://e-justice.europa.eu/pdf-export/2369_fr) | Official source |
-| What spouses can leave each other, and half-siblings | [Code civil, art. 1094](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
+| What spouses can leave each other, and half-siblings | [Code civil, art. 1094](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Legal text |
 | Inheritance tax: base rates | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Official source |
 | Inheritance tax: surcharges | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
 | Gift tax and value of the use for life | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
-| Children from another relationship and marriage contracts | [Code civil, art. 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
+| Children from another relationship and marriage contracts | [Code civil, art. 1527](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Legal text |
 | Gifts as an advance, and who gives back first | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Secondary source |
 | Children of the spouse alone | [testament.lu](https://testament.lu/blog/devolution-legale/) | Secondary source |
 | Children of the spouse alone: tax | [Guichet.lu (toute autre personne)](https://guichet.public.lu/fr/citoyens/sante/fin-vie/deces/droits-succession-heritage.html) | Official source |
@@ -169,8 +169,8 @@ The same explanations open in the app with the “?” buttons.
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Guichet.lu](https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html) | Official source |
 | Gift of the bare ownership: tax | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
-| Gifts counted at their value on the day of the death | [Code civil, art. 922](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
-| Everything to the survivor: limit with children of one spouse only | [Code civil, art. 1094 et 1527](https://data.legilux.public.lu/filestore/eli/etat/leg/code/civil/20180916/fr/html/eli-etat-leg-code-civil-20180916-fr-html.html) | Legal text |
+| Gifts counted at their value on the day of the death | [Code civil, art. 922](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Legal text |
+| Everything to the survivor: limit with children of one spouse only | [Code civil, art. 1094 et 1527](https://legilux.public.lu/eli/etat/leg/code/civil/20200101) | Legal text |
 | Everything to the survivor: the estate is empty | [CSL et ULC, Successions et testaments](https://www.csl.lu/app/uploads/2020/08/20150515_csl-ulc_successionsettestaments_fr.pdf) | Secondary source |
 | Life insurance: tax | [Allianz Life Luxembourg, 2022](https://www.allianz.lu/content/dam/onemarketing/benelu/azlux/pdf/activite-international/annexes/Fiche-fiscale-Vie-Luxembourg-FR.pdf) | Secondary source |
 | Life insurance and the protected share | [Cour d'appel, 30.1.2019 (Legaloz)](https://www.legaloz.lu/post/assurance-vie-actif-successoral-droits-des-h%C3%A9ritiers-donation-indirecte-non) | Secondary source |
