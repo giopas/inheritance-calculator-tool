@@ -138,7 +138,7 @@ class Page(unittest.TestCase):
         self.assertIn("500,000 USD · 1 € = 2 USD (12 March 2015)", pg.inner_text("#estR"))
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.evaluate("document.getElementById('paper').textContent"); self.assertIn("250,000\u00a0€ (500,000 USD", t); self.assertIn("51,646\u00a0€ (100,000,000 ITL", t)
         # deleting the first gift keeps the entry with its own gift, also after a reload
-        pg.click("[data-del='0']"); pg.reload(); pg.click("#plist [data-a=open]"); self.assertIn("100,000,000 ITL", pg.inner_text("#dons")); self.assertIn("500,000 USD", pg.inner_text("#estR"))
+        pg.click("[data-del='0']"); pg.reload(); pg.click("#plist [data-a=open]"); pg.click("header [data-lang=en]"); self.assertIn("100,000,000 ITL", pg.inner_text("#dons")); self.assertIn("500,000 USD", pg.inner_text("#estR"))
         # typed over by hand: the old entry goes away
         pg.fill("#mov", "300000"); self.assertNotIn("USD", pg.inner_text("#estR"))
         for lang in ("it", "fr", "de", "es", "pt"):
