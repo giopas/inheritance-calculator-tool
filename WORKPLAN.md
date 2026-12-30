@@ -6,30 +6,36 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- Released: v0.1.0 (30 December 2026), the first release. Checked the same
-  day: every workflow passed, the file in the release is the one this code
-  builds, the app opens at its address, and the wiki matches `wiki/`.
-- 0.2.0 is in progress on `feat/v0.2.0`. No result has changed.
+- Released: v0.2.0 (30 December 2026), once giopas pushes the tag. No result
+  has changed since v0.1.0.
+- v0.1.0 was checked on 30 December 2026: every workflow passed, the file in
+  the release is the one the code builds, the app opens at its address, and the
+  wiki matches `wiki/`.
 - Before the first release the drafts were numbered 0.1 to 0.5. They were
   never published; the numbers in old commits mean nothing.
 
 ## What is left
 
-For 0.2.0, still "to be confirmed" (`D`):
+Link check of 30 December 2026: three pages on bofip.impots.gouv.fr did not
+answer in time, on giopas's Mac. Run `python3 tools/check_links.py` again when
+the site is back.
+
+For 0.2.1, still "to be confirmed" (`D`):
 
 - The French budget law for 2027: adopted on 18 December 2026, before the
   Conseil constitutionnel (2026-919 DC) when read on 30 December.
 - The Italian budget law for 2027: approved on 29 December 2026, not yet in
   the Gazzetta Ufficiale when read. Read its final text on inheritance rates.
 
-For 0.2.0, sources with a link that should become legal text (`L`):
+For 0.2.1, sources with a link that should become legal text (`L`):
 
 - The French articles. Legifrance shows a check for robots, so Claude read
   the rules on public and notaries' pages instead. giopas can open them in a
   browser.
 - Luxembourg arts. 843, 920 to 930 and 1527. Legilux does not allow automatic
   reading. The rules were read in a guide by lawyers and in a ruling of the
-  Cour de cassation (161/2020), which replaces TAL-2024-06186.
+  Cour de cassation (161/2020, on Juricaf because the court's own address
+  answers 404), which replaces TAL-2024-06186.
 - Italian mortgage and cadastral taxes: read on a notary's site.
 - In France, gifts count at their value when the estate is divided
   (justice.fr).

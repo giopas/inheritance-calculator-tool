@@ -9,15 +9,40 @@ Versions follow semver (MAJOR.MINOR.PATCH).
 
 ## [Unreleased]
 
+## [0.2.0] — 2026-12-30 — Rules you can check yourself
+
+This version is about trust: almost every rule in the app now leads to a page
+where you can read it. The results are the same as before.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
 ### What is better
 
 - **You can check more of the rules yourself.** Twenty rules that were marked
-  "To be confirmed" now have a page you can open. Two are left: the 2027
-  budget laws of Italy and France, which are not final yet.
-- **Cash gifts in Italy.** We checked how they count: at the amount given, with
-  nothing added for inflation. The app already did this, so no result changes.
-- **Cash given to buy a home, in Italy.** The app now tells you that it
-  normally counts as the home, so you should enter what the home is worth.
+  "To be confirmed" now have a page you can open. You find them all in the app,
+  under Sources, and in the
+  [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki).
+- **Cash gifts in Italy.** We checked how they count when someone dies: at the
+  amount given, with nothing added for inflation. The app already did this.
+- **Cash given to buy a home, in Italy.** The app now tells you that it normally
+  counts as the home, so you should enter what the home is worth.
+
+### Good to know
+
+- Two sources are still "To be confirmed": the 2027 budget laws of Italy and
+  France, which were not final on 30 December 2026. If they change the taxes,
+  the app will be updated.
+- Some French, Luxembourg and Italian rules were read on the pages of public
+  bodies, notaries or lawyers, not in the law itself. The app shows which ones.
+- **Made with AI.** The code, the texts and the translations were written by an
+  AI (Claude, by Anthropic), guided by one person. No lawyer or notary has
+  checked the rules.
+- **A first idea, not legal advice.** A result may be wrong, incomplete or out
+  of date, and there is no guarantee. Before you act, ask a notary or a lawyer.
+
+Did you find a mistake, or is your kind of family missing?
+[Write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose),
+with invented names and amounts, because everyone can read it.
 
 ## [0.1.0] — 2026-12-30 — First version
 

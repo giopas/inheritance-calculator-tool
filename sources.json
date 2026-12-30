@@ -23,7 +23,7 @@
 {"J": "LU", "t": "Inheritance tax: base rates", "ref": "Guichet.lu", "url": "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html", "k": "U"},
 {"J": "LU", "t": "Inheritance tax: surcharges", "ref": "AED, Portail de la fiscalité indirecte", "url": "https://pfi.public.lu/fr/citoyen/successions/tarif.html", "k": "U"},
 {"J": "LU", "t": "Gift tax and value of the use for life", "ref": "Guichet.lu", "url": "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html", "k": "U"},
-{"J": "LU", "t": "Children from another relationship and marriage contracts", "ref": "Code civil, art. 1527; Cour de cassation, 161/2020", "k": "U", "url": "https://justice.public.lu/content/dam/justice/fr/jurisprudence/cour-cassation/civil/2020/12/20201203-CAS-2019-00141-161a.pdf", "a": ["1527"]},
+{"J": "LU", "t": "Children from another relationship and marriage contracts", "ref": "Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)", "k": "S", "url": "https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120", "a": ["1527"]},
 {"J": "LU", "t": "Gifts as an advance, and who gives back first", "ref": "Code civil, art. 843 et 920-930", "k": "S", "url": "https://www.ibanet.org/document?id=international-planning-guide-Luxembourg", "a": ["843"]},
 {"J": "*", "t": "Applicable law", "ref": "Reg. (EU) 650/2012, art. 21-22", "k": "L", "url": "https://www.legislation.gov.uk/eur/2012/650/chapter/III"},
 {"J": "FR", "t": "Shares with children", "ref": "Service Public, F36739; Code civil, art. 757", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36739", "k": "U", "a": ["757"]},

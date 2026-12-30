@@ -7,13 +7,14 @@ a lawyer understands their own case, and can check every rule behind it.
 
 | Version | Highlights |
 |---|---|
+| **v0.2.0** | **Twenty more rules with a page to check them, and how cash gifts count in Italy** |
 | **v0.1.0** | **First version: who inherits and how much under four laws, wills, gifts, taxes, example families, saved profiles** |
 
 ## Next
 
-- **0.2.0, every source checked.** Every source still "to be confirmed" is checked
-  against the legal text, official sources replace the others
-  where they exist, and the final 2027 Italian budget law is read.
+- **0.2.1, the last sources.** The final 2027 budget laws of Italy and France
+  are read, and the legal text or an official page replaces the other sources
+  where one exists.
 - **0.3.0, on the phone.** The web address can be installed on the home
   screen and works offline.
 - **1.0.0.** The rules and the French and English legal terms have been read
