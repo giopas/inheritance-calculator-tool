@@ -17,6 +17,8 @@ Link check of 30 December 2026, on giopas's Mac: every page answered except thre
 
 Link check of v0.4.0, same day and same Mac: six German pages on gesetze-im-internet.de cut the connection, although they open in a browser. The check now asks each site for two pages at a time, waits and tries again. giopas sent their text (BGB 2247, 2325, 2329; ErbStG 5, 13d; BewG 14), compared with the app: nothing contradicts it. One Spanish page refused even a normal browser and now points to the Civil Code on boe.es, arts. 1344 to 1357, reread there. The Portuguese dissertation was read too: writers hold three views on gifts to the spouse; the app follows the first (not evened out, counted on the free part), and gives the same result as its worked example.
 
+Link check of v0.4.1, same day and same Mac: two Luxembourg court rulings on download.data.public.lu are gone (404), so files there should not be used as sources. Both rules now point to ruling 161/2020 on Juricaf, reread for this: it values the assets on the day of the death (art. 922), and applies arts. 1094 and 1527 to children of an earlier marriage. Two points rest on the rulings that are gone, read on 30 December 2026 while they were still online, and are not on the new page: that art. 1527 also covers a child of one spouse born outside a marriage (Tribunal d'arrondissement, 9.7.2025, TAL-2024-06186), and that a property counts at its full value when only the use was given (Cour d'appel, 7.12.2016, no 42780). Look for a lasting page for both. Six other pages refuse the script and open in giopas's browser.
+
 Still "to be confirmed" (`D`):
 
 - The French budget law for 2027: adopted on 18 December 2026, before the Conseil constitutionnel (2026-919 DC) when read on 30 December.
