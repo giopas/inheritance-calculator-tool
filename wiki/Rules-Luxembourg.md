@@ -114,8 +114,8 @@ As a part of the full value, by age of the person who has the use.
 ## What the app leaves out
 
 - A child adopted by simple adoption (adoption simple) is counted and taxed like the others. That is right if they are the spouse's child or were adopted before the age of 16. Otherwise they pay more: 9% on the share set by law and 15% on the rest, before the surcharge.
-- A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
-- Each property can go to one person as a whole. Marriage contracts where everything goes to the survivor, companies and life insurance are not handled.
+- For a gift of the bare ownership, the app takes it that the use for life ended with the giver. If it goes on for the spouse, we did not find how to count the gift: this information is missing.
+- Each property can go to one person as a whole. Companies and life insurance are not handled.
 - Children from another relationship can object if the marriage contract gives the spouse more than the law allows between spouses (art. 1527).
 - The value of the use for life depends on age, using the scale for registration tax. It is only a rough guide.
 - All half-siblings are assumed to share the same parent with the deceased.
@@ -130,7 +130,8 @@ The same explanations open in the app with the “?” buttons.
 - **Which country to choose**: The country of habitual residence of the deceased: where they normally lived, with their home, family and daily life. If they are still alive, the country where they normally live now. The place of death does not count, and neither do the country of the heirs, the nationality or the place of the assets. Example: a woman with a French passport lived in Italy and died on a trip to Spain. Her daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
 - **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
 - **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
-- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Home of the couple or of the deceased**: The home that belonged to the deceased, in full or in part, and where the couple lived. It is still this one if only the deceased lived there, or only the spouse or partner. If the home belongs only to the survivor or to someone else, leave the box empty. Example: the flat in town where the couple lived, not the house used in summer.
+- **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -162,3 +163,11 @@ The same explanations open in the app with the “?” buttons.
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Guichet.lu](https://guichet.public.lu/fr/citoyens/famille-education/vie-conjugale/mariage/regime-matrimonial.html) | Official source |
+| Gift of the bare ownership: tax | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
+| Gifts counted at their value on the day of the death | [Code civil, art. 922; Cour d'appel, 7.12.2016, no 42780](https://download.data.public.lu/resources/cour-superieure-de-justice-chambre-7-civil/20240827-185215/20161207-42780a-accessible.pdf) | Secondary source |
+| Everything to the survivor: limit with children of one spouse only | [Code civil, art. 1094 et 1527; Tribunal d'arrondissement, 9.7.2025, TAL-2024-06186](https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-civil-chambre-17/20250721-013612/20250709-tal17-tal-2024-06186-pseudonymise-accessible.pdf) | Secondary source |
+| Everything to the survivor: the estate is empty | [CSL et ULC, Successions et testaments](https://www.csl.lu/app/uploads/2020/08/20150515_csl-ulc_successionsettestaments_fr.pdf) | Secondary source |
+| Life insurance: tax | [Allianz Life Luxembourg, 2022](https://www.allianz.lu/content/dam/onemarketing/benelu/azlux/pdf/activite-international/annexes/Fiche-fiscale-Vie-Luxembourg-FR.pdf) | Secondary source |
+| Life insurance and the protected share | [Cour d'appel, 30.1.2019 (Legaloz)](https://www.legaloz.lu/post/assurance-vie-actif-successoral-droits-des-h%C3%A9ritiers-donation-indirecte-non) | Secondary source |
+| Life insurance: open question | [Entreprises magazine](https://www.entreprisesmagazine.com/fr/articles/planification-patrimoniale-loi-successorale-et-assurance-vie-tour-d-horizon) | Secondary source |
+| Tax for towns and public bodies | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |

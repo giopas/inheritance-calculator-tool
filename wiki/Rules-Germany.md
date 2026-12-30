@@ -107,7 +107,8 @@ The same explanations open in the app with the “?” buttons.
 - **Which country to choose**: The country of habitual residence of the deceased: where they normally lived, with their home, family and daily life. If they are still alive, the country where they normally live now. The place of death does not count, and neither do the country of the heirs, the nationality or the place of the assets. Example: a woman with a French passport lived in Italy and died on a trip to Spain. Her daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
 - **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
 - **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
-- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Home of the couple or of the deceased**: The home that belonged to the deceased, in full or in part, and where the couple lived. It is still this one if only the deceased lived there, or only the spouse or partner. If the home belongs only to the survivor or to someone else, leave the box empty. Example: the flat in town where the couple lived, not the house used in summer.
+- **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -176,3 +177,15 @@ The same explanations open in the app with the “?” buttons.
 | Constitutional case on business assets | [BVerfG, 1 BvR 804/22](https://www.bundesverfassungsgericht.de/SharedDocs/Termine/DE/2026/Mdl-Verh-Erbschaftsteuer-Versch-Betriebsverm%C3%B6gen.html) | Official source |
 | Gifts already received by someone with a protected share | [BGB, § 2327](https://www.gesetze-im-internet.de/bgb/__2327.html) | Legal text |
 | Form of a gift | [BGB, § 518](https://www.gesetze-im-internet.de/bgb/__518.html) | Legal text |
+| Life insurance: tax | [ErbStG, § 3](https://www.gesetze-im-internet.de/erbstg_1974/__3.html) | Legal text |
+| Life insurance and the protected share | [BGH, 28.4.2010, IV ZR 73/08 (LTO)](https://www.lto.de/recht/hintergruende/h/grundsatzurteil-zum-pflichtteilsergaenzungsanspruch-in-der-regel-rueckkaufswert-der-lebensversicherung-im-todeszeitpunkt-massgeblich) | Secondary source |
+| Company shares: relief | [ErbStG, § 13a](https://www.gesetze-im-internet.de/erbstg_1974/__13a.html) | Legal text |
+| Company shares: which ones | [ErbStG, § 13b](https://www.gesetze-im-internet.de/erbstg_1974/__13b.html) | Legal text |
+| The heir must be alive | [BGB, § 1923](https://www.gesetze-im-internet.de/bgb/__1923.html) | Legal text |
+| Legacy | [BGB, § 1939](https://www.gesetze-im-internet.de/bgb/__1939.html) | Legal text |
+| Heir or legatee | [BGB, § 2087](https://www.gesetze-im-internet.de/bgb/__2087.html) | Legal text |
+| Equal shares when none are stated | [BGB, § 2091](https://www.gesetze-im-internet.de/bgb/__2091.html) | Legal text |
+| Something that is not in the estate | [BGB, § 2169](https://www.gesetze-im-internet.de/bgb/__2169.html) | Legal text |
+| The legatee has a claim against the heirs | [BGB, § 2174](https://www.gesetze-im-internet.de/bgb/__2174.html) | Legal text |
+| Joint will of spouses | [BGB, § 2269](https://www.gesetze-im-internet.de/bgb/__2269.html) | Legal text |
+| Joint will and the lost allowance | [Finanztip](https://www.finanztip.de/erbschaftsteuer-berliner-testament/) | Secondary source |

@@ -77,7 +77,7 @@ header h1{font-size:clamp(32px,5vw,52px);text-wrap:balance}
 <style>
 .cols{display:grid;gap:40px}@media(min-width:900px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
 fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Serif",serif;padding:0;margin-bottom:8px}
-.r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.r>label,.r>span{flex:1}.r>input[type=text]{flex:0 0 40%}.r{flex-wrap:wrap}.r>label,.r>span{min-width:min(100%,130px)}.r>select{flex:1 1 240px;max-width:100%;text-overflow:ellipsis}#regR>select,#esR .r>select,#fam .r>select{flex-basis:100%}
+.r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.r>label,.r>span{flex:1}.r>input[type=text]{flex:0 0 40%}.mo{position:relative;display:block}.mo::before{content:attr(data-u);position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--mut,inherit);opacity:.75;pointer-events:none}.mo>input{padding-left:30px!important}.r>.mo{flex:0 0 40%!important;min-width:0!important}.r{flex-wrap:wrap}.r>label,.r>span{min-width:min(100%,130px)}.r>select{flex:1 1 240px;max-width:100%;text-overflow:ellipsis}#regR>select,#esR .r>select,#fam .r>select{flex-basis:100%}
 .st{display:flex;align-items:center;gap:4px}.st button{width:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:20px}.st output{width:28px;text-align:center;font-weight:700}
 .ck{display:flex;gap:10px;align-items:center;padding:10px 0;min-height:44px}
 .sub{border-top:0;padding:0 0 8px 14px}.sub>input[type=text],.sub>select{font-size:15px}#props+.btn{margin:4px 0 10px}
@@ -108,14 +108,15 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
   <div id="esR"><div class="r"><label for="ca">Region of habitual residence of the deceased</label><select id="ca"></select></div>
   <div class="r"><label for="cl">Inheritance rules</label><button type="button" class="tip" data-h="civil" aria-expanded="false" aria-label="What does this mean?">?</button><select id="cl"></select></div></div>
   <div class="r" id="regR"><label for="reg">Property regime of the couple</label><button type="button" class="tip" data-h="regime" aria-expanded="false" aria-label="What does this mean?">?</button><select id="reg"></select></div><p class="s" id="regN"></p>
-  <div class="r"><label for="home">Family home</label><button type="button" class="tip" data-h="home" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="home"></div>
-  <div class="r sub" id="whR"><label for="wh"><small>Family home: whose, and since when</small></label><select id="wh"></select></div>
+  <div class="r"><label for="home">Home of the couple or of the deceased</label><button type="button" class="tip" data-h="home" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="home"></div>
+  <div class="r sub" id="whR"><label for="wh"><small id="whL" data-raw></small></label><select id="wh"></select></div>
+  <div class="r sub" id="livR"><label for="liv"><small>Who lived there on the day of the death</small></label><button type="button" class="tip" data-h="liv" aria-expanded="false" aria-label="What does this mean?">?</button><select id="liv"></select></div>
   <div id="cadR"><div class="r sub"><label for="chome"><small>Cadastral value of home (blank = market value)</small></label><button type="button" class="tip" data-h="cad" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="chome"></div></div>
   <div id="props"></div><button type="button" class="btn" id="addP">Add a property</button>
   <div class="r"><label for="mov">Cash, investments, other</label><button type="button" class="tip" data-h="movable" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="mov"></div>
-  <div class="r sub" id="wmR"><label for="wm"><small>Cash and the rest: whose, and since when</small></label><select id="wm"></select></div>
+  <div class="r sub" id="wmR"><label for="wm"><small id="wmL" data-raw></small></label><select id="wm"></select></div>
   <div class="r"><label for="deb">Debts</label><button type="button" class="tip" data-h="debts" aria-expanded="false" aria-label="What does this mean?">?</button><input type="text" inputmode="numeric" id="deb"></div>
-  <div class="r sub" id="wdR"><label for="wd"><small>Debts: whose</small></label><select id="wd"></select></div>
+  <div class="r sub" id="wdR"><label for="wd"><small id="wdL" data-raw></small></label><select id="wd"></select></div>
   <label class="ck" id="pcR"><input type="checkbox" id="pc"> An heir qualifies for first-home relief (prima casa) <button type="button" class="tip" data-h="first" aria-expanded="false" aria-label="What does this mean?">?</button></label>
   <label class="ck" id="hxR"><input type="checkbox" id="hx"> <span id="hxT" data-raw></span></label>
   <div id="oLU"><div class="r"><label for="est">Of which property outside Luxembourg</label><input type="text" inputmode="numeric" id="est"></div></div>
@@ -126,6 +127,9 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
  <fieldset><legend>Gifts already made <button type="button" class="tip" data-h="adv" aria-expanded="false" aria-label="What does this mean?">?</button></legend>
   <p class="s">From oldest to most recent. Property and goods at market value on the date of death; in Italy, cash at face value. In Italy, cash given to buy a home normally counts as the home: enter what the home is worth. In Ireland, enter the value on the day of the gift. In Germany, cash counts at face value, and other things at the lower of the value then and at death.</p>
   <div id="dons"></div><button type="button" class="btn" id="addD">Add a gift</button>
+ </fieldset>
+ <fieldset id="pxR"><legend>Details that change the tax <span id="pxH" data-raw></span></legend>
+  <div id="px"></div>
  </fieldset>
  <fieldset><legend>The will</legend>
   <label class="ck"><input type="checkbox" id="hasW"> There is a will</label>

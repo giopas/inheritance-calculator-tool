@@ -112,8 +112,8 @@ As a part of the full value, by age of the person who has the use.
 
 - A child adopted by simple adoption (adoption simple) is taxed here like the others. That is right in some cases only, for example for the spouse's child or someone looked after for at least 5 years as a minor. Otherwise the tax can be as high as for unrelated people.
 - If a will leaves the spouse more outright than the law gives, children from another relationship can ask that the spouse has only the use for life of their part (art. 1098): this is not calculated.
-- A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
-- Each property can go to one person as a whole. Marriage contracts where everything goes to the survivor, companies and life insurance are not handled.
+- For a gift of the bare ownership, the app takes it that the use for life ended with the giver. If it goes on for the spouse, we did not find how to count the gift: this information is missing.
+- Each property can go to one person as a whole. Companies and life insurance are not handled.
 - With no children or parents, half of the assets inherited or received from the parents goes back to the siblings (art. 757-3): this is not calculated.
 - If only one parent is alive and there are no siblings, grandparents on the other side may get half: this is not calculated.
 - For nephews and nieces who inherit by law, the sibling's tax-free amount is used, divided among them.
@@ -129,7 +129,8 @@ The same explanations open in the app with the “?” buttons.
 - **Which country to choose**: The country of habitual residence of the deceased: where they normally lived, with their home, family and daily life. If they are still alive, the country where they normally live now. The place of death does not count, and neither do the country of the heirs, the nationality or the place of the assets. Example: a woman with a French passport lived in Italy and died on a trip to Spain. Her daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
 - **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
 - **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
-- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Home of the couple or of the deceased**: The home that belonged to the deceased, in full or in part, and where the couple lived. It is still this one if only the deceased lived there, or only the spouse or partner. If the home belongs only to the survivor or to someone else, leave the box empty. Example: the flat in town where the couple lived, not the house used in summer.
+- **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -171,3 +172,13 @@ The same explanations open in the app with the “?” buttons.
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Service Public, F835; Code civil, art. 1401 à 1408](https://www.service-public.gouv.fr/particuliers/vosdroits/f835) | Official source |
+| Gift of the bare ownership: counted in full | [Code civil, art. 860; Cass. 1re civ., 28.9.2011, 10-20.354](https://www.legavox.fr/blog/maitre-haddad-sabine/donation-avec-reserve-usufruit-8519.pdf) | Secondary source |
+| Gift of the bare ownership: tax | [CGI, art. 669, 751 et 1133](https://gdroit.fr/clausier/successions-et-liberalites/donation-avec-reserve-d-usufruit/) | Secondary source |
+| Everything to the survivor by marriage contract | [Notaires; Code civil, art. 1524 et 1527](https://vianney-coudiere.notaires.fr/guides/communaute-universelle-attribution-integrale) | Secondary source |
+| Children of one spouse only: getting the excess back | [Code civil, art. 1527 et 1094-1](https://kohenavocats.com/action-en-retranchement-article-1527-avantages-matrimoniaux-excessifs/) | Secondary source |
+| Life insurance: tax | [impots.gouv.fr; CGI, art. 757 B et 990 I](https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees) | Official source |
+| Life insurance and the protected share | [Code des assurances, art. L. 132-13; Actu-Juridique](https://www.actu-juridique.fr/assurances/assurance-vie-attention-a-ne-pas-desheriter-vos-heritiers/) | Secondary source |
+| Company shares | [Notaires; CGI, art. 787 B](https://www.archersnotaires.fr/actualites-conseils/pacte-dutreil-2026-transmission-entreprise) | Secondary source |
+| State, towns and public bodies: no tax | [BOFiP; CGI, art. 794, 795 et 1040](https://bofip.impots.gouv.fr/bofip/3366-PGP.html/identifiant%3DBOI-ENR-DMTG-10-20-20-20220614) | Official source |
+| One thing left by will | [Code civil, art. 1024](https://www.justifit.fr/b/guides/droit-famille/legs-particulier/) | Secondary source |
+| Two people who die together | [Code civil, art. 725-1](https://gdroit.fr/droit-des-successions/les-regles-de-devolution-successorale-en-cas-de-deces-simultanes-ou-la-situation-des-comourants/) | Secondary source |

@@ -101,10 +101,10 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 - Someone adopted as an adult inherits from the person who adopted them, but not from that person's relatives (art. 567 Civil Code). Do not enter them as a sibling, niece or nephew, or grandchild through adoption.
 - Each property can go to one person as a whole, not in parts. Use for life left by will, trusts and life insurance are not calculated.
 - A charity is counted as paying no tax. This is true only for recognised bodies.
-- Not calculated: the €1.5 million tax-free amount for heirs with a severe disability, tax-free government bonds, and business reliefs.
+- Not calculated: tax-free government bonds, and business reliefs.
 - A separated spouse whom a court held responsible for the separation does not inherit: choose "Nobody". They may only get a regular payment, if they were already receiving support.
 - Past gifts are treated as an advance only when there is no will.
-- For a gift of the bare ownership, the app takes it that only the giver kept the use for life. If the use goes on for the spouse after the death, the gift should count for less: this is not calculated.
+- For a gift whose use for life goes on for the spouse, and for the use of a home left by will, the value follows the tax table by age: no ruling sets a method. The right only to live in a home (abitazione), left by will, is not calculated: we found no source on how to compare it with the free part.
 - From 2027 the tax rules move into a new law, with the same rates and tax-free amounts. The final text of the 2027 budget law still has to be checked.
 - Property regime: if shared money paid for a home bought before the wedding, or the deceased's own money paid for one bought after, one side may owe the other something. This is not calculated.
 
@@ -115,7 +115,9 @@ The same explanations open in the app with the “?” buttons.
 - **Which country to choose**: The country of habitual residence of the deceased: where they normally lived, with their home, family and daily life. If they are still alive, the country where they normally live now. The place of death does not count, and neither do the country of the heirs, the nationality or the place of the assets. Example: a woman with a French passport lived in Italy and died on a trip to Spain. Her daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
 - **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
 - **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
-- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Home of the couple or of the deceased**: The home that belonged to the deceased, in full or in part, and where the couple lived. It is still this one if only the deceased lived there, or only the spouse or partner. If the home belongs only to the survivor or to someone else, leave the box empty. Example: the flat in town where the couple lived, not the house used in summer.
+- **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
+- **Severe disability**: For someone whose disability is recognised as severe under art. 3, paragraph 3, of Law 104/1992, the tax starts above €1,500,000. This replaces the usual tax-free amount. Paragraph 1 is not enough. Example: a son with this recognition inherits 1,700,000 and pays 4% on 200,000.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
 - **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
@@ -166,3 +168,16 @@ The same explanations open in the app with the “?” buttons.
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Codice civile, art. 179](https://brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art179.html) | Legal text |
 | What the couple shares | [Codice civile, art. 177](https://www.brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art177.html) | Legal text |
+| Inheritance tax from 2027, severe disability | [D.lgs. 123/2025, art. 93](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123) | Legal text |
+| Severe disability, until 31 December 2026 | [D.lgs. 346/1990, art. 7](https://leggeinchiaro.it/articolo-7-imposta-successioni-determinazione-dell-imposta/) | Secondary source |
+| Use of a home left by will: the choice | [Codice civile, art. 550](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Legal text |
+| The choice compares income | [Codice civile, art. 550; Studio Cataldi](https://www.studiocataldi.it/guide_legali/successione/eredita-la-cautela-sociniana.asp) | Secondary source |
+| Use of everything left to the spouse | [Cass. 28962/2023](https://ildiritto.it/civile/usufrutto-coniuge-legittimario/) | Secondary source |
+| Use that goes on for the spouse: value of the gift | [Cass. 18211/2020](https://www.foroeuropeo.it/aree-sezioni/cassazione-massime-materie/1059-divisione/46066-donazione-della-nuda-proprieta-di-un-bene-riserva-di-usufrutto-congiuntivo-cass-n-18211-2020) | Secondary source |
+| Use for the giver and then for someone else | [Codice civile, art. 796](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) | Legal text |
+| Life insurance: the named person has their own right | [Codice civile, art. 1920; Cass. SS.UU. 11421/2021](https://www.brocardi.it/codice-civile/libro-quarto/titolo-iii/capo-xx/sezione-iii/art1920.html) | Legal text |
+| Life insurance: premiums count as an advance | [Codice civile, art. 741; Cass. 29583/2021](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art741.html) | Legal text |
+| Civil Code: single items and division by will | [Codice civile, artt. 588, 649, 651, 686, 734](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262) | Legal text |
+| Shares of something owned together | [Codice civile, art. 1101](https://www.brocardi.it/codice-civile/libro-terzo/titolo-vii/capo-i/art1101.html) | Legal text |
+| Two people who die together | [Codice civile, art. 4](https://brocardi.it/codice-civile/libro-primo/titolo-i/art4.html) | Legal text |
+| Right to live in the home when the couple had separated | [Cass. 22566/2023](https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/) | Secondary source |

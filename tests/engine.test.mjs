@@ -114,8 +114,8 @@ ie('grandchild',{dk:[1],mov:144e3},33000);
 ie('friend',{mov:122e3,hasW:true,will:{T:100}},33000);
 ie('partner',{part:'p3',mov:122e3,hasW:true,will:{P:100}},33000);
 ie('spouse and charity',{part:sp,mov:5e6,hasW:true,will:{C:50,E:50}},0);
-ie('gift uses the amount',{kids:1,mov:4e4,dons:[{to:'F1',val:385e3,mode:'pre'}]},5000*.33); // Revenue's own example
-ie('gift alone',{kids:1,dons:[{to:'F1',val:52e4,mode:'pre'}]},33000,'td');
+ie('gift uses the amount',{kids:1,mov:4e4,dons:[{to:'F1',val:388e3,mode:'pre'}]},5000*.33); // Revenue's own example, plus the €3,000 a year that is free
+ie('gift alone',{kids:1,dons:[{to:'F1',val:523e3,mode:'pre'}]},33000,'td');
 ie('gift to a parent is in another group',{par:1,mov:42e4,dons:[{to:'G1',val:44e3,mode:'pre'}]},0);}
 // what the comments of the example families say
 {const g=(o,J)=>calc({...B,mov:5e5,...o},J),all=['IT','LU','FR','GB','IE'];
@@ -132,7 +132,7 @@ ok('min de',m({kids:1},'DE').w.F1,50);ok('min ie',m({part:sp,kids:1},'IE').w.C,3
 const f=mend({...B,mov:3e5,part:sp,kids:1,hasW:true,will:{C:50,F1:10,E:40}},'IT');ok('mend sum',f.C+f.F1+f.E,100);ok('mend F1',f.F1,33.34)}
 // invariants on random families
 const R=n=>Math.floor(Math.random()*n);let N=0,TRY=0,FIX=0;
-for(let i=0;i<60000;i++){const J=['IT','LU','FR','GB','IE','DE','PT','ES','ES'][R(9)],ca=Object.keys(ES_REGION)[R(20)];s={...B,ca,cl:R(2)?Object.keys(ES_CIVIL)[R(8)]:'CC',reg:['own','com','sep','uni'][R(4)],wh:['','pre','half'][R(3)],wm:['','pre','half'][R(3)],props:[...Array(R(3))].map(()=>({v:R(3e5),cad:R(2)?R(1e5):0,w:['','inh','half'][R(3)],to:''})),hx:!R(2),part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,ori:[0,1,2,3].map(()=>'bbds'[R(4)]),dko:['bd'[R(2)]],mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
+for(let i=0;i<60000;i++){const J=['IT','LU','FR','GB','IE','DE','PT','ES','ES'][R(9)],ca=Object.keys(ES_REGION)[R(20)];s={...B,ca,cl:R(2)?Object.keys(ES_CIVIL)[R(8)]:'CC',reg:['own','com','sep','uni','all'][R(5)],liv:['both','alone','sp','else'][R(4)],wh:['','pre','half'][R(3)],wm:['','pre','half'][R(3)],props:[...Array(R(3))].map(()=>({v:R(3e5),cad:R(2)?R(1e5):0,w:['','inh','half'][R(3)],to:''})),hx:!R(2),part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,ori:[0,1,2,3].map(()=>'bbds'[R(4)]),dko:['bd'[R(2)]],mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
  const ids=calc(s,J).P.map(p=>p.id).filter(x=>x!=='R');s.dons=[...Array(R(4))].map(()=>({to:ids[R(ids.length)],val:1+R(4e5),y:R(20),mode:['ord','pre','imp','cnt'][R(4)]}));
  if(R(2)){s.hasW=true;let t=100;for(let k=0;k<3;k++){const v=R(t+1);s.will[ids[R(ids.length)]]=v;t-=v}s.will={...s.will};if(R(2))s.aH=ids[R(ids.length)];if(R(2))s.aI=ids[R(ids.length)];s.props.forEach(p=>{if(R(2))p.to=ids[R(ids.length)]})}
  const tx=(a,c)=>{const z=tax(s,J,c,a);return[z.th,z.td,z.imm].some(v=>!isFinite(v)||v<0)};if(tx(calc(s,J).est,calc(s,J))||tx(calc(s,J).fin,calc(s,J))){N++;console.log('TAX',J,JSON.stringify(s))}

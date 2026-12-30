@@ -101,10 +101,10 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 - Chi è stato adottato da maggiorenne eredita da chi l'ha adottato, ma non dai parenti di quella persona (art. 567 codice civile). Non inserirlo come fratello, nipote di zio o nipote di nonno per adozione.
 - Ogni immobile si può lasciare per intero a una persona, non a pezzi. Uso a vita lasciato per testamento, trust e assicurazioni vita non sono calcolati.
 - Un ente benefico è contato come esente da imposte. Vale solo per gli enti riconosciuti.
-- Non sono calcolati: la soglia esente di 1,5 milioni per eredi con disabilità grave, i titoli di Stato esenti e le agevolazioni per le imprese.
+- Non calcolati: titoli di Stato esenti e agevolazioni per le imprese.
 - Il coniuge separato a cui il giudice ha dato la colpa della separazione (addebito) non eredita: scegli "Nessuno". Può avere solo un assegno, se già riceveva gli alimenti.
 - Le donazioni fatte in vita sono trattate come anticipo solo se non c'è un testamento.
-- Per una donazione della nuda proprietà, l'app suppone che solo il donante si sia tenuto l'usufrutto. Se l'usufrutto continua per il coniuge dopo la morte, la donazione dovrebbe contare di meno: non è calcolato.
+- Per una donazione il cui usufrutto continua per il coniuge, e per l'usufrutto di una casa lasciato per testamento, il valore segue la tabella fiscale per età: nessuna sentenza fissa un metodo. Il solo diritto di abitazione, lasciato per testamento, non è calcolato: non abbiamo trovato una fonte su come confrontarlo con la quota libera.
 - Dal 2027 le regole fiscali passano in una nuova legge, con le stesse aliquote e soglie esenti. Resta da controllare il testo finale della legge di bilancio 2027.
 - Regime patrimoniale: se una casa comprata prima delle nozze è stata pagata con denaro comune, o una comprata dopo con denaro proprio del defunto, uno dei due può dover qualcosa all'altro. Non è calcolato.
 
@@ -115,7 +115,9 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 - **Quale Paese scegliere**: Il Paese di residenza abituale del defunto: dove viveva di norma, con la casa, la famiglia e la vita di tutti i giorni. Se la persona è ancora in vita, il Paese in cui vive di norma ora. Non contano il luogo della morte, il Paese degli eredi, la nazionalità o il luogo dei beni. Esempio: una donna con passaporto francese viveva in Italia ed è morta durante un viaggio in Spagna. Sua figlia vive in Germania. Scegli l'Italia. In Spagna scegli anche la regione. Ci sono eccezioni: con il testamento si può scegliere la legge della propria nazionalità, e gli immobili nel Regno Unito o in Irlanda seguono la legge del luogo. Per questi casi c'è la sezione «Quale legge si applica?».
 - **Regime patrimoniale**: Le regole su che cosa è di ciascun coniuge e che cosa è di entrambi. Dipende dalla legge o da un accordo tra loro, e spesso è scritto sull'atto di matrimonio. Esempio: una coppia in comunione dei beni compra un appartamento a nome di uno solo. Metà è comunque dell'altro.
 - **Prima o dopo le nozze**: Dove la coppia ha in comune ciò che compra durante il matrimonio, la data fa differenza. Esempio: un appartamento comprato dal defunto da single è solo suo. Uno comprato dopo le nozze è di entrambi. Uno ereditato da un genitore è solo di chi l'ha ereditato, qualunque sia la data.
-- **Casa familiare**: La casa dove il defunto viveva di solito. Alcuni diritti e sconti sulle imposte valgono solo per questa. Esempio: l'appartamento in città dove viveva la coppia, non la casa usata d'estate.
+- **Casa della coppia o del defunto**: La casa che era del defunto, tutta o in parte, e in cui viveva la coppia. È questa anche se ci viveva solo il defunto, o solo il coniuge o il partner. Se la casa è solo di chi sopravvive o di qualcun altro, lascia vuoto il campo. Esempio: l'appartamento in città dove viveva la coppia, non la casa delle vacanze.
+- **Chi viveva nella casa**: Conta il giorno della morte. Da questo dipendono alcuni diritti e riduzioni d'imposta. Esempi: la moglie ci viveva da sola perché il marito era in una casa di riposo; la coppia si era separata e nella casa era rimasto solo lui.
+- **Disabilità grave**: Per chi ha una disabilità riconosciuta grave ai sensi dell'art. 3, comma 3, della legge 104/1992, l'imposta si paga solo sopra 1.500.000 €. Questa franchigia sostituisce quella normale. Il comma 1 non basta. Esempio: un figlio con questo riconoscimento eredita 1.700.000 e paga il 4% su 200.000.
 - **Immobile**: Ogni altro edificio o terreno. Aggiungi una riga per ciascuno, così puoi dire quando è stato comprato e chi lo riceve. Esempi: una casa al mare, una casa in montagna, un appartamento affittato, un garage, un campo.
 - **Denaro, titoli, altro**: Tutto ciò che non è un edificio o un terreno. Esempi: conti in banca, azioni, fondi, un'auto, gioielli, una quota di società.
 - **Debiti**: Ciò che il defunto doveva ancora pagare. Si toglie prima di dividere l'eredità. Esempi: quello che resta di un mutuo, un prestito personale, tasse non pagate.
@@ -166,3 +168,16 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Irlanda: immobili e tutto il resto | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fonte secondaria |
 | Beni comprati prima o dopo le nozze | [Codice civile, art. 179](https://brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art179.html) | Testo di legge |
 | Che cosa è in comune nella coppia | [Codice civile, art. 177](https://www.brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art177.html) | Testo di legge |
+| Imposta di successione dal 2027, disabilità grave | [D.lgs. 123/2025, art. 93](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123) | Testo di legge |
+| Disabilità grave, fino al 31 dicembre 2026 | [D.lgs. 346/1990, art. 7](https://leggeinchiaro.it/articolo-7-imposta-successioni-determinazione-dell-imposta/) | Fonte secondaria |
+| Usufrutto di una casa lasciato per testamento: la scelta | [Codice civile, art. 550](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Testo di legge |
+| La scelta confronta i redditi | [Codice civile, art. 550; Studio Cataldi](https://www.studiocataldi.it/guide_legali/successione/eredita-la-cautela-sociniana.asp) | Fonte secondaria |
+| Usufrutto di tutto lasciato al coniuge | [Cass. 28962/2023](https://ildiritto.it/civile/usufrutto-coniuge-legittimario/) | Fonte secondaria |
+| Usufrutto che continua per il coniuge: valore della donazione | [Cass. 18211/2020](https://www.foroeuropeo.it/aree-sezioni/cassazione-massime-materie/1059-divisione/46066-donazione-della-nuda-proprieta-di-un-bene-riserva-di-usufrutto-congiuntivo-cass-n-18211-2020) | Fonte secondaria |
+| Usufrutto al donante e poi a un altro | [Codice civile, art. 796](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) | Testo di legge |
+| Assicurazione sulla vita: la persona indicata ha un diritto proprio | [Codice civile, art. 1920; Cass. SS.UU. 11421/2021](https://www.brocardi.it/codice-civile/libro-quarto/titolo-iii/capo-xx/sezione-iii/art1920.html) | Testo di legge |
+| Assicurazione sulla vita: i premi contano come anticipo | [Codice civile, art. 741; Cass. 29583/2021](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iv/capo-ii/art741.html) | Testo di legge |
+| Codice civile: singoli beni e divisione per testamento | [Codice civile, artt. 588, 649, 651, 686, 734](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262) | Testo di legge |
+| Quote di un bene in comune | [Codice civile, art. 1101](https://www.brocardi.it/codice-civile/libro-terzo/titolo-vii/capo-i/art1101.html) | Testo di legge |
+| Due persone che muoiono insieme | [Codice civile, art. 4](https://brocardi.it/codice-civile/libro-primo/titolo-i/art4.html) | Testo di legge |
+| Diritto di abitazione se la coppia si era separata | [Cass. 22566/2023](https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/) | Fonte secondaria |

@@ -101,7 +101,7 @@ One home each, and the cash makes up the difference. No property is shared, so e
 
 ## Home given to a child, use kept for life
 
-The parent gave the home to Child 1 at the age of 70 and went on living there. In Italy the gift tax looks only at the bare ownership, 60% of the value. After the death the home counts in full, so Child 1 has already had a whole share. For the other countries the app counts the full value from the start.
+The parent gave the home to Child 1 at the age of 70 and went on living there. In Italy the gift tax looks only at the bare ownership, 60% of the value. After the death the home counts in full, so Child 1 has already had a whole share. In Luxembourg and France it works in the same way, with their own tables. For the other countries the app counts the full value from the start.
 
 | Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
 | --- | --- | --- | --- | --- | --- | --- | --- |
