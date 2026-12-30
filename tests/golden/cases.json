@@ -74,6 +74,154 @@
     "F1": 166666.67
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 250000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 166666.67,
+    "F1": 166666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 250000,
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 250000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 973.59,
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 15103.7,
+   "lifeUse": 170000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 1600,
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 225,
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "lifeUse": 85000
   }
  },
  "spouse and two children": {
@@ -164,6 +312,181 @@
     "F2": 83333.33
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 721.02,
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 5331.19,
+   "lifeUse": 170000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
   }
  },
  "spouse and four children, child share": {
@@ -284,6 +607,237 @@
     "F4": 41666.67
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 31250,
+    "F2": 31250,
+    "F3": 31250,
+    "F4": 31250
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 62500,
+    "F2": 62500,
+    "F3": 62500,
+    "F4": 62500
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 62500,
+    "F2": 62500,
+    "F3": 62500,
+    "F4": 62500
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 83333.33,
+    "F1": 62500,
+    "F2": 62500,
+    "F3": 62500,
+    "F4": 62500
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 125000,
+    "F1": 93750,
+    "F2": 93750,
+    "F3": 93750,
+    "F4": 93750
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 125000,
+    "F1": 93750,
+    "F2": 93750,
+    "F3": 93750,
+    "F4": 93750
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67,
+    "F4": 41666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 520.53,
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 31250,
+    "F2": 31250,
+    "F3": 31250,
+    "F4": 31250
+   },
+   "disposable": 375000,
+   "receives": {
+    "C": 125000,
+    "F1": 93750,
+    "F2": 93750,
+    "F3": 93750,
+    "F4": 93750
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 125000,
+    "F1": 93750,
+    "F2": 93750,
+    "F3": 93750,
+    "F4": 93750
+   },
+   "tax": 91.65,
+   "lifeUse": 76500
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 31250,
+    "F2": 31250,
+    "F3": 31250,
+    "F4": 31250
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67,
+    "F4": 41666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67,
+    "F4": 41666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "F3": 125000,
+    "F4": 125000
+   },
+   "tax": 0,
+   "lifeUse": 85000
   }
  },
  "spouse, two parents, one sibling": {
@@ -364,6 +918,174 @@
     "C": 500000
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 187500,
+    "G1": 31250,
+    "G2": 31250
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 375000,
+    "G1": 62500,
+    "G2": 62500
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 375000,
+    "G1": 62500,
+    "G2": 62500
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 222222.22,
+    "G1": 55555.56,
+    "G2": 55555.56
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 333333.33,
+    "G1": 83333.33,
+    "G2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 333333.33,
+    "G1": 83333.33,
+    "G2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "G1": 83333.33,
+    "G2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "tax": 711.01,
+   "lifeUse": 85000
+  },
+  "ES-CT": {
+   "reserved": {
+    "G1": 62500,
+    "G2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {
+    "G1": 62500,
+    "G2": 62500
+   },
+   "afterClaim": {
+    "C": 375000,
+    "G1": 62500,
+    "G2": 62500
+   },
+   "tax": 570
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 2000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 1500
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-IB": {
+   "reserved": {
+    "G1": 62500,
+    "G2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 113333.33
+  },
+  "ES-EF": {
+   "reserved": {
+    "G1": 83333.33,
+    "G2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 250000,
+    "G2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 113333.33
   }
  },
  "spouse alone": {
@@ -424,6 +1146,130 @@
     "C": 250000
    },
    "disposable": 250000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 1059.46
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 570
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 2000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 1500
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {},
+   "disposable": 500000,
    "receives": {
     "C": 500000
    },
@@ -500,6 +1346,160 @@
     "F1": 500000
    },
    "tax": 26400
+  },
+  "DE": {
+   "reserved": {
+    "F1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 9350
+  },
+  "PT": {
+   "reserved": {
+    "F1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 1059.46
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 15046.7,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 170000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 5000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 225,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 85000
   }
  },
  "three children, one died leaving two": {
@@ -607,6 +1607,221 @@
     "N0.2": 83333.33
    },
    "tax": 25960
+  },
+  "DE": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "N0.1": 41666.67,
+    "N0.2": 41666.67
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "F1": 111111.11,
+    "F2": 111111.11,
+    "N0.1": 55555.56,
+    "N0.2": 55555.56
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 55555.56,
+    "F2": 55555.56,
+    "N0.1": 27777.78,
+    "N0.2": 27777.78
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 573.04
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "N0.1": 20833.33,
+    "N0.2": 20833.33
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 6346.67
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "N0.1": 20833.33,
+    "N0.2": 20833.33
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 55555.56,
+    "F2": 55555.56,
+    "N0.1": 27777.78,
+    "N0.2": 27777.78
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 55555.56,
+    "F2": 55555.56,
+    "N0.1": 27777.78,
+    "N0.2": 27777.78
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 0
   }
  },
  "one parent and three siblings": {
@@ -689,6 +1904,144 @@
     "G1": 500000
    },
    "tax": 26400
+  },
+  "DE": {
+   "reserved": {
+    "G1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "G1": 250000,
+    "S1": 83333.33,
+    "S2": 83333.33,
+    "S3": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 250000,
+    "S1": 83333.33,
+    "S2": 83333.33,
+    "S3": 83333.33
+   },
+   "tax": 43035
+  },
+  "PT": {
+   "reserved": {
+    "G1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "G1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 1059.46
+  },
+  "ES-CT": {
+   "reserved": {
+    "G1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 36162
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 0
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 5000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 1500
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {
+    "G1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "G1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 0
   }
  },
  "siblings and half-siblings": {
@@ -769,6 +2122,166 @@
     "U1": 166666.67
    },
    "tax": 121440
+  },
+  "DE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 208333.33,
+    "S2": 208333.33,
+    "U1": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 208333.33,
+    "S2": 208333.33,
+    "U1": 83333.33
+   },
+   "tax": 81920
+  },
+  "PT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 50000
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 56347.32
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 166666.67,
+    "S2": 166666.67,
+    "U1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 166666.67,
+    "S2": 166666.67,
+    "U1": 166666.67
+   },
+   "tax": 76106.54
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 106249.87
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 166666.67,
+    "S2": 166666.67,
+    "U1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 166666.67,
+    "S2": 166666.67,
+    "U1": 166666.67
+   },
+   "tax": 95499.62
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 46091.86
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 97000.96
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 36063.69
+  },
+  "ES-EF": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 200000,
+    "S2": 200000,
+    "U1": 100000
+   },
+   "tax": 36063.69
   }
  },
  "nephews only": {
@@ -851,6 +2364,166 @@
     "Z1.1": 166666.67
    },
    "tax": 121440
+  },
+  "DE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "tax": 84980
+  },
+  "PT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "tax": 50000
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "tax": 54480.89
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "tax": 82395.82
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "tax": 112765.86
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 125000,
+    "Z0.2": 125000,
+    "Z1.1": 250000
+   },
+   "tax": 102765.23
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "tax": 54459.76
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "tax": 93877.88
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "tax": 34871.36
+  },
+  "ES-EF": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "tax": 34871.36
   }
  },
  "nobody": {
@@ -887,6 +2560,86 @@
    "tax": 0
   },
   "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "DE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "ES-EF": {
    "reserved": {},
    "disposable": 500000,
    "receives": {},
@@ -962,6 +2715,185 @@
    "short": {},
    "afterClaim": {},
    "tax": 22440
+  },
+  "DE": {
+   "reserved": {
+    "F1": 22500,
+    "F2": 22500
+   },
+   "disposable": 0,
+   "receives": {},
+   "short": {
+    "F1": 22500,
+    "F2": 22500
+   },
+   "afterClaim": {
+    "F1": 22500,
+    "F2": 22500
+   },
+   "tax": 21000
+  },
+  "PT": {
+   "reserved": {
+    "F1": 30000,
+    "F2": 30000
+   },
+   "disposable": 30000,
+   "receives": {},
+   "short": {
+    "F1": 30000,
+    "F2": 30000
+   },
+   "afterClaim": {
+    "F1": 30000,
+    "F2": 30000
+   },
+   "tax": 9000
+  },
+  "ES": {
+   "reserved": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "disposable": 30000,
+   "receives": {},
+   "short": {
+    "F1": 30000,
+    "F2": 30000
+   },
+   "afterClaim": {
+    "F1": 30000,
+    "F2": 30000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 11250,
+    "F2": 11250
+   },
+   "disposable": 67500,
+   "receives": {},
+   "short": {
+    "F1": 11250,
+    "F2": 11250
+   },
+   "afterClaim": {
+    "F1": 11250,
+    "F2": 11250
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 45000,
+   "receives": {},
+   "short": {
+    "F1": 22500,
+    "F2": 22500
+   },
+   "afterClaim": {
+    "F1": 22500,
+    "F2": 22500
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 0,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 60000,
+   "receives": {},
+   "short": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "afterClaim": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 11250,
+    "F2": 11250
+   },
+   "disposable": 67500,
+   "receives": {},
+   "short": {
+    "F1": 11250,
+    "F2": 11250
+   },
+   "afterClaim": {
+    "F1": 11250,
+    "F2": 11250
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "disposable": 60000,
+   "receives": {},
+   "short": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "afterClaim": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "disposable": 60000,
+   "receives": {},
+   "short": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "afterClaim": {
+    "F1": 15000,
+    "F2": 15000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ]
   }
  },
  "gift to one child": {
@@ -1052,6 +2984,205 @@
     "F2": 158333.33
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 25000,
+    "F2": 100000
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 50000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 50000,
+    "F2": 200000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 144444.44,
+    "F1": 144444.44,
+    "F2": 144444.44
+   },
+   "disposable": 216666.67,
+   "receives": {
+    "C": 216666.67,
+    "F1": 66666.67,
+    "F2": 216666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 216666.67,
+    "F1": 66666.67,
+    "F2": 216666.67
+   },
+   "tax": 1200
+  },
+  "ES": {
+   "reserved": {
+    "F1": 108333.33,
+    "F2": 108333.33
+   },
+   "disposable": 216666.67,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 747.32,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 81250,
+    "F2": 81250
+   },
+   "disposable": 487500,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 6546.21,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 170000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 325000,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 433333.33,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 81250,
+    "F2": 81250
+   },
+   "disposable": 487500,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 108333.33,
+    "F2": 108333.33
+   },
+   "disposable": 433333.33,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 108333.33,
+    "F2": 108333.33
+   },
+   "disposable": 433333.33,
+   "receives": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 175000,
+    "F2": 325000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 85000
   }
  },
  "gift on top of the share": {
@@ -1139,6 +3270,193 @@
     "F2": 250000
    },
    "tax": 75900
+  },
+  "DE": {
+   "reserved": {
+    "F1": 125000,
+    "F2": 225000
+   },
+   "disposable": 150000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 26675
+  },
+  "PT": {
+   "reserved": {
+    "F1": 300000,
+    "F2": 300000
+   },
+   "disposable": 300000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {
+    "F2": 50000
+   },
+   "afterClaim": {
+    "F1": 200000,
+    "F2": 300000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 150000,
+    "F2": 150000
+   },
+   "disposable": 300000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 776.92,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 112500,
+    "F2": 112500
+   },
+   "disposable": 675000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 12760,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 450000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 112500,
+    "F2": 112500
+   },
+   "disposable": 675000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 150000,
+    "F2": 150000
+   },
+   "disposable": 600000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 150000,
+    "F2": 150000
+   },
+   "disposable": 600000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ]
   }
  },
  "everything to a friend": {
@@ -1233,6 +3551,204 @@
     "T": 333333.33
    },
    "tax": 157740
+  },
+  "DE": {
+   "reserved": {
+    "C": 62500,
+    "F1": 93750,
+    "F2": 93750
+   },
+   "disposable": 250000,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "C": 62500,
+    "F1": 93750,
+    "F2": 93750
+   },
+   "afterClaim": {
+    "C": 62500,
+    "F1": 93750,
+    "F2": 93750,
+    "T": 250000
+   },
+   "tax": 139500
+  },
+  "PT": {
+   "reserved": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11
+   },
+   "afterClaim": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11,
+    "T": 166666.67
+   },
+   "tax": 50000
+  },
+  "ES": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "T": 166666.67
+   },
+   "tax": 196357.01,
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "afterClaim": {
+    "F1": 62500,
+    "F2": 62500,
+    "T": 375000
+   },
+   "tax": 162000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 125000,
+    "F2": 125000
+   },
+   "afterClaim": {
+    "F1": 125000,
+    "F2": 125000,
+    "T": 250000
+   },
+   "tax": 146214.77,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "T": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "T": 500000
+   },
+   "tax": 118800,
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "T": 333333.33
+   },
+   "tax": 89641.09,
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "afterClaim": {
+    "F1": 62500,
+    "F2": 62500,
+    "T": 375000
+   },
+   "tax": 202706.83,
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "T": 333333.33
+   },
+   "tax": 155671.67,
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "T": 333333.33
+   },
+   "tax": 187633.25
   }
  },
  "half to a charity": {
@@ -1349,6 +3865,222 @@
     "E": 250000
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "F1": 111111.11,
+    "F2": 111111.11,
+    "F3": 111111.11
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {
+    "F1": 27777.78,
+    "F2": 27777.78,
+    "F3": 27777.78
+   },
+   "afterClaim": {
+    "F1": 111111.11,
+    "F2": 111111.11,
+    "F3": 111111.11,
+    "E": 166666.67
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 55555.56,
+    "F2": 55555.56,
+    "F3": 55555.56
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {
+    "F1": 27777.78,
+    "F2": 27777.78,
+    "F3": 27777.78
+   },
+   "afterClaim": {
+    "F1": 111111.11,
+    "F2": 111111.11,
+    "F3": 111111.11,
+    "E": 166666.67
+   },
+   "tax": 218.36
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 55555.56,
+    "F2": 55555.56,
+    "F3": 55555.56
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 55555.56,
+    "F2": 55555.56,
+    "F3": 55555.56
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
   }
  },
  "home to the spouse, cash to the children": {
@@ -1449,6 +4181,194 @@
     "F2": 125000
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {
+    "F1": 41666.67,
+    "F2": 41666.67
+   },
+   "afterClaim": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "tax": 665.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 1580
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 680,
+   "lifeUse": 85000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
   }
  },
  "three million to a sibling": {
@@ -1511,6 +4431,126 @@
     "S1": 3000000
    },
    "tax": 975480
+  },
+  "DE": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 889500
+  },
+  "PT": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 300000
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 750651.92
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 1357021.61
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 1497708.61
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 897718.56
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 805108.88
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 1492308.73
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 480388.45
+  },
+  "ES-EF": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 480388.45
   }
  },
  "children from another union": {
@@ -1603,6 +4643,181 @@
     "F2": 83333.33
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 721.02,
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 5331.19,
+   "lifeUse": 170000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
   }
  },
  "large estate, home to the children": {
@@ -1684,6 +4899,167 @@
     "F2": 1250000
    },
    "tax": 547800
+  },
+  "DE": {
+   "reserved": {
+    "F1": 625000,
+    "F2": 625000
+   },
+   "disposable": 1250000,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 320150
+  },
+  "PT": {
+   "reserved": {
+    "F1": 833333.33,
+    "F2": 833333.33
+   },
+   "disposable": 833333.33,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 416666.67,
+    "F2": 416666.67
+   },
+   "disposable": 833333.33,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 6951.33
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 312500,
+    "F2": 312500
+   },
+   "disposable": 1875000,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 310580
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 1250000,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 3702.88
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 2500000,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 90000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 1666666.67,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 25500
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 312500,
+    "F2": 312500
+   },
+   "disposable": 1875000,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 38000
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 416666.67,
+    "F2": 416666.67
+   },
+   "disposable": 1666666.67,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 416666.67,
+    "F2": 416666.67
+   },
+   "disposable": 1666666.67,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 0
   }
  },
  "gifts made 4 and 16 years before": {
@@ -1752,6 +5128,172 @@
     "F1": 500000
    },
    "tax": 209880
+  },
+  "DE": {
+   "reserved": {
+    "F1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 108750
+  },
+  "PT": {
+   "reserved": {
+    "F1": 550000
+   },
+   "disposable": 550000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 20000
+  },
+  "ES": {
+   "reserved": {
+    "F1": 366666.67
+   },
+   "disposable": 366666.67,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 1059.46,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 225000
+   },
+   "disposable": 675000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 27930,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 550000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 5000,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 733333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 1500,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 275000
+   },
+   "disposable": 825000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 366666.67
+   },
+   "disposable": 733333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 366666.67
+   },
+   "disposable": 733333.33,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gS1",
+    "gF1"
+   ]
   }
  },
  "two sets of allowances": {
@@ -1820,6 +5362,140 @@
     "F1": 1200000
    },
    "tax": 257400
+  },
+  "DE": {
+   "reserved": {
+    "F1": 600000
+   },
+   "disposable": 600000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 149150
+  },
+  "PT": {
+   "reserved": {
+    "F1": 600000
+   },
+   "disposable": 600000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 400000
+   },
+   "disposable": 400000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 3305.66
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 300000
+   },
+   "disposable": 900000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 144731.25
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 600000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 1702.69
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 1200000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 41000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 800000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 12000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 300000
+   },
+   "disposable": 900000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 14500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 400000
+   },
+   "disposable": 800000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 400000
+   },
+   "disposable": 800000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 0
   }
  },
  "home given, use kept for life": {
@@ -1906,6 +5582,200 @@
     "F2": 133333.33
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 100000,
+    "F2": 100000
+   },
+   "disposable": 200000,
+   "receives": {
+    "C": 200000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 200000,
+    "F2": 200000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 133333.33,
+    "F1": 133333.33,
+    "F2": 133333.33
+   },
+   "disposable": 200000,
+   "receives": {
+    "C": 200000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 200000,
+    "F2": 200000
+   },
+   "tax": 1600
+  },
+  "ES": {
+   "reserved": {
+    "F1": 100000,
+    "F2": 100000
+   },
+   "disposable": 200000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 562.82,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 45333.33
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 75000,
+    "F2": 75000
+   },
+   "disposable": 450000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 4812.1,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 136000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 300000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 136000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 136000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 68000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 75000,
+    "F2": 75000
+   },
+   "disposable": 450000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 34000
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 100000,
+    "F2": 100000
+   },
+   "disposable": 400000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 68000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 100000,
+    "F2": 100000
+   },
+   "disposable": 400000,
+   "receives": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 68000
   }
  },
  "bare ownership to a friend": {
@@ -2002,6 +5872,228 @@
     "F2": 16666.67
    },
    "tax": 91740
+  },
+  "DE": {
+   "reserved": {
+    "C": 100000,
+    "F1": 50000,
+    "F2": 50000
+   },
+   "disposable": 0,
+   "receives": {
+    "C": 50000,
+    "F1": 25000,
+    "F2": 25000
+   },
+   "short": {
+    "C": 50000,
+    "F1": 25000,
+    "F2": 25000
+   },
+   "afterClaim": {
+    "C": 100000,
+    "F1": 50000,
+    "F2": 50000
+   },
+   "tax": 84000
+  },
+  "PT": {
+   "reserved": {
+    "C": 88888.89,
+    "F1": 88888.89,
+    "F2": 88888.89
+   },
+   "disposable": 133333.33,
+   "receives": {
+    "C": 33333.33,
+    "F1": 33333.33,
+    "F2": 33333.33
+   },
+   "short": {
+    "C": 55555.56,
+    "F1": 55555.56,
+    "F2": 55555.56
+   },
+   "afterClaim": {
+    "C": 88888.89,
+    "F1": 88888.89,
+    "F2": 88888.89
+   },
+   "tax": 32400
+  },
+  "ES": {
+   "reserved": {
+    "F1": 66666.67,
+    "F2": 66666.67
+   },
+   "disposable": 133333.33,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "afterClaim": {
+    "F1": 133333.33,
+    "F2": 133333.33
+   },
+   "tax": 51.24,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 11333.33
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "disposable": 300000,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 34000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 200000,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "afterClaim": {
+    "F1": 100000,
+    "F2": 100000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 34000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 100000,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 34000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 266666.67,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {
+    "F1": 16666.67,
+    "F2": 16666.67
+   },
+   "afterClaim": {
+    "F1": 66666.67,
+    "F2": 66666.67
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 17000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "disposable": 300000,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 8500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 66666.67,
+    "F2": 66666.67
+   },
+   "disposable": 266666.67,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {
+    "F1": 16666.67,
+    "F2": 16666.67
+   },
+   "afterClaim": {
+    "F1": 66666.67,
+    "F2": 66666.67
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 17000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 66666.67,
+    "F2": 66666.67
+   },
+   "disposable": 266666.67,
+   "receives": {
+    "F1": 50000,
+    "F2": 50000
+   },
+   "short": {
+    "F1": 16666.67,
+    "F2": 16666.67
+   },
+   "afterClaim": {
+    "F1": 66666.67,
+    "F2": 66666.67
+   },
+   "tax": 0,
+   "taxMissing": [
+    "gT"
+   ],
+   "lifeUse": 17000
   }
  },
  "children of one, of the other and of both": {
@@ -2094,6 +6186,181 @@
     "F2": 83333.33
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 111111.11,
+    "F1": 111111.11,
+    "F2": 111111.11
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 721.02,
+   "lifeUse": 56666.67
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 5331.19,
+   "lifeUse": 170000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 170000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 62500,
+    "F2": 62500
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
   }
  },
  "home left to the spouse's child": {
@@ -2194,6 +6461,213 @@
     "F2": 250000
    },
    "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "C": 25000,
+    "F1": 25000
+   },
+   "afterClaim": {
+    "C": 125000,
+    "F1": 125000,
+    "F2": 250000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 166666.67,
+    "F1": 166666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "C": 66666.67,
+    "F1": 66666.67
+   },
+   "afterClaim": {
+    "C": 166666.67,
+    "F1": 166666.67,
+    "F2": 166666.67
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F2"
+   ]
+  },
+  "ES": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 233333.33
+   },
+   "afterClaim": {
+    "C": 41666.67,
+    "F1": 333333.33,
+    "F2": 125000
+   },
+   "tax": 42594.24
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 25000
+   },
+   "afterClaim": {
+    "C": 93750,
+    "F1": 125000,
+    "F2": 281250
+   },
+   "tax": 61368.05
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 150000
+   },
+   "afterClaim": {
+    "C": 62500,
+    "F1": 250000,
+    "F2": 187500
+   },
+   "tax": 0,
+   "lifeUse": 136000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "tax": 30492.4,
+   "lifeUse": 136000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 66666.67
+   },
+   "afterClaim": {
+    "C": 83333.33,
+    "F1": 166666.67,
+    "F2": 250000
+   },
+   "tax": 42557.11
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 25000
+   },
+   "afterClaim": {
+    "C": 93750,
+    "F1": 125000,
+    "F2": 281250
+   },
+   "tax": 77967.62
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 66666.67
+   },
+   "afterClaim": {
+    "C": 83333.33,
+    "F1": 166666.67,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F2"
+   ]
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 300000
+   },
+   "short": {
+    "F1": 66666.67
+   },
+   "afterClaim": {
+    "C": 83333.33,
+    "F1": 166666.67,
+    "F2": 250000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F2"
+   ]
   }
  },
  "large gift and legacy to the spouse's child": {
@@ -2274,6 +6748,186 @@
     "F1": 600000
    },
    "tax": 92400
+  },
+  "DE": {
+   "reserved": {
+    "C": 630000
+   },
+   "disposable": 570000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {
+    "C": 30000
+   },
+   "afterClaim": {
+    "C": 630000,
+    "F1": 570000
+   },
+   "tax": 32175
+  },
+  "PT": {
+   "reserved": {
+    "C": 650000
+   },
+   "disposable": 650000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {
+    "C": 50000
+   },
+   "afterClaim": {
+    "C": 650000,
+    "F1": 550000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F1",
+    "gF1"
+   ]
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 111003.2,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 164521.66,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 564.87,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 204000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 1200000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 70486.27,
+   "taxMissing": [
+    "gF1"
+   ],
+   "lifeUse": 204000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 108214.93,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 211359.66,
+   "taxMissing": [
+    "gF1"
+   ]
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F1",
+    "gF1"
+   ]
+  },
+  "ES-EF": {
+   "reserved": {},
+   "disposable": 1300000,
+   "receives": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 600000,
+    "F1": 600000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F1",
+    "gF1"
+   ]
   }
  },
  "legacy to the child of an unmarried partner": {
@@ -2352,6 +7006,177 @@
     "F2": 200000
    },
    "tax": 58740
+  },
+  "DE": {
+   "reserved": {
+    "F1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 52200
+  },
+  "PT": {
+   "reserved": {
+    "F1": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 0,
+   "taxMissing": [
+    "F2"
+   ]
+  },
+  "ES": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {
+    "F1": 33333.33
+   },
+   "afterClaim": {
+    "F1": 333333.33,
+    "F2": 166666.67
+   },
+   "tax": 63755.94
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 56350
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 63281.7
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 59000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 28033.66,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 85000
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 375000,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 57902.75,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 42500
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 44270.37,
+   "taxMissing": [
+    "P"
+   ],
+   "lifeUse": 85000
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 300000,
+    "F2": 200000
+   },
+   "tax": 53392.75
   }
  },
  "property abroad": {
@@ -2414,6 +7239,1152 @@
     "S1": 500000
    },
    "tax": 150480
+  },
+  "DE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 116250
+  },
+  "PT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 50000
+  },
+  "ES": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 86021.77
+  },
+  "ES-CT": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 125594.86
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 168835.61
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 113265.48
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 77441.11
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 164110.71
+  },
+  "ES-IB": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 55037.31
+  },
+  "ES-EF": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 55037.31
+  }
+ },
+ "home before the wedding, the rest during it": {
+  "IT": {
+   "reserved": {
+    "C": 112500,
+    "F1": 112500,
+    "F2": 112500
+   },
+   "disposable": 112500,
+   "receives": {
+    "C": 150000,
+    "F1": 150000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 150000,
+    "F1": 150000,
+    "F2": 150000
+   },
+   "tax": 12000
+  },
+  "LU": {
+   "reserved": {
+    "F1": 150000,
+    "F2": 150000
+   },
+   "disposable": 150000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0
+  },
+  "FR": {
+   "reserved": {
+    "F1": 150000,
+    "F2": 150000
+   },
+   "disposable": 150000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0
+  },
+  "GB": {
+   "reserved": {},
+   "disposable": 600000,
+   "receives": {
+    "C": 461000,
+    "F1": 69500,
+    "F2": 69500
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 461000,
+    "F1": 69500,
+    "F2": 69500
+   },
+   "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 200000
+   },
+   "disposable": 400000,
+   "receives": {
+    "C": 400000,
+    "F1": 100000,
+    "F2": 100000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 400000,
+    "F1": 100000,
+    "F2": 100000
+   },
+   "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 150000,
+    "F1": 75000,
+    "F2": 75000
+   },
+   "disposable": 300000,
+   "receives": {
+    "C": 300000,
+    "F1": 150000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 150000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 100000,
+    "F1": 100000,
+    "F2": 100000
+   },
+   "disposable": 150000,
+   "receives": {
+    "C": 150000,
+    "F1": 150000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 150000,
+    "F1": 150000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 75000,
+    "F2": 75000
+   },
+   "disposable": 150000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 620.69,
+   "lifeUse": 51000
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 56250,
+    "F2": 56250
+   },
+   "disposable": 337500,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 3834.4,
+   "lifeUse": 153000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 225000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0,
+   "lifeUse": 153000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 450000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0,
+   "lifeUse": 153000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 300000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0,
+   "lifeUse": 76500
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 56250,
+    "F2": 56250
+   },
+   "disposable": 337500,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0,
+   "lifeUse": 38250
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 75000,
+    "F2": 75000
+   },
+   "disposable": 300000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0,
+   "lifeUse": 76500
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 75000,
+    "F2": 75000
+   },
+   "disposable": 300000,
+   "receives": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 225000,
+    "F2": 225000
+   },
+   "tax": 0,
+   "lifeUse": 76500
+  }
+ },
+ "separate property, home owned half each": {
+  "IT": {
+   "reserved": {
+    "C": 83333.33,
+    "F1": 83333.33
+   },
+   "disposable": 83333.33,
+   "receives": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "tax": 4500
+  },
+  "LU": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 125000,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0
+  },
+  "FR": {
+   "reserved": {
+    "F1": 125000
+   },
+   "disposable": 125000,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 596.4
+  },
+  "GB": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "C": 361000,
+    "F1": 39000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 361000,
+    "F1": 39000
+   },
+   "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 133333.33
+   },
+   "disposable": 266666.67,
+   "receives": {
+    "C": 266666.67,
+    "F1": 133333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 266666.67,
+    "F1": 133333.33
+   },
+   "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 62500,
+    "F1": 62500
+   },
+   "disposable": 125000,
+   "receives": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 83333.33,
+    "F1": 83333.33
+   },
+   "disposable": 83333.33,
+   "receives": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 125000,
+    "F1": 125000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 83333.33
+   },
+   "disposable": 83333.33,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 351.2,
+   "lifeUse": 28333.33
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 62500
+   },
+   "disposable": 187500,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 2637.1,
+   "lifeUse": 85000
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 125000,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 250000,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0,
+   "lifeUse": 85000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 62500
+   },
+   "disposable": 187500,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0,
+   "lifeUse": 21250
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 83333.33
+   },
+   "disposable": 166666.67,
+   "receives": {
+    "F1": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000
+   },
+   "tax": 0,
+   "lifeUse": 42500
+  }
+ },
+ "everything shared": {
+  "IT": {
+   "reserved": {
+    "C": 200000,
+    "G1": 50000,
+    "G2": 50000
+   },
+   "disposable": 100000,
+   "receives": {
+    "C": 266666.67,
+    "G1": 66666.67,
+    "G2": 66666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 266666.67,
+    "G1": 66666.67,
+    "G2": 66666.67
+   },
+   "tax": 9000
+  },
+  "LU": {
+   "reserved": {},
+   "disposable": 200000,
+   "receives": {
+    "C": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 200000
+   },
+   "tax": 0
+  },
+  "FR": {
+   "reserved": {
+    "C": 50000
+   },
+   "disposable": 150000,
+   "receives": {
+    "C": 100000,
+    "G1": 50000,
+    "G2": 50000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 100000,
+    "G1": 50000,
+    "G2": 50000
+   },
+   "tax": 0
+  },
+  "GB": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "C": 400000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 400000
+   },
+   "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 200000
+   },
+   "disposable": 200000,
+   "receives": {
+    "C": 400000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 400000
+   },
+   "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 50000,
+    "G1": 25000,
+    "G2": 25000
+   },
+   "disposable": 100000,
+   "receives": {
+    "C": 100000,
+    "G1": 50000,
+    "G2": 50000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 100000,
+    "G1": 50000,
+    "G2": 50000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 88888.89,
+    "G1": 22222.22,
+    "G2": 22222.22
+   },
+   "disposable": 66666.67,
+   "receives": {
+    "C": 133333.33,
+    "G1": 33333.33,
+    "G2": 33333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 133333.33,
+    "G1": 33333.33,
+    "G2": 33333.33
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "G1": 66666.67,
+    "G2": 66666.67
+   },
+   "disposable": 266666.67,
+   "receives": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "tax": 512.12,
+   "lifeUse": 68000
+  },
+  "ES-CT": {
+   "reserved": {
+    "G1": 50000,
+    "G2": 50000
+   },
+   "disposable": 300000,
+   "receives": {
+    "C": 400000
+   },
+   "short": {
+    "G1": 50000,
+    "G2": 50000
+   },
+   "afterClaim": {
+    "C": 300000,
+    "G1": 50000,
+    "G2": 50000
+   },
+   "tax": 400
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "tax": 0,
+   "lifeUse": 136000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "C": 400000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 400000
+   },
+   "tax": 1200
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "C": 400000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 400000
+   },
+   "tax": 0
+  },
+  "ES-GA": {
+   "reserved": {},
+   "disposable": 400000,
+   "receives": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "tax": 0,
+   "lifeUse": 68000
+  },
+  "ES-IB": {
+   "reserved": {
+    "G1": 50000,
+    "G2": 50000
+   },
+   "disposable": 300000,
+   "receives": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "tax": 0,
+   "lifeUse": 90666.67
+  },
+  "ES-EF": {
+   "reserved": {
+    "G1": 66666.67,
+    "G2": 66666.67
+   },
+   "disposable": 266666.67,
+   "receives": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 200000,
+    "G2": 200000
+   },
+   "tax": 0,
+   "lifeUse": 90666.67
+  }
+ },
+ "one property to each child": {
+  "IT": {
+   "reserved": {
+    "C": 162500,
+    "F1": 162500,
+    "F2": 162500
+   },
+   "disposable": 162500,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {
+    "F2": 12500
+   },
+   "afterClaim": {
+    "C": 290178.57,
+    "F1": 197321.43,
+    "F2": 162500
+   },
+   "tax": 10500
+  },
+  "LU": {
+   "reserved": {
+    "F1": 216666.67,
+    "F2": 216666.67
+   },
+   "disposable": 216666.67,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {
+    "F1": 16666.67,
+    "F2": 66666.67
+   },
+   "afterClaim": {
+    "C": 216666.67,
+    "F1": 216666.67,
+    "F2": 216666.67
+   },
+   "tax": 0
+  },
+  "FR": {
+   "reserved": {
+    "F1": 216666.67,
+    "F2": 216666.67
+   },
+   "disposable": 216666.67,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {
+    "F1": 16666.67,
+    "F2": 66666.67
+   },
+   "afterClaim": {
+    "C": 216666.67,
+    "F1": 216666.67,
+    "F2": 216666.67
+   },
+   "tax": 26388.7
+  },
+  "GB": {
+   "reserved": {},
+   "disposable": 650000,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 10000
+  },
+  "IE": {
+   "reserved": {
+    "C": 216666.67
+   },
+   "disposable": 433333.33,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "DE": {
+   "reserved": {
+    "C": 162500,
+    "F1": 81250,
+    "F2": 81250
+   },
+   "disposable": 325000,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "PT": {
+   "reserved": {
+    "C": 144444.44,
+    "F1": 144444.44,
+    "F2": 144444.44
+   },
+   "disposable": 216666.67,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "ES": {
+   "reserved": {
+    "F1": 108333.33,
+    "F2": 108333.33
+   },
+   "disposable": 216666.67,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {
+    "F1": 41666.67,
+    "F2": 41666.67
+   },
+   "afterClaim": {
+    "C": 216666.67,
+    "F1": 241666.67,
+    "F2": 191666.67
+   },
+   "tax": 978.29
+  },
+  "ES-CT": {
+   "reserved": {
+    "F1": 81250,
+    "F2": 81250
+   },
+   "disposable": 487500,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 5513.33
+  },
+  "ES-AR": {
+   "reserved": {},
+   "disposable": 325000,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0,
+   "lifeUse": 119000
+  },
+  "ES-NA": {
+   "reserved": {},
+   "disposable": 650000,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 1352,
+   "lifeUse": 119000
+  },
+  "ES-PV": {
+   "reserved": {},
+   "disposable": 433333.33,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "ES-GA": {
+   "reserved": {
+    "F1": 81250,
+    "F2": 81250
+   },
+   "disposable": 487500,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "ES-IB": {
+   "reserved": {
+    "F1": 108333.33,
+    "F2": 108333.33
+   },
+   "disposable": 433333.33,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
+  },
+  "ES-EF": {
+   "reserved": {
+    "F1": 108333.33,
+    "F2": 108333.33
+   },
+   "disposable": 433333.33,
+   "receives": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 300000,
+    "F1": 200000,
+    "F2": 150000
+   },
+   "tax": 0
   }
  }
 }

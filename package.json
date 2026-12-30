@@ -1,9 +1,9 @@
 {
   "name": "inheritance-calculator-tool",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
-  "description": "Inheritance calculator for Italy, Luxembourg, France, England and Wales, and Ireland",
+  "description": "Inheritance calculator for Italy, Luxembourg, France, England and Wales, Ireland, Germany, Spain and Portugal",
   "scripts": {
     "build": "node build.mjs",
     "wiki": "node tools/make-wiki.mjs",

@@ -99,13 +99,34 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 ## Che cosa l'app non calcola
 
 - Chi è stato adottato da maggiorenne eredita da chi l'ha adottato, ma non dai parenti di quella persona (art. 567 codice civile). Non inserirlo come fratello, nipote di zio o nipote di nonno per adozione.
-- La casa e gli altri immobili si possono lasciare a una persona solo in blocco, non uno per uno. Uso a vita lasciato per testamento, trust e assicurazioni vita non sono calcolati.
+- Ogni immobile si può lasciare per intero a una persona, non a pezzi. Uso a vita lasciato per testamento, trust e assicurazioni vita non sono calcolati.
 - Un ente benefico è contato come esente da imposte. Vale solo per gli enti riconosciuti.
 - Non sono calcolati: la soglia esente di 1,5 milioni per eredi con disabilità grave, i titoli di Stato esenti e le agevolazioni per le imprese.
 - Il coniuge separato a cui il giudice ha dato la colpa della separazione (addebito) non eredita: scegli "Nessuno". Può avere solo un assegno, se già riceveva gli alimenti.
 - Le donazioni fatte in vita sono trattate come anticipo solo se non c'è un testamento.
 - Per una donazione della nuda proprietà, l'app suppone che solo il donante si sia tenuto l'usufrutto. Se l'usufrutto continua per il coniuge dopo la morte, la donazione dovrebbe contare di meno: non è calcolato.
 - Dal 2027 le regole fiscali passano in una nuova legge, con le stesse aliquote e soglie esenti. Resta da controllare il testo finale della legge di bilancio 2027.
+- Regime patrimoniale: se una casa comprata prima delle nozze è stata pagata con denaro comune, o una comprata dopo con denaro proprio del defunto, uno dei due può dover qualcosa all'altro. Non è calcolato.
+
+## Che cosa significano le parole
+
+Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
+
+- **Quale Paese scegliere**: Il Paese in cui il defunto viveva per ultimo. Se la persona è ancora in vita, il Paese in cui vive ora. Il Paese degli eredi, la nazionalità e il luogo dei beni non decidono la scelta. Esempio: un uomo con passaporto francese viveva in Italia e sua figlia vive in Germania. Scegli l'Italia. In Spagna scegli anche la regione. Ci sono eccezioni: con il testamento si può scegliere la legge della propria nazionalità, e gli immobili nel Regno Unito o in Irlanda seguono la legge del luogo. Per questi casi c'è la sezione «Quale legge si applica?».
+- **Regime patrimoniale**: Le regole su che cosa è di ciascun coniuge e che cosa è di entrambi. Dipende dalla legge o da un accordo tra loro, e spesso è scritto sull'atto di matrimonio. Esempio: una coppia in comunione dei beni compra un appartamento a nome di uno solo. Metà è comunque dell'altro.
+- **Prima o dopo le nozze**: Dove la coppia ha in comune ciò che compra durante il matrimonio, la data fa differenza. Esempio: un appartamento comprato dal defunto da single è solo suo. Uno comprato dopo le nozze è di entrambi. Uno ereditato da un genitore è solo di chi l'ha ereditato, qualunque sia la data.
+- **Casa familiare**: La casa dove il defunto viveva di solito. Alcuni diritti e sconti sulle imposte valgono solo per questa. Esempio: l'appartamento in città dove viveva la coppia, non la casa usata d'estate.
+- **Immobile**: Ogni altro edificio o terreno. Aggiungi una riga per ciascuno, così puoi dire quando è stato comprato e chi lo riceve. Esempi: una casa al mare, una casa in montagna, un appartamento affittato, un garage, un campo.
+- **Denaro, titoli, altro**: Tutto ciò che non è un edificio o un terreno. Esempi: conti in banca, azioni, fondi, un'auto, gioielli, una quota di società.
+- **Debiti**: Ciò che il defunto doveva ancora pagare. Si toglie prima di dividere l'eredità. Esempi: quello che resta di un mutuo, un prestito personale, tasse non pagate.
+- **Valore catastale**: Il valore che il fisco dà a un immobile, spesso più basso del prezzo di mercato. Dove si usa, l'imposta si calcola su questo valore. Esempio: una casa che sul mercato vale 300.000 può avere un valore catastale di 120.000.
+- **Agevolazione prima casa**: Un'imposta più bassa sul passaggio di una casa, per l'erede che ne fa la sua abitazione principale e non ne ha già una comprata con la stessa agevolazione. Esempio: una figlia in affitto eredita l'appartamento e ci va a vivere.
+- **Usufrutto**: Il diritto di abitare una casa, o di riceverne l'affitto, finché si vive, senza esserne proprietari. Chi ne è proprietario senza poterla usare ha la nuda proprietà. Esempio: la madre continua a vivere nella casa, che è già dei figli.
+- **Quota protetta**: La parte dell'eredità che la legge riserva ai familiari stretti, qualunque cosa dica il testamento. Non c'è in ogni paese. Esempio: un padre lascia tutto a un amico. Nella maggior parte dei paesi i figli possono comunque chiedere la loro parte.
+- **Quota libera**: La parte dell'eredità che un testamento può lasciare a chiunque. Esempio: con una quota libera di un terzo, 100.000 su 300.000 possono andare a un amico o a un'associazione.
+- **Anticipo sulla quota**: Una donazione fatta in vita che si conta di nuovo quando si divide l'eredità, così alla fine i figli sono alla pari. Esempio: un figlio ha ricevuto 50.000 per comprare un'auto. Alla divisione riceve 50.000 in meno della sorella.
+- **Prendere il posto del genitore**: Quando un figlio del defunto è già morto, i suoi figli si dividono la parte che sarebbe toccata al loro genitore. Esempio: un figlio è morto e ha lasciato due figlie. Ognuna riceve metà della sua parte.
+- **Partner registrato o stabile**: Una coppia non sposata ma registrata, o che la legge riconosce dopo alcuni anni insieme. Che cosa comporta dipende dal paese e dalla regione. Esempio: due persone registrate come conviventi in Comune.
 
 ## Fonti
 
@@ -143,3 +164,5 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |
 | L'Irlanda è fuori dal Regolamento UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte ufficiale |
 | Irlanda: immobili e tutto il resto | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fonte secondaria |
+| Beni comprati prima o dopo le nozze | [Codice civile, art. 179](https://brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art179.html) | Testo di legge |
+| Che cosa è in comune nella coppia | [Codice civile, art. 177](https://www.brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art177.html) | Testo di legge |

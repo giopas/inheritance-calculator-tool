@@ -1,5 +1,7 @@
 // Invented families, each solved under every law. The approved results are in golden/cases.json.
 import {calc,tax,BASE} from './helpers.mjs';
+// the laws, and for Spain each set of civil rules with a region that uses it
+export const LAWS={IT:{},LU:{},FR:{},GB:{},IE:{},DE:{},PT:{},ES:{ca:'MD',cl:'CC'},'ES-CT':{ca:'CT',cl:'CT'},'ES-AR':{ca:'AR',cl:'AR'},'ES-NA':{ca:'NA',cl:'NA'},'ES-PV':{ca:'BI',cl:'PV'},'ES-GA':{ca:'GA',cl:'GA'},'ES-IB':{ca:'IB',cl:'IB'},'ES-EF':{ca:'IB',cl:'EF'}};
 const est={home:300000,mov:200000};
 export const CASES={
  'spouse and one child':{...est,part:'spouse',kids:1},
@@ -30,8 +32,12 @@ export const CASES={
  'home left to the spouse\'s child':{...est,part:'spouse',kids:2,ori:['b','s'],hasW:true,aH:'F2',will:{C:50,F1:50}},
  'large gift and legacy to the spouse\'s child':{mov:12e5,part:'spouse',kids:1,ori:['s'],hasW:true,will:{F1:50,C:50},dons:[{to:'F1',val:1e5,mode:'ord',y:4}]},
  'legacy to the child of an unmarried partner':{mov:5e5,part:'p3',kids:2,ori:['d','s'],hasW:true,will:{F1:60,F2:40}},
- 'property abroad':{home:200000,imm:300000,est:300000,part:'none',sib:1}
+ 'property abroad':{home:200000,imm:300000,est:300000,part:'none',sib:1},
+ 'home before the wedding, the rest during it':{part:'spouse',kids:2,reg:'com',home:300000,wh:'pre',mov:100000,wm:'dur',props:[{v:200000,cad:0,w:'dur',to:''}]},
+ 'separate property, home owned half each':{part:'spouse',kids:1,reg:'sep',home:300000,wh:'half',mov:100000,wm:'mine'},
+ 'everything shared':{part:'spouse',par:2,reg:'uni',home:300000,mov:100000},
+ 'one property to each child':{part:'spouse',kids:2,mov:300000,hasW:true,will:{C:100},props:[{v:200000,cad:0,w:'',to:'F1'},{v:150000,cad:0,w:'',to:'F2'}]}
 };
 const r=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>Math.abs(v)>.005).map(([k,v])=>[k,Math.round(v*100)/100]));
-export function run(k,J){const s={...BASE,mov:0,...CASES[k]},c=calc(s,J),t=tax(s,J,c,c.est);
- return{reserved:r(c.R),disposable:Math.round(c.disp*100)/100,receives:r(c.est),short:r(c.les),afterClaim:r(c.fin),tax:Math.round((t.th+t.td+t.imm)*100)/100}}
+export function run(k,L){const J=L.slice(0,2),s={...BASE,mov:0,...CASES[k],...LAWS[L]},c=calc(s,J),t=tax(s,J,c,c.est);
+ return{reserved:r(c.R),disposable:Math.round(c.disp*100)/100,receives:r(c.est),short:r(c.les),afterClaim:r(c.fin),tax:Math.round((t.th+t.td+t.imm)*100)/100,...(Object.keys(t.na||{}).length?{taxMissing:Object.keys(t.na)}:{}),...(c.life?{lifeUse:Math.round(c.life.v*100)/100}:{})}}

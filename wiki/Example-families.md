@@ -1,116 +1,124 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Example families
 
-The ready-made families in the app, and what each person receives under the five laws. The amounts are invented.
+The ready-made families in the app, and what each person receives under the eight laws. For Spain the table uses the Civil Code, which covers most of the country. The amounts are invented.
 
 ## Married, two children
 
 The most common family. Switch country at the top and see how much the spouse's part changes.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse: use of everything for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse: use of everything for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse or registered partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse: use of part of the estate for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |
 
 ## Unmarried couple with children
 
 Without a will everything goes to the children and nothing to the partner. Tick “There is a will” and choose “Maximum to” the partner to see how much can be left.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 £250,000<br>Child 2 £250,000 | Child 1 €250,000<br>Child 2 €250,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 €250,000<br>Child 2 €250,000 | Child 1 £250,000<br>Child 2 £250,000 | Child 1 €250,000<br>Child 2 €250,000 |
 
 ## Married, no children, one father-in-law
 
-The father of the person who died is the father-in-law of the surviving spouse. In Italy and France the two of them share the estate. In Luxembourg, England and Ireland the spouse takes everything. The surviving spouse's own parents never inherit.
+The father of the person who died is the father-in-law of the surviving spouse. In Italy, France, Germany and Portugal the two of them share the estate. In Luxembourg, England and Ireland the spouse takes everything. In Spain it depends on the region. The surviving spouse's own parents never inherit.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €333,333<br>Parent 1 of the deceased €166,667 | Spouse €500,000 | Spouse €375,000<br>Parent 1 of the deceased €125,000 | Spouse or civil partner £500,000 | Spouse or civil partner €500,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €333,333<br>Parent 1 of the deceased €166,667 | Spouse €500,000 | Spouse €375,000<br>Parent 1 of the deceased €125,000 | Spouse or registered partner €375,000<br>Parent 1 of the deceased €125,000 | Spouse: use of part of the estate for life<br>Parent 1 of the deceased €500,000 | Spouse €333,333<br>Parent 1 of the deceased €166,667 | Spouse or civil partner £500,000 | Spouse or civil partner €500,000 |
 
 ## Married, no children, two siblings
 
-Many people think the spouse takes everything. In Italy a third goes to the siblings, unless a will says otherwise. In the other countries the spouse comes first.
+Many people think the spouse takes everything. In Italy a third goes to the siblings, and in Germany a quarter, unless a will says otherwise. In the other countries the spouse comes first.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €333,333<br>Sibling 1 €83,333<br>Sibling 2 €83,333 | Spouse €500,000 | Spouse €500,000 | Spouse or civil partner £500,000 | Spouse or civil partner €500,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €333,333<br>Sibling 1 €83,333<br>Sibling 2 €83,333 | Spouse €500,000 | Spouse €500,000 | Spouse or registered partner €375,000<br>Sibling 1 €62,500<br>Sibling 2 €62,500 | Spouse €500,000 | Spouse €500,000 | Spouse or civil partner £500,000 | Spouse or civil partner €500,000 |
 
 ## Unmarried couple, no children
 
 Without a will the partner gets nothing: everything goes to the parents and siblings of the person who died. Try a will that leaves the partner as much as possible.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Parent 1 of the deceased €166,667<br>Parent 2 of the deceased €166,667<br>Sibling 1 €166,667 | Parent 1 of the deceased €125,000<br>Parent 2 of the deceased €125,000<br>Sibling 1 €250,000 | Parent 1 of the deceased €125,000<br>Parent 2 of the deceased €125,000<br>Sibling 1 €250,000 | Parent 1 of the deceased £250,000<br>Parent 2 of the deceased £250,000 | Parent 1 of the deceased €250,000<br>Parent 2 of the deceased €250,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Parent 1 of the deceased €166,667<br>Parent 2 of the deceased €166,667<br>Sibling 1 €166,667 | Parent 1 of the deceased €125,000<br>Parent 2 of the deceased €125,000<br>Sibling 1 €250,000 | Parent 1 of the deceased €125,000<br>Parent 2 of the deceased €125,000<br>Sibling 1 €250,000 | Parent 1 of the deceased €250,000<br>Parent 2 of the deceased €250,000 | Parent 1 of the deceased €250,000<br>Parent 2 of the deceased €250,000 | Parent 1 of the deceased €250,000<br>Parent 2 of the deceased €250,000 | Parent 1 of the deceased £250,000<br>Parent 2 of the deceased £250,000 | Parent 1 of the deceased €250,000<br>Parent 2 of the deceased €250,000 |
 
 ## Widowed parent, three children
 
 The three children share equally. The home then belongs to all three together, which can make selling it hard.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 £150,000<br>Child 2 £150,000<br>Child 3 £150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 | Child 1 £150,000<br>Child 2 £150,000<br>Child 3 £150,000 | Child 1 €150,000<br>Child 2 €150,000<br>Child 3 €150,000 |
 
 ## A child has already died
 
 One child is alive. The other has died, leaving two children: they take their parent's place and split that half.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 £200,000<br>Grandchild A1 £100,000<br>Grandchild A2 £100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 | Child 1 £200,000<br>Grandchild A1 £100,000<br>Grandchild A2 £100,000 | Child 1 €200,000<br>Grandchild A1 €100,000<br>Grandchild A2 €100,000 |
 
 ## Remarried, children from before
 
 The new spouse and the children of the first relationship inherit together. In France the spouse then gets a quarter and cannot choose to use the whole estate for life.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €125,000<br>Child 1 €187,500<br>Child 2 €187,500 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €125,000<br>Child 1 €187,500<br>Child 2 €187,500 | Spouse or registered partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse: use of part of the estate for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |
 
 ## A gift to one child only
 
-Child 1 received 100,000 five years earlier. In Italy, Luxembourg and France it counts as an advance, so Child 1 now gets less. In Ireland it does too, if it set the child up for life. In England it does not count.
+Child 1 received 100,000 five years earlier. In Italy, Luxembourg, France, Spain and Portugal it counts as an advance, so Child 1 now gets less. In Germany and Ireland it does too, if it set the child up in life. In England it does not count.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €200,000<br>Child 1 €100,000<br>Child 2 €200,000 | Spouse: use of the home for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €33,333<br>Child 2 €133,333 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €200,000<br>Child 1 €100,000<br>Child 2 €200,000 | Spouse: use of the home for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse or registered partner €250,000<br>Child 1 €75,000<br>Child 2 €175,000 | Spouse: use of part of the estate for life<br>Child 1 €200,000<br>Child 2 €300,000 | Spouse €200,000<br>Child 1 €100,000<br>Child 2 €200,000 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €33,333<br>Child 2 €133,333 |
 
 ## Home to the spouse, cash to the children
 
 With this will the home has one owner and is not shared with children under 18. It works if the cash is enough for the children's protected share, where there is one.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse or civil partner £250,000<br>Child 1 £125,000<br>Child 2 £125,000 | Spouse or civil partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse or registered partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse or civil partner £250,000<br>Child 1 £125,000<br>Child 2 £125,000 | Spouse or civil partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 |
 
 ## A will that leaves out a child
 
-Everything is left to Child 1. In Italy, Luxembourg and France Child 2 can still claim a protected share. In England and Ireland a child has none, but Child 2 can ask a court for a fair part.
+Everything is left to Child 1. In Italy, Luxembourg, France, Germany, Portugal and most of Spain Child 2 can still claim a protected share. In England and Ireland a child has none, but Child 2 can ask a court for a fair part.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Child 1 €400,000 | Child 1 €400,000 | Child 1 €400,000 | Child 1 £400,000 | Child 1 €400,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Child 1 €400,000 | Child 1 €400,000 | Child 1 €400,000 | Child 1 €400,000 | Child 1 €400,000 | Child 1 €400,000 | Child 1 £400,000 | Child 1 €400,000 |
 
 ## Two properties, two children
 
 One home each, and the cash makes up the difference. No property is shared, so each child can sell without asking the other.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 £300,000<br>Child 2 £300,000 | Child 1 €300,000<br>Child 2 €300,000 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 £300,000<br>Child 2 £300,000 | Child 1 €300,000<br>Child 2 €300,000 |
 
 ## Home given to a child, use kept for life
 
 The parent gave the home to Child 1 at the age of 70 and went on living there. In Italy the gift tax looks only at the bare ownership, 60% of the value. After the death the home counts in full, so Child 1 has already had a whole share. For the other countries the app counts the full value from the start.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €200,000<br>Child 2 €200,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €200,000<br>Child 2 €200,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or registered partner €200,000<br>Child 2 €200,000 | Spouse: use of part of the estate for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse €200,000<br>Child 2 €200,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
 
 ## Children of one, of the other and of both
 
 Child 1 is of both, Child 2 only of the person who died, Child 3 only of the surviving spouse. Without a will Child 1 and Child 2 inherit in the same way, and Child 3 gets nothing. Tick “There is a will” to leave them something, or change Child 3 to “Of both” to see what happens if the deceased had adopted them.
 
-| Italy | Luxembourg | France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- |
-| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €125,000<br>Child 1 €187,500<br>Child 2 €187,500 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse: use of the home for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €125,000<br>Child 1 €187,500<br>Child 2 €187,500 | Spouse or registered partner €250,000<br>Child 1 €125,000<br>Child 2 €125,000 | Spouse: use of part of the estate for life<br>Child 1 €250,000<br>Child 2 €250,000 | Spouse €166,667<br>Child 1 €166,667<br>Child 2 €166,667 | Spouse or civil partner £411,000<br>Child 1 £44,500<br>Child 2 £44,500 | Spouse or civil partner €333,333<br>Child 1 €83,333<br>Child 2 €83,333 |
+
+## Home bought before the wedding, seaside house after
+
+The couple shares what they buy. The home was the deceased's before the wedding, so it counts in full. The seaside house and the savings came during the marriage, so only half counts. In Germany, England and Ireland the date makes no difference: say who owned each one. Change the dates to see what moves.
+
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €150,000<br>Child 1 €150,000<br>Child 2 €150,000 | Spouse: use of the home for life<br>Child 1 €225,000<br>Child 2 €225,000 | Spouse: use of everything for life<br>Child 1 €225,000<br>Child 2 €225,000 | Spouse or registered partner €300,000<br>Child 1 €150,000<br>Child 2 €150,000 | Spouse: use of part of the estate for life<br>Child 1 €225,000<br>Child 2 €225,000 | Spouse €150,000<br>Child 1 €150,000<br>Child 2 €150,000 | Spouse or civil partner £461,000<br>Child 1 £69,500<br>Child 2 £69,500 | Spouse or civil partner €400,000<br>Child 1 €100,000<br>Child 2 €100,000 |

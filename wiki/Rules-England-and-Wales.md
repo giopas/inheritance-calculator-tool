@@ -77,6 +77,24 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 - Businesses, farmland, trusts and pensions have their own rules, not calculated here. Pensions become taxable from April 2027.
 - The spouse exemption is limited if the one receiving is not a long-term UK resident.
 
+## What the words mean
+
+The same explanations open in the app with the “?” buttons.
+
+- **Which country to choose**: The country where the person who died last lived. If they are still alive, the country where they live now. The country of the heirs, the nationality and the place where the assets are do not decide the choice. Example: a man with a French passport lived in Italy and his daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
+- **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
+- **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
+- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
+- **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
+- **Use for life**: The right to live in a home, or to receive its rent, for as long as one lives, without owning it. The person who owns it without being able to use it has the bare ownership. Example: the mother goes on living in the home, which already belongs to the children.
+- **Protected share**: The part of the estate that the law keeps for close family, whatever the will says. Not every country has one. Example: a father leaves everything to a friend. In most countries his children can still claim their part.
+- **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
+- **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
+- **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
+
 ## Sources
 
 | Rule | Where | State of the check |

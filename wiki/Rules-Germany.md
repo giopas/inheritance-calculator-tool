@@ -1,0 +1,178 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Inheritance rules: Germany
+
+> A rough idea, not legal advice. Made with AI, not checked by an inheritance expert. Comments and corrections are welcome.
+
+This page is made from the app's own code, so it always shows the rules the app uses.
+
+## Who inherits without a will
+
+| Family | Who gets what | The rule |
+| --- | --- | --- |
+| Spouse and one child | Spouse: 1/2<br>Children: 1/2 | Beside children, the spouse takes 1/4 (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html)<br>In the default property regime (Zugewinngemeinschaft) the spouse's share by law goes up by 1/4 (§ 1371 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1371.html)<br>The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html) |
+| Spouse and two children | Spouse: 1/2<br>Children: 1/2 | Beside children, the spouse takes 1/4 (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html)<br>In the default property regime (Zugewinngemeinschaft) the spouse's share by law goes up by 1/4 (§ 1371 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1371.html)<br>The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html) |
+| Spouse and three children | Spouse: 1/2<br>Children: 1/2 | Beside children, the spouse takes 1/4 (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html)<br>In the default property regime (Zugewinngemeinschaft) the spouse's share by law goes up by 1/4 (§ 1371 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1371.html)<br>The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html) |
+| Spouse, no children, both parents | Spouse: 3/4<br>Parents or grandparents: 1/4 | Beside the parents, or their descendants, the spouse takes 1/2 (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html)<br>In the default property regime (Zugewinngemeinschaft) the spouse's share by law goes up by 1/4 (§ 1371 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1371.html)<br>Each parent takes half of what is left. The half of a parent who has died goes to that parent's descendants, such as the siblings of the deceased. If there are none, it goes to the other parent (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html) |
+| Spouse, no children, one parent | Spouse: 3/4<br>Parents or grandparents: 1/4 | Beside the parents, or their descendants, the spouse takes 1/2 (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html)<br>In the default property regime (Zugewinngemeinschaft) the spouse's share by law goes up by 1/4 (§ 1371 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1371.html)<br>Each parent takes half of what is left. The half of a parent who has died goes to that parent's descendants, such as the siblings of the deceased. If there are none, it goes to the other parent (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html) |
+| Spouse, no children, one brother or sister | Spouse: 3/4<br>Siblings: 1/4 | Beside the parents, or their descendants, the spouse takes 1/2 (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html)<br>In the default property regime (Zugewinngemeinschaft) the spouse's share by law goes up by 1/4 (§ 1371 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1371.html)<br>Each parent takes half of what is left. The half of a parent who has died goes to that parent's descendants, such as the siblings of the deceased. If there are none, it goes to the other parent (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html) |
+| Spouse only | Spouse: everything | With no children, parents, siblings or grandparents, everything goes to the spouse (§ 1931 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1931.html) |
+| One child | Children: everything | The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html) |
+| Two children | Children: everything | The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html) |
+| Three children | Children: everything | The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html) |
+| Unmarried partner and two children | Children: everything | The children inherit in equal parts (§ 1924 BGB). Parents and siblings do not inherit (§ 1930 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1924.html)<br>An unmarried partner does not inherit by law: only under a will. |
+| Unmarried partner and one brother or sister | Siblings: everything | Each parent takes half of what is left. The half of a parent who has died goes to that parent's descendants, such as the siblings of the deceased. If there are none, it goes to the other parent (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html)<br>An unmarried partner does not inherit by law: only under a will. |
+| Both parents, one brother or sister | Parents or grandparents: everything | Each parent takes half of what is left. The half of a parent who has died goes to that parent's descendants, such as the siblings of the deceased. If there are none, it goes to the other parent (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html) |
+| Brother or sister and a half-sibling | Siblings: everything | Each parent takes half of what is left. The half of a parent who has died goes to that parent's descendants, such as the siblings of the deceased. If there are none, it goes to the other parent (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html)<br>Half-siblings share only in the half of the parent they have in common with the deceased (§ 1925 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1925.html) |
+| Nobody | – | No heir: the estate goes to the State (§ 1936 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__1936.html) |
+
+## What the law protects
+
+What a will cannot take away from close family, and what can be left to anyone.
+
+| Family | Protected | Free to leave | The rule |
+| --- | --- | --- | --- |
+| Spouse and one child | Spouse: 1/4<br>Children: 1/4 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Spouse and two children | Spouse: 1/4<br>Children: 1/4 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Spouse and three children | Spouse: 1/4<br>Children: 1/4 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Spouse, no children, both parents | Spouse: 3/8<br>Parents or grandparents: 1/8 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Spouse, no children, one parent | Spouse: 3/8<br>Parents or grandparents: 1/8 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Spouse, no children, one brother or sister | Spouse: 3/8 | 5/8 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Spouse only | Spouse: 1/2 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| One child | Children: 1/2 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Two children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Three children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Unmarried partner and two children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Unmarried partner and one brother or sister | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Siblings are never protected (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Both parents, one brother or sister | Parents or grandparents: 1/2 | 1/2 | Protected share (Pflichtteil): children, spouse and, if there are no children, parents have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+| Nobody | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Siblings are never protected (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) |
+
+## Tax
+
+Tax if one person receives the whole estate, in cash, and there were no gifts before.
+
+| Who receives | €100,000 | €300,000 | €1,000,000 | €2,000,000 |
+| --- | --- | --- | --- | --- |
+| Spouse | €0 | €0 | €25,190 | €233,510 |
+| Child | €0 | €0 | €87,750 | €301,150 |
+| Brother or sister | €9,750 | €53,000 | €289,500 | €589,500 |
+| Friend, by will | €19,500 | €79,500 | €289,500 | €589,500 |
+
+### Tax bands
+
+The whole amount left after the tax-free part pays the rate of its band.
+
+| Value | Close family | Siblings, nephews and nieces | Everyone else |
+| --- | --- | --- | --- |
+| Up to €75,000 | 7% | 15% | 30% |
+| Up to €300,000 | 11% | 20% | 30% |
+| Up to €600,000 | 15% | 25% | 30% |
+| Up to €6,000,000 | 19% | 30% | 30% |
+| Up to €13,000,000 | 23% | 35% | 50% |
+| Up to €26,000,000 | 27% | 40% | 50% |
+| Above €26,000,000 | 30% | 43% | 50% |
+
+## Will or gift
+
+| Topic | Will | Gift |
+| --- | --- | --- |
+| When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
+| Form | Written entirely by hand and signed, or made with a notary (§ 2247 BGB). Spouses can make one will together (§ 2265 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2247.html) | A promise to give needs a notary. A gift that has already been handed over is valid without one. |
+| Protected share (Pflichtteil) | Children, spouse and, if there are no children, parents can ask for money: half the value of their share by law (§ 2303 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2303.html) | Gifts of the last ten years still count, a tenth less for each year. Gifts to the spouse always count (§ 2325 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2325.html) |
+| Tax | Tax-free: €500,000 for the spouse, €400,000 for each child or stepchild (§ 16 ErbStG). Above that, 7 to 30% for close family, 15 to 43% for siblings, 30 or 50% for others (§ 19 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__16.html) | Same rates. The tax-free amounts can be used again every ten years (§ 14 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__14.html) |
+| Home | Tax-free for a spouse or child who lives there for ten years. For children, only up to 200 square metres (§ 13 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | A home given to the spouse during life is tax-free (§ 13 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) |
+| Protecting the spouse | Spouses can name each other as heir. The children can still ask for their protected share in money. | In the default regime, what the spouse gained during the marriage is evened out tax-free (§ 5 ErbStG). [↗](https://www.gesetze-im-internet.de/erbstg_1974/__5.html) |
+
+## What the app leaves out
+
+- Household goods and the wedding presents, which go to the spouse on top, are not taken out of the estate.
+- If the spouse refuses the inheritance, they can ask for half of what the couple gained during the marriage, plus a small protected share: this is not calculated (§ 1371 BGB).
+- Half-siblings are assumed to have in common with the deceased a parent who has died.
+- Someone adopted as an adult keeps their family of birth and does not become a relative of the adopter's family (§ 1770 BGB). Do not enter them as a sibling, niece or nephew, or grandchild through adoption.
+- A gift that a person with a protected share received is counted against what they can ask for because of gifts to others, however old it is. This is our reading of § 2327 BGB.
+- Not calculated: the tax-free amounts for household goods and for children up to 27, the relief for rented homes and for businesses, life insurance, and pensions that reduce the spouse's extra €256,000.
+- When the spouse and the children are taxed, what the spouse gained during the marriage would be tax-free (§ 5 ErbStG): this is not calculated, so the spouse's tax can be lower.
+- For the home, the app assumes no more than 200 square metres for children.
+
+## Missing information
+
+What we could not find or confirm. The app says so next to the result.
+
+- Germany: the 2027 table that gives a value to a use for life was read in a copy held by a legal database, not on the ministry's site. The app does not use it yet.
+- Germany: the Constitutional Court is examining the tax on business assets. No ruling was found.
+
+## What the words mean
+
+The same explanations open in the app with the “?” buttons.
+
+- **Which country to choose**: The country where the person who died last lived. If they are still alive, the country where they live now. The country of the heirs, the nationality and the place where the assets are do not decide the choice. Example: a man with a French passport lived in Italy and his daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
+- **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
+- **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
+- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
+- **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
+- **Use for life**: The right to live in a home, or to receive its rent, for as long as one lives, without owning it. The person who owns it without being able to use it has the bare ownership. Example: the mother goes on living in the home, which already belongs to the children.
+- **Protected share**: The part of the estate that the law keeps for close family, whatever the will says. Not every country has one. Example: a father leaves everything to a friend. In most countries his children can still claim their part.
+- **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
+- **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
+- **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
+
+## Sources
+
+| Rule | Where | State of the check |
+| --- | --- | --- |
+| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
+| Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
+| Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
+| Children and descendants, no will | [BGB, § 1924](https://www.gesetze-im-internet.de/bgb/__1924.html) | Legal text |
+| Parents and their descendants, no will | [BGB, § 1925](https://www.gesetze-im-internet.de/bgb/__1925.html) | Legal text |
+| Grandparents and their descendants, no will | [BGB, § 1926](https://www.gesetze-im-internet.de/bgb/__1926.html) | Legal text |
+| Order of heirs | [BGB, § 1930](https://www.gesetze-im-internet.de/bgb/__1930.html) | Legal text |
+| Spouse, no will | [BGB, § 1931](https://www.gesetze-im-internet.de/bgb/__1931.html) | Legal text |
+| Household goods for the spouse | [BGB, § 1932](https://www.gesetze-im-internet.de/bgb/__1932.html) | Legal text |
+| Spouse excluded during divorce | [BGB, § 1933](https://www.gesetze-im-internet.de/bgb/__1933.html) | Legal text |
+| Spouse who is also a relative | [BGB, § 1934](https://www.gesetze-im-internet.de/bgb/__1934.html) | Legal text |
+| State as heir | [BGB, § 1936](https://www.gesetze-im-internet.de/bgb/__1936.html) | Legal text |
+| Extra quarter of the default property regime | [BGB, § 1363](https://www.gesetze-im-internet.de/bgb/__1363.html) | Legal text |
+| Extra quarter of the default property regime | [BGB, § 1371](https://www.gesetze-im-internet.de/bgb/__1371.html) | Legal text |
+| Protected share | [BGB, § 2303](https://www.gesetze-im-internet.de/bgb/__2303.html) | Legal text |
+| Protected share | [BGB, § 2305](https://www.gesetze-im-internet.de/bgb/__2305.html) | Legal text |
+| Protected share | [BGB, § 2306](https://www.gesetze-im-internet.de/bgb/__2306.html) | Legal text |
+| Protected share | [BGB, § 2307](https://www.gesetze-im-internet.de/bgb/__2307.html) | Legal text |
+| Protected share | [BGB, § 2309](https://www.gesetze-im-internet.de/bgb/__2309.html) | Legal text |
+| Protected share | [BGB, § 2310](https://www.gesetze-im-internet.de/bgb/__2310.html) | Legal text |
+| Protected share | [BGB, § 2311](https://www.gesetze-im-internet.de/bgb/__2311.html) | Legal text |
+| Taking away the protected share | [BGB, § 2333](https://www.gesetze-im-internet.de/bgb/__2333.html) | Legal text |
+| Waiver | [BGB, § 2346](https://www.gesetze-im-internet.de/bgb/__2346.html) | Legal text |
+| Gifts and the protected share | [BGB, § 2315](https://www.gesetze-im-internet.de/bgb/__2315.html) | Legal text |
+| Gifts and the protected share | [BGB, § 2316](https://www.gesetze-im-internet.de/bgb/__2316.html) | Legal text |
+| Gifts and the protected share | [BGB, § 2325](https://www.gesetze-im-internet.de/bgb/__2325.html) | Legal text |
+| Gifts and the protected share | [BGB, § 2329](https://www.gesetze-im-internet.de/bgb/__2329.html) | Legal text |
+| Gifts among children | [BGB, § 2050](https://www.gesetze-im-internet.de/bgb/__2050.html) | Legal text |
+| Gifts among children | [BGB, § 2055](https://www.gesetze-im-internet.de/bgb/__2055.html) | Legal text |
+| Gifts among children | [BGB, § 2057a](https://www.gesetze-im-internet.de/bgb/__2057a.html) | Legal text |
+| Handwritten will | [BGB, § 2247](https://www.gesetze-im-internet.de/bgb/__2247.html) | Legal text |
+| Joint will | [BGB, § 2265](https://www.gesetze-im-internet.de/bgb/__2265.html) | Legal text |
+| Adoption of a minor | [BGB, § 1754](https://www.gesetze-im-internet.de/bgb/__1754.html) | Legal text |
+| Adoption of a minor | [BGB, § 1755](https://www.gesetze-im-internet.de/bgb/__1755.html) | Legal text |
+| Adoption of a minor | [BGB, § 1756](https://www.gesetze-im-internet.de/bgb/__1756.html) | Legal text |
+| Adoption of an adult | [BGB, § 1770](https://www.gesetze-im-internet.de/bgb/__1770.html) | Legal text |
+| Registered partner | [LPartG, § 10](https://www.gesetze-im-internet.de/lpartg/__10.html) | Legal text |
+| Tax classes, stepchildren included | [ErbStG, § 15](https://www.gesetze-im-internet.de/erbstg_1974/__15.html) | Legal text |
+| Allowances | [ErbStG, § 16](https://www.gesetze-im-internet.de/erbstg_1974/__16.html) | Legal text |
+| Extra allowance on death | [ErbStG, § 17](https://www.gesetze-im-internet.de/erbstg_1974/__17.html) | Legal text |
+| Tax rates | [ErbStG, § 19](https://www.gesetze-im-internet.de/erbstg_1974/__19.html) | Legal text |
+| Gifts of the last ten years | [ErbStG, § 14](https://www.gesetze-im-internet.de/erbstg_1974/__14.html) | Legal text |
+| Exempt assets, family home | [ErbStG, § 13](https://www.gesetze-im-internet.de/erbstg_1974/__13.html) | Legal text |
+| Let homes | [ErbStG, § 13d](https://www.gesetze-im-internet.de/erbstg_1974/__13d.html) | Legal text |
+| Tax base, flat costs | [ErbStG, § 10](https://www.gesetze-im-internet.de/erbstg_1974/__10.html) | Legal text |
+| Who is taxable | [ErbStG, § 2](https://www.gesetze-im-internet.de/erbstg_1974/__2.html) | Legal text |
+| Tax and property regime | [ErbStG, § 5](https://www.gesetze-im-internet.de/erbstg_1974/__5.html) | Legal text |
+| Repeated inheritance | [ErbStG, § 27](https://www.gesetze-im-internet.de/erbstg_1974/__27.html) | Legal text |
+| Value of a life use | [BewG, § 14](https://www.gesetze-im-internet.de/bewg/__14.html) | Legal text |
+| Life use table from 1 January 2027 | [BMF, 22.10.2026, IV D 4 - S 3104/00002/016/003 (NWB copy)](https://datenbank.nwb.de/Dokument/1104637/) | Secondary source |
+| Constitutional case on business assets | [BVerfG, 1 BvR 804/22](https://www.bundesverfassungsgericht.de/SharedDocs/Termine/DE/2026/Mdl-Verh-Erbschaftsteuer-Versch-Betriebsverm%C3%B6gen.html) | Official source |
+| Gifts already received by someone with a protected share | [BGB, § 2327](https://www.gesetze-im-internet.de/bgb/__2327.html) | Legal text |
+| Form of a gift | [BGB, § 518](https://www.gesetze-im-internet.de/bgb/__518.html) | Legal text |

@@ -113,13 +113,32 @@ As a part of the full value, by age of the person who has the use.
 - A child adopted by simple adoption (adoption simple) is taxed here like the others. That is right in some cases only, for example for the spouse's child or someone looked after for at least 5 years as a minor. Otherwise the tax can be as high as for unrelated people.
 - If a will leaves the spouse more outright than the law gives, children from another relationship can ask that the spouse has only the use for life of their part (art. 1098): this is not calculated.
 - A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
-- The home and the other property can each go to one person as a whole. Marriage contracts where everything is shared, companies and life insurance are not handled.
+- Each property can go to one person as a whole. Marriage contracts where everything goes to the survivor, companies and life insurance are not handled.
 - With no children or parents, half of the assets inherited or received from the parents goes back to the siblings (art. 757-3): this is not calculated.
 - If only one parent is alive and there are no siblings, grandparents on the other side may get half: this is not calculated.
 - For nephews and nieces who inherit by law, the sibling's tax-free amount is used, divided among them.
 - Heirs with a disability and siblings who lived together have more favourable rules, which are not calculated.
 - Gift tax does not include the special exemptions for cash, which change in 2027.
 - Other relatives pay 55% up to the fourth degree (first cousins, for example), as here, and 60% if more distant.
+- Property regime: if shared money paid for a home bought before the wedding, or the deceased's own money paid for one bought after, one side may owe the other something. This is not calculated.
+
+## What the words mean
+
+The same explanations open in the app with the “?” buttons.
+
+- **Which country to choose**: The country where the person who died last lived. If they are still alive, the country where they live now. The country of the heirs, the nationality and the place where the assets are do not decide the choice. Example: a man with a French passport lived in Italy and his daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
+- **Property regime**: The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other.
+- **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
+- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
+- **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
+- **Use for life**: The right to live in a home, or to receive its rent, for as long as one lives, without owning it. The person who owns it without being able to use it has the bare ownership. Example: the mother goes on living in the home, which already belongs to the children.
+- **Protected share**: The part of the estate that the law keeps for close family, whatever the will says. Not every country has one. Example: a father leaves everything to a friend. In most countries his children can still claim their part.
+- **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
+- **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
+- **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
 
@@ -151,3 +170,4 @@ As a part of the full value, by age of the person who has the use.
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
+| Property bought before or after the wedding | [Service Public, F835; Code civil, art. 1401 à 1408](https://www.service-public.gouv.fr/particuliers/vosdroits/f835) | Official source |

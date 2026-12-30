@@ -1,29 +1,35 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Definitions
 
-The legal words behind the app, in plain English, with the name each country
-uses. Use that name when you look a rule up or talk to a notary.
+The legal words behind the app, in plain English, with the name each country uses. Use that name when you look a rule up or talk to a notary. The app opens the same explanations with its “?” buttons, and the page of each country has them in its own language.
 
-| In plain words | What it means | Italy | Luxembourg and France | England and Wales | Ireland |
-| --- | --- | --- | --- | --- | --- |
-| Estate | Everything a person leaves: what they own, minus their debts | eredità, asse ereditario | succession | estate | estate |
-| Shares set by law | Who gets what when there is no will | successione legittima | succession légale (ab intestat) | intestacy | intestacy |
-| Protected share | The part a will cannot take away from close family | legittima | réserve héréditaire | does not exist | legal right share (spouse only) |
-| Free share | The part that can be left to anyone | quota disponibile | quotité disponible | everything | the rest |
-| Protected heirs | The people who have a protected share | legittimari | héritiers réservataires | nobody | the spouse |
-| Claim for the missing part | Asking a court for a protected share that was not respected | azione di riduzione | action en réduction | a claim for reasonable provision, which is a different thing | choosing the legal right share; for children, an application for proper provision |
-| Advance on the share | A gift made in life that is counted when the estate is divided | collazione | rapport | does not exist | advancement |
-| Gift on top of the share | A gift the giver wanted to stay out of that count | dispensa da collazione | par préciput (Luxembourg), hors part successorale (France) | does not exist | a gift that is not an advancement |
-| Use for life | Living in a home or receiving its rent for life, without owning it | usufrutto | usufruit | life interest | life interest |
-| Ownership without the use | Owning something that someone else has the use of | nuda proprietà | nue-propriété | a similar right is called a reversionary interest | a similar right is called a remainder |
-| Taking a parent's place | The children of an heir who has already died share that heir's part | rappresentazione | représentation | taking by representation (per stirpes) | taking per stirpes |
-| Child of the spouse | A child of the surviving spouse whom the deceased did not adopt: not an heir by law | figlio del coniuge (figliastro) | enfant du conjoint (bel-enfant) | stepchild | stepchild |
-| Handwritten will | A will written, dated and signed by hand | testamento olografo | testament olographe | needs two witnesses | needs two witnesses |
-| Shared ownership | Several people own the same home together | comunione ereditaria | indivision | co-ownership | co-ownership |
-| Accepting without risk | Inheriting without paying debts beyond what was inherited | beneficio d'inventario | acceptation à concurrence de l'actif net (France), sous bénéfice d'inventaire (Luxembourg) | debts are paid by the estate | debts are paid by the estate |
-| Tax-free amount | What each person can receive before paying tax | franchigia | abattement | nil-rate band | group threshold |
-| Registered partner | A partner with a registered union | unione civile (same-sex couples) | partenariat (Luxembourg), Pacs (France) | civil partner | civil partner |
+| In plain words | What it means | Italy | Luxembourg and France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Estate** | Everything a person leaves: what they own, minus their debts. Example: a home worth 300,000 and a mortgage of 100,000 make an estate of 200,000. | eredità, asse ereditario | succession | Nachlass | herencia, caudal relicto | herança | estate | estate |
+| **Shares set by law** | Who gets what when there is no will. | successione legittima | succession légale (ab intestat) | gesetzliche Erbfolge | sucesión intestada | sucessão legítima | intestacy | intestacy |
+| **Claim for the missing part** | Asking for a protected share that was not respected. | azione di riduzione | action en réduction | Pflichtteilsergänzung, Zusatzpflichtteil | acción de reducción | redução por inoficiosidade | a claim for reasonable provision, which is a different thing | choosing the legal right share; for children, an application for proper provision |
+| **Child of the spouse** | A child of the surviving spouse whom the deceased did not adopt: not an heir by law. Example: a son from the wife's first marriage. | figlio del coniuge (figliastro) | enfant du conjoint (bel-enfant) | Stiefkind | hijastro | enteado | stepchild | stepchild |
+| **Handwritten will** | A will written and signed by hand, and dated. | testamento olografo | testament olographe | eigenhändiges Testament | testamento ológrafo | needs a notary's approval (testamento cerrado) | needs two witnesses | needs two witnesses |
+| **Shared ownership** | Several people own the same thing together. Example: three children inherit one home. | comunione ereditaria | indivision | Erbengemeinschaft | comunidad hereditaria | herança indivisa | co-ownership | co-ownership |
+| **Tax-free amount** | What each person can receive before paying tax. | franchigia | abattement | Freibetrag | reducción | isenção | nil-rate band | group threshold |
+| **Property regime** | The rules on what belongs to each spouse and what they own together. It comes from the law or from an agreement between them, and is often written on the marriage certificate. Example: a couple married under shared property buys a flat in the name of one of them. Half of it still belongs to the other. | regime patrimoniale | régime matrimonial | Güterstand | régimen económico matrimonial | regime de bens | no regime: each owns their own | no regime: each owns their own |
+| **Use for life** | The right to live in a home, or to receive its rent, for as long as one lives, without owning it. The person who owns it without being able to use it has the bare ownership. Example: the mother goes on living in the home, which already belongs to the children. | usufrutto (e nuda proprietà) | usufruit (et nue-propriété) | Nießbrauch | usufructo (y nuda propiedad) | usufruto (e nua-propriedade) | life interest | life interest |
+| **Protected share** | The part of the estate that the law keeps for close family, whatever the will says. Not every country has one. Example: a father leaves everything to a friend. In most countries his children can still claim their part. | legittima | réserve héréditaire | Pflichtteil | legítima | legítima | does not exist | legal right share (spouse only) |
+| **Free share** | The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity. | quota disponibile | quotité disponible | the rest of the value | parte de libre disposición | quota disponível | everything | the rest |
+| **Advance on the share** | A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister. | collazione | rapport | Ausgleichung | colación | colação | does not exist | advancement |
+| **Taking a parent's place** | When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part. | rappresentazione | représentation | Eintritt nach Stämmen | representación | representação | taking by representation | taking per stirpes |
+| **Registered or stable partner** | A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall. | unione civile (same-sex couples) | partenariat (Luxembourg), Pacs (France) | eingetragene Lebenspartnerschaft | pareja de hecho, pareja estable | união de facto | civil partner | civil partner |
+| **Cadastral value** | The value the tax office gives to a building, often lower than the market price. Where it is used, the tax is worked out on this value. Example: a home worth 300,000 on the market can have a cadastral value of 120,000. | valore catastale | not used | not used | valor de referencia (not used here) | valor patrimonial tributário | not used | not used |
 
-The rules that use these words are in the pages for
-[[Italy|Rules-Italy]], [[Luxembourg|Rules-Luxembourg]],
-[[France|Rules-France]], [[England and Wales|Rules-England-and-Wales]] and
-[[Ireland|Rules-Ireland]].
+## Words in the form
+
+- **Which country to choose**: The country where the person who died last lived. If they are still alive, the country where they live now. The country of the heirs, the nationality and the place where the assets are do not decide the choice. Example: a man with a French passport lived in Italy and his daughter lives in Germany. Choose Italy. In Spain, choose the region too. There are exceptions: a will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The section “Which law applies?” helps with these.
+- **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
+- **Family home**: The home where the deceased normally lived. Some rights and tax reliefs apply only to this one. Example: the flat in town where the couple lived, not the house used in summer.
+- **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
+- **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
+- **Debts**: What the deceased still owed. They are taken off before the estate is divided. Examples: what is left of a mortgage, a personal loan, unpaid taxes.
+- **First-home relief**: A lower tax on the transfer of a home, for an heir who makes it their main home and does not already own one bought with the same relief. Example: a daughter who rents inherits the flat and moves in.
+- **Inheritance rules inside Spain**: Spain has several sets of rules. Which one applies depends on the person's regional civil status (vecindad civil). It usually follows the parents, and changes after ten years of living elsewhere, or after two years with a declaration. Example: someone from Barcelona who moved to Madrid three years ago normally still follows Catalan rules.
+
+The rules that use these words: [[Italy|Rules-Italy]], [[Luxembourg|Rules-Luxembourg]], [[France|Rules-France]], [[Germany|Rules-Germany]], [[Spain|Rules-Spain]], [[Portugal|Rules-Portugal]], [[England and Wales|Rules-England-and-Wales]], [[Ireland|Rules-Ireland]].

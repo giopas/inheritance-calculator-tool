@@ -113,13 +113,32 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 - Un enfant adopté par adoption simple est taxé ici comme les autres. Ce n'est exact que dans certains cas, par exemple pour l'enfant du conjoint ou une personne élevée au moins 5 ans pendant sa minorité. Sinon l'impôt peut être aussi élevé que pour des personnes sans lien de parenté.
 - Si un testament laisse au conjoint plus en propriété que ce que donne la loi, les enfants d'une autre union peuvent demander qu'il n'ait que l'usage à vie de leur part (art. 1098) : ce n'est pas calculé.
 - La donation de la nue-propriété, où le donateur garde l'usage à vie, est comptée et taxée ici pour sa pleine valeur.
-- Le logement et les autres immeubles se laissent chacun en bloc à une personne. Les contrats de mariage où tout est commun, les sociétés et l'assurance-vie ne sont pas gérés.
+- Chaque bien immobilier se laisse en entier à une personne. Les contrats de mariage où tout va au survivant, les sociétés et les assurances-vie ne sont pas gérés.
 - Sans enfants ni parents, la moitié des biens reçus des parents par succession ou donation revient aux frères et sœurs (art. 757-3) : ce n'est pas calculé.
 - Si un seul parent est vivant et qu'il n'y a pas de frères et sœurs, les grands-parents de l'autre branche peuvent avoir la moitié : ce n'est pas calculé.
 - Pour les neveux et nièces qui héritent par la loi, on utilise l'abattement du frère ou de la sœur, partagé entre eux.
 - Les héritiers handicapés et les frères et sœurs vivant ensemble ont des règles plus favorables, non calculées.
 - Les droits de donation ne tiennent pas compte des exonérations spéciales sur l'argent, qui changent en 2027.
 - Les autres parents paient 55 % jusqu'au quatrième degré (les cousins germains, par exemple), comme ici, et 60 % s'ils sont plus éloignés.
+- Régime matrimonial : si de l'argent commun a payé un logement acheté avant le mariage, ou si l'argent propre du défunt a payé un logement acheté après, l'un peut devoir quelque chose à l'autre. Ce n'est pas calculé.
+
+## Ce que veulent dire les mots
+
+Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
+
+- **Quel pays choisir**: Le pays où la personne décédée vivait en dernier. Si elle est encore en vie, le pays où elle vit maintenant. Le pays des héritiers, la nationalité et le lieu des biens ne décident pas du choix. Exemple : un homme de nationalité française vivait en Italie et sa fille vit en Allemagne. Choisissez l'Italie. Pour l'Espagne, choisissez aussi la région. Il y a des exceptions : un testament peut choisir la loi de la nationalité, et les immeubles au Royaume-Uni ou en Irlande suivent la loi du lieu. La section « Quelle loi s'applique ? » aide dans ces cas.
+- **Régime matrimonial**: Les règles sur ce qui appartient à chaque époux et ce qu'ils ont en commun. Elles viennent de la loi ou d'un accord entre eux, et figurent souvent sur l'acte de mariage. Exemple : un couple en communauté achète un appartement au nom d'un seul. La moitié appartient quand même à l'autre.
+- **Avant ou après le mariage**: Là où le couple partage ce qu'il achète pendant le mariage, la date compte. Exemple : un appartement acheté par le défunt célibataire n'est qu'à lui. Un appartement acheté après le mariage est aux deux. Celui hérité d'un parent n'est qu'à la personne qui l'a hérité, quelle que soit la date.
+- **Logement familial**: Le logement où le défunt vivait habituellement. Certains droits et réductions d'impôt ne valent que pour lui. Exemple : l'appartement en ville où vivait le couple, pas la maison d'été.
+- **Bien immobilier**: Tout autre bâtiment ou terrain. Ajoutez une ligne pour chacun, afin de dire quand il a été acheté et qui le reçoit. Exemples : une maison à la mer, une maison à la montagne, un appartement loué, un garage, un champ.
+- **Argent, titres, autres**: Tout ce qui n'est pas un bâtiment ou un terrain. Exemples : comptes en banque, actions, fonds, une voiture, des bijoux, une part de société.
+- **Dettes**: Ce que le défunt devait encore. On le retire avant de partager la succession. Exemples : le reste d'un crédit immobilier, un prêt personnel, des impôts impayés.
+- **Usage à vie (usufruit)**: Le droit d'habiter un logement, ou d'en toucher le loyer, toute sa vie, sans en être propriétaire. La personne qui le possède sans pouvoir l'utiliser a la nue-propriété. Exemple : la mère continue de vivre dans le logement, qui appartient déjà aux enfants.
+- **Part protégée**: La partie de la succession que la loi garde pour les proches, quoi que dise le testament. Tous les pays n'en ont pas. Exemple : un père laisse tout à un ami. Dans la plupart des pays, ses enfants peuvent quand même demander leur part.
+- **Part libre**: La partie de la succession qu'un testament peut laisser à n'importe qui. Exemple : avec une part libre d'un tiers, 100 000 sur 300 000 peuvent aller à un ami ou à une association.
+- **Avance sur la part**: Une donation faite de son vivant, comptée de nouveau au partage pour que les enfants soient finalement à égalité. Exemple : un fils a reçu 50 000 pour acheter une voiture. Au partage, il reçoit 50 000 de moins que sa sœur.
+- **Prendre la place d'un parent**: Quand un enfant du défunt est déjà décédé, ses propres enfants se partagent la part que leur parent aurait eue. Exemple : un fils est décédé et a laissé deux filles. Chacune reçoit la moitié de sa part.
+- **Partenaire enregistré ou stable**: Un couple non marié mais enregistré, ou que la loi reconnaît après quelques années ensemble. Ce que cela donne dépend du pays et de la région. Exemple : deux personnes enregistrées comme partenaires à la mairie.
 
 ## Sources
 
@@ -151,3 +170,4 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |
+| Biens achetés avant ou après le mariage | [Service Public, F835; Code civil, art. 1401 à 1408](https://www.service-public.gouv.fr/particuliers/vosdroits/f835) | Source officielle |
