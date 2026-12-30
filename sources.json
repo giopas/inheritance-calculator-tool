@@ -25,7 +25,7 @@
 {"J": "LU", "t": "Inheritance tax: base rates", "ref": "Guichet.lu", "url": "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html", "k": "U"},
 {"J": "LU", "t": "Inheritance tax: surcharges", "ref": "AED, Portail de la fiscalité indirecte", "url": "https://pfi.public.lu/fr/citoyen/successions/tarif.html", "k": "U"},
 {"J": "LU", "t": "Gift duties and usufruct scale", "ref": "Guichet.lu", "url": "https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html", "k": "U"},
-{"J": "LU", "t": "Children from another union and matrimonial advantages", "ref": "Code civil, art. 1527; Trib. Luxembourg, TAL-2024-06186", "url": "https://download.data.public.lu/resources/tribunal-darrondissement-luxembourg-civil-chambre-17/20250721-013612/20250709-tal17-tal-2024-06186-pseudonymise-accessible.pdf", "k": "S"},
+{"J": "LU", "t": "Children from another union and matrimonial advantages", "ref": "Code civil, art. 1527; Trib. Luxembourg, TAL-2024-06186", "k": "D"},
 {"J": "LU", "t": "Bringing gifts into account and order of reduction", "ref": "Code civil, art. 843 et 920-930", "k": "D"},
 {"J": "*", "t": "Applicable law", "ref": "Reg. (EU) 650/2012, art. 21-22", "k": "L", "url": "https://www.legislation.gov.uk/eur/2012/650/chapter/III"},
 {"J": "*", "t": "Cases from the episode", "ref": "Grano, 16.12.2026", "url": "https://podcastaddict.com/grano/episode/258465821", "k": "S"},

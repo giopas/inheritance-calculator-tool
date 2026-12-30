@@ -6,8 +6,9 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- v0.5.0 (30 December 2026) is on `main`, not tagged: French law, the law
-  of England and Wales, a GitHub Pages workflow. Nothing is on GitHub yet.
+- v0.5.0 (30 December 2026) is on `main`: French law, the law
+  of England and Wales, a GitHub Pages workflow. The repository is on GitHub;
+  the tag `v0.5.0` publishes the release and the app.
 - The workflows have not run on GitHub yet.
 
 ## What is left
@@ -22,6 +23,11 @@ For 0.6.0, sources marked "to be confirmed":
 
 - Every French and English source with no link in `sources.json`. The rules
   were read during research; the address of the page was not kept.
+- Donated cash under Italian law: the app counts it at face value. The page
+  cited for art. 556 says it is revalued with the ISTAT index (Cass.
+  13003/2018). Read arts. 747 to 751 and the ruling, then decide.
+- Luxembourg art. 1527: the ruling TAL-2024-06186 is no longer at its old
+  address. Find it again or cite another source.
 - The French budget law for 2027: adopted on 18 December 2026, not yet
   promulgated when read.
 - Italian mortgage and cadastral taxes (d.lgs. 347/1990).

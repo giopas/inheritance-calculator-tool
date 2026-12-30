@@ -4,9 +4,10 @@
     python3 tools/check_links.py
 
 Needs the network, so it is not part of the tests. A page that answers is not
-a page that says what the rule says: read it too. Exit 1 if a link fails.
+a page that says what the rule says: read it too. "refused" is a site that
+turns scripts away (403, 429): open it in a browser. Exit 1 if a link fails.
 """
-import json, pathlib, sys, urllib.request
+import json, pathlib, sys, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 bad = 0
@@ -18,6 +19,11 @@ for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8")):
         req = urllib.request.Request(s["url"], headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=20) as r:
             state = str(r.status)
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            state = "refused"
+        else:
+            state, bad = f"FAILED ({e.code})", bad + 1
     except Exception as e:
         state, bad = f"FAILED ({e})", bad + 1
     print(f"{state:8} {s['J']}  {s['url']}")
