@@ -46,6 +46,11 @@ Whose child each one is:
 
 Italy, bare ownership and use for life:
 
+- A home bought in someone else's name (v0.4.3) rests on the text of art. 809 Civil Code and art. 1, paragraph 4-bis, D.Lgs. 346/1990. The rulings were read in summaries only: Cass. SU 9282/1992, 17604/2015, 11496/2010, 21569/2026.
+- When the spouse keeps half of the use for life, the app takes half of its value off the gift. This follows Cass. 18211/2020 by analogy: no ruling on half a use was found. For an expert to confirm.
+- Part of the price paid by the deceased: Cass. 10759/2019 counts the matching share of the home, Cass. 16329/2024 (and 2149/2014) does not. Explained, not calculated.
+- The use for life that the deceased paid for the spouse can be a gift to the spouse. Not counted, and said under Limits.
+- Home bought in a child's name in Luxembourg, Germany, Spain, Portugal, England and Ireland: not researched. France: art. 751 CGI explained, not calculated.
 - The table for 2027 (decree of 24 December 2026) was read on a news site. The Finance Department's page did not open. The numbers match the 3.4% rate and two values quoted elsewhere. Read the decree in the Gazzetta when it is there.
 - That the gift counts at its full value rests on Cass. 14747/2016 and 20387/2008, read in a legal magazine. The notaries' study 81-2023/C prefers other solutions in some cases.
 - If the husband or wife also keeps the use after the death, Cass. 18211/2020 counts only the bare ownership for the advance on a share. Not calculated.
@@ -95,6 +100,7 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | The home bought in a child's name, with the use for life kept by the couple, goes into v0.4.3. Decided by giopas. Italy only for now. |
 | 30 Dec 2026 | v0.4.4 is the whole layout and working-method review; tax in a second country moves to v0.4.5. Decided by giopas. |
 | 30 Dec 2026 | "Which law applies?" opens at the top of the form instead of far down the page. Asked for by giopas (a way back to the amounts on the phone), the place chosen by Claude. |
 | 30 Dec 2026 | The app starts in the person's own language and keeps it when a country is chosen. Replaces "choosing a law sets its language". Decided by giopas. |

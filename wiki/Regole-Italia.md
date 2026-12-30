@@ -98,6 +98,7 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 
 ## Che cosa l'app non calcola
 
+- Per una casa comprata a nome di un'altra persona, l'app considera che il defunto abbia pagato tutto il prezzo, o la metà se ha pagato la coppia. Se ne ha pagato solo una parte, i giudici non sono d'accordo se conti la casa o il denaro (Cassazione 10759/2019 e 16329/2024). Anche l'usufrutto pagato per il coniuge può essere una donazione al coniuge: non è contato.
 - Chi è stato adottato da maggiorenne eredita da chi l'ha adottato, ma non dai parenti di quella persona (art. 567 codice civile). Non inserirlo come fratello, nipote di zio o nipote di nonno per adozione.
 - Non calcolati: i trust e l'usufrutto lasciato per testamento su qualcosa di diverso dalla casa.
 - Un ente benefico è contato come esente da imposte. Vale solo per gli enti riconosciuti.
@@ -179,6 +180,11 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Disabilità grave, fino al 31 dicembre 2026 | [D.lgs. 346/1990, art. 7](https://leggeinchiaro.it/articolo-7-imposta-successioni-determinazione-dell-imposta/) | Fonte secondaria |
 | Usufrutto di una casa lasciato per testamento: la scelta | [Codice civile, art. 550](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Testo di legge |
 | La scelta confronta i redditi | [Codice civile, art. 550; Studio Cataldi](https://www.studiocataldi.it/guide_legali/successione/eredita-la-cautela-sociniana.asp) | Fonte secondaria |
+| Casa comprata a nome di un'altra persona: come conta | [Codice civile, art. 809; Cass. 17604/2015 e 13619/2017](https://www.brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iv/art809.html) | Testo di legge |
+| Casa comprata a nome di un'altra persona: come conta | [Cass. SU 9282/1992 e 11496/2010, in Notaionline](https://notaionline.it/guida/donazione-indiretta-immobile/) | Fonte secondaria |
+| Casa comprata a nome di un'altra persona: come conta | [Cass. 16329/2024 e 10759/2019 (prezzo pagato in parte)](https://ildiritto.it/civile/donazione-indiretta-di-immobile/) | Fonte secondaria |
+| Casa comprata a nome di un'altra persona: niente imposta di donazione | [D.lgs. 346/1990, art. 1, comma 4-bis](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-i/art1.html) | Testo di legge |
+| Quando la coppia ha l'usufrutto insieme | [Cass. 21569/2026](https://www.laleggepertutti.it/810167_casa-in-usufrutto-la-quota-si-estingue-alla-morte-di-un-coniuge) | Fonte secondaria |
 | Usufrutto di tutto lasciato al coniuge | [Cass. 28962/2023](https://ildiritto.it/civile/usufrutto-coniuge-legittimario/) | Fonte secondaria |
 | Usufrutto che continua per il coniuge: valore della donazione | [Cass. 18211/2020](https://www.foroeuropeo.it/aree-sezioni/cassazione-massime-materie/1059-divisione/46066-donazione-della-nuda-proprieta-di-un-bene-riserva-di-usufrutto-congiuntivo-cass-n-18211-2020) | Fonte secondaria |
 | Usufrutto al donante e poi a un altro | [Codice civile, art. 796](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) | Testo di legge |

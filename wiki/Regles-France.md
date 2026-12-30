@@ -180,6 +180,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
 | Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |
 | Biens achetés avant ou après le mariage | [Service Public, F835; Code civil, art. 1401 à 1408](https://www.service-public.gouv.fr/particuliers/vosdroits/f835) | Source officielle |
+| Logement dont le défunt avait l'usage : entier dans la succession | [CGI, art. 751; BOI-ENR-DMTG-10-10-40-10](https://bofip.impots.gouv.fr/export/pdf/3869) | Source officielle |
 | Donation de la nue-propriété : comptée en entier | [Code civil, art. 860; Cass. 1re civ., 28.9.2011, 10-20.354](https://www.legavox.fr/blog/maitre-haddad-sabine/donation-avec-reserve-usufruit-8519.pdf) | Source secondaire |
 | Donation de la nue-propriété : impôt | [CGI, art. 669, 751 et 1133](https://gdroit.fr/clausier/successions-et-liberalites/donation-avec-reserve-d-usufruit/) | Source secondaire |
 | Tout au survivant par contrat de mariage | [Notaires; Code civil, art. 1524 et 1527](https://vianney-coudiere.notaires.fr/guides/communaute-universelle-attribution-integrale) | Source secondaire |

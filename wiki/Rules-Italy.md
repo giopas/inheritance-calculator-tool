@@ -98,6 +98,7 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 
 ## What the app leaves out
 
+- For a home bought in someone else's name, the app takes it that the deceased paid the whole price, or half when the couple paid. If only a part was paid, the courts disagree on whether the home or the money counts (Cassazione 10759/2019 and 16329/2024). The use for life paid for the spouse can be a gift to the spouse too: this is not counted.
 - Someone adopted as an adult inherits from the person who adopted them, but not from that person's relatives (art. 567 Civil Code). Do not enter them as a sibling, niece or nephew, or grandchild through adoption.
 - Not calculated: trusts, and a use for life left by will on anything other than the home.
 - A charity is counted as paying no tax. This is true only for recognised bodies.
@@ -179,6 +180,11 @@ The same explanations open in the app with the “?” buttons.
 | Severe disability, until 31 December 2026 | [D.lgs. 346/1990, art. 7](https://leggeinchiaro.it/articolo-7-imposta-successioni-determinazione-dell-imposta/) | Secondary source |
 | Use of a home left by will: the choice | [Codice civile, art. 550](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Legal text |
 | The choice compares income | [Codice civile, art. 550; Studio Cataldi](https://www.studiocataldi.it/guide_legali/successione/eredita-la-cautela-sociniana.asp) | Secondary source |
+| A home bought in someone else's name: how it counts | [Codice civile, art. 809; Cass. 17604/2015 e 13619/2017](https://www.brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iv/art809.html) | Legal text |
+| A home bought in someone else's name: how it counts | [Cass. SU 9282/1992 e 11496/2010, in Notaionline](https://notaionline.it/guida/donazione-indiretta-immobile/) | Secondary source |
+| A home bought in someone else's name: how it counts | [Cass. 16329/2024 e 10759/2019 (prezzo pagato in parte)](https://ildiritto.it/civile/donazione-indiretta-di-immobile/) | Secondary source |
+| A home bought in someone else's name: no gift tax | [D.lgs. 346/1990, art. 1, comma 4-bis](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-i/art1.html) | Legal text |
+| When a couple has the use for life together | [Cass. 21569/2026](https://www.laleggepertutti.it/810167_casa-in-usufrutto-la-quota-si-estingue-alla-morte-di-un-coniuge) | Secondary source |
 | Use of everything left to the spouse | [Cass. 28962/2023](https://ildiritto.it/civile/usufrutto-coniuge-legittimario/) | Secondary source |
 | Use that goes on for the spouse: value of the gift | [Cass. 18211/2020](https://www.foroeuropeo.it/aree-sezioni/cassazione-massime-materie/1059-divisione/46066-donazione-della-nuda-proprieta-di-un-bene-riserva-di-usufrutto-congiuntivo-cass-n-18211-2020) | Secondary source |
 | Use for the giver and then for someone else | [Codice civile, art. 796](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) | Legal text |

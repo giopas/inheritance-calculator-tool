@@ -66,6 +66,19 @@ class Page(unittest.TestCase):
         pg.fill("#mov", "5000"); pg.click("#go"); pg.wait_for_timeout(150); self.assertFalse(seen("#mov")); self.assertFalse(pg.is_visible("#go"))
         pg.click("#goF"); pg.wait_for_timeout(150); self.assertTrue(seen("#mov")); self.assertEqual(pg.evaluate("document.activeElement.id"), "mov"); self.assertTrue(pg.is_visible("#go")); self.assertEqual(self.errors, [])
 
+    def test_the_ready_made_will_in_use_is_highlighted(self):
+        pg = self.open("en"); self.new(pg); pg.select_option("#part", "p3"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "300000"); pg.check("#hasW"); on = lambda: pg.evaluate("[...document.querySelectorAll('#will .pre [aria-pressed=true]')].map(x=>x.dataset.w)")
+        self.assertEqual(on(), ["law"]); pg.click("[data-w=P]"); self.assertEqual(on(), ["P"]); pg.click("header [data-lang=it]"); self.assertEqual(on(), ["P"]); pg.click("[data-w=T]"); self.assertEqual(on(), ["T"])
+        pg.fill("#w-T", "5"); self.assertEqual(on(), []); pg.click("[data-w=law]"); self.assertEqual(on(), ["law"]); pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual(on(), ["law"]); self.assertEqual(self.errors, [])
+
+    def test_a_home_bought_in_the_name_of_a_child(self):
+        pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "400000"); pg.click("#addD"); pg.select_option("#dt0", "F1"); pg.fill("#dv0", "200000")
+        self.assertEqual(pg.locator("#du0").count(), 0); pg.check("#de0"); self.assertTrue(pg.is_checked("#di0")); pg.check("#db0"); self.assertEqual(pg.locator("#da0").count(), 0); pg.select_option("#du0", "h"); pg.fill("#age", "68")
+        self.assertIn("185,000", pg.inner_text("#res")); self.assertIn("no gift tax", pg.inner_text("#tax")); self.assertNotIn("NaN", pg.inner_text("main") + pg.inner_text("#dock")); self.assertIn("not of the money", pg.inner_text("#why"))
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertIn("home bought in this person's name", pg.evaluate("document.getElementById('paper').textContent"))
+        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.is_checked("#de0"), pg.input_value("#du0")), (True, "h")); pg.click("#jFR"); self.assertIn("art. 751 CGI", pg.inner_text("#tax")); self.assertTrue(pg.is_checked("#de0"))
+        self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 390); self.assertEqual(self.errors, [])
+
     def test_private_mode_writes_nothing(self):
         pg = self.open(); pg.click("#pIT"); pg.click("#ppriv"); pg.fill("#home", "777"); pg.click("#p-kids")
         self.assertEqual(pg.evaluate("JSON.stringify(localStorage)"), "{}")
@@ -106,7 +119,7 @@ class Page(unittest.TestCase):
 
     def test_every_example_opens_and_gives_the_data_back(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb button").count()
-        self.assertEqual(n, 15)
+        self.assertEqual(n, 16)
         for law in LAWS:
             pg.click(f"#j{law}")
             for i in range(n):
@@ -332,7 +345,7 @@ class Page(unittest.TestCase):
     def walk(self, lang, part=1):  # in two halves, so that they run side by side
         random.seed(3 + part); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
-        for i in range(15): pg.click(f"#c{i}")
+        for i in range(16): pg.click(f"#c{i}")
         pg.click("#cx")
         for _ in range(100):
             pg.click("#j" + random.choice(LAWS)); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
@@ -342,6 +355,8 @@ class Page(unittest.TestCase):
             if random.random() < .4: pg.click("#hasW")
             if random.random() < .3: pg.click("#addD")
             if pg.locator("#db0").count() and random.random() < .5: pg.click("#db0")
+            if pg.locator("#de0").count() and random.random() < .4: pg.click("#de0")
+            if pg.locator("#du0").count() and random.random() < .7: pg.select_option("#du0", index=random.randrange(3))
             n = pg.locator("[data-w]").count()
             if n and random.random() < .5: pg.locator("[data-w]").nth(random.randrange(n)).click()
             if pg.locator("[data-w=fix]").count() and random.random() < .5: pg.click("[data-w=fix]")

@@ -22,17 +22,26 @@ You can install the app on a phone or a computer. It opens without internet, and
 - **It starts in your language.** The first page uses the language of your browser. If the app does not have it, the time zone of your device suggests one: French in Luxembourg, for example. Otherwise it starts in English. Nothing is asked and nothing is sent.
 - **It stays in your language.** Choosing a country no longer changes the language of the page. If you pick another language, the app remembers it together with your saved families, never in private mode. The legal names stay in the language of the country, next to the plain words.
 
+### New for Italy
+
+- **A home bought in a child's name.** The parents had the use for life (usufrutto), the child the bare ownership (nuda proprietà), and the parent who died had paid the price. Add it under “Gifts already made” and tick the new box. The home is not divided among the heirs, but it counts as a gift already made to that child. The app asks what the spouse still uses for life: nothing, their own half, or all of it.
+- **Example.** A parent leaves €400,000, a spouse aged 68 and two children. A home worth €200,000 was bought in the name of Child 1. If only the parent who died had the use, Child 1 gets nothing more, and the spouse and Child 2 get €200,000 each. If the couple had it together, Child 1 gets €30,000 and the others €185,000 each.
+- **No gift tax on it,** when the purchase already paid registration tax in proportion to the price or VAT.
+- **What we could not settle.** The courts disagree when the parent paid only part of the price. For the other countries the app counts the home as an ordinary gift and says so. In France the tax office can also treat the whole home as part of the estate: the app says it, but does not calculate it.
+- A new example family shows this case.
+
 ### Easier on a phone
 
 - **“Which law applies?” is now at the top of the form.** It opens where you are, with the questions on residence, nationality and the law chosen in a will. Then “Continue with the family and the amounts” takes you on. Before, it was far down the page, with no way back.
 - **“Back to the form”.** When you read the result, this link at the bottom of the screen takes you back to the field you used last.
+- **Ready-made wills.** The button you chose now stays highlighted, until you change something by hand.
 
 ### Good to know
 
 - On an iPhone, iPad or Mac, the installed app does not see the families saved in Safari. Export them first, then open the file in the installed app.
 - In private mode, what you entered is lost when you update. The message says so.
 - The .html file below stays a single file. It never looks for a new version.
-- No result has changed since version 0.4.2.
+- No other result has changed since version 0.4.2.
 - As before every release, a security check looked at the app and found nothing dangerous.
 - Installing was not yet tried on a real iPhone or Android phone. If something does not work, please [tell us](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose).
 - Made with AI, and not checked by an inheritance expert. A first idea, not legal advice, and no guarantee. Comments and corrections are welcome.

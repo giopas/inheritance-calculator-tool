@@ -107,6 +107,14 @@ The parent gave the home to Child 1 at the age of 70 and went on living there. I
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spouse or civil union partner €200,000<br>Child 2 €200,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or registered partner €200,000<br>Child 2 €200,000 | Spouse: use of part of the estate for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse €200,000<br>Child 2 €200,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
 
+## Home bought in a child's name
+
+The parents had the use for life of the home and Child 1 the bare ownership. The parent who died had paid the price. In Italy the home is not divided, but it counts as a gift already made to Child 1, so Child 1 gets less of the rest. The surviving parent, aged 68, keeps half of the use, which lowers the value of the gift a little. There is no gift tax, because the purchase was already taxed. If the deed says the use passes to the survivor, choose “All of it” and see what changes.
+
+| Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spouse or civil union partner €185,000<br>Child 1 €30,000<br>Child 2 €185,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or registered partner €200,000<br>Child 2 €200,000 | Spouse: use of part of the estate for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse €200,000<br>Child 2 €200,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
+
 ## Children of one, of the other and of both
 
 Child 1 is of both, Child 2 only of the person who died, Child 3 only of the surviving spouse. Without a will Child 1 and Child 2 inherit in the same way, and Child 3 gets nothing. Tick “There is a will” to leave them something, or change Child 3 to “Of both” to see what happens if the deceased had adopted them.

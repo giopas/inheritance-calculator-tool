@@ -180,6 +180,7 @@ The same explanations open in the app with the “?” buttons.
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Service Public, F835; Code civil, art. 1401 à 1408](https://www.service-public.gouv.fr/particuliers/vosdroits/f835) | Official source |
+| Home with the use for life kept: whole home in the estate | [CGI, art. 751; BOI-ENR-DMTG-10-10-40-10](https://bofip.impots.gouv.fr/export/pdf/3869) | Official source |
 | Gift of the bare ownership: counted in full | [Code civil, art. 860; Cass. 1re civ., 28.9.2011, 10-20.354](https://www.legavox.fr/blog/maitre-haddad-sabine/donation-avec-reserve-usufruit-8519.pdf) | Secondary source |
 | Gift of the bare ownership: tax | [CGI, art. 669, 751 et 1133](https://gdroit.fr/clausier/successions-et-liberalites/donation-avec-reserve-d-usufruit/) | Secondary source |
 | Everything to the survivor by marriage contract | [Notaires; Code civil, art. 1524 et 1527](https://vianney-coudiere.notaires.fr/guides/communaute-universelle-attribution-integrale) | Secondary source |

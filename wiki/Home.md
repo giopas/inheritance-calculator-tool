@@ -11,7 +11,7 @@ When someone dies, who gets what? The app gives you a first idea in a few minute
 ## Use it
 
 - [[How to use the app|How-to-use-the-app]] ([italiano](Come-usare-l-app), [français](Utiliser-l-application), [Deutsch](App-benutzen), [español](Usar-la-aplicacion), [português](Usar-a-aplicacao))
-- [[Example families|Example-families]]: fifteen families under the eight laws
+- [[Example families|Example-families]]: sixteen families under the eight laws
 - [[Definitions]]: the legal words, explained simply
 
 ## Which country to choose

@@ -6,7 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
-| **v0.4.3** | **On the phone: install the app, use it without internet, get told when a new version is out, and stay in your own language** |
+| **v0.4.3** | **On the phone: install the app, use it without internet, get told when a new version is out, and stay in your own language. Italy: a home bought in a child's name** |
 | **v0.4.2** | **Amounts in other currencies, old ones included, and the spouse's share in France after a gift** |
 | **v0.4.1** | **How each tax is worked out, the law chosen in a will, the value of the use for life from the age, life insurance, single items, and two deaths in a row** |
 | **v0.4.0** | **Germany, Spain with all its regions, and Portugal, in their languages. Homes bought before or after the wedding, separate properties, explanations in the form, and the chart always in sight** |

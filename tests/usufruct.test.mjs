@@ -8,3 +8,13 @@ test('a gift of the bare ownership changes the tax, not the shares',()=>{const g
  const full=run(g({})),bare=run(g({nuda:true,a:70}));assert.deepEqual(bare.c.est,full.c.est);assert.deepEqual(bare.c.R,full.c.R);assert.ok(Math.abs(full.t.td-6000)<1e-6);assert.ok(Math.abs(bare.t.td-3600)<1e-6)});
 test('the tax-free amount is compared with the value of the bare ownership',()=>{const o={kids:1,mov:1,dons:[{to:'F1',val:2e6,mode:'ord',imm:false,nuda:true,a:65}]};assert.ok(run(o).t.td<1e-6);o.dons[0].a=80;assert.ok(Math.abs(run(o).t.td-2e4)<1e-6)});
 test('England and Ireland take no notice of it; Luxembourg and France tax only the bare ownership, and the shares stay the same',()=>{for(const J of['LU','FR','GB','IE']){const d={to:'F1',val:9e5,mode:'ord',imm:true,y:1},a=run({kids:2,mov:5e5,dons:[d]},J),b=run({kids:2,mov:5e5,dons:[{...d,nuda:true,a:80}]},J);assert.deepEqual(a.c.est,b.c.est);if(J==='GB'||J==='IE'){assert.deepEqual(a.t,b.t);assert.deepEqual(a.c.why,b.c.why)}else assert.ok(b.t.td<a.t.td)}});
+
+// a home bought in a child's name: 400,000 left, home worth 200,000, spouse aged 68 (use for life 45%)
+test('a home bought in a child\'s name counts as a gift of the home and pays no gift tax in Italy',()=>{const g=(o,J)=>run({part:'spouse',kids:2,mov:400000,age:68,dons:[{to:'F1',val:200000,mode:'ord',imm:true,y:5,nuda:true,a:60,buy:true,...o}]},J),near=(a,b)=>assert.ok(Math.abs(a-b)<1,a+' '+b);
+ let x=g({});near(x.c.est.F1||0,0);near(x.c.est.C,200000);near(x.c.est.F2,200000);assert.equal(x.t.td,0);
+ x=g({hf:true});near(x.c.est.F1,30000);near(x.c.est.C,185000);near(x.c.est.F2,185000);assert.equal(x.t.td,0); // 200,000 less half of 45%
+ x=g({rev:true});near(x.c.est.F1,60000);near(x.c.est.C,170000);assert.equal(x.t.td,0); // 200,000 less 45%
+ // a normal gift of the same home does pay; half a use counts only for a home bought
+ const n=run({part:'spouse',kids:2,mov:400000,age:68,dons:[{to:'F1',val:200000,mode:'ord',imm:true,y:5,nuda:true,a:60,hf:true}]});assert.ok(n.t.td>0);near(n.c.est.F1||0,0);
+ // the other countries count it as an ordinary gift
+ for(const J of['LU','FR','DE','ES','PT','GB','IE']){const a=g({hf:true},J),b=g({buy:false},J);assert.deepEqual(a.c.est,b.c.est,J);assert.deepEqual(a.t.td,b.t.td,J)}});
