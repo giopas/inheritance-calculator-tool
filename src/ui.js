@@ -46,7 +46,7 @@ const write=l=>{keepLang(l);try{localStorage.setItem(PK,JSON.stringify(l));mem=n
 let okSave=true;
 const save=()=>{if(priv||!cur)return;const l=read(),p=l.find(x=>x.id===cur);if(p){p.s=s;p.t=Date.now();okSave=write(l)}who()};
 const nameOf=()=>read().find(x=>x.id===cur)?.name||'';
-function who(){$('who').textContent=priv?_('Private mode: nothing is saved'):_('Profile')+': '+nameOf()+' · '+_(okSave?'saved in this browser':'could not be saved, use Export')}
+function who(){$('who').textContent=priv?_('Private mode: nothing is saved'):_('Profile')+': '+nameOf()+' · '+_(okSave?'saved in this browser':'could not be saved, use Export');if(!priv){$('kpR').hidden=true;$('kpN').value=''}$('kpB').hidden=$('kpB2').hidden=!priv;$('kpB').setAttribute('aria-expanded',!$('kpR').hidden)}
 // names of the property regimes, and what each one changes in the figures
 const REGN={own:'I enter only the deceased\'s part',IT:{com:'Shared property (comunione dei beni)',sep:'Separate property (separazione dei beni)'},
  LU:{com:'Shared property (communauté légale)',sep:'Separate property (séparation de biens)',uni:'Everything shared (communauté universelle)',all:'Everything shared, and all of it goes to the survivor (attribution intégrale)'},
@@ -472,6 +472,10 @@ $('pnew').onclick=()=>{const n=$('pname').value.trim();if(!country)return warn('
  s={...structuredClone(DEF),...structuredClone(EMPTY),J:country};const a=add(free(n),s);priv=false;cur=a.n.id;okSave=a.ok;$('pname').value='';enter()};
 $('pname').onkeydown=e=>{if(e.key==='Enter')$('pnew').click()};
 $('ppriv').onclick=()=>{if(!country)return warn('Choose the country first.');priv=true;cur=null;s={...structuredClone(DEF),...structuredClone(EMPTY),J:country};enter()};
+// from private mode to a saved profile: only when the person asks, with everything entered so far
+const keep=open=>{$('kpR').hidden=!open;who();if(open){$('kpN').focus();$('kpN').scrollIntoView({block:'center'})}};
+$('kpB').onclick=()=>keep($('kpR').hidden);$('kpB2').onclick=()=>keep(true);$('kpN').onkeydown=e=>{if(e.key==='Enter')$('kpS').click()};
+$('kpS').onclick=()=>{if(!priv)return;const n=$('kpN').value.trim();if(!n)return $('kpN').focus();const a=add(free(n),s);priv=false;cur=a.n.id;okSave=a.ok;$('back').dataset.ok='';$('back').textContent=_('Profiles and country');who();tell($('who').textContent)};
 let ask=null,ren=null;
 function plist(){const l=read().sort((a,b)=>(b.t||0)-(a.t||0));$('plist').innerHTML=l.length?`<h2>${_('Saved profiles')}</h2>`+l.map(p=>{const d=new Date(+p.t||0),i=esc(p.id);return`<div class="pf">${ren===p.id?`<div class="nm"><input type="text" id="rn" maxlength="40" value="${esc(p.name)}" aria-label="${_('New name')}"><button type="button" class="go" data-a="rs" data-id="${i}">${_('Save name')}</button></div>`:`<b>${esc(p.name)}</b> <span class="s">${_(NAME[p.s?.J]||'Italy')} · ${d.toLocaleDateString(LOC[lang])}</span><div class="nm"><button type="button" class="go" data-a="open" data-id="${i}">${_('Open')}</button><button type="button" class="gh" data-a="ren" data-id="${i}">${_('Rename')}</button><button type="button" class="gh" data-a="exp" data-id="${i}">${_('Export')}</button><button type="button" class="gh" data-a="code" data-id="${i}">${_('Copy as a code')}</button><button type="button" class="gh" data-a="del" data-id="${i}">${_(ask===p.id?'Confirm deletion':'Delete')}</button></div>`}</div>`}).join(''):''}
 const show=()=>{ask=ren=null;last=null;$('paper').innerHTML='';$('pout').innerHTML='';$('pcode').value=$('ppw').value=$('pcst').textContent='';$('ppwL').hidden=true;document.querySelectorAll('[data-shout]').forEach(x=>x.innerHTML='');warn('');plist();flag(country||'');document.body.classList.add('starting');scrollTo(0,0)};

@@ -18,8 +18,8 @@ Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en ang
 
 ## 2. Enregistrez la famille, ou non
 
-- Écrivez un nom et cliquez sur “Créer et enregistrer ici”. La famille reste dans ce navigateur, sur cet appareil.
-- Ou cliquez sur “Utiliser le mode privé”. Rien n'est enregistré, et tout disparaît quand vous fermez la page.
+- Cliquez sur “Utiliser le mode privé”. Rien n'est enregistré, et tout disparaît quand vous fermez la page. Si vous voulez finalement garder la famille, cliquez sur “Enregistrer comme profil” en haut ou sous le résultat, et écrivez un nom.
+- Ou écrivez un nom et cliquez sur “Créer et enregistrer ici”. La famille reste dans ce navigateur, sur cet appareil.
 
 ## 3. Décrivez la famille et le patrimoine
 

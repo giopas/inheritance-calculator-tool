@@ -76,7 +76,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Six languages.** The first page starts in the language of your browser. It can be Italian, French, German, Spanish, Portuguese or English, and it stays the same when you choose a country. You can switch at any time. The legal name of a rule stays next to the plain words, so you can look it up.
 - **A form in parts.** Open only what you need. A closed part says in a few words what it holds.
 - **Light or dark.** The page follows your device, or the look you choose. The text follows the size set in your browser.
-- **Saved families.** They stay in your browser. You can move one to another device with a file, or with a code to copy and paste. You can lock the code with a password. In private mode nothing is saved.
+- **Saved families.** They stay in your browser. You can move one to another device with a file, or with a code to copy and paste. You can lock the code with a password. In private mode nothing is saved, unless you then press “Save as a profile”.
 - **Sources.** Each rule names its source and says whether it has been fully checked. The printed copy lists only those of the country you chose.
 - **What we could not find is said.** Where a rule or a rate is missing, the app writes "not calculated: information missing" and does not guess.
 - **Share the app.** A button sends the link and a short description in your language, and nothing you entered.

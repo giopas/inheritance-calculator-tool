@@ -16,8 +16,8 @@ There are exceptions: see [[Which law applies|Which-law-applies]]. The page keep
 
 ## 2. Save your family, or not
 
-- Write a name and press “Create and save here”. The family stays in this browser, on this device.
-- Or press “Use private mode”. Nothing is saved, and everything disappears when you close the page.
+- Press “Use private mode”. Nothing is saved, and everything disappears when you close the page. If you want to keep the family after all, press “Save as a profile” at the top or under the result, and write a name.
+- Or write a name and press “Create and save here”. The family stays in this browser, on this device.
 
 ## 3. Describe the family and the estate
 

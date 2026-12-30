@@ -140,6 +140,16 @@ class Page(unittest.TestCase):
         pg = self.open(); pg.click("#pIT"); pg.click("#ppriv"); pg.fill("#home", "777"); pg.click("#p-kids")
         self.assertEqual(pg.evaluate("JSON.stringify(localStorage)"), "{}")
 
+    def test_a_private_family_can_be_saved(self):
+        pg = self.open("en"); self.assertLess(pg.locator("#ppriv").bounding_box()["y"], pg.locator("#pname").bounding_box()["y"]); pg.click("#pIT"); pg.click("#ppriv"); pg.fill("#home", "777"); pg.click("#p-kids")
+        pg.click("#kpB"); pg.click("#kpS"); empty = lambda: pg.evaluate("JSON.stringify(localStorage)"); self.assertEqual(empty(), "{}")
+        pg.click("#kpB"); self.assertFalse(pg.is_visible("#kpR")); pg.click("#kpB2"); self.assertTrue(pg.is_visible("#kpN")); self.assertEqual(empty(), "{}")
+        pg.fill("#kpN", "Kept"); pg.keyboard.press("Enter"); self.assertIn("Kept", pg.inner_text("#who")); self.assertIn("saved in this browser", pg.inner_text("#who")); [self.assertFalse(pg.is_visible(x)) for x in ("#kpB", "#kpB2", "#kpR")]
+        # what is entered from now on is saved too, and leaving asks for nothing
+        pg.fill("#mov", "888"); pg.click("#back"); self.assertEqual(pg.locator(".pf").count(), 1); self.again(pg); self.assertEqual((pg.input_value("#home"), pg.input_value("#mov")), ("777", "888")); self.assertFalse(pg.is_visible("#kpB"))
+        # the next private family starts empty and stays out
+        pg.click("#back"); pg.click("#ppriv"); self.assertEqual(pg.input_value("#home"), ""); self.assertTrue(pg.is_visible("#kpB")); self.assertEqual(self.errors, [])
+
     def test_export_import(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "5000"); pg.click("#back")
         with pg.expect_download() as d: pg.click("#plist [data-a=exp]")
@@ -540,7 +550,7 @@ class Page(unittest.TestCase):
             for c in ("", *LAWS):
                 pg.select_option("#sc", c)
                 if c: pg.set_checked(f"#n{c}", True); pg.set_checked(f"#n{c}", False)
-        pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy"); pg.click("#copy")
+        pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy")
         pg.click("#back"); pg.click("[data-a=ren]"); pg.click("[data-a=rs]"); pg.click("[data-a=del]")
         pg.click("#ppriv"); pg.select_option("#langB", lang); pg.click("#back"); pg.click("#back")
         self.assertEqual(pg.evaluate("[...__miss]"), []); self.assertEqual(self.errors, [])

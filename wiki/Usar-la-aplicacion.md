@@ -18,8 +18,8 @@ Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La 
 
 ## 2. Guarda la familia, o no
 
-- Escribe un nombre y pulsa “Crear y guardar aquí”. La familia se queda en este navegador, en este dispositivo.
-- O pulsa “Usar el modo privado”. No se guarda nada, y todo desaparece al cerrar la página.
+- Pulsa “Usar el modo privado”. No se guarda nada, y todo desaparece al cerrar la página. Si después quieres conservar la familia, pulsa “Guardar como perfil” arriba o debajo del resultado y escribe un nombre.
+- O escribe un nombre y pulsa “Crear y guardar aquí”. La familia se queda en este navegador, en este dispositivo.
 
 ## 3. Describe la familia y la herencia
 

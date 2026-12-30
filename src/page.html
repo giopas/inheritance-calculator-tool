@@ -34,7 +34,7 @@ body{overflow-wrap:break-word}body.starting{padding:0}body.starting>:not(#start)
 .menus{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin-bottom:20px}.menus label{display:grid;gap:4px;font-size:0.875rem;flex:0 1 200px}.menus label>span{display:flex;gap:6px;align-items:center}.menus svg{flex:none}
 @media(max-width:640px){.menus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}header.band{padding-top:14px}.who{margin-bottom:8px!important}}
 #warn{color:var(--hot);font-weight:600;min-height:1.5em}#start textarea{width:100%;height:110px;border-radius:8px;padding:10px;font-size:1rem;background:var(--bg);color:inherit;border:1px solid var(--edge)}
-.ico{display:block;flex:none;width:44px;height:44px;border-radius:10px;background:url(data:image/png;base64,/*ICON*/) center/cover}#ppwL[hidden]{display:none!important}.shr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:14px 0}.shr p{flex:1 1 220px;margin:0}.shr a.gh{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.who{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-bottom:18px;font-size:0.9375rem}.who span{overflow-wrap:anywhere}
+.ico{display:block;flex:none;width:44px;height:44px;border-radius:10px;background:url(data:image/png;base64,/*ICON*/) center/cover}#ppwL[hidden]{display:none!important}.shr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:14px 0}.shr p{flex:1 1 220px;margin:0}.shr a.gh{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.who{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-bottom:18px;font-size:0.9375rem}.who span{overflow-wrap:anywhere}#kpR{margin-bottom:18px;font-size:0.9375rem}#kpR p{margin:8px 0 0}#kpR[hidden],#kpB[hidden],#kpB2[hidden]{display:none!important}
 </style>
 <section id="start"><div>
  <div class="menus"><label><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-6 6-6 13 0 19M12 2.5c6 6 6 13 0 19"/></svg> Change language</span><select id="langA" data-langs><option data-raw value="it" lang="it">Italiano</option><option data-raw value="en" lang="en">English</option><option data-raw value="fr" lang="fr">Français</option><option data-raw value="de" lang="de">Deutsch</option><option data-raw value="es" lang="es">Español</option><option data-raw value="pt" lang="pt">Português</option></select></label><label><span>Look</span><select id="lookA" data-looks><option value="">Automatic</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div>
@@ -42,11 +42,12 @@ body{overflow-wrap:break-word}body.starting{padding:0}body.starting>:not(#start)
  <h2>Which country's law do you want to use?</h2>
  <div class="pay" role="group" aria-label="Country"><button type="button" id="pIT" aria-pressed="false">Italy</button><button type="button" id="pLU" aria-pressed="false">Luxembourg</button><button type="button" id="pFR" aria-pressed="false">France</button><button type="button" id="pDE" aria-pressed="false">Germany</button><button type="button" id="pES" aria-pressed="false">Spain</button><button type="button" id="pPT" aria-pressed="false">Portugal</button><button type="button" id="pGB" aria-pressed="false">England and Wales</button><button type="button" id="pIE" aria-pressed="false">Ireland</button></div>
  <p class="s">Choose the country where the deceased had their habitual residence, that is where they normally lived. It is not the country where they died, if that is different, nor the one of the heirs, of the nationality or of the assets. For Spain, you choose the region on the next page. You can change the country at any time.</p>
- <h2>New profile</h2>
- <div class="nm"><input type="text" id="pname" maxlength="40" placeholder="Profile name" aria-label="Profile name" autocomplete="off"><button type="button" class="go" id="pnew">Create and save here</button></div>
+ <h2>Start</h2>
+ <button type="button" class="go" id="ppriv">Use private mode</button>
+ <p class="s">In private mode your data is not saved: it disappears when you close the page. If you change your mind, you can save it as a profile before you leave.</p>
+ <h2>Or save from the start</h2>
+ <div class="nm"><input type="text" id="pname" maxlength="40" placeholder="Profile name" aria-label="Profile name" autocomplete="off"><button type="button" class="gh" id="pnew">Create and save here</button></div>
  <p class="s">Your data stays in this browser, on this device. It is not sent to anyone.</p>
- <button type="button" class="gh" id="ppriv">Use private mode</button>
- <p class="s">In private mode your data is not saved: it disappears when you close the page.</p>
  <p class="s">Made with AI. It gives a rough idea, not legal advice.</p>
  <p class="s"><span data-ver data-raw></span> <a class="gh-link" data-path="/releases" hidden href="#">What is new</a></p>
  <p id="warn" role="status"></p>
@@ -84,7 +85,8 @@ header select{background:#ffffff14;border-color:#ffffffa0;color:#fff}header opti
 #keyN{font-size:.875rem;color:#f0d3e4;margin:12px 0 0}#keyN:empty{display:none}.key b{display:block;font:400 clamp(1.1875rem,3.4vw,2.125rem)/1.1 "Young Serif",serif}.key span{font-size:0.875rem;color:#f0d3e4}
 </style>
 <header class="band"><div class="in">
- <div class="who"><span id="who"></span></div>
+ <div class="who"><span id="who"></span><button type="button" class="gh" id="kpB" aria-expanded="false" aria-controls="kpR" hidden>Save as a profile</button></div>
+ <div id="kpR" hidden><div class="nm"><input type="text" id="kpN" maxlength="40" placeholder="Profile name" aria-label="Profile name" autocomplete="off"><button type="button" class="gh" id="kpS">Save here</button></div><p>Everything you entered is then saved in this browser, on this device. Anyone who uses this browser can open it.</p></div>
  <div class="menus"><label><span>Country</span><select id="law"><option value="IT">Italy</option><option value="LU">Luxembourg</option><option value="FR">France</option><option value="DE">Germany</option><option value="ES">Spain</option><option value="PT">Portugal</option><option value="GB">England and Wales</option><option value="IE">Ireland</option></select></label><label><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-6 6-6 13 0 19M12 2.5c6 6 6 13 0 19"/></svg> Change language</span><select id="langB" data-langs><option data-raw value="it" lang="it">Italiano</option><option data-raw value="en" lang="en">English</option><option data-raw value="fr" lang="fr">Français</option><option data-raw value="de" lang="de">Deutsch</option><option data-raw value="es" lang="es">Español</option><option data-raw value="pt" lang="pt">Português</option></select></label><label><span>Look</span><select id="lookB" data-looks><option value="">Automatic</option><option value="light">Light</option><option value="dark">Dark</option></select></label><button type="button" class="gh" id="back">Profiles and country</button></div>
  <h1>Who inherits, and how much</h1>
  <svg id="tree" role="img" aria-label="Family tree with shares"></svg>
@@ -185,7 +187,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
  <div id="res"></div>
  <h3 style="margin-top:26px">Estimated taxes</h3><div id="tax"></div><div id="second"></div>
  <h3 style="margin-top:26px">Why this result</h3><ol id="why"></ol>
- <button type="button" class="btn" id="print">Print or save as PDF</button>
+ <button type="button" class="btn" id="print">Print or save as PDF</button> <button type="button" class="btn" id="kpB2" hidden>Save as a profile</button>
  <p class="s">A clean copy to take to a notary: what you entered, the result, the taxes, the rules and their sources. It holds your figures and the names you typed, so think about who you give it to.</p>
 </section>
 </div></main>

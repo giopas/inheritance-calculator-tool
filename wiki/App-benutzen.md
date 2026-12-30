@@ -18,8 +18,8 @@ Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch)
 
 ## 2. Die Familie speichern oder nicht
 
-- Schreiben Sie einen Namen und drücken Sie “Hier anlegen und speichern”. Die Familie bleibt in diesem Browser, auf diesem Gerät.
-- Oder drücken Sie “Privaten Modus nutzen”. Nichts wird gespeichert, und alles verschwindet, wenn Sie die Seite schließen.
+- Drücken Sie “Privaten Modus nutzen”. Nichts wird gespeichert, und alles verschwindet, wenn Sie die Seite schließen. Möchten Sie die Familie doch behalten, drücken Sie oben oder unter dem Ergebnis “Als Profil speichern” und geben Sie einen Namen ein.
+- Oder schreiben Sie einen Namen und drücken Sie “Hier anlegen und speichern”. Die Familie bleibt in diesem Browser, auf diesem Gerät.
 
 ## 3. Familie und Nachlass beschreiben
 

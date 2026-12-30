@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [0.4.5] — 2026-12-30 — A home in another country
 
-Say where each home or piece of land is, and the app shows the tax there and what the country of residence takes off for it. You can also give names to people and homes, share the app with a button, and move a family with a code. The printed copy now has page numbers.
+Say where each home or piece of land is, and the app shows the tax there and what the country of residence takes off for it. You can also give names to people and homes, share the app with a button, and move a family with a code. Private mode comes first, and the printed copy has page numbers.
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -32,6 +32,11 @@ Say where each home or piece of land is, and the app shows the tax there and wha
 - **A family as a code.** “Copy as a code” gives you a text to paste in the app on another device. It holds the whole family, like the exported file.
 - **With a password.** You can leave it empty, but we recommend one. The code then opens only with that password. The app does not keep it: if it is forgotten, no one can open the code. Without a password, anyone who has the code can read it.
 
+### Private mode first
+
+- **Private mode is now the first choice** on the first page. Nothing is saved, as before.
+- **Save as a profile.** If you started in private mode and want to keep the family, press this button at the top or under the result, and write a name. Until you do, nothing is saved.
+
 ### Changed
 
 - The button “Copy summary” is gone. A result leaves the app only when you choose it, as a PDF or as a family with a password, so that it does not end up in a message by mistake.
@@ -40,7 +45,7 @@ Say where each home or piece of land is, and the app shows the tax there and wha
 
 ### Is it safe?
 
-The security check passed. The page still contacts no other site. Two links can open another app, WhatsApp or your mail, and only when you press them. We tried damaged codes, foreign texts and a code made to fill the memory: the app refuses them all. The password is not weaker than what you choose: a short one can be guessed.
+The security check passed. The page still contacts no other site. Two links can open another app, WhatsApp or your mail, and only when you press them. We tried damaged codes, foreign texts and a code made to fill the memory: the app refuses them all. A password protects only as well as you choose it: a short one can be guessed.
 
 ### Good to know
 

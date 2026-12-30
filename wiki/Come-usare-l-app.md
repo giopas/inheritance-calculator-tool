@@ -18,8 +18,8 @@ Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in 
 
 ## 2. Salva la famiglia, oppure no
 
-- Scrivi un nome e premi “Crea e salva qui”. La famiglia resta in questo browser, su questo dispositivo.
-- Oppure premi “Usa in modalità privata”. Niente viene salvato, e tutto sparisce quando chiudi la pagina.
+- Premi “Usa in modalità privata”. Niente viene salvato, e tutto sparisce quando chiudi la pagina. Se poi vuoi tenere la famiglia, premi “Salva come profilo” in alto o sotto il risultato e scrivi un nome.
+- Oppure scrivi un nome e premi “Crea e salva qui”. La famiglia resta in questo browser, su questo dispositivo.
 
 ## 3. Descrivi la famiglia e il patrimonio
 
