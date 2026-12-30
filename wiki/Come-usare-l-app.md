@@ -45,7 +45,17 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo:
 Più in basso trovi “La stessa famiglia sotto quattro leggi” e “Quale legge si
 applica?”.
 
-## 5. Sposta una famiglia su un altro dispositivo
+## 5. Stampa il risultato o salvalo in PDF
+
+Premi “Stampa o salva in PDF” sotto il risultato. Ottieni una copia pulita da
+portare al notaio: ciò che hai inserito, il risultato, le imposte, le regole e
+le fonti.
+
+Per avere un file al posto della carta, scegli il salvataggio in PDF nella
+finestra di stampa. La copia non riporta il nome del profilo, ma contiene le
+tue cifre.
+
+## 6. Sposta una famiglia su un altro dispositivo
 
 1. Premi “Profili e Paese”.
 2. Premi “Esporta” accanto alla famiglia. Ottieni un file.

@@ -44,7 +44,17 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire 
 Plus bas, vous trouvez “La même famille sous quatre lois” et “Quelle loi
 s'applique ?”.
 
-## 5. Passez une famille sur un autre appareil
+## 5. Imprimez le résultat ou enregistrez-le en PDF
+
+Cliquez sur “Imprimer ou enregistrer en PDF” sous le résultat. Vous obtenez une
+copie claire à apporter au notaire : ce que vous avez saisi, le résultat, les
+impôts, les règles et leurs sources.
+
+Pour avoir un fichier au lieu du papier, choisissez l'enregistrement en PDF dans
+la fenêtre d'impression. La copie ne montre pas le nom du profil, mais elle
+contient vos chiffres.
+
+## 6. Passez une famille sur un autre appareil
 
 1. Cliquez sur “Profils et pays”.
 2. Cliquez sur “Exporter” à côté de la famille. Vous obtenez un fichier.

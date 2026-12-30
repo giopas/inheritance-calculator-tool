@@ -115,6 +115,19 @@ class Page(unittest.TestCase):
         pg = self.open(); self.new(pg, "SecretName"); pg.fill("#rmsg", "test"); pg.click("#rinc")
         self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
 
+    def test_the_paper_copy_holds_the_case_and_nothing_else(self):
+        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£")):
+            pg = self.open(); self.new(pg, "SecretName", law); pg.click("#c10")
+            pg.evaluate("window.print=()=>{window.printed=true}"); pg.click("#print")
+            self.assertTrue(pg.evaluate("window.printed")); self.assertFalse(pg.is_visible("#paper"))
+            pg.emulate_media(media="print"); self.assertTrue(pg.is_visible("#paper")); self.assertFalse(pg.is_visible("#f"))
+            t = pg.inner_text("#paper")
+            for x in (name, "100%", sign, "https://giopas.github.io/inheritance-calculator-tool/"): self.assertIn(x, t)
+            self.assertNotIn("SecretName", t); self.assertNotIn("undefined", t); self.assertNotIn("NaN", t)
+            self.assertEqual(pg.locator("#paper ol li").count(), pg.locator("#why li").count())
+            pg.emulate_media(media="screen"); pg.click("#back"); self.assertEqual(pg.inner_html("#paper"), "")
+            self.assertEqual((self.errors, self.net), ([], []))
+
     def walk(self, lang):
         random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
@@ -130,6 +143,7 @@ class Page(unittest.TestCase):
             if n and random.random() < .5: pg.locator("[data-w]").nth(random.randrange(n)).click()
             if pg.is_visible("#opt"): pg.select_option("#opt", index=random.randrange(2))
             if random.random() < .3: pg.fill("#home", random.choice(["0", "300000"]))
+            if random.random() < .3: pg.evaluate("dispatchEvent(new Event('beforeprint'))")
             for x in ("#act", "#mix", "#tnrb", "#wusu"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
         for law in ("IT", "LU", "FR", "GB"):

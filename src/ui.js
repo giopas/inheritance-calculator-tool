@@ -112,7 +112,7 @@ const CASES=[
  ['Two properties, two children','One home each, and the cash makes up the difference. No property is shared, so each child can sell without asking the other.',{part:'none',kids:2,home:300000,imm:200000,mov:100000,hasW:true,aH:'F1',aI:'F2',will:{F2:100}}]
 ].map(([t,n,s])=>({t,n,s}));
 function cases(){$('cb').innerHTML=CASES.map((c,i)=>`<button type="button" id="c${i}" data-c="${i}" aria-pressed="${s.ex===i}">${_(c.t)}</button>`).join('');$('cn').innerHTML=s.ex>=0&&CASES[s.ex]?`<div class="msg">${_(CASES[s.ex].n)}</div>${s.prev?`<button type="button" class="btn" id="cx" data-c="-1">${_('Back to my data')}</button>`:''}`:''}
-let txt='';
+let txt='',last=null;
 function out(){const J=s.J,c=calc(s,J),nl=Object.keys(c.les).length,A=s.act&&nl?c.fin:c.est,t=tax(s,J,c,A),cutTo={};
  if(s.act)c.dons.forEach((d,i)=>cutTo[d.to]=(cutTo[d.to]||0)+c.cut[i]);
  for(const j of LAWS)$('j'+j).setAttribute('aria-pressed',J===j);
@@ -128,7 +128,7 @@ function out(){const J=s.J,c=calc(s,J),nl=Object.keys(c.les).length,A=s.act&&nl?
  $('res').innerHTML=(list.map(p=>{const e=A[p.id]||0,d=(dn[p.id]||0)-(cutTo[p.id]||0),r=c.R[p.id];return`<div class="p"><div class="h"><b>${_(p.label)}</b><b>${eur(e)}</b></div><div class="bar"><i style="width:${e/mx*100}%"></i><i class="d" style="left:${e/mx*100}%;width:${d/mx*100}%"></i>${r?`<u style="left:calc(${r/mx*100}% - 2px)"></u>`:''}</div><small>${c.net?_('{0} of the estate',pct(e/c.net)):''}${d>.5?' · '+_('{0} already given',eur(d)):''}${r?' · '+_('protected share {0}',eur(r))+' ('+frac(c.rf[p.id])+')':' · '+_('no protected share')}</small></div>`}).join('')||(c.net?`<p>${_('No heir entered: the estate goes to the State.')}</p>`:''))+c.rights.map(r=>`<div class="msg">${typeof r==='string'?_(r):`${_(r.t)} ${eur(r.v)}${_('. As long as the spouse lives, the others own it but cannot use it.')} ${r.x?_(r.x):''}`}</div>`).join('');
  const rows=[...Object.keys(t.heir).map(i=>[_('Inheritance')+': '+_(c.by[i].label),t.heir[i]]),...(J==='IT'&&t.imm?[[_('Taxes on passing on property (ipotecaria e catastale)'),t.imm]]:[]),...Object.keys(t.don).map(i=>[_('Gifts')+': '+_(c.by[i].label),t.don[i]])];
  const sum=t.th+t.td+t.imm;$('tax').innerHTML=rows.map(r=>`<div class="tot"><span>${r[0]}</span><b>${eur(r[1])}</b></div>`).join('')+`<div class="tot"><b>${_('Total')}</b><b>${eur(sum)}</b></div>`+(J==='GB'&&sum?`<small>${_('The estate normally pays the tax before it is divided. Here it is split among those who are not exempt.')}</small>`:'')+(J==='LU'&&c.dons.length?`<small>${_('Gift tax applies to gifts registered in Luxembourg.')}</small>`:'');
- $('why').innerHTML=c.why.map(x=>`<li>${_(x)}${law(x,J)}</li>`).join('');
+ $('why').innerHTML=c.why.map(x=>`<li>${_(x)}${law(x,J)}</li>`).join('');last={c,A,list,dn,cutTo,nm};
  $('cmp').innerHTML=LAWS.map(j=>{const S={...s,part:j==='IT'&&s.part==='coh'?'p3':s.part},k=calc({...S,hasW:false,dons:[]},j),g=[['Spouse',['spouse']],['Children',['child','gchild']],['Parents or grandparents',['parent','grand']],['Siblings',['sib','half','nephew']],['Relatives',['rel']]].map(([l,ks])=>[l,k.P.filter(p=>ks.includes(p.kind)).reduce((a,p)=>a+(k.sh[p.id]||0),0),k.P.filter(p=>ks.includes(p.kind)).reduce((a,p)=>a+(k.rf[p.id]||0),0)]);
   const seg=(a,q)=>`<div class="seg">${a.filter(x=>x[1]>1e-6).map(x=>`<i class="${x[2]?'q':''}" style="flex:${x[1]}">${_(x[0])}<br>${frac(x[1])}</i>`).join('')}</div>`;
   return`<div><h3>${_(NAME[j])}</h3><p class="s" style="margin-bottom:0">${_('Shares set by law')}</p>${seg(g.some(x=>x[1]>0)?g.map(x=>[x[0],x[1]]):[['State',1]])}<p class="s" style="margin-bottom:0">${_('Protected and free shares')}</p>${seg([...g.map(x=>[x[0],x[2]]),['Free share',k.dispF,1]])}${s.part==='spouse'&&k.n&&s.opt!=='part'&&(j==='LU'||j==='FR'&&!s.mix)?`<small>${_(j==='LU'?'The spouse can use the shared home for life.':'The spouse can use the whole estate for life.')}</small>`:''}</div>`}).join('');
@@ -136,6 +136,26 @@ function out(){const J=s.J,c=calc(s,J),nl=Object.keys(c.les).length,A=s.act&&nl?
  $('lim').innerHTML=LIM[J].map(x=>`<li>${_(x)}</li>`).join('');
  $('dk').textContent=(nl?_('Protected share not respected')+' · ':'')+_('Free share')+' '+eur(c.disp)+' · '+_('Taxes')+' '+eur(sum);
  txt=[_({IT:'Simulation, Italian law',LU:'Simulation, Luxembourg law',FR:'Simulation, French law',GB:'Simulation, English law'}[J]),_('Estate after debts')+': '+eur(c.net),_('Free to leave')+': '+eur(c.disp)+' ('+frac(c.dispF)+')',...list.map(p=>_(p.label)+': '+eur(A[p.id]||0)+(c.R[p.id]?' ('+_('protected share {0}',eur(c.R[p.id]))+')':'')),_('Estimated taxes')+': '+eur(sum)].join('\n');save()}
+// The paper copy: filled only when the page is printed, from what is on the screen
+const textOf=l=>[...l.childNodes].filter(n=>n.nodeType===3).map(n=>n.data).join('').trim()||l.textContent.trim();
+const entered=f=>[...f.querySelectorAll('.r,.ck')].filter(x=>x.offsetParent&&!x.closest('.don')).map(x=>{const i=x.querySelector('input,select,output');if(!i)return'';
+ if(i.type==='checkbox')return i.checked?esc(textOf(x)):'';const l=esc(textOf(x.querySelector('label,span')));
+ if(i.tagName==='OUTPUT')return+i.textContent?l+': '+i.textContent:'';if(i.tagName==='SELECT')return i.value||i.id==='part'?l+': '+esc(i.options[i.selectedIndex]?.text||''):'';
+ return i.dataset.p?s.will[i.dataset.p]?l+': '+pct(s.will[i.dataset.p]/100):'':s[i.id]?l+': '+(i.id==='age'?s.age:eur(s[i.id])):''}).filter(Boolean);
+function paper(){const{c,A,list,dn,cutTo,nm}=last,J=s.J,li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,given=Object.keys(dn).length>0;
+ const[,fam,est,,will]=document.querySelectorAll('#f>fieldset');
+ const gifts=s.dons.filter(d=>d.val>0&&c.by[d.to]).map((d,i)=>{const m=$('dm'+s.dons.indexOf(d));return[_(c.by[d.to].label)+': '+eur(d.val),m?esc(m.options[m.selectedIndex].text):'',d.imm?_('real estate'):'',J==='FR'||J==='GB'?_('{0} full years before death',d.y||0):''].filter(Boolean).join(' · ')});
+ const part=(t,a)=>a.length?`<h2>${_(t)}</h2>${li(a)}`:'';
+ $('paper').innerHTML=`<h1>${_('Who inherits, and how much')}</h1><p><b>${txt.split('\n')[0]}</b> · ${new Date().toLocaleDateString(LOC[lang],{day:'numeric',month:'long',year:'numeric'})}</p>
+ <div class="note"><b>${_('Made with AI. It gives a rough idea, not legal advice.')}</b> ${_('A result may be wrong, incomplete or out of date. No lawyer or notary has checked the rules. Before you act, ask a notary or a lawyer.')}</div>
+ ${part('The family',entered(fam))}${part('The estate',entered(est))}${part('Gifts already made',gifts)}${s.hasW?part('The will',entered(will)):''}
+ <h2>${esc($('rT').textContent)}</h2>${$('alerts').innerHTML}<p>${_('Estate after debts')}: <b>${eur(c.net)}</b> · ${nm}: <b>${eur(c.M-c.disp)}</b> · ${_('Free to leave')}: <b>${eur(c.disp)}</b></p>
+ ${list.length?`<table><thead><tr><th>${_('Person')}</th><th class="n">${_('Receives')}</th><th class="n">${_('Part of the estate')}</th>${given?`<th class="n">${_('Already given')}</th>`:''}<th class="n">${_('Protected share')}</th></tr></thead><tbody>${list.map(p=>`<tr><td>${_(p.label)}</td><td class="n"><b>${eur(A[p.id]||0)}</b></td><td class="n">${c.net?pct((A[p.id]||0)/c.net):'–'}</td>${given?`<td class="n">${dn[p.id]?eur(dn[p.id]-(cutTo[p.id]||0)):'–'}</td>`:''}<td class="n">${c.R[p.id]?eur(c.R[p.id]):'–'}</td></tr>`).join('')}</tbody></table>`:''}${[...$('res').querySelectorAll('.msg,p')].map(x=>x.outerHTML).join('')}
+ <h2>${_('Estimated taxes')}</h2>${$('tax').innerHTML}
+ <h2>${_('Why this result')}</h2><ol>${c.why.map(x=>`<li>${_(x)}</li>`).join('')}</ol>
+ <h2>${_('Limits')}</h2>${li(LIM[J].map(x=>_(x)))}
+ <h2>${_('Sources and verification status')}</h2>${li(SOURCES.filter(x=>x.J===J||x.J==='*').map(x=>`${_(x.t)}: ${esc(x.ref)} (${_(KIND[x.k])})${x.url?`<br><span class="url">${esc(x.url)}</span>`:''}`))}
+ <p class="s">${$('srcd').textContent} ${esc(APP)}</p>`}
 const LEXT={IT:'Italian law applies',LU:'Luxembourg law applies',FR:'French law applies',GB:'English law applies'};
 const FISC={LU:'A person resident in Luxembourg is taxed there on everything except property abroad. Italy, France and the United Kingdom still tax the assets located there.',IT:'A person resident in Italy is taxed in Italy on assets everywhere. The other countries still tax at least the property located there.',FR:'A person resident in France is taxed there on assets everywhere, unless a treaty says otherwise. France also taxes assets located there, and heirs who lived in France for at least 6 of the last 10 years.',GB:'The United Kingdom taxes assets everywhere if the deceased was resident there for at least 10 of the last 20 years; otherwise only assets located there.'};
 function lex(){const r=$('resi').value,nat=LAWS.filter(j=>$('n'+j).checked),x=$('sc').value,ok=x&&nat.includes(x),l=ok?x:r,gb=r==='GB';
@@ -163,6 +183,8 @@ $('f').addEventListener('input',e=>{const x=e.target,q=x.dataset;
  else if(x.tagName==='SELECT'){s[x.id]=x.value;return all()}
  else if(x.id)s[x.id]=num(x.value);out()});
 $('f').addEventListener('focusout',e=>{const x=e.target;if(x.inputMode==='numeric'&&x.id!=='age'){const n=num(x.value);x.value=n?n.toLocaleString(LOC[lang]):''}});
+addEventListener('beforeprint',()=>{if(last&&!document.body.classList.contains('starting'))paper()});
+$('print').onclick=()=>{paper();print()};
 $('act').onchange=()=>{s.act=$('act').checked;out()};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('copy').textContent=_('Copied')}catch{$('copy').textContent=_('Copy failed')}setTimeout(()=>$('copy').textContent=_('Copy summary'),1800)};
 for(const i of['resi','sc',...LAWS.map(j=>'n'+j)])$(i).onchange=lex;
@@ -179,7 +201,7 @@ $('pname').onkeydown=e=>{if(e.key==='Enter')$('pnew').click()};
 $('ppriv').onclick=()=>{if(!country)return warn('Choose the country first.');priv=true;cur=null;s={...structuredClone(DEF),...structuredClone(EMPTY),J:country};enter()};
 let ask=null,ren=null;
 function plist(){const l=read().sort((a,b)=>(b.t||0)-(a.t||0));$('plist').innerHTML=l.length?`<h2>${_('Saved profiles')}</h2>`+l.map(p=>{const d=new Date(+p.t||0),i=esc(p.id);return`<div class="pf">${ren===p.id?`<div class="nm"><input type="text" id="rn" maxlength="40" value="${esc(p.name)}" aria-label="${_('New name')}"><button type="button" class="go" data-a="rs" data-id="${i}">${_('Save name')}</button></div>`:`<b>${esc(p.name)}</b> <span class="s">${_(NAME[p.s?.J]||'Italy')} · ${d.toLocaleDateString(LOC[lang])}</span><div class="nm"><button type="button" class="go" data-a="open" data-id="${i}">${_('Open')}</button><button type="button" class="gh" data-a="ren" data-id="${i}">${_('Rename')}</button><button type="button" class="gh" data-a="exp" data-id="${i}">${_('Export')}</button><button type="button" class="gh" data-a="del" data-id="${i}">${_(ask===p.id?'Confirm deletion':'Delete')}</button></div>`}</div>`}).join(''):''}
-const show=()=>{ask=ren=null;$('pout').innerHTML='';warn('');plist();flag(country||'');document.body.classList.add('starting');scrollTo(0,0)};
+const show=()=>{ask=ren=null;last=null;$('paper').innerHTML='';$('pout').innerHTML='';warn('');plist();flag(country||'');document.body.classList.add('starting');scrollTo(0,0)};
 $('back').onclick=()=>{if(priv&&$('back').dataset.ok!=='1'){$('back').dataset.ok='1';$('back').textContent=_('Leave and erase data');setTimeout(()=>{$('back').dataset.ok='';$('back').textContent=_('Profiles and country')},4000);return}
  $('back').dataset.ok='';$('back').textContent=_('Profiles and country');save();country=s.J;if(priv){priv=false;s=structuredClone(DEF)}cur=null;show()};
 const dl=(async()=>window.claude?.use?await window.claude.use('downloads'):null)().catch(()=>null);

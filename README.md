@@ -15,7 +15,8 @@ made in the past, and the will if there is one. The app shows:
   anyone;
 - whether a will or a gift leaves someone with too little;
 - roughly how much tax each person would pay;
-- the rule behind each result.
+- the rule behind each result;
+- a clean copy to print, or to save as a PDF, for the notary.
 
 ## Please read this first
 

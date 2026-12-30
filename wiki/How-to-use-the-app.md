@@ -41,7 +41,15 @@ Start from one of the “Example cases” and change it, or fill in the form:
 Lower on the page you can compare “The same family under four laws” and see
 “Which law applies?”.
 
-## 5. Move a family to another device
+## 5. Print it, or save it as a PDF
+
+Press “Print or save as PDF” under the result. You get a clean copy to take to a
+notary: what you entered, the result, the taxes, the rules and their sources.
+
+To get a file instead of paper, choose the option to save as PDF in the print window. The
+copy leaves out the name of the profile, but it holds your figures.
+
+## 6. Move a family to another device
 
 1. Press “Profiles and country”.
 2. Press “Export” next to the family. You get a file.
