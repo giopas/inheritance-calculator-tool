@@ -6,6 +6,37 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.4.5.1] — 2026-12-30 — A name for each gift
+
+You can give a name to each gift, go back to the first page or share the app from the result, and the part “If the survivor dies later” is simpler.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Names
+
+- **A name or an address for each gift.** For example “Flat in Lisbon” or “Money for the shop”. It takes the place of “Gift 1” in the form, and it appears in the result and in the printed copy. As with the other names, the button to share the app and the reports to the author leave it out.
+- **Homes and land abroad.** If you gave a name to a property in another country, it now also appears next to the tax there.
+
+### Next to the result
+
+- **“Back to the first page”.** The first page has your families, the country and the examples. In private mode the button asks for a second press, because everything you entered is erased.
+- **“Share the app”.** The same button as at the bottom of the page. It sends only the link and a short description, nothing you entered.
+
+### If the survivor dies later
+
+- **Only this estate.** The app no longer asks what the survivor already owns. It shows what the survivor receives from this estate, life insurance included, where it goes next, and what each child has in all.
+- **No taxes for the second death.** They depend on everything the survivor owns, so a figure based on one part would be wrong. For the full picture, start a new family for the survivor and enter everything they own.
+- **Different figures.** In this part the amounts are lower than in 0.4.5, because the survivor's own property and their half of shared property are left out. A figure you typed there in a saved family is ignored. All the other results are the same as before.
+
+### Corrected
+
+- **Italy, steps of the tax.** When a will leaves the use of the home to one person and the home has a low cadastral value, the steps of another heir could show a small amount below zero. The tax itself was right.
+
+### Checks
+
+- **Security.** The security check passed. The page still contacts no other site and sends nothing you enter.
+- **Not checked by an expert.** No lawyer or notary has checked any country yet. The results are a rough idea, with no guarantee.
+
 ## [0.4.5] — 2026-12-30 — A home in another country
 
 Say where each home or piece of land is, and the app shows the tax there and what the country of residence takes off for it. You can also give names to people and homes, share the app with a button, and move a family with a code. Private mode comes first, and the printed copy has page numbers.

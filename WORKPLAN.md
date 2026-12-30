@@ -4,8 +4,8 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released and checked: every version from v0.1.0 to v0.4.4 (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, waiting for giopas to push: v0.4.5, homes and land in a second country, names for people and homes, page numbers in the printed copy, the share button and the profile code. Next: v0.5.0, the check of the sources.
+- Released and checked: every version from v0.1.0 to v0.4.5 (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, waiting for giopas to push: v0.4.5.1, a name for each gift, and “If the survivor dies later” without what the survivor already owns. Next: v0.5.0, the check of the sources.
 
 ## What is left
 
@@ -112,6 +112,8 @@ Checks waiting for giopas:
 |---|---|
 | 30 Dec 2026 | v0.4.4: all twelve points of the layout and working-method review. The start page follows the look, the menus replace the buttons for country and language at every width, and the chosen look is kept like the language, only next to saved families. The points by giopas, the details by Claude, giopas to confirm. |
 | 30 Dec 2026 | v0.4.5: only homes and land are taxed in a second country, not accounts or shares. The profile code has an optional password. The printed copy has page numbers. People, homes and items can have a name typed by the person: it goes into the printed copy, the file and the code, never into the shared link or a report. No button shares a result: only the PDF, or the family with a password, so “Copy summary” is gone. Private mode is the first choice, and a private family can be saved as a profile. Decided by giopas. |
+| 30 Dec 2026 | v0.4.5.1: gifts can have a name. “If the survivor dies later” counts only what comes from this estate, because what the survivor already owns is another calculation. Decided by giopas. The taxes of the second death are left out for the same reason: by Claude, giopas to confirm. |
+| 30 Dec 2026 | v0.6.0 starts from a list of what the person owns, with who receives each thing and a sum for each person against the protected share. The draft will is written from it. Asked for by giopas, details by Claude in ROADMAP.md, giopas to confirm. |
 | 30 Dec 2026 | Next: v0.4.5 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will: always written, with a warning where the law wants it by hand, in two columns if another language is chosen. Decided by giopas. |
 | 30 Dec 2026 | A home bought in a child's name is calculated for Italy only. Decided by giopas. |
 | 30 Dec 2026 | The person types the exchange rate and its date; nothing is fetched. An optional lookup of past rates may come later. Decided by giopas. |

@@ -68,7 +68,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Whose child each one is.** Of both, only of the person who died, or only of the surviving spouse or partner, by birth or by adoption.
 - **Single items, company shares and life insurance.** Leave a car or a painting to one person, split a home between several, or name a town or the State in the will.
 - **Other currencies.** Enter any amount in dollars, pounds, old lire or another currency, with the exchange rate and its date. The app shows both amounts. It looks up no rate.
-- **Two deaths in a row.** See what each child has after both parents.
+- **Two deaths in a row.** See where the part of the surviving parent goes next, and what each child has in all.
 - **The use of a home for life (Italy, Luxembourg, France).** Enter the age of the person who uses it, and the app works out what the use and the bare ownership (nuda proprietà) are worth.
 - **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.
 - **A home or land in another country.** Say where each property is. You see the tax there, what the country of residence takes off for it, and the total. Accounts and shares abroad are not covered.
@@ -79,7 +79,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Saved families.** They stay in your browser. You can move one to another device with a file, or with a code to copy and paste. You can lock the code with a password. In private mode nothing is saved, unless you then press “Save as a profile”.
 - **Sources.** Each rule names its source and says whether it has been fully checked. The printed copy lists only those of the country you chose.
 - **What we could not find is said.** Where a rule or a rate is missing, the app writes "not calculated: information missing" and does not guess.
-- **Share the app.** A button sends the link and a short description in your language, and nothing you entered.
+- **Share the app.** A button, also next to the result, sends the link and a short description in your language, and nothing you entered.
 - **Report an error.** The app writes the text, you send it.
 
 ![The same family under the eight laws](screenshots/03-eight-laws.png)

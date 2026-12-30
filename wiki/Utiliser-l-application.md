@@ -26,7 +26,7 @@ Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en ang
 Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplissez le formulaire. Appuyez sur le titre d'une partie pour l'ouvrir ou la fermer : une partie fermée montre en quelques mots ce qu'elle contient. Le bouton **?** à côté d'un mot l'explique avec un exemple.
 
 - “La famille” : le partenaire, les enfants, les parents, les frères et sœurs. Les parents, grands-parents, frères et sœurs sont ceux de la personne décédée. S'il y a un partenaire, indiquez pour chaque enfant : “Des deux”, “Du défunt seulement” ou “Du conjoint survivant seulement”.
-- Des noms, si vous voulez : ouvrez “Noms des personnes (facultatif)” dans “La famille”. Le logement, chaque autre bien immobilier et chaque bien particulier ont un champ pour un nom ou une adresse. Vos noms remplacent les mentions générales, comme « Enfant 1 », dans le formulaire, le résultat et la copie imprimée ; ceux des personnes aussi dans le graphique.
+- Des noms, si vous voulez : ouvrez “Noms des personnes (facultatif)” dans “La famille”. Le logement, chaque autre bien immobilier, chaque bien particulier et chaque donation ont un champ pour un nom ou une adresse. Vos noms remplacent les mentions générales, comme « Enfant 1 », dans le formulaire, le résultat et la copie imprimée ; ceux des personnes aussi dans le graphique.
 - “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne. Si l'un d'eux est dans un autre pays, choisissez-le sous “Où il se trouve”.
 - “Régime matrimonial du couple” : pour un couple marié, choisissez ce qui était en commun. Là où cela change quelque chose, l'application demande si chaque bien a été acheté avant ou après le mariage. Si vous n'êtes pas sûr, laissez “J'indique seulement la part du défunt” et indiquez seulement ce qui appartenait au défunt.
 - Pour l'Espagne, choisissez “Région de résidence habituelle du défunt” et “Règles de succession”.
@@ -35,7 +35,7 @@ Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplis
 - Un montant dans une autre monnaie : appuyez sur le signe € ou £ à côté du montant. Choisissez la monnaie et écrivez le montant, le taux de change et sa date. Pour les monnaies remplacées par l'euro, comme le franc, le taux est déjà là.
 - “Les donations déjà faites” : les donations importantes du passé. Dans certains pays, elles comptent comme une avance. En Italie, si le logement a été donné en gardant le droit d'y vivre, cochez “Seulement la nue-propriété : le donateur a gardé l'usage à vie (nuda proprietà)”. Si un parent a payé un logement acheté au nom d'un enfant, ajoutez-le comme donation à cet enfant et cochez “Un logement acheté au nom de cette personne : le défunt a payé le prix”. En Italie il compte, même s'il n'est pas partagé.
 - “Le testament” : cochez “Il y a un testament” pour en essayer un. Indiquez à qui va chaque bien immobilier et partagez le reste en pourcentage. À côté de chaque personne protégée, vous lisez le minimum que la loi lui garde. Vous pouvez écrire moins : un tel testament reste valable tant que personne ne réclame. L'application marque alors le pourcentage en rouge et dit combien il manque. “Respecter les parts protégées” corrige les pourcentages. Un logement peut aller à “Plusieurs personnes”, chacune avec un pourcentage. “État, commune ou autre organisme public” est une entrée à part.
-- “Si le survivant meurt plus tard” : indiquez ce que le survivant possède déjà, et le résultat montre aussi ce que chaque enfant a après les deux décès.
+- “Si le survivant meurt plus tard” : le résultat montre où va ensuite la part reçue par le survivant, et ce que chaque enfant a en tout. Ce que le survivant possède déjà n'est pas compté : c'est un autre calcul, à faire avec une nouvelle famille.
 
 ## 4. Lisez le résultat
 
@@ -85,7 +85,9 @@ Quand il y a une connexion, le navigateur demande à l'adresse de l'application 
 
 ## 8. Faites connaître l'application
 
-Cliquez sur “Partager l'application”, sur la première page ou en bas des résultats. Votre téléphone demande comment l'envoyer, par exemple avec WhatsApp. Il envoie le lien et une courte description dans votre langue, et rien de ce que vous avez saisi.
+Cliquez sur “Partager l'application”, sur la première page ou à côté du résultat. Votre téléphone demande comment l'envoyer, par exemple avec WhatsApp. Il envoie le lien et une courte description dans votre langue, et rien de ce que vous avez saisi.
+
+Le bouton voisin, “Revenir à la première page”, mène à vos familles, aux pays et aux exemples. En mode privé, il faut appuyer deux fois, car tout est effacé.
 
 ## Si quelque chose ne va pas
 

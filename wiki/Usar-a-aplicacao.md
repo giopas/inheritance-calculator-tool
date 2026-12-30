@@ -26,7 +26,7 @@ Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A pá
 Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o formulário. Carregue no título de uma parte para a abrir ou fechar: uma parte fechada mostra em poucas palavras o que contém. O botão **?** ao lado de uma palavra explica-a com um exemplo.
 
 - “A família”: o parceiro, os filhos, os pais, os irmãos. Os pais, avós e irmãos são os do falecido. Se há um parceiro, indique para cada filho: “Dos dois”, “Só do falecido” ou “Só do cônjuge sobrevivo”.
-- Nomes, se quiser: abra “Nomes das pessoas (opcional)” em “A família”. A casa, cada outro imóvel e cada bem concreto têm um campo para um nome ou uma morada. Os seus nomes substituem «Filho 1» e semelhantes no formulário, no resultado e na cópia impressa, e os das pessoas também no gráfico.
+- Nomes, se quiser: abra “Nomes das pessoas (opcional)” em “A família”. A casa, cada outro imóvel, cada bem concreto e cada doação têm um campo para um nome ou uma morada. Os seus nomes substituem «Filho 1» e semelhantes no formulário, no resultado e na cópia impressa, e os das pessoas também no gráfico.
 - “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra. Se algum deles fica noutro país, escolha-o em “Onde fica”.
 - “Regime de bens do casal”: para um casal casado, escolha o que era comum. Onde faz diferença, a aplicação pergunta se cada bem foi comprado antes ou depois do casamento. Se não tem a certeza, deixe “Indico só a parte do falecido” e escreva só o que era do falecido.
 - Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
@@ -35,7 +35,7 @@ Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o 
 - Um valor noutra moeda: carregue no sinal € ou £ ao lado do valor. Escolha a moeda e escreva o valor, a taxa de câmbio e a data dela. Para as moedas substituídas pelo euro, como o escudo, a taxa já lá está.
 - “Doações já feitas”: as doações importantes do passado. Muitas vezes contam como um adiantamento. Se um dos pais pagou uma casa comprada em nome de um filho, acrescente-a como doação a esse filho e assinale “Uma casa comprada em nome desta pessoa: o preço foi pago pelo falecido”. Em Itália conta, mesmo que não se divida.
 - “O testamento”: marque “Há um testamento” para experimentar um. Indique quem recebe cada imóvel e divida o resto em percentagem. Ao lado de cada pessoa protegida lê o mínimo que a lei lhe reserva. Pode escrever menos: um testamento assim continua válido até alguém reclamar. A aplicação marca então a percentagem a vermelho e diz quanto falta. “Respeitar as partes protegidas” corrige as percentagens. Uma casa pode ir para “Várias pessoas”, cada uma com uma percentagem. “Estado, município ou outra entidade pública” é uma entrada à parte.
-- “Se o sobrevivente morrer mais tarde”: escreva o que o sobrevivente já tem, e o resultado mostra também o que cada filho tem depois das duas mortes.
+- “Se o sobrevivente morrer mais tarde”: o resultado mostra para onde vai depois a parte que o sobrevivente recebe, e o que cada filho tem no total. O que o sobrevivente já tem não é contado: é outro cálculo, a fazer com uma nova família.
 
 ## 4. Leia o resultado
 
@@ -85,7 +85,9 @@ Quando há ligação, o navegador pergunta ao endereço da aplicação se há um
 
 ## 8. Dê a conhecer a aplicação
 
-Carregue em “Partilhar a aplicação”, na primeira página ou no fim dos resultados. O telemóvel pergunta como a enviar, por exemplo com o WhatsApp. São enviados o link e uma breve descrição na sua língua, e nada do que introduziu.
+Carregue em “Partilhar a aplicação”, na primeira página ou ao lado do resultado. O telemóvel pergunta como a enviar, por exemplo com o WhatsApp. São enviados o link e uma breve descrição na sua língua, e nada do que introduziu.
+
+O botão ao lado, “Voltar à primeira página”, leva às suas famílias, aos países e aos exemplos. No modo privado é preciso carregar duas vezes, porque tudo é apagado.
 
 ## Se algo não bate certo
 

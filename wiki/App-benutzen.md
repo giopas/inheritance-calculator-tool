@@ -26,7 +26,7 @@ Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch)
 Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie sie, oder füllen Sie das Formular aus. Drücken Sie auf den Titel eines Teils, um ihn zu öffnen oder zu schließen: Ein geschlossener Teil zeigt in wenigen Worten, was er enthält. Die Schaltfläche **?** neben einem Wort erklärt es mit einem Beispiel.
 
 - “Die Familie”: Partner, Kinder, Eltern, Geschwister. Gemeint sind Eltern, Großeltern und Geschwister der verstorbenen Person. Gibt es einen Partner, geben Sie für jedes Kind an: “Von beiden”, “Nur der verstorbenen Person” oder “Nur des überlebenden Ehegatten”.
-- Namen, wenn Sie möchten: Öffnen Sie “Namen der Personen (optional)” unter “Die Familie”. Das Heim, jede weitere Immobilie und jeder einzelne Gegenstand haben ein Feld für einen Namen oder eine Adresse. Ihre Namen ersetzen Bezeichnungen wie „Kind 1“ im Formular, im Ergebnis und in der gedruckten Kopie, die der Personen auch in der Grafik.
+- Namen, wenn Sie möchten: Öffnen Sie “Namen der Personen (optional)” unter “Die Familie”. Das Heim, jede weitere Immobilie, jeder einzelne Gegenstand und jede Schenkung haben ein Feld für einen Namen oder eine Adresse. Ihre Namen ersetzen Bezeichnungen wie „Kind 1“ im Formular, im Ergebnis und in der gedruckten Kopie, die der Personen auch in der Grafik.
 - “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen. Liegt eine davon in einem anderen Land, wählen Sie es unter “Wo sie liegt”.
 - “Güterstand des Paares”: Wählen Sie bei einem Ehepaar, was gemeinsam war. In Deutschland macht es keinen Unterschied, ob etwas vor oder nach der Hochzeit gekauft wurde: Es zählt, wem es gehört.
 - Für Spanien wählen Sie “Region des gewöhnlichen Aufenthalts der verstorbenen Person” und “Erbregeln”.
@@ -35,7 +35,7 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - Ein Betrag in einer anderen Währung: Drücken Sie das Zeichen € oder £ neben dem Betrag. Wählen Sie die Währung und geben Sie den Betrag, den Wechselkurs und sein Datum ein. Bei Währungen, die der Euro ersetzt hat, wie der D-Mark, ist der Kurs schon da.
 - “Frühere Schenkungen”: größere Schenkungen aus der Vergangenheit. Sie können den Pflichtteil erhöhen oder als Vorschuss zählen. Hat ein Elternteil ein Haus bezahlt, das auf den Namen eines Kindes gekauft wurde, tragen Sie es als Schenkung an dieses Kind ein und kreuzen Sie “Ein Haus, gekauft auf den Namen dieser Person: Den Preis zahlte die verstorbene Person” an. In Italien zählt es, obwohl es nicht geteilt wird.
 - “Das Testament”: Kreuzen Sie “Es gibt ein Testament” an, um eines auszuprobieren. Geben Sie an, wer jede Immobilie bekommt, und teilen Sie den Rest in Prozent auf. Neben jeder geschützten Person steht, was ihr mindestens zusteht. Sie können weniger eintragen: Ein solches Testament bleibt gültig, bis jemand seinen Teil verlangt. Die App markiert den Prozentsatz dann rot und sagt, wie viel fehlt. “Pflichtteile einhalten” korrigiert die Prozentsätze. Ein Haus kann an “Mehrere Personen” gehen, jeweils mit einem Prozentsatz. “Staat, Gemeinde oder andere öffentliche Stelle” ist ein eigener Eintrag.
-- “Wenn der Überlebende später stirbt”: Schreiben Sie, was der Überlebende schon besitzt. Das Ergebnis zeigt dann auch, was jedes Kind nach beiden Todesfällen hat.
+- “Wenn der Überlebende später stirbt”: Das Ergebnis zeigt, wohin der Teil des Überlebenden danach geht und was jedes Kind insgesamt hat. Was der Überlebende schon besitzt, wird nicht gezählt: Das ist eine eigene Berechnung mit einer neuen Familie.
 
 ## 4. Das Ergebnis lesen
 
@@ -85,7 +85,9 @@ Bei bestehender Verbindung fragt der Browser an der Adresse der App nach, ob es 
 
 ## 8. Die App weiterempfehlen
 
-Drücken Sie “App teilen”, auf der ersten Seite oder unter den Ergebnissen. Ihr Telefon fragt, womit Sie sie schicken möchten, zum Beispiel mit WhatsApp. Verschickt werden der Link und eine kurze Beschreibung in Ihrer Sprache, aber nichts von Ihren Eingaben.
+Drücken Sie “App teilen”, auf der ersten Seite oder neben dem Ergebnis. Ihr Telefon fragt, womit Sie sie schicken möchten, zum Beispiel mit WhatsApp. Verschickt werden der Link und eine kurze Beschreibung in Ihrer Sprache, aber nichts von Ihren Eingaben.
+
+Die Taste daneben, “Zurück zur ersten Seite”, führt zu Ihren Familien, den Ländern und den Beispielen. Im privaten Modus müssen Sie zweimal drücken, weil alles gelöscht wird.
 
 ## Wenn etwas nicht stimmt
 

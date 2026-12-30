@@ -26,7 +26,7 @@ Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La 
 Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el formulario. Pulsa el título de una parte para abrirla o cerrarla: una parte cerrada muestra en pocas palabras lo que contiene. El botón **?** junto a una palabra la explica con un ejemplo.
 
 - “La familia”: la pareja, los hijos, los padres, los hermanos. Los padres, abuelos y hermanos son los de la persona fallecida. Si hay pareja, indica para cada hijo: “De los dos”, “Solo de la persona fallecida” o “Solo del cónyuge superviviente”.
-- Nombres, si quieres: abre “Nombres de las personas (opcional)” en “La familia”. La vivienda, cada otro inmueble y cada bien concreto tienen un campo para un nombre o una dirección. Tus nombres sustituyen a «Hijo 1» y similares en el formulario, el resultado y la copia impresa, y los de las personas también en el gráfico.
+- Nombres, si quieres: abre “Nombres de las personas (opcional)” en “La familia”. La vivienda, cada otro inmueble, cada bien concreto y cada donación tienen un campo para un nombre o una dirección. Tus nombres sustituyen a «Hijo 1» y similares en el formulario, el resultado y la copia impresa, y los de las personas también en el gráfico.
 - “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña. Si alguno está en otro país, elígelo en “Dónde está”.
 - “Comunidad de residencia habitual de la persona fallecida” fija los impuestos. “Reglas de herencia” fija quién hereda: normalmente dependen de la vecindad civil, y pueden ser de otra comunidad.
 - “Régimen económico del matrimonio”: para un matrimonio, elige qué era común. Donde importa, la aplicación pregunta si cada bien se compró antes o después de la boda. Si no estás seguro, deja “Indico solo la parte de la persona fallecida” y escribe solo lo que era de la persona fallecida.
@@ -35,7 +35,7 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - Un importe en otra moneda: pulsa el signo € o £ junto al importe. Elige la moneda y escribe el importe, el tipo de cambio y su fecha. Para las monedas sustituidas por el euro, como la peseta, el tipo ya está puesto.
 - “Donaciones ya hechas”: las donaciones importantes del pasado. A menudo cuentan como un anticipo. Si un padre o una madre pagó una vivienda comprada a nombre de un hijo, añádela como donación a ese hijo y marca “Una vivienda comprada a nombre de esta persona: el precio lo pagó la persona fallecida”. En Italia cuenta, aunque no se reparte.
 - “El testamento”: marca “Hay testamento” para probar uno. Indica quién recibe cada inmueble y reparte el resto por porcentajes. Junto a cada persona protegida lees el mínimo que la ley le reserva. Puedes escribir menos: un testamento así sigue siendo válido hasta que alguien reclame. La aplicación marca entonces el porcentaje en rojo y dice cuánto falta. “Respetar las partes protegidas” corrige los porcentajes. Una vivienda puede ir a “Varias personas”, cada una con un porcentaje. “Estado, municipio u otra entidad pública” es una entrada aparte.
-- “Si el superviviente muere después”: escribe lo que ya tiene el superviviente, y el resultado muestra también lo que tiene cada hijo después de los dos fallecimientos.
+- “Si el superviviente muere después”: el resultado muestra adónde va después la parte que recibe el superviviente, y lo que tiene cada hijo en total. Lo que el superviviente ya tiene no se cuenta: es otro cálculo, que se hace con una familia nueva.
 
 ## 4. Lee el resultado
 
@@ -85,7 +85,9 @@ Cuando hay conexión, el navegador pregunta a la dirección de la aplicación si
 
 ## 8. Da a conocer la aplicación
 
-Pulsa “Compartir la aplicación”, en la primera página o al final de los resultados. El teléfono pregunta cómo enviarla, por ejemplo con WhatsApp. Se envían el enlace y una breve descripción en tu idioma, y nada de lo que has introducido.
+Pulsa “Compartir la aplicación”, en la primera página o junto al resultado. El teléfono pregunta cómo enviarla, por ejemplo con WhatsApp. Se envían el enlace y una breve descripción en tu idioma, y nada de lo que has introducido.
+
+El botón de al lado, “Volver a la primera página”, te lleva a tus familias, los países y los ejemplos. En modo privado hay que pulsarlo dos veces, porque se borra todo.
 
 ## Si algo no cuadra
 

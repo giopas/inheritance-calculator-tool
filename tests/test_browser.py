@@ -3,7 +3,7 @@
 
     npm run build && python3 tests/test_browser.py --parallel
 
---parallel runs each half of a language walk in its own process, about six minutes
+--parallel runs the tests in several processes, as many as the processors, a few minutes
 in all instead of twenty. Without it, name one test to run it alone: Page.test_export_import
 
 Needs Playwright (dev only). CHROME=/path/to/chrome uses an installed browser.
@@ -12,6 +12,7 @@ profile file, and a long random walk in every language that fails if any
 sentence has no translation.
 """
 import base64, datetime, hashlib, json, os, pathlib, random, re, subprocess, sys, tempfile, unittest
+from concurrent.futures import ThreadPoolExecutor
 from playwright.sync_api import sync_playwright
 VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
@@ -150,6 +151,14 @@ class Page(unittest.TestCase):
         # the next private family starts empty and stays out
         pg.click("#back"); pg.click("#ppriv"); self.assertEqual(pg.input_value("#home"), ""); self.assertTrue(pg.is_visible("#kpB")); self.assertEqual(self.errors, [])
 
+    def test_back_to_the_first_page_from_the_result(self):
+        pg = self.open("en"); self.new(pg); pg.fill("#home", "5000"); pg.click("#home2"); self.assertEqual(pg.locator(".pf").count(), 1); self.again(pg); self.assertEqual(pg.input_value("#home"), "5,000")
+        # the buttons follow the language also after they were pressed
+        pg.select_option("#langB", "it"); self.assertEqual((pg.inner_text("#home2"), pg.inner_text("#back")), ("Torna alla prima pagina", "Profili e Paese")); pg.select_option("#langB", "en")
+        # in private mode the first press only warns, on the button that was pressed
+        pg.click("#home2"); pg.click("#ppriv"); pg.fill("#home", "777"); pg.click("#home2"); self.assertIn("erase", pg.inner_text("#home2")); self.assertNotIn("erase", pg.inner_text("#back")); self.assertEqual(pg.input_value("#home"), "777")
+        pg.click("#back"); self.assertNotIn("erase", pg.inner_text("#home2")); self.assertEqual(pg.input_value("#home"), "777"); pg.click("#home2"); pg.click("#home2"); self.assertTrue(pg.is_visible("#ppriv")); self.assertEqual(self.errors, [])
+
     def test_export_import(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "5000"); pg.click("#back")
         with pg.expect_download() as d: pg.click("#plist [data-a=exp]")
@@ -203,18 +212,21 @@ class Page(unittest.TestCase):
         pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.click("#addP"); pg.fill("#pv0", "200000"); pg.check("#pn0"); pg.click("#addI"); pg.fill("#iv0", "5000")
         pg.click("#nmD summary"); self.assertEqual(pg.locator("#nms input").count(), 3); pg.check("#hasW"); self.assertEqual(pg.locator("#nms input").count(), 6)
         nasty = "Anna <img src=x onerror=alert(1)> & Co"; pg.fill("#nm-F1", nasty); pg.fill("#hn", "Oak Street"); pg.fill("#pm0", "Lake <b>house</b>"); pg.fill("#im0", "Piano")
+        # a gift too: its heading follows the name, and the name is next to what the person already received
+        pg.click("#addD"); pg.select_option("#dt0", "F2"); pg.fill("#dv0", "20000"); self.assertIn("Gift 1", pg.inner_text("#dons")); pg.focus("#gm0"); pg.keyboard.type("Boat <i>x</i>")
+        self.assertEqual(pg.evaluate("document.activeElement.id"), "gm0"); self.assertIn("Boat <i>x</i>", pg.inner_text("#dons")); self.assertIn("already given (Boat <i>x</i>)", pg.inner_text("#res")); self.assertEqual(pg.locator("#res small i, #dons i").count(), 0)
         # the label changes while typing, and the cursor stays where it is
         pg.focus("#nm-F2"); pg.keyboard.type("Zoe"); self.assertEqual(pg.evaluate("document.activeElement.id"), "nm-F2"); pg.keyboard.type("X"); self.assertEqual(pg.input_value("#nm-F2"), "ZoeX")
         w = pg.inner_text("#will"); [self.assertIn(x, w) for x in ("Oak Street goes to", "Lake <b>house</b> goes to", "Piano goes to", nasty, "ZoeX")]
         pg.select_option("#pt0", label="ZoeX"); self.assertIn("ZoeX Child 2", pg.inner_text("#res")); self.assertIn("ZoeX", pg.inner_html("#tree")); self.assertIn("Anna", pg.inner_html("#tree"))
         self.assertEqual(pg.locator("#app img[src=x], #tree img, #tree b").count(), 0); self.assertIn("Lake <b>house</b>", pg.inner_text("#uv"))
-        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.text_content("#paper"); [self.assertIn(x, t) for x in (nasty, "ZoeX", "Oak Street", "Lake <b>house</b>", "Piano")]; self.assertEqual(pg.locator("#paper img").count(), 0)
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); t = pg.text_content("#paper"); [self.assertIn(x, t) for x in (nasty, "ZoeX", "Oak Street", "Lake <b>house</b>", "Piano", "Boat <i>x</i>")]; self.assertEqual(pg.locator("#paper img").count(), 0)
         # a report to the author and the shared link hold no name
         pg.fill("#rmsg", "x"); pg.click("#rinc"); r = pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()")
-        self.assertIn('"kids":2', r); [self.assertNotIn(x, r) for x in ("Anna", "Zoe", "Oak", "Lake", "Piano", "Test")]
-        pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:async d=>{window.sent=d}})"); pg.click("[data-share] >> visible=true"); [self.assertNotIn(x, json.dumps(pg.evaluate("window.sent"))) for x in ("Anna", "Zoe", "Oak")]
+        self.assertIn('"kids":2', r); [self.assertNotIn(x, r) for x in ("Anna", "Zoe", "Oak", "Lake", "Piano", "Boat", "Test")]
+        pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:async d=>{window.sent=d}})"); pg.click("[data-share] >> visible=true >> nth=0"); [self.assertNotIn(x, json.dumps(pg.evaluate("window.sent"))) for x in ("Anna", "Zoe", "Oak", "Boat")]
         # saved with the family, in every language; a person who leaves the family takes the name away
-        pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#hn"), "Oak Street"); self.assertEqual(pg.input_value("#pm0"), "Lake <b>house</b>"); pg.select_option("#langB", "de"); self.assertIn("ZoeX Kind 2", pg.inner_text("#res"))
+        pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#hn"), "Oak Street"); self.assertEqual(pg.input_value("#pm0"), "Lake <b>house</b>"); self.assertEqual(pg.input_value("#gm0"), "Boat <i>x</i>"); pg.select_option("#langB", "de"); self.assertIn("ZoeX Kind 2", pg.inner_text("#res"))
         pg.click("#nmD summary"); pg.fill("#nm-C", "Maria"); pg.select_option("#part", "p3"); self.assertEqual(pg.input_value("#nm-P"), "Maria"); pg.select_option("#part", "spouse"); self.assertIn("Maria", pg.inner_text("#res")); self.assertEqual(pg.locator("#copy").count(), 0)
         pg.click("#m-kids"); pg.click("#p-kids"); self.assertNotIn("ZoeX", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
@@ -240,10 +252,10 @@ class Page(unittest.TestCase):
         app = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["config"]["app"]
         for lang, word in (("en", "Who inherits"), ("it", "Chi eredita"), ("de", "Wer erbt")):
             pg = self.open(lang); pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:async d=>{window.sent=d}})")
-            self.new(pg); pg.fill("#home", "123457"); pg.click("[data-share] >> visible=true"); sent = pg.evaluate("window.sent")
+            self.new(pg); pg.fill("#home", "123457"); pg.click("[data-share] >> visible=true >> nth=0"); sent = pg.evaluate("window.sent")
             self.assertEqual(sorted(sent), ["text", "title", "url"]); self.assertEqual(sent["url"], app); self.assertTrue(sent["text"].startswith(word)); self.assertNotIn("123457", json.dumps(sent))
             # without a share window: links and a text to copy, with the same content
-            pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:undefined})"); pg.click("[data-share] >> visible=true")
+            pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:undefined})"); pg.click("[data-share] >> visible=true >> nth=0")
             link = pg.get_attribute("[data-shout] a >> visible=true", "href"); self.assertTrue(link.startswith("https://wa.me/?text=")); self.assertNotIn("123457", link)
             self.assertIn(app, __import__("urllib.parse").parse.unquote(link)); self.assertEqual(self.errors, [])
 
@@ -561,11 +573,11 @@ class Page(unittest.TestCase):
         pg.fill("#home", "300000"); pg.fill("#mov", "100000"); pg.click("#addI"); pg.fill("#iv0", "10000"); pg.click("#addL"); pg.fill("#lv0", "50000"); pg.click("#addD"); pg.click("#addP")
         for law, sign in (("IT", "€"), ("GB", "£")):
             pg.select_option("#law", law); pg.select_option("#langB", "en")
-            for x in ("home", "mov", "deb", "pv0", "iv0", "dv0", "lv0", "own2"): self.assertEqual(pg.evaluate(f"document.getElementById('{x}').parentNode.dataset.u"), sign, x)
+            for x in ("home", "mov", "deb", "pv0", "iv0", "dv0", "lv0"): self.assertEqual(pg.evaluate(f"document.getElementById('{x}').parentNode.dataset.u"), sign, x)
         pg.select_option("#law", "IT"); pg.select_option("#langB", "en"); pg.click("[data-del='0']"); pg.check("#hasW"); pg.select_option("#aH", "*"); pg.fill("#z-aH-F1", "50"); pg.fill("#z-aH-F2", "30"); pg.fill("#z-aH-T", "20")
         self.assertIn("60,000", pg.inner_text("#res")); self.assertIn("50,000\u00a0€ from life insurance", pg.inner_text("#res"))
-        pg.check("#two"); pg.fill("#own2", "100000"); self.assertIn("Second death", pg.inner_text("#second")); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
-        t = pg.evaluate("document.getElementById('paper').textContent"); [self.assertIn(x, t) for x in ("If the survivor dies later", "What the survivor already owns: 100,000", "Life insurance", "Second death")]
+        pg.check("#two"); self.assertEqual(pg.locator("#own2").count(), 0); self.assertIn("start a new family for the survivor", pg.inner_text("#second")); self.assertIn("Second death", pg.inner_text("#second")); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
+        t = pg.evaluate("document.getElementById('paper').textContent"); [self.assertIn(x, t) for x in ("If the survivor dies later", "Life insurance", "Second death")]
         pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#z-aH-F2"), "30"); self.assertEqual(self.errors, [])
 
     def test_every_sentence_in_italian(self): self.walk("it")
@@ -583,10 +595,13 @@ class Page(unittest.TestCase):
 def parallel():
     names = [f"Page.{n}" for n in unittest.defaultTestLoader.getTestCaseNames(Page)]
     walks = [n for n in names if "every_sentence" in n]
-    groups = [[n for n in names if n not in walks], *([w] for w in walks)]
-    runs = [subprocess.Popen([sys.executable, __file__, "-v", *g], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for g in groups]
+    rest = [n for n in names if n not in walks]
+    groups = [*([w] for w in walks), *(rest[i::6] for i in range(6))]
+    # as many at a time as the computer has processors, so that none of them is starved
+    with ThreadPoolExecutor(os.cpu_count() or 2) as pool:
+        runs = list(pool.map(lambda g: subprocess.run([sys.executable, __file__, "-v", *g], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True), groups))
     for r in runs:
-        print(r.communicate()[0], flush=True)
+        print(r.stdout, flush=True)
     return int(any(r.returncode for r in runs))
 
 

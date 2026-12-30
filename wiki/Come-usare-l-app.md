@@ -26,7 +26,7 @@ Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in 
 Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila il modulo. Premi il titolo di una parte per aprirla o chiuderla: una parte chiusa mostra in poche parole che cosa contiene. Il pulsante **?** accanto a una parola la spiega con un esempio.
 
 - “La famiglia”: il partner, i figli, i genitori, i fratelli. Genitori, nonni e fratelli sono quelli di chi è morto. Se c'è un partner, indica per ogni figlio: “Di entrambi”, “Solo del defunto” o “Solo del coniuge superstite”.
-- I nomi, se vuoi: apri “Nomi delle persone (facoltativo)” in “La famiglia”. La casa, ogni altro immobile e ogni singolo bene hanno un campo per un nome o un indirizzo. I tuoi nomi prendono il posto di “Figlio 1” e simili nel modulo, nel risultato e nella copia stampata; quelli delle persone anche nel grafico.
+- I nomi, se vuoi: apri “Nomi delle persone (facoltativo)” in “La famiglia”. La casa, ogni altro immobile, ogni singolo bene e ogni donazione hanno un campo per un nome o un indirizzo. I tuoi nomi prendono il posto di “Figlio 1” e simili nel modulo, nel risultato e nella copia stampata; quelli delle persone anche nel grafico.
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna. Se uno di questi è in un altro Paese, sceglilo sotto “Dove si trova”.
 - “Regime patrimoniale della coppia”: per una coppia sposata, scegli che cosa era in comune. Dove cambia qualcosa, l'app chiede se ogni bene è stato comprato prima o dopo le nozze. Se non sei sicuro, lascia “Inserisco solo la parte del defunto” e scrivi solo ciò che era del defunto.
 - Per la Spagna, scegli “Regione di residenza abituale del defunto” e “Regole sull'eredità”.
@@ -35,7 +35,7 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - Un importo in un'altra valuta: premi il simbolo € o £ accanto all'importo. Scegli la valuta e scrivi l'importo, il tasso di cambio e la sua data. Per le monete sostituite dall'euro, come la lira, il tasso c'è già.
 - “Le donazioni già fatte”: le donazioni importanti del passato. In alcuni Paesi contano come anticipo. In Italia, se la casa è stata donata tenendosi il diritto di abitarci, spunta “Solo la nuda proprietà: il donante si è tenuto l'usufrutto a vita”. Se un genitore ha pagato una casa comprata a nome di un figlio, aggiungila come donazione a quel figlio e spunta “Una casa comprata a nome di questa persona: il prezzo l'ha pagato il defunto”. In Italia conta, anche se non si divide.
 - “Il testamento”: spunta “C'è un testamento” per provarne uno. Indica a chi va ogni immobile e dividi il resto in percentuale. Accanto a ogni persona protetta leggi il minimo che la legge le riserva. Puoi scrivere meno: un testamento così resta valido finché qualcuno non chiede la sua parte. L'app segna in rosso la percentuale e dice quanto manca. “Rispetta le quote protette” corregge le percentuali. Una casa può andare a “Più persone”, ognuna con una percentuale. “Stato, comune o altro ente pubblico” è una voce a parte.
-- “Se poi muore chi è rimasto”: scrivi che cosa possiede già chi resta, e il risultato mostra anche quanto ha ogni figlio dopo le due morti.
+- “Se poi muore chi è rimasto”: il risultato mostra dove va poi la parte ricevuta da chi resta, e quanto ha ogni figlio in tutto. Ciò che chi resta possiede già non è contato: è un altro calcolo, da fare con una nuova famiglia.
 
 ## 4. Leggi il risultato
 
@@ -85,7 +85,9 @@ Quando c'è connessione, il browser chiede all'indirizzo dell'app se è uscita u
 
 ## 8. Fai conoscere l'app
 
-Premi “Condividi l'app”, nella prima pagina o in fondo ai risultati. Il telefono chiede come inviarla, per esempio con WhatsApp. Si inviano il link e una breve descrizione nella tua lingua, e nulla di quello che hai inserito.
+Premi “Condividi l'app”, nella prima pagina o accanto al risultato. Il telefono chiede come inviarla, per esempio con WhatsApp. Si inviano il link e una breve descrizione nella tua lingua, e nulla di quello che hai inserito.
+
+Il pulsante lì accanto, “Torna alla prima pagina”, ti porta alle tue famiglie, ai Paesi e agli esempi. In modalità privata va premuto due volte, perché tutto viene cancellato.
 
 ## Se qualcosa non torna
 

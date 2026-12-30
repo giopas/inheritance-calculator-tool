@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.4.5.1** | **A name for each gift, the way back and the share button next to the result, and a simpler “If the survivor dies later”, which counts only this estate** |
 | **v0.4.5** | **Homes and land in a second country: the tax there and what the country of residence takes off. Names for people, homes and items, and page numbers in the printed copy. A button to share the app, and a family as a code, with a password if you want** |
 | **v0.4.4** | **A clearer page: a form in parts, a light or dark look, menus for country and language, text that follows the size set in the browser** |
 | **v0.4.3** | **On the phone: install the app, use it without internet, get told when a new version is out, and stay in your own language. Italy: a home bought in a child's name** |
@@ -23,7 +24,13 @@ A new 0.x version is for a new country or a major change to how results are work
 
 - **0.5.0, a check of the sources every two weeks.** A scheduled job on GitHub, outside the app, reads again every linked source of every country. It looks for changes and for newer or better sources, and writes a report. It never changes a rule or a figure: giopas approves each change first. Some sites refuse automatic reading: the report lists them, giopas opens them and passes on the text or a picture. The app itself still has no server and contacts no one.
 - **After 0.5.0, the last sources.** The final 2027 budget laws of Italy, France and Portugal and the 2027 laws of some Spanish regions are read once they are published, and the legal text or an official page replaces the other sources where one exists. So is the information the app now shows as missing.
-- **0.6.0, a draft will.** The app always writes a first draft from what you entered, as a starting point for anyone, in the official language and form of the chosen country. Where the law wants a will written by hand, a warning says that the draft must be copied out by hand to be valid. You can also choose another of the app's languages: the draft then has two columns, the official language of the country and the one you chose. A notary or a lawyer should read it before it is signed.
+- **0.6.0, a list of what you own, and a draft will.** It helps a person write down what they really want, and shows whether each choice stays within what the law protects. Four parts, built in this order:
+  1. **A list of what you own.** Homes, accounts and company shares, down to single things such as earrings or a painting. Each has a name, a rough value and a few words to recognise it. It starts from the properties and single items the app already has. Something dear to you but worth little can stay without a price: it is in the will and counts as zero, and the app says so. The list can be printed on its own.
+  2. **Who receives what.** For each thing, one person or several with their parts. For everything not on the list, one or more people with a percentage, so that nothing is forgotten and a new purchase does not make the will incomplete.
+  3. **The sum for each person.** Next to each name, the total of what they receive and the share the law protects for them, with debts and earlier gifts counted. If someone gets too little, the app says how much is missing and shows ways to put it right, such as moving one thing or leaving a sum of money. The person decides, and can keep the will as it is, with a warning.
+  4. **The draft.** The app always writes a first draft from these choices, in the official language and form of the chosen country. Things are named by their description, not by their value. Where the law wants a will written by hand, a warning says that the draft must be copied out by hand to be valid. If you choose another of the app's languages, the draft has two columns, the official language and yours. A notary or a lawyer should read it before it is signed.
+
+  To settle before building, with a source for each country: what happens when values change, or a thing is sold, between the will and the death; how a single thing left to someone differs from a share of the whole, also for the debts; whether such a thing counts towards the protected share; which forms of will are valid.
 - **Cases and countries from users.** What people send decides what comes first.
 
 ## Asked for by giopas, no version yet

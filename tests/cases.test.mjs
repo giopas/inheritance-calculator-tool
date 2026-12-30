@@ -37,16 +37,19 @@ test('life insurance stays outside the estate and is taxed on its own rules',()=
  is(run(p('T',9e4,{o70:true,prem:5e4}),'FR').t.th,(19500-1594)*.6,'premiums after 70');
  is(run({part:'p3',...p('P',3e5)},'IE').t.th,91740);is(run({kids:1,...p('F1',5e5)},'DE').t.th,11000);for(const J of['IT','PT','GB']){const t=run(p('T',5e5),J).t;is(t.th+t.tl+t.td,0,J)}
  assert.ok('lT' in run(p('T',5e5),'ES').t.na)});
+test('Italy: the use of the home left to someone who also inherits',()=>{const{t}=run({kids:1,home:3e5,chome:2e4,mov:1e4,deb:5e4,props:[{v:1e5,cad:5e4,w:'post',to:'F1'}],hasW:true,will:{T:30,F1:70},wuh:'T',wua:30},'IT');
+ // cadastral value 20,000 with the use worth 90%, less the use of their own 30%: 12,600 at 8%
+ is(t.heir.T,1008);is(t.heir.F1,0)});
 test('two deaths in a row',()=>{const go=(o,J)=>{const r=run({two:true,...o},J);return second(r.s,J,r.c,r.c.est,r.t)};
- const w=go({part:'spouse',kids:2,mov:4e5,own2:1e5},'IT');is(w.total,233333);is(w.who.F1,116667);
+ // only what came from this estate: a third of it in Italy. What the survivor already owned, also in an old saved family, is left out
+ const w=go({part:'spouse',kids:2,mov:4e5,own2:1e5},'IT');is(w.total,133333);is(w.who.F1,66667);assert.ok(!('tax'in w));
  // a child only of the first to die gets nothing from the second, a child only of the survivor does
  const m=go({part:'spouse',kids:3,ori:['b','d','s'],mov:4e5},'IT');assert.deepEqual(Object.keys(m.who),['F1','F3']);is(m.who.F1,m.total/2);
- // half of what was shared is the survivor's already, and the use for life ends
- is(go({part:'spouse',kids:2,home:3e5,reg:'com',wh:'post'},'FR').total,15e4);is(go({part:'spouse',kids:2,home:5e5,mov:3e5,reg:'all'},'FR').tax,2*58194);
- // England: what the first spouse did not use of the thresholds passes on
- is(go({part:'spouse',kids:1,home:4e5,mov:6e5,hasW:true,will:{C:100}},'GB').tax,0);is(go({part:'spouse',kids:1,mov:1e6,hasW:true,will:{C:100}},'GB').tax,(1e6-65e4)*.4);is(go({part:'spouse',kids:1,mov:1e6,hasW:true,will:{F1:32.5,C:67.5}},'GB').tax,(675e3-325e3)*.4);
- // Ireland: a child has one tax-free amount for both parents
- is(go({part:'spouse',kids:1,mov:9e5},'IE').tax,(9e5-42e4)*.33);assert.equal(go({kids:1,mov:1e5},'IT'),null);assert.equal(go({part:'spouse',mov:1e5},'IT').heirs,false)});
+ // half of what was shared is the survivor's already, and the use for life ends: nothing of this estate is left in either case
+ is(go({part:'spouse',kids:2,home:3e5,reg:'com',wh:'post'},'FR').total,0);
+ // a marriage contract that gives everything to the survivor: they receive the half of the deceased. Life insurance is added
+ is(go({part:'spouse',kids:2,home:5e5,mov:3e5,reg:'all'},'FR').total,4e5);is(go({part:'spouse',kids:2,mov:3e5,ins:[{to:'C',val:5e4}]},'IT').total,15e4);
+ assert.equal(go({kids:1,mov:1e5},'IT'),null);assert.equal(go({part:'spouse',mov:1e5},'IT').heirs,false)});
 
 test('France: a gift to the spouse is taken off the quarter (arts. 758-5, 758-6)',()=>{const g=(to,val,mode='ord')=>({to,val,mode,imm:false,y:5}),r=(mov,...dons)=>calc({...structuredClone(BASE),J:'FR',part:'spouse',kids:2,opt:'part',mov,dons},'FR').est;
  for(const[x,C,F1]of[[r(3e5),75e3,112500],[r(3e5,g('C',1e5)),0,15e4],[r(3e5,g('C',6e4)),3e4,135e3],[r(3e5,g('C',3e5)),0,15e4],[r(2e5,g('F1',1e5)),75e3,12500],

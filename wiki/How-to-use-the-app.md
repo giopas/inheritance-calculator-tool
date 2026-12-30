@@ -24,7 +24,7 @@ There are exceptions: see [[Which law applies|Which-law-applies]]. The page keep
 Choose a family under “Start from an example” and change it, or fill in the form. Press the title of a part to open or close it: a closed part shows in a few words what it holds. A **?** button next to a word explains it with an example. The same explanations are in [[Definitions]].
 
 - “The family”: the partner, children, parents, brothers and sisters. Parents, grandparents and siblings are those of the person who died. If there is a partner, say for each child: “Of both”, “Only of the deceased” or “Only of the surviving spouse”.
-- Names, if you want: open “Names of the people (optional)” in “The family”. A home, another property or a single item has its own field for a name or an address. Your names take the place of “Child 1” and the like in the form, the result and the printed copy, and names of people also in the chart.
+- Names, if you want: open “Names of the people (optional)” in “The family”. A home, another property, a single item or a gift has its own field for a name or an address. Your names take the place of “Child 1” and the like in the form, the result and the printed copy, and names of people also in the chart.
 - “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains. If one of them is in another country, choose it under “Where it is”.
 - “Property regime of the couple”: for a married couple, choose what the couple shared. Where it matters, the app then asks whether each thing was bought before or after the wedding. If you are not sure, leave “I enter only the deceased's part” and write only what belonged to the deceased.
 - For Spain, choose “Region of habitual residence of the deceased” and “Inheritance rules”.
@@ -33,7 +33,7 @@ Choose a family under “Start from an example” and change it, or fill in the 
 - An amount in another currency: press the € or £ sign next to it. Choose the currency and type the amount, the exchange rate and its date. For currencies replaced by the euro, such as the lira, the rate is already there.
 - “Gifts already made”: large gifts from the past. In some countries they count as an advance. In Italy, if a home was given while keeping the right to live in it, tick “Only the bare ownership: the giver kept the use for life (nuda proprietà)”. If a parent paid for a home bought in a child's name, add it as a gift to that child and tick “A home bought in this person's name: the deceased paid the price”. In Italy it counts, even though it is not divided.
 - “The will”: tick “There is a will” to try one. Say who gets each property, and split the rest by percentage. Next to each protected person you read the least the law keeps for them. You can write less: a will like that stands until someone claims. The app then marks the percentage in red and says how much is missing. “Respect the protected shares” corrects the percentages. A home can go to “Several people”, each with a percentage. “State, town or other public body” is an entry of its own.
-- “If the survivor dies later”: write what the survivor already owns, and the result also shows what each child has after both deaths.
+- “If the survivor dies later”: the result shows where the part received by the survivor goes next, and what each child has in all. What the survivor already owns is not counted: that is another calculation, done with a new family.
 
 ## 4. Read the result
 
@@ -83,7 +83,9 @@ When there is a connection, the browser asks this app's own address whether a ne
 
 ## 8. Tell someone about the app
 
-Press “Share the app”, on the first page or at the bottom of the results. Your phone asks how to send it, for example with WhatsApp. It sends the link and a short description in your language, and nothing you entered.
+Press “Share the app”, on the first page or next to the result. Your phone asks how to send it, for example with WhatsApp. It sends the link and a short description in your language, and nothing you entered.
+
+The button beside it, “Back to the first page”, takes you to your families, the countries and the examples. In private mode it asks for a second press, because everything is erased.
 
 ## If something looks wrong
 
