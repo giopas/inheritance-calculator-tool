@@ -17,7 +17,13 @@ for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8")):
         continue
     try:
         req = urllib.request.Request(s["url"], headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
+        try:
+            r = urllib.request.urlopen(req, timeout=20)
+        except urllib.error.HTTPError:
+            raise
+        except OSError:  # slow site: one more try, with more time
+            r = urllib.request.urlopen(req, timeout=45)
+        with r:
             state = str(r.status)
     except urllib.error.HTTPError as e:
         if e.code in (403, 429):

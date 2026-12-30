@@ -131,7 +131,7 @@ As a part of the full value, by age of the person who has the use.
 | Inheritance tax: base rates | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Official source |
 | Inheritance tax: surcharges | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
 | Gift tax and value of the use for life | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Official source |
-| Children from another relationship and marriage contracts | [Code civil, art. 1527; Cour de cassation, 161/2020](https://justice.public.lu/content/dam/justice/fr/jurisprudence/cour-cassation/civil/2020/12/20201203-CAS-2019-00141-161a.pdf) | Official source |
+| Children from another relationship and marriage contracts | [Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Secondary source |
 | Gifts as an advance, and who gives back first | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Secondary source |
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |

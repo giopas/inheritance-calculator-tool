@@ -131,7 +131,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Droits de succession : taux de base | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Source officielle |
 | Droits de succession : majorations | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Source officielle |
 | Droits de donation et valeur de l'usage à vie | [Guichet.lu](https://guichet.public.lu/fr/citoyens/fiscalite/heritage-donation/donation/faire-donation.html) | Source officielle |
-| Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527; Cour de cassation, 161/2020](https://justice.public.lu/content/dam/justice/fr/jurisprudence/cour-cassation/civil/2020/12/20201203-CAS-2019-00141-161a.pdf) | Source officielle |
+| Enfants d'une autre union et contrats de mariage | [Code civil, art. 1527; Cour de cassation, 161/2020 (Juricaf)](https://juricaf.org/arret/LUXEMBOURG-COURDECASSATION-20201203-16120) | Source secondaire |
 | Donations comme avance, et qui rend en premier | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
 | Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |

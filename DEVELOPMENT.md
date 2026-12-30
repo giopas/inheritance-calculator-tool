@@ -12,7 +12,8 @@ The plan and the decisions in force are in `WORKPLAN.md`.
   plainly what it could not verify.
 - **giopas pushes, and only pushes.** Claude works in giopas's own working copy
   on the Mac, through folder access, and commits there. No zip, no bundle and
-  nothing to download. Claude ends with the exact push command.
+  nothing to download. Before any push Claude prepares the release, and ends
+  with one set of commands: see "Git and releases".
 - **giopas tests on real devices.** Each check stays on the list in
   `WORKPLAN.md` until he reports back.
 
@@ -93,6 +94,11 @@ wait for it: do not fall back to a zip.
   git checkout main && git merge --ff-only feat/vX.Y.Z && git tag vX.Y.Z && git push origin main vX.Y.Z
   ```
 
+- **Every hand-over is a complete release.** Before giopas pushes, Claude does
+  all the steps above in the working copy, shows the release note, says
+  what is missing from the version, and gives one block of commands that covers
+  the merge, the tag and the push. The tag publishes the release and the app.
+  giopas can still push a branch alone, and decides when to release.
 - The release workflow tests, builds and publishes. If a test fails, nothing
   is released.
 
