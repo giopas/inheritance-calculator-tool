@@ -22,6 +22,28 @@ a lawyer understands their own case, and can check every rule behind it.
 - **Cases and countries from users.** What people send decides what comes
   first.
 
+## Asked for by giopas, no version yet
+
+In the order they build on each other.
+
+- **Export the result.** One clean page to print or save as a PDF, with the
+  family, the shares, the taxes, the sources and the warnings, to take to the
+  notary.
+- **How to make a will.** For each country: which kinds of will exist, what
+  makes one valid or void, who can be a witness, where to keep it and how to
+  change it. Every rule with its source, like the others.
+- **A draft will.** The app writes a first draft from what you entered, in the
+  language and form of the chosen country, to be read by a notary or a lawyer
+  before it is signed. Where the law wants it written by hand, the app says so.
+
+Later:
+
+- **Use it from Claude.** The same rules as a skill or a connector (MCP), so a
+  person can ask in a conversation.
+- **Check an existing will.** Open a will and see whether its form is valid
+  and whether someone gets less than the law protects. It has to be decided
+  first how to do this while nothing leaves the page.
+
 ## Wish list
 
 - Under Italian law, a will that leaves someone the use of a home for life.
@@ -31,7 +53,6 @@ a lawyer understands their own case, and can check every rule behind it.
 - The Italian allowance for heirs with a severe disability.
 - Single items, not only the home and the other property as a block.
 - Two deaths in a row: what the children receive after both parents.
-- A PDF of the result to take to the notary.
 - More countries, each with its own approved results. Scotland and Northern
   Ireland too.
 - A password on exported profiles.
