@@ -10,15 +10,29 @@ out. Everything else is a 0.x.y version.
 
 ## [Unreleased]
 
-## [0.3.1] — 2026-12-30 — Homes given with the use kept for life, and a security check
+## [0.3.1] — 2026-12-30 — Whose child is it, and homes given with the use kept for life
 
-In Italy many parents give their home to a child and keep the right to live in
-it. The app can now handle this. We have also checked the app for security.
+Many families have children from more than one couple. The app now asks whose
+child each one is. In Italy it can also handle a home given to a child while the
+parent keeps the right to live in it. We have also checked the app for security.
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
 
 ### What is new
 
+- **Whose child is it?** When there is a spouse or a partner, you can say for
+  each child whether they are the child of both, only of the person who died, or
+  only of the surviving spouse or partner, by birth or by adoption. This matters
+  in every country:
+  - the children of the person who died all inherit in the same way, whoever the
+    other parent is;
+  - a child only of the spouse, whom the deceased did not adopt, does not
+    inherit by law. A will or a gift can still leave them something, and the app
+    works out their tax, which changes a lot from one country to another;
+  - in France, if one child is only of the person who died, the spouse gets a
+    quarter and cannot choose to use everything for life.
+- **Parents and grandparents: whose?** The app now says that they are those of
+  the person who died. The parents are the grandparents of their children.
 - **Italy: giving the bare ownership (nuda proprietà).** When you add a gift,
   tick "Only the bare ownership" and enter the age the giver had that day. The
   tax is worked out only on the bare ownership. When the giver dies the use for
@@ -29,7 +43,8 @@ it. The app can now handle this. We have also checked the app for security.
   for a home worth €200,000 and a person aged 70, the use is worth €80,000 and
   the bare ownership €120,000. The table has the official numbers for 2026 and
   the new ones from 1 January 2027.
-- **A new example family**, "Home given to a child, use kept for life".
+- **Two new example families**, "Children of one, of the other and of both" and
+  "Home given to a child, use kept for life".
 
 ### Security
 
@@ -54,7 +69,14 @@ it. The app can now handle this. We have also checked the app for security.
   match.
 - In Luxembourg and France a gift of this kind is still counted and taxed at its
   full value.
-- All the results you could get before are the same.
+- The results for the families we already tested are the same. If you had saved a
+  family with "At least one child is from another relationship", the app now
+  marks the first child as only of the person who died: check that it is right.
+- In Luxembourg and France an adoption can be "simple". The app gives these
+  children the same tax as the others, which is not always right. The app says
+  when, under Limits.
+- For the child of the spouse in Luxembourg, we used the rate for people who are
+  not related, because the official page does not name this case.
 - Three French rules now lead to pages that open: the old ones refused visitors.
 - Saved families stay in your browser and are not encrypted. Someone who uses
   the same browser can read them: on a shared computer, use private mode.

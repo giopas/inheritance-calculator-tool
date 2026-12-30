@@ -6,7 +6,8 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- Released: v0.3.1 (30 December 2026), once giopas pushes the tag. It adds
+- Released: v0.3.1 (30 December 2026), once giopas pushes the tag. It adds whose
+  child each one is (both, the deceased's, the other partner's),
   gifts of the bare ownership in Italy, the table of the use for life, and the
   security check. No earlier approved result has changed.
 - v0.3.0 was checked on 30 December 2026: every workflow passed, the file in the
@@ -55,6 +56,20 @@ Sources with a link that should become legal text (`L`):
 - A legal reader for each country, and for the French and English terms. No
   country has had one so far, and the app says so.
 
+Whose child each one is:
+
+- Luxembourg, tax of a child of the spouse who was not adopted: 15%, as "any other
+  person" on Guichet.lu, which does not name the case. Same for gifts (14.4%).
+- Luxembourg, art. 1098 of the Civil Code: could not be read, so whether it still
+  limits what a will leaves a new spouse is not known. Ask giopas to open it.
+- Italy: the 6% for the spouse's child rests on affinity through marriage. For a
+  civil union, whether affinity exists is debated: the app uses 6% there too.
+- Italy, adoption in special cases (art. 44 of Law 184/1983): the effect on the
+  adopter's relatives has changed over time. The app says nothing about it.
+- France, art. 1098 for children of another relationship: explained, not
+  calculated.
+- A child of a spouse who died before, or was divorced, is entered as a friend.
+
 Italy, bare ownership and use for life:
 
 - The table for 2027 (decree of 24 December 2026) was read on a news site. The
@@ -97,6 +112,8 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | v0.3.1 asks whose child each one is, and says that parents and grandparents are those of the deceased. Decided by giopas. |
+| 30 Dec 2026 | v0.3.2 shows for each person the tax table that applies, the tax-free amount, the rate and the steps. Taxes due after inheriting are not part of it. Decided by giopas. |
 | 30 Dec 2026 | A new 0.x version is only for a new country or a major change to the engine, which could also be x.0.0. The rest is 0.x.y. There is no 1.0.0 in the roadmap. Decided by giopas. |
 | 30 Dec 2026 | v0.4.0 adds Germany, Spain and Portugal, with languages and sources. The United States, Argentina and Brazil come later, if enough can be found. Decided by giopas. |
 | 30 Dec 2026 | A security check is part of the tests of every release, and is reported in the README and the changelog. Decided by giopas. |

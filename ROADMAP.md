@@ -7,7 +7,7 @@ a lawyer understands their own case, and can check every rule behind it.
 
 | Version | Highlights |
 |---|---|
-| **v0.3.1** | **Italy: homes given with the use kept for life, with the table of values, and a security check for every release** |
+| **v0.3.1** | **Whose child each one is, in all five countries. Italy: homes given with the use kept for life, with the table of values, and a security check for every release** |
 | **v0.3.0** | **Ireland, and the result on paper or as a PDF, to take to the notary** |
 | **v0.2.0** | **Twenty more rules with a page to check them, and how cash gifts count in Italy** |
 | **v0.1.0** | **First version: who inherits and how much under four laws, wills, gifts, taxes, example families, saved profiles** |
@@ -17,6 +17,9 @@ a lawyer understands their own case, and can check every rule behind it.
 A new 0.x version is for a new country or a major change to how results are
 worked out. Everything else is a 0.x.y version.
 
+- **0.3.2, how each tax is worked out.** Next to the result, for each person: the
+  national or local table that applies, the tax-free amount, the rate and the
+  calculation step by step.
 - **0.3.x, the last sources.** The final 2027 budget laws of Italy and France
   are read once they are published, and the legal text or an official page
   replaces the other sources where one exists.

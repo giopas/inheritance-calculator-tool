@@ -80,11 +80,13 @@ It is public: never write real names or real amounts.
 
 - **Five countries.** Choose one when you start and switch whenever you like.
   One view compares the same family under all five laws.
-- **Example families.** Thirteen to start from: a married couple with two
+- **Example families.** Fourteen to start from: a married couple with two
   children, an unmarried couple, a couple with no children and a
   father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a
   ready-made will such as "as much as possible to the spouse".
+- **Whose child each one is.** Of both, only of the person who died, or only of
+  the surviving spouse or partner, by birth or by adoption.
 - **Homes given with the use kept for life (Italy).** The app works out the tax
   on the bare ownership (nuda proprietà) from the giver's age, and shows the
   table of values.
