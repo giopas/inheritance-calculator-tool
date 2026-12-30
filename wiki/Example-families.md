@@ -109,11 +109,11 @@ The parent gave the home to Child 1 at the age of 70 and went on living there. I
 
 ## Home bought in a child's name
 
-The parents had the use for life of the home and Child 1 the bare ownership. The parent who died had paid the price. In Italy the home is not divided, but it counts as a gift already made to Child 1, so Child 1 gets less of the rest. The surviving parent, aged 68, keeps half of the use, which lowers the value of the gift a little. There is no gift tax, because the purchase was already taxed. If the deed says the use passes to the survivor, choose “All of it” and see what changes.
+The parents had the use for life of the home and Child 1 the bare ownership. The parent who died had paid the price. In Italy the home is not divided, but it counts as a gift already made to Child 1, so Child 1 gets less of the rest. The deed says that the use passes to the survivor, aged 68, so the gift counts for less: 55% of the value of the home. There is no gift tax, because the purchase was already taxed. If only the parent who died had the use, choose “Nothing” and see what changes.
 
 | Italy | Luxembourg | France | Germany | Spain | Portugal | England and Wales | Ireland |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Spouse or civil union partner €185,000<br>Child 1 €30,000<br>Child 2 €185,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or registered partner €200,000<br>Child 2 €200,000 | Spouse: use of part of the estate for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse €200,000<br>Child 2 €200,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
+| Spouse or civil union partner €170,000<br>Child 1 €60,000<br>Child 2 €170,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or registered partner €200,000<br>Child 2 €200,000 | Spouse: use of part of the estate for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse €200,000<br>Child 2 €200,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |
 
 ## Children of one, of the other and of both
 

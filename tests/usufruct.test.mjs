@@ -12,9 +12,8 @@ test('England and Ireland take no notice of it; Luxembourg and France tax only t
 // a home bought in a child's name: 400,000 left, home worth 200,000, spouse aged 68 (use for life 45%)
 test('a home bought in a child\'s name counts as a gift of the home and pays no gift tax in Italy',()=>{const g=(o,J)=>run({part:'spouse',kids:2,mov:400000,age:68,dons:[{to:'F1',val:200000,mode:'ord',imm:true,y:5,nuda:true,a:60,buy:true,...o}]},J),near=(a,b)=>assert.ok(Math.abs(a-b)<1,a+' '+b);
  let x=g({});near(x.c.est.F1||0,0);near(x.c.est.C,200000);near(x.c.est.F2,200000);assert.equal(x.t.td,0);
- x=g({hf:true});near(x.c.est.F1,30000);near(x.c.est.C,185000);near(x.c.est.F2,185000);assert.equal(x.t.td,0); // 200,000 less half of 45%
  x=g({rev:true});near(x.c.est.F1,60000);near(x.c.est.C,170000);assert.equal(x.t.td,0); // 200,000 less 45%
- // a normal gift of the same home does pay; half a use counts only for a home bought
- const n=run({part:'spouse',kids:2,mov:400000,age:68,dons:[{to:'F1',val:200000,mode:'ord',imm:true,y:5,nuda:true,a:60,hf:true}]});assert.ok(n.t.td>0);near(n.c.est.F1||0,0);
+ // a normal gift of the same home does pay
+ const n=run({part:'spouse',kids:2,mov:400000,age:68,dons:[{to:'F1',val:200000,mode:'ord',imm:true,y:5,nuda:true,a:60}]});assert.ok(n.t.td>0);near(n.c.est.F1||0,0);
  // the other countries count it as an ordinary gift
- for(const J of['LU','FR','DE','ES','PT','GB','IE']){const a=g({hf:true},J),b=g({buy:false},J);assert.deepEqual(a.c.est,b.c.est,J);assert.deepEqual(a.t.td,b.t.td,J)}});
+ for(const J of['LU','FR','DE','ES','PT','GB','IE']){const a=g({},J),b=g({buy:false},J);assert.deepEqual(a.c.est,b.c.est,J);assert.deepEqual(a.t.td,b.t.td,J)}});

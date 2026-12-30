@@ -25,9 +25,9 @@ You can install the app on a phone or a computer. It opens without internet, and
 ### New for Italy
 
 - **A home bought in a child's name.** The parents had the use for life (usufrutto), the child the bare ownership (nuda proprietà), and the parent who died had paid the price. Add it under “Gifts already made” and tick the new box. The home is not divided among the heirs, but it counts as a gift already made to that child. The app asks what the spouse still uses for life: nothing, their own half, or all of it.
-- **Example.** A parent leaves €400,000, a spouse aged 68 and two children. A home worth €200,000 was bought in the name of Child 1. If only the parent who died had the use, Child 1 gets nothing more, and the spouse and Child 2 get €200,000 each. If the couple had it together, Child 1 gets €30,000 and the others €185,000 each.
+- **Example.** A parent leaves €400,000, a spouse aged 68 and two children. A home worth €200,000 was bought in the name of Child 1. If only the parent who died had the use, Child 1 gets nothing more, and the spouse and Child 2 get €200,000 each. If the deed says the use passes to the spouse, Child 1 gets €60,000 and the others €170,000 each.
 - **No gift tax on it,** when the purchase already paid registration tax in proportion to the price or VAT.
-- **What we could not settle.** The courts disagree when the parent paid only part of the price. For the other countries the app counts the home as an ordinary gift and says so. In France the tax office can also treat the whole home as part of the estate: the app says it, but does not calculate it.
+- **What we could not settle.** When the spouse keeps only their own half of the use for life, we found no ruling on how much the gift counts: the app explains it and shows no figure. The courts also disagree when the parent paid only part of the price. For the other countries the app counts the home as an ordinary gift and says so. In France the tax office can also treat the whole home as part of the estate: the app says it, but does not calculate it.
 - A new example family shows this case.
 
 ### Easier on a phone

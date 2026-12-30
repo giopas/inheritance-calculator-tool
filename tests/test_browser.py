@@ -73,10 +73,14 @@ class Page(unittest.TestCase):
 
     def test_a_home_bought_in_the_name_of_a_child(self):
         pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "400000"); pg.click("#addD"); pg.select_option("#dt0", "F1"); pg.fill("#dv0", "200000")
-        self.assertEqual(pg.locator("#du0").count(), 0); pg.check("#de0"); self.assertTrue(pg.is_checked("#di0")); pg.check("#db0"); self.assertEqual(pg.locator("#da0").count(), 0); pg.select_option("#du0", "h"); pg.fill("#age", "68")
-        self.assertIn("185,000", pg.inner_text("#res")); self.assertIn("no gift tax", pg.inner_text("#tax")); self.assertNotIn("NaN", pg.inner_text("main") + pg.inner_text("#dock")); self.assertIn("not of the money", pg.inner_text("#why"))
+        self.assertEqual(pg.locator("#du0").count(), 0); pg.check("#de0"); self.assertTrue(pg.is_checked("#di0")); pg.check("#db0"); self.assertEqual(pg.locator("#da0").count(), 0); pg.select_option("#du0", "a"); pg.fill("#age", "68")
+        # half of the use kept by the spouse: no source for the value, so it is explained and no figure is shown anywhere
+        pg.check("#hasW"); pg.click("[data-w=C]"); pg.select_option("#du0", "h"); self.assertIn("no ruling", pg.inner_text("#alerts")); self.assertEqual([pg.inner_text(x).strip() for x in ("#res", "#tax", "#key", "#second", "#wmsg")], [""] * 5)
+        self.assertNotRegex(pg.inner_text("#will"), "protected share"); self.assertTrue(pg.is_disabled("[data-w=C]")); self.assertIn("Not calculated", pg.inner_text("#dock"))
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertIn("no ruling", pg.evaluate("document.getElementById('paper').textContent"))
+        pg.uncheck("#hasW"); pg.select_option("#du0", "a"); self.assertIn("170,000", pg.inner_text("#res")); self.assertIn("no gift tax", pg.inner_text("#tax")); self.assertNotIn("NaN", pg.inner_text("main") + pg.inner_text("#dock")); self.assertIn("not of the money", pg.inner_text("#why"))
         pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertIn("home bought in this person's name", pg.evaluate("document.getElementById('paper').textContent"))
-        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.is_checked("#de0"), pg.input_value("#du0")), (True, "h")); pg.click("#jFR"); self.assertIn("art. 751 CGI", pg.inner_text("#tax")); self.assertTrue(pg.is_checked("#de0"))
+        pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual((pg.is_checked("#de0"), pg.input_value("#du0")), (True, "a")); pg.click("#jFR"); self.assertIn("art. 751 CGI", pg.inner_text("#tax")); self.assertTrue(pg.is_checked("#de0"))
         self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 390); self.assertEqual(self.errors, [])
 
     def test_private_mode_writes_nothing(self):
@@ -357,9 +361,9 @@ class Page(unittest.TestCase):
             if pg.locator("#db0").count() and random.random() < .5: pg.click("#db0")
             if pg.locator("#de0").count() and random.random() < .4: pg.click("#de0")
             if pg.locator("#du0").count() and random.random() < .7: pg.select_option("#du0", index=random.randrange(3))
-            n = pg.locator("[data-w]").count()
-            if n and random.random() < .5: pg.locator("[data-w]").nth(random.randrange(n)).click()
-            if pg.locator("[data-w=fix]").count() and random.random() < .5: pg.click("[data-w=fix]")
+            n = pg.locator("[data-w]:enabled").count()
+            if n and random.random() < .5: pg.locator("[data-w]:enabled").nth(random.randrange(n)).click()
+            if pg.locator("[data-w=fix]:enabled").count() and random.random() < .5: pg.click("[data-w=fix]")
             if pg.is_visible("#opt"): pg.select_option("#opt", index=random.randrange(2))
             if random.random() < .3: pg.fill("#home", random.choice(["0", "300000"]))
             if random.random() < .3 and pg.locator("[data-pdel]").count() < 3: pg.click("#addP"); pg.locator("#props input").first.fill("90000")
