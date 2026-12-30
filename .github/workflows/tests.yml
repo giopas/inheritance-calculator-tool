@@ -29,6 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Rules, golden cases, translations
         run: npm test
+      - name: The check of the sources
+        run: python tests/test_sources.py
       - name: Build
         run: npm run build
       - name: Playwright

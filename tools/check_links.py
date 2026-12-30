@@ -28,12 +28,14 @@ BUSY = (502, 503, 504)  # the site is there but cannot answer now: that says not
 STATES = ("ok", "refused", "failed", "no answer", "no link")
 
 
-def ask(url):
-    """Returns (state, detail): ok, refused, failed or no answer."""
+def ask(url, take=None):
+    """Returns (state, detail): ok, refused, failed or no answer. take(url, answer) reads the page, when someone wants it."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     for n in range(len(WAITS) + 1):
         try:
             with urllib.request.urlopen(req, timeout=TRY) as r:
+                if take:
+                    take(url, r)
                 return "ok", str(r.status)
         except urllib.error.HTTPError as e:
             if e.code not in BUSY:
@@ -50,16 +52,16 @@ def ask(url):
             return "failed", str(e)
 
 
-def look(url):
+def look(url, take=None):
     """ask() with a limit on the whole time: a timeout alone does not stop a site that sends a little at a time."""
     box = []
-    t = threading.Thread(target=lambda: box.append(ask(url)), daemon=True)
+    t = threading.Thread(target=lambda: box.append(ask(url, take)), daemon=True)
     t.start()
     t.join(LIMIT)
     return box[0] if box else ("no answer", f"nothing within {LIMIT} seconds")
 
 
-def visit(host, todo, out, silent):
+def visit(host, todo, out, silent, take):
     """Opens the addresses of one site, one after the other."""
     while True:
         try:
@@ -70,12 +72,12 @@ def visit(host, todo, out, silent):
             out.put((s, "no answer", "skipped: the site was not answering"))
             continue
         with TOGETHER:
-            state, detail = look(s["url"])
+            state, detail = look(s["url"], take)
         silent[host] = silent[host] + 1 if state == "no answer" or state == "failed" and not detail.isdigit() else 0  # an error code is an answer
         out.put((s, state, detail))
 
 
-def check(sources, say=print):
+def check(sources, say=print, take=None):
     """Returns the rows (source, state, detail) and whether the check was stopped with Ctrl+C."""
     rows, out, sites, silent = [], queue.Queue(), defaultdict(queue.Queue), defaultdict(int)
     for s in sources:
@@ -86,7 +88,7 @@ def check(sources, say=print):
     try:
         for host, todo in sites.items():
             for _ in range(min(PER_SITE, todo.qsize())):
-                threading.Thread(target=visit, args=(host, todo, out, silent), daemon=True).start()
+                threading.Thread(target=visit, args=(host, todo, out, silent, take), daemon=True).start()
         while len(rows) < len(sources):
             try:
                 row = out.get(timeout=10)

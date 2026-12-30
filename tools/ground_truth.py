@@ -34,9 +34,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MAIN = "main"
-TAG_RE = re.compile(r"^v(\d+)\.(\d+)\.(\d+)$")
+TAG_RE = re.compile(r"^v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?$")
 # The first "Released: vX.Y.Z" in WORKPLAN.md, bold or not.
-RELEASED_RE = re.compile(r"Released:\**\s*v(\d+\.\d+\.\d+)")
+RELEASED_RE = re.compile(r"Released:\**\s*v(\d+(?:\.\d+){2,3})")
 
 
 class Report:
@@ -99,7 +99,7 @@ def first_line(text):
 
 def version_key(tag):
     m = TAG_RE.match(tag)
-    return tuple(int(x) for x in m.groups()) if m else None
+    return tuple(int(x or 0) for x in m.groups()) if m else None
 
 
 def read_app_version(repo):
@@ -238,7 +238,7 @@ def check(repo, report, fetch=True, use_github=True):
         v_key = version_key("v" + version)
         t_key = version_key(latest)
         if v_key is None:
-            report.warn(f"version {version} is not of the form X.Y.Z")
+            report.warn(f"version {version} is not of the form X.Y.Z or X.Y.Z.W")
         elif v_key == t_key:
             report.line(f"{MAIN} carries the released version {version}")
         elif v_key > t_key:

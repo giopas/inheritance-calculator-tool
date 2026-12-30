@@ -21,3 +21,5 @@ __pycache__/
 
 .DS_Store
 *.swp
+# the check of the sources, run by hand
+sources-check/
