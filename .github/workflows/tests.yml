@@ -3,6 +3,7 @@ name: tests
 on:
   push:
     # a version tag is built and tested by release.yml
+    branches: ["**"]
     tags-ignore: ["**"]
     paths-ignore: ["**.md", "screenshots/**", "LICENSE"]
   pull_request:
