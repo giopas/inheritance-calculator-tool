@@ -74,7 +74,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 - Documents have one line for each paragraph, never cut at a fixed width. `node tools/unwrap.mjs` puts them right, and `npm test` fails if a paragraph is cut.
 - `npm run build && python3 tests/test_browser.py --parallel` runs the page in Chromium.
 - `tests/golden/cases.json` holds approved results. Change it only on purpose, with `node tools/make-golden.mjs`, and read every changed figure.
-- `python3 tools/check_links.py` opens every source address. Run it before a release; it needs the network, so the tests leave it out. It always ends, also when a site is stuck, with a summary by country and the rules whose page did not open. “No answer” means the site took too long: open the page in a browser. `python3 tests/test_links.py` tests the check itself.
+- `python3 tools/check_links.py` opens every source address. Run it before a release; it needs the network, so the tests leave it out. It always ends, also when a site is stuck, with a summary by country and the rules whose page did not open. “No answer” means the site took too long or was busy (502, 503, 504), not that the page is gone: open the page in a browser. `python3 tests/test_links.py` tests the check itself.
 - A bug found in use gets a test that reproduces it.
 - The security check is part of `npm test` and of the browser tests: see below.
 - Test families are invented.

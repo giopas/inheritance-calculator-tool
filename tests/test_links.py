@@ -15,7 +15,9 @@ class Site(http.server.BaseHTTPRequestHandler):
             except OSError: pass
             return
         if self.path.startswith("/silent"): time.sleep(8); return
-        self.send_response({"/ok": 200, "/no": 403, "/gone": 404}[self.path]); self.send_header("Content-Length", "0"); self.end_headers()
+        if self.path == "/busy" and self.server.__dict__.setdefault("asked", []).append(1) is None and len(self.server.asked) < 3: self.send_response(504)
+        else: self.send_response({"/busy": 200, "/down": 502, "/ok": 200, "/no": 403, "/gone": 404}[self.path])
+        self.send_header("Content-Length", "0"); self.end_headers()
 
 
 class Links(unittest.TestCase):
@@ -24,10 +26,10 @@ class Links(unittest.TestCase):
         at = lambda host, path: {"J": "FR", "t": path, "url": f"http://{host}:{srv.server_port}{path}"}
         old = c.WAITS, c.TRY, c.LIMIT; self.addCleanup(lambda: [setattr(c, k, v) for k, v in zip(("WAITS", "TRY", "LIMIT"), old)]); c.WAITS, c.TRY, c.LIMIT = (.1, .1), .5, 3
         # one address name for the good site, another for the one that is stuck
-        src = [at("localhost", f"/drip{i}") for i in range(10)] + [at("127.0.0.1", p) for p in ("/ok", "/no", "/gone", "/silent")] + [{"J": "IT", "t": "none"}]
+        src = [at("localhost", f"/drip{i}") for i in range(10)] + [at("127.0.0.1", p) for p in ("/ok", "/no", "/gone", "/busy", "/down", "/silent")] + [{"J": "IT", "t": "none"}]
         t = time.time(); rows, stopped = c.check(src, lambda x: None); took = time.time() - t
         state = {r[0]["t"]: r[1] for r in rows}; self.assertEqual(len(rows), len(src)); self.assertFalse(stopped); self.assertLess(took, 10)
-        self.assertEqual([state[k] for k in ("/ok", "/no", "/gone", "/silent", "none")], ["ok", "refused", "failed", "no answer", "no link"]); self.assertEqual({state[f"/drip{i}"] for i in range(10)}, {"no answer"})
+        self.assertEqual([state[k] for k in ("/ok", "/no", "/gone", "/busy", "/down", "/silent", "none")], ["ok", "refused", "failed", "ok", "no answer", "no answer", "no link"]); self.assertEqual({state[f"/drip{i}"] for i in range(10)}, {"no answer"})
         # the answers of the good site do not wait for the other
         self.assertLess([r[0]["t"] for r in rows].index("/ok"), 3); self.assertIn("skipped", " ".join(r[2] for r in rows)); self.assertIn("/drip3", c.summary(rows))
 

@@ -6,7 +6,7 @@
 Needs the network, so it is not part of the tests. A page that answers is not
 a page that says what the rule says: read it too. "refused" is a site that
 turns scripts away (403, 429): open it in a browser. "no answer" is a site that
-takes too long: open it in a browser, or run the check again later. The check
+takes too long or says it is busy (502, 503, 504): open it in a browser, or run the check again later. The check
 always ends: each address has LIMIT seconds, and a site that does not answer
 GIVE_UP times in a row is not asked again. It ends with a summary by country and
 the rules whose page did not open. Ctrl+C stops it and still shows the summary.
@@ -24,6 +24,7 @@ LIMIT = 75        # seconds for one address, all tries together. A silent site c
 GIVE_UP = 3       # addresses in a row without an answer, before the rest of that site is skipped
 PER_SITE = 2      # pages asked at once from one site: some cut the connection when they are more
 TOGETHER = threading.Semaphore(12)  # pages asked at once in all
+BUSY = (502, 503, 504)  # the site is there but cannot answer now: that says nothing about the page
 STATES = ("ok", "refused", "failed", "no answer", "no link")
 
 
@@ -35,7 +36,11 @@ def ask(url):
             with urllib.request.urlopen(req, timeout=TRY) as r:
                 return "ok", str(r.status)
         except urllib.error.HTTPError as e:
-            return ("refused" if e.code in (403, 429) else "failed"), str(e.code)
+            if e.code not in BUSY:
+                return ("refused" if e.code in (403, 429) else "failed"), str(e.code)
+            if n == len(WAITS):
+                return "no answer", str(e.code)
+            time.sleep(WAITS[n])
         except OSError as e:  # slow site, or connection cut: wait and try again
             why = getattr(e, "reason", e)
             if n == len(WAITS):
