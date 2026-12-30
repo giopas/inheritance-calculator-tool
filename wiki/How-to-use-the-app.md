@@ -41,9 +41,9 @@ Start from one of the “Example cases” and change it, or fill in the form. A 
 - “Estimated taxes” gives a rough idea of the tax for each person. If you read “not calculated: information missing”, we did not find a reliable rule or rate, and the app does not invent one. Open “How this tax is worked out” under a name to see every step: the taxed value, the tax-free amount, the rates and the page they come from.
 - “Why this result” names the rule behind it, with a link when there is one.
 
-Lower on the page you can compare “The same family under eight laws” and see “Which law applies?”.
+Lower on the page you can compare “The same family under eight laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
 
-“Which law applies?” changes the numbers above it. Enter the country of habitual residence, the citizenships, and the law chosen in the will if there is one. The shares then follow the chosen law, and the taxes the country of habitual residence. If the law is that of a country the app does not know, it says so and shows no shares.
+“Which law applies?”, at the top of the form, opens a few questions that change the result. When you have answered, press “Continue with the family and the amounts”. Enter the country of habitual residence, the citizenships, and the law chosen in the will if there is one. The shares then follow the chosen law, and the taxes the country of habitual residence. If the law is that of a country the app does not know, it says so and shows no shares.
 
 ## 5. Print it, or save it as a PDF
 

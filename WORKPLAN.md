@@ -6,7 +6,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 - Released and checked: v0.4.0 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
 - Released and checked: v0.4.1 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
-- Ready, waiting for giopas to push: v0.4.2 and v0.4.3 (see `CHANGELOG.md`). Next: v0.4.4, tax in a second country. Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
+- Ready, waiting for giopas to push: v0.4.2 and v0.4.3 (see `CHANGELOG.md`). Next: v0.4.4, the layout and working-method review, then v0.4.5, tax in a second country. Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
 - v0.3.1 and v0.3.0 were checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, and the wiki matches `wiki/`.
 - v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app shows the new texts, and the wiki matches `wiki/`.
 - v0.1.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
@@ -95,6 +95,8 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | v0.4.4 is the whole layout and working-method review; tax in a second country moves to v0.4.5. Decided by giopas. |
+| 30 Dec 2026 | "Which law applies?" opens at the top of the form instead of far down the page. Asked for by giopas (a way back to the amounts on the phone), the place chosen by Claude. |
 | 30 Dec 2026 | The app starts in the person's own language and keeps it when a country is chosen. Replaces "choosing a law sets its language". Decided by giopas. |
 | 30 Dec 2026 | The phone app looks for a new version at its own address and changes only when the person presses the button. The release keeps a single .html file, which never looks. The first by giopas, the second proposed by Claude, giopas to confirm. |
 | 30 Dec 2026 | Order of the next versions: v0.4.2 currencies, v0.4.3 the phone app, which can check for a new version, v0.4.4 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will. Decided by giopas. |

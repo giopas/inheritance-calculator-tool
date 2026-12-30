@@ -22,6 +22,11 @@ You can install the app on a phone or a computer. It opens without internet, and
 - **It starts in your language.** The first page uses the language of your browser. If the app does not have it, the time zone of your device suggests one: French in Luxembourg, for example. Otherwise it starts in English. Nothing is asked and nothing is sent.
 - **It stays in your language.** Choosing a country no longer changes the language of the page. If you pick another language, the app remembers it together with your saved families, never in private mode. The legal names stay in the language of the country, next to the plain words.
 
+### Easier on a phone
+
+- **“Which law applies?” is now at the top of the form.** It opens where you are, with the questions on residence, nationality and the law chosen in a will. Then “Continue with the family and the amounts” takes you on. Before, it was far down the page, with no way back.
+- **“Back to the form”.** When you read the result, this link at the bottom of the screen takes you back to the field you used last.
+
 ### Good to know
 
 - On an iPhone, iPad or Mac, the installed app does not see the families saved in Safari. Export them first, then open the file in the installed app.

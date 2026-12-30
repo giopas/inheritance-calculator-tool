@@ -43,9 +43,9 @@ Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. 
 - “Impostos estimados” dá uma ideia do imposto de cada um. Se ler “não calculado: falta informação”, não encontrámos uma regra ou uma taxa fiável, e a aplicação não a inventa. Abra “Como se calcula este imposto” por baixo de um nome para ver cada passo: o valor sujeito a imposto, a parte isenta, as taxas e a página de onde vêm.
 - “Porquê este resultado” indica a regra, com uma ligação quando existe.
 
-Mais abaixo pode comparar “A mesma família segundo oito leis” e ver “Que lei se aplica?”.
+Mais abaixo pode comparar “A mesma família segundo oito leis”. No telefone, “Voltar ao formulário”, no fundo do ecrã, leva-o ao último campo que usou.
 
-“Que lei se aplica?” altera os valores acima. Indique o país de residência habitual, as nacionalidades e a lei escolhida no testamento, se houver. As partes seguem então a lei escolhida, e os impostos o país de residência habitual. Se for a lei de um país que a aplicação não conhece, ela di-lo e não mostra partes.
+“Que lei se aplica?”, no início do formulário, abre algumas perguntas que mudam o resultado. Depois de responder, carregue em “Continuar com a família e os valores”. Indique o país de residência habitual, as nacionalidades e a lei escolhida no testamento, se houver. As partes seguem então a lei escolhida, e os impostos o país de residência habitual. Se for a lei de um país que a aplicação não conhece, ela di-lo e não mostra partes.
 
 ## 5. Imprima o resultado ou guarde-o em PDF
 

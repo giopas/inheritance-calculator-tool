@@ -6,7 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
-| **v0.4.3** | **On the phone: install the app, use it without internet, and get told when a new version is out** |
+| **v0.4.3** | **On the phone: install the app, use it without internet, get told when a new version is out, and stay in your own language** |
 | **v0.4.2** | **Amounts in other currencies, old ones included, and the spouse's share in France after a gift** |
 | **v0.4.1** | **How each tax is worked out, the law chosen in a will, the value of the use for life from the age, life insurance, single items, and two deaths in a row** |
 | **v0.4.0** | **Germany, Spain with all its regions, and Portugal, in their languages. Homes bought before or after the wedding, separate properties, explanations in the form, and the chart always in sight** |
@@ -19,7 +19,8 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 A new 0.x version is for a new country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
-- **0.4.4, tax in a second country.** Say where each property is, so the app can also show the tax of the country where it is located.
+- **0.4.4, a clearer page.** Sections of the form that open and close, a light or dark look of your choice, smaller menus for country and language on the phone, shorter lists of examples and sources, stronger borders, text that follows the size set in the browser, and better support for screen readers.
+- **0.4.5, tax in a second country.** Say where each property is, so the app can also show the tax of the country where it is located.
 - **0.5.0, a check of the sources every two weeks.** A scheduled job on GitHub, outside the app, reads again every linked source of every country. It looks for changes and for newer or better sources, and writes a report. It never changes a rule or a figure: giopas approves each change first. Some sites refuse automatic reading: the report lists them, giopas opens them and passes on the text or a picture. The app itself still has no server and contacts no one.
 - **After 0.5.0, the last sources.** The final 2027 budget laws of Italy, France and Portugal and the 2027 laws of some Spanish regions are read once they are published, and the legal text or an official page replaces the other sources where one exists. So is the information the app now shows as missing.
 - **0.6.0, a draft will.** The app always writes a first draft from what you entered, as a starting point for anyone, in the official language and form of the chosen country. Where the law wants a will written by hand, a warning says that the draft must be copied out by hand to be valid. You can also choose another of the app's languages: the draft then has two columns, the official language of the country and the one you chose. A notary or a lawyer should read it before it is signed.

@@ -43,9 +43,9 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire.
 - “Impôts estimés” donne une idée de l'impôt de chacun. Si vous lisez “non calculé : information manquante”, nous n'avons pas trouvé de règle ou de taux fiable, et l'application n'en invente pas. Ouvrez “Comment cet impôt est calculé” sous un nom pour voir chaque étape : la valeur taxée, l'abattement, les taux et la page d'où ils viennent.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
-Plus bas, vous trouvez “La même famille selon huit lois” et “Quelle loi s'applique ?”.
+Plus bas, vous trouvez “La même famille selon huit lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
 
-“Quelle loi s'applique ?” change les chiffres au-dessus. Indiquez le pays de résidence habituelle, les nationalités et la loi choisie dans le testament, s'il y en a une. Les parts suivent alors la loi choisie, et les impôts le pays de résidence habituelle. Si c'est la loi d'un pays que l'application ne connaît pas, elle le dit et n'affiche pas de parts.
+“Quelle loi s'applique ?”, en haut du formulaire, ouvre quelques questions qui changent le résultat. Une fois les réponses données, appuyez sur “Continuer avec la famille et les montants”. Indiquez le pays de résidence habituelle, les nationalités et la loi choisie dans le testament, s'il y en a une. Les parts suivent alors la loi choisie, et les impôts le pays de résidence habituelle. Si c'est la loi d'un pays que l'application ne connaît pas, elle le dit et n'affiche pas de parts.
 
 ## 5. Imprimez le résultat ou enregistrez-le en PDF
 

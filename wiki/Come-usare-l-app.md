@@ -43,9 +43,9 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo. I
 - “Imposte stimate” dà un'idea delle imposte di ciascuno. Se leggi “non calcolata: mancano informazioni”, non abbiamo trovato una regola o un'aliquota affidabile, e l'app non la inventa. Apri “Come si calcola questa imposta” sotto un nome per vedere ogni passaggio: il valore tassato, la franchigia, le aliquote e la pagina da cui vengono.
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
-Più in basso trovi “La stessa famiglia con otto leggi” e “Quale legge si applica?”.
+Più in basso trovi “La stessa famiglia con otto leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
 
-“Quale legge si applica?” cambia i numeri qui sopra. Inserisci il Paese di residenza abituale, le cittadinanze e la legge scelta nel testamento, se c'è. Le quote seguono allora la legge scelta, le imposte il Paese di residenza abituale. Se la legge è quella di un Paese che l'app non conosce, l'app lo dice e non mostra quote.
+“Quale legge si applica?”, all'inizio del modulo, apre alcune domande che cambiano il risultato. Quando hai risposto, premi “Continua con la famiglia e gli importi”. Inserisci il Paese di residenza abituale, le cittadinanze e la legge scelta nel testamento, se c'è. Le quote seguono allora la legge scelta, le imposte il Paese di residenza abituale. Se la legge è quella di un Paese che l'app non conosce, l'app lo dice e non mostra quote.
 
 ## 5. Stampa il risultato o salvalo in PDF
 

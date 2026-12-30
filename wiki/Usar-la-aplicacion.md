@@ -43,9 +43,9 @@ Empieza por uno de los “Casos de ejemplo” y cámbialo, o rellena el formular
 - “Impuestos estimados” da una idea del impuesto de cada uno. Si lees “sin calcular: falta información”, no encontramos una regla o un tipo fiable, y la aplicación no lo inventa. Abre “Cómo se calcula este impuesto” debajo de un nombre para ver cada paso: el valor que paga impuesto, la parte libre, los tipos y la página de donde salen.
 - “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
 
-Más abajo puedes ver “La misma familia con ocho leyes” y “¿Qué ley se aplica?”.
+Más abajo puedes ver “La misma familia con ocho leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
 
-“¿Qué ley se aplica?” cambia las cifras de arriba. Indica el país de residencia habitual, las nacionalidades y la ley elegida en el testamento, si la hay. Las partes siguen entonces la ley elegida, y los impuestos el país de residencia habitual. Si es la ley de un país que la aplicación no conoce, lo dice y no muestra partes.
+“¿Qué ley se aplica?”, al principio del formulario, abre unas preguntas que cambian el resultado. Cuando hayas respondido, pulsa “Seguir con la familia y los importes”. Indica el país de residencia habitual, las nacionalidades y la ley elegida en el testamento, si la hay. Las partes siguen entonces la ley elegida, y los impuestos el país de residencia habitual. Si es la ley de un país que la aplicación no conoce, lo dice y no muestra partes.
 
 ## 5. Imprime el resultado o guárdalo en PDF
 

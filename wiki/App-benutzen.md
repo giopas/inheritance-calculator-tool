@@ -43,9 +43,9 @@ Beginnen Sie mit einem der Beispiele unter “Beispiele” und ändern Sie es, o
 - “Geschätzte Steuern” gibt eine ungefähre Vorstellung der Steuer für jede Person. Steht dort “nicht berechnet: Information fehlt”, haben wir keine verlässliche Regel oder keinen Steuersatz gefunden, und die App erfindet nichts. Öffnen Sie “Wie diese Steuer berechnet wird” unter einem Namen, um jeden Schritt zu sehen: den besteuerten Wert, den Freibetrag, die Sätze und die Seite, von der sie stammen.
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
-Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen” und “Welches Recht gilt?”.
+Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
 
-“Welches Recht gilt?” ändert die Zahlen darüber. Geben Sie das Land des gewöhnlichen Aufenthalts, die Staatsangehörigkeiten und das im Testament gewählte Recht ein, falls es eines gibt. Die Anteile folgen dann dem gewählten Recht, die Steuern dem Land des gewöhnlichen Aufenthalts. Kennt die App das Recht eines Landes nicht, sagt sie es und zeigt keine Anteile.
+“Welches Recht gilt?” oben im Formular öffnet einige Fragen, die das Ergebnis ändern. Drücken Sie danach “Weiter mit Familie und Beträgen”. Geben Sie das Land des gewöhnlichen Aufenthalts, die Staatsangehörigkeiten und das im Testament gewählte Recht ein, falls es eines gibt. Die Anteile folgen dann dem gewählten Recht, die Steuern dem Land des gewöhnlichen Aufenthalts. Kennt die App das Recht eines Landes nicht, sagt sie es und zeigt keine Anteile.
 
 ## 5. Drucken oder als PDF speichern
 
