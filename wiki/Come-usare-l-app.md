@@ -36,7 +36,7 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo. I
 
 - Il **grafico** in alto mostra quanto riceve ciascuno, anche un amico, un ente benefico o lo Stato. Resta visibile mentre scorri la pagina, così vedi subito l'effetto di ogni modifica. La × lo nasconde. Un bordo rosso segna chi riceve meno di quanto la legge protegge.
 - Ogni **barra** mostra quanto riceve una persona. La tacca segna la parte che la legge protegge.
-- “Imposte stimate” dà un'idea delle imposte di ciascuno. Se leggi “non calcolata: mancano informazioni”, non abbiamo trovato una regola o un'aliquota affidabile, e l'app non la inventa.
+- “Imposte stimate” dà un'idea delle imposte di ciascuno. Se leggi “non calcolata: mancano informazioni”, non abbiamo trovato una regola o un'aliquota affidabile, e l'app non la inventa. Apri “Come si calcola questa imposta” sotto un nome per vedere ogni passaggio: il valore tassato, la franchigia, le aliquote e la pagina da cui vengono.
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
 Più in basso trovi “La stessa famiglia con otto leggi” e “Quale legge si applica?”.

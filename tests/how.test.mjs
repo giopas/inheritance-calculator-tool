@@ -1,0 +1,12 @@
+// The calculation shown for each tax adds up to the taxed value and to the tax, for many random families under every law
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {calc,tax,ES_CIVIL,ES_REGION,BASE} from './helpers.mjs';
+const D=JSON.parse(readFileSync(new URL('../src/i18n.json',import.meta.url)));
+let n=7;const rnd=()=>(n=(n*16807)%2147483647)/2147483647,int=k=>Math.floor(rnd()*k),pick=a=>a[int(a.length)];
+const family=()=>{const kids=int(4),s={...structuredClone(BASE),part:pick(['none','spouse','p3','coh']),kids,par:int(3),sib:int(3),half:int(2),dk:rnd()<.2?[1+int(2)]:[],ds:rnd()<.2?[1]:[],rel:rnd()<.3,home:pick([0,3e5,25e5]),chome:pick([0,1e5]),mov:pick([0,1e3,5e4,3e5,4e6]),deb:pick([0,2e4]),props:rnd()<.4?[{v:pick([1e5,9e5]),cad:pick([0,6e4]),w:'post',to:''}]:[],est:pick([0,1e5]),pc:rnd()<.5,hx:rnd()<.5,tnrb:rnd()<.3,minor:rnd()<.3,age:30+int(60),ori:Array.from({length:kids},()=>pick(['b','d','s'])),ca:pick(Object.keys(ES_REGION)),cl:pick(Object.keys(ES_CIVIL))};
+ if(rnd()<.4){s.hasW=true;s.will=Object.fromEntries([['E',20],['T',30],...(kids?[['F1',25]]:[]),...(s.part!=='none'?[['C',10]]:[])])}
+ const to=['T','E',...(kids?['F1']:[]),...(s.part!=='none'?['C']:[])];s.dons=Array.from({length:int(4)},()=>({to:pick(to),val:pick([5e4,45e4,2e6]),mode:pick(['ord','out']),imm:rnd()<.4,y:int(18),nuda:rnd()<.2,a:60+int(30)}));return s};
+test('how each tax is worked out: the lines add up',()=>{const said=new Set();for(let k=0;k<4000;k++){const s=family();for(const J of['IT','LU','FR','DE','ES','PT','GB','IE']){if(J==='IT'&&s.part==='coh')continue;const c=calc(s,J),t=tax(s,J,c,c.est),at=J+' '+JSON.stringify(s);
+ const want={...t.heir,...Object.fromEntries(Object.entries(t.don).map(([i,v])=>['g'+i,v])),...(t.imm?{imm:t.imm}:{})};assert.deepEqual(Object.keys(t.how).sort(),Object.keys(want).sort(),at);
+ for(const i in want){const L=t.how[i],sum=p=>L.filter(x=>x[0]===p).reduce((a,x)=>a+x[2],0),near=(x,y,w)=>assert.ok(Math.abs(x-y)<.05,`${w} ${i}: ${x} is not ${y} ${JSON.stringify(L)} ${at}`);
+  near(sum('x'),want[i],'tax');near(sum('t'),want[i],'last line');assert.equal(L.at(-1)[0],'t');let run=0;for(const x of L){if(x[0]==='v')run+=x[2];if(x[0]==='b'){near(run,x[2],'taxed value');run=0}said.add(x[1]);assert.ok(!x.slice(2).flatMap(y=>y&&typeof y==='object'?Object.values(y):y===null?0:y).some(y=>Number.isNaN(y)),at)}}}}
+ assert.deepEqual([...said].filter(x=>!D[x]),[]);assert.ok(said.size>30)});

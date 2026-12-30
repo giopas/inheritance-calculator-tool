@@ -32,10 +32,13 @@ function pflicht(c,rs,P,net,dons){const R={},kid=i=>/^(child|gchild)$/.test(P.fi
 const DE_UP=[75e3,3e5,6e5,6e6,13e6,26e6,Infinity],DE_RATE={1:[7,11,15,19,23,27,30],2:[15,20,25,30,35,40,43],3:[30,30,30,30,50,50,50]};
 // the whole amount pays the rate of its band; just above a band the extra tax is capped (§ 19(3) ErbStG)
 const deDuty=(v,k)=>{v=Math.floor(Math.max(0,v)/100)*100;const i=DE_UP.findIndex(u=>v<=u),r=DE_RATE[k],t=v*r[i]/100;return i?Math.min(t,DE_UP[i-1]*r[i-1]/100+(v-DE_UP[i-1])*(r[i]<=30?.5:.75)):t};
+const deLines=(h,v,k)=>{const w=Math.floor(Math.max(0,v)/100)*100,q=DE_RATE[k][DE_UP.findIndex(u=>w<=u)]/100;h('v','Rounded down to a full hundred',w-v);taxed(h,w);h('n','Tax class {0}',null,['','I','II','III'][k]);line(h,w,q);h('x','Reduction for being just above a band',deDuty(v,k)-w*q)};
 const deClass=(k,gift)=>['spouse','child','gchild','step','pstep'].includes(k)&&k!=='pstep'||!gift&&(k==='parent'||k==='grand')?1:['parent','grand','sib','half','nephew'].includes(k)?2:3;
 const deFree=(k,gift)=>k==='spouse'?5e5:['child','gchild','step'].includes(k)?4e5:!gift&&(k==='parent'||k==='grand')?1e5:2e4;
 function taxDE(s,c,amt,o){const near={},old={};c.dons.forEach(d=>{const t=(d.y||0)<10?near:old;t[d.to]=(t[d.to]||0)+d.val});
  const kind=i=>c.by[i].kind,f=(i,v,gift)=>kind(i)==='char'?0:deDuty(v-deFree(kind(i),gift),deClass(kind(i),gift));
- for(const t of[near,old])for(const i in t)o.don[i]=(o.don[i]||0)+f(i,t[i],true);
+ for(const t of[near,old])for(const i in t){const h=noter(o,'g'+i),k=kind(i),a=deFree(k,true);o.don[i]=(o.don[i]||0)+f(i,t[i],true);h('v',t===near?'Gifts of the last 10 years':'Older gifts',t[i]);if(k==='char')nil(h);else deLines(h,allow(h,'Tax-free amount: {0}',t[i],a,EU(a)),deClass(k,true))}
  const all=ratios(c,c.home,c.imm),ex=ratios(c,0,c.imm),tot=Object.values(amt).reduce((a,b)=>a+b,0);
- for(const i in amt)if(amt[i]>0){const k=kind(i),g=near[i]||0,v=amt[i]*(s.hx&&/^(spouse|child|gchild)$/.test(k)?ex(i):all(i))-15e3*amt[i]/tot-(k==='spouse'?256e3:0);o.heir[i]=Math.max(0,f(i,g+Math.max(0,v))-f(i,g))}}
+ for(const i in amt)if(amt[i]>0){const k=kind(i),g=near[i]||0,v0=amt[i]*(s.hx&&/^(spouse|child|gchild)$/.test(k)?ex(i):all(i)),v=v0-15e3*amt[i]/tot-(k==='spouse'?256e3:0);o.heir[i]=Math.max(0,f(i,g+Math.max(0,v))-f(i,g));
+  const h=noter(o,i),a=deFree(k);h('v','What this person receives',amt[i]);if(k==='char'){nil(h);continue}h('v','Family home, exempt',v0-amt[i]);let z=allow(h,'Flat amount for the funeral and other costs, shared out',v0,15e3*amt[i]/tot);if(k==='spouse')z=allow(h,'Extra allowance on death: {0}',z,256e3,EU(256e3));
+  h('v','Gifts of the last 10 years, added',g);deLines(h,allow(h,'Tax-free amount: {0}',z+g,a,EU(a)),deClass(k));h('x','Tax already counted on those gifts',-f(i,g))}}

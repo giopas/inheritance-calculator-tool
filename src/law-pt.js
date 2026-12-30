@@ -17,5 +17,5 @@ function reservePT(P){const g=groups(P),r={},n=stirps(g.ch),sp=g.sp.length,asc=g
  return{r,why:w}}
 const PT_FREE=['spouse','p3','child','gchild','parent','grand','char'];
 function taxPT(s,c,amt,o){const rt=ratios(c,(s.chome||s.home)*c.k,c.pr.reduce((a,x)=>a+x.cad,0),true),free=i=>PT_FREE.includes(c.by[i].kind),step=i=>/step/.test(c.by[i].kind),NA='Portugal: no official text says whether the child of a spouse or partner is exempt. The law names only the spouse, the partner, descendants, parents and grandparents, so the tax is probably 10%.';
- for(const i in amt)if(amt[i]>0){if(step(i)){o.na[i]=NA;continue}o.heir[i]=free(i)?0:amt[i]*rt(i)*.1}
- c.dons.forEach(d=>{const i=d.to;if(step(i)){o.na['g'+i]=NA;return}o.don[i]=(o.don[i]||0)+d.val*((free(i)?0:.1)+(d.imm&&i!=='E'?.008:0))})}
+ for(const i in amt)if(amt[i]>0){if(step(i)){o.na[i]=NA;continue}o.heir[i]=free(i)?0:amt[i]*rt(i)*.1;const h=noter(o,i),v=amt[i]*rt(i);h('v','What this person receives',amt[i]);if(free(i))nil(h);else{h('v','Homes and land count at their cadastral value',v-amt[i]);taxed(h,v);line(h,v,.1)}}
+ c.dons.forEach(d=>{const i=d.to;if(step(i)){o.na['g'+i]=NA;return}const h=noter(o,'g'+i),land=d.imm&&i!=='E';o.don[i]=(o.don[i]||0)+d.val*((free(i)?0:.1)+(land?.008:0));if(free(i)){if(!land)nil(h)}else line(h,d.val,.1);if(land)line(h,d.val,.008)})}

@@ -36,7 +36,7 @@ Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. 
 
 - O **gráfico** em cima mostra o que cada um recebe, também um amigo, uma instituição ou o Estado. Fica à vista enquanto percorre a página, e assim vê logo o efeito de cada alteração. O × esconde-o. Uma moldura vermelha marca quem recebe menos do que a lei protege.
 - Cada **barra** mostra o que uma pessoa recebe. O entalhe marca a parte que a lei protege.
-- “Impostos estimados” dá uma ideia do imposto de cada um. Se ler “não calculado: falta informação”, não encontrámos uma regra ou uma taxa fiável, e a aplicação não a inventa.
+- “Impostos estimados” dá uma ideia do imposto de cada um. Se ler “não calculado: falta informação”, não encontrámos uma regra ou uma taxa fiável, e a aplicação não a inventa. Abra “Como se calcula este imposto” por baixo de um nome para ver cada passo: o valor sujeito a imposto, a parte isenta, as taxas e a página de onde vêm.
 - “Porquê este resultado” indica a regra, com uma ligação quando existe.
 
 Mais abaixo pode comparar “A mesma família segundo oito leis” e ver “Que lei se aplica?”.

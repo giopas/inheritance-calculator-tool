@@ -34,7 +34,7 @@ Start from one of the “Example cases” and change it, or fill in the form. A 
 
 - The **chart** at the top shows what each person receives, also a friend, a charity or the State. It stays in sight while you scroll, so you see at once what a change does. The × hides it. A red frame marks someone who gets less than the law protects.
 - Each **bar** shows what a person receives. The notch marks the part the law protects.
-- “Estimated taxes” gives a rough idea of the tax for each person. If you read “not calculated: information missing”, we did not find a reliable rule or rate, and the app does not invent one.
+- “Estimated taxes” gives a rough idea of the tax for each person. If you read “not calculated: information missing”, we did not find a reliable rule or rate, and the app does not invent one. Open “How this tax is worked out” under a name to see every step: the taxed value, the tax-free amount, the rates and the page they come from.
 - “Why this result” names the rule behind it, with a link when there is one.
 
 Lower on the page you can compare “The same family under eight laws” and see “Which law applies?”.

@@ -36,7 +36,7 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire.
 
 - Le **graphique** en haut montre ce que chacun reçoit, y compris un ami, une association ou l'État. Il reste visible quand vous faites défiler la page : vous voyez tout de suite l'effet d'un changement. Le × le masque. Un cadre rouge marque qui reçoit moins que ce que la loi protège.
 - Chaque **barre** montre ce qu'une personne reçoit. Le repère marque la part que la loi protège.
-- “Impôts estimés” donne une idée de l'impôt de chacun. Si vous lisez “non calculé : information manquante”, nous n'avons pas trouvé de règle ou de taux fiable, et l'application n'en invente pas.
+- “Impôts estimés” donne une idée de l'impôt de chacun. Si vous lisez “non calculé : information manquante”, nous n'avons pas trouvé de règle ou de taux fiable, et l'application n'en invente pas. Ouvrez “Comment cet impôt est calculé” sous un nom pour voir chaque étape : la valeur taxée, l'abattement, les taux et la page d'où ils viennent.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
 Plus bas, vous trouvez “La même famille selon huit lois” et “Quelle loi s'applique ?”.

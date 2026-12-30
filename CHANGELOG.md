@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### New in the result
+
+- **How each tax is worked out.** Under each person, open "How this tax is worked out". You see every step: what they receive, the taxed value, the tax-free amount, each rate and what it adds, earlier gifts, and the discounts of the Spanish regions. Links lead to the pages the rates come from. The printed copy has it too.
+
+### Good to know
+
+- The documents, the wiki and the release notes now use the whole width of the window.
+
 ## [0.4.0] — 2026-12-30 — Germany, Spain and Portugal
 
 Three new countries, each in its own language. The app also asks what the couple owned before and after the wedding, takes as many properties as you need, and keeps the chart in sight while you try things out.

@@ -59,23 +59,27 @@ const ES_TAX={
 const FORAL={BI:{sib:[4e4,'bizkaia_II_III'],nephew:[2e4,'bizkaia_II_III'],step:[2e4,'bizkaia_II_III'],o:[0,'bizkaia_IV'],home:215e3},GI:{sib:[16150,'gipuzkoa_II'],nephew:[16150,'gipuzkoa_II'],step:[16150,'gipuzkoa_II'],o:[8075,'gipuzkoa_III'],home:22e4},AL:{sib:[38156,'alava_I'],nephew:[38156,'alava_I'],step:[38156,'alava_I'],o:[0,'alava_II'],home:212242}};
 const ctCut=v=>{let a=0;CT_BONUS.forEach(([f,p],i)=>{const u=CT_BONUS[i+1]?.[0]??Infinity;if(v>f)a+=(Math.min(v,u)-f)*p});return v>0?a/v/100:0};
 // v: value received, full: value before taking off what the spouse uses for life, h: value of the home in it, n: are there children
-function esOne(ca,k,v,full,h,n,joint){
+const esLines=(z,t,v)=>{if(v<=0)return;const b=ES_T[t];let i=b.length-1;while(i&&v<b[i][0])i--;if(i)z('x','Table: on the first {0}',b[i][1],EU(b[i][0]));line(z,v-b[i][0],b[i][2]/100)};
+function esOne(ca,k,v,full,h,n,joint,z=()=>{}){ // z: writes down the calculation
+ const off=(x,a)=>allow(z,'Tax-free amount: {0}',x,a,EU(a)),offHome=(x,a)=>a?allow(z,'Relief for the home',x,a):x;
  const i=k==='spouse'?0:k==='child'?1:k==='gchild'?2:k==='parent'||k==='grand'?3:k==='step'?4:k==='sib'||k==='half'?5:k==='nephew'?6:7,close=i<4;
- if(ca==='NA'){if(!i)return Math.max(0,v-25e4)*.008;if(close)return esDuty('navarre_direct_line_death',v);
-  const r=NA_RATE[['in_laws_direct','siblings','third_degree'][i-4]||(k==='rel'?'fourth_degree':'others')][NA_UP.findIndex(u=>v<=u)]/100,f=i<7?Math.min(v,7813.16):0;return f*.008+(v-f)*r}
- if(FORAL[ca]){const F=FORAL[ca];if(close)return Math.max(0,v-4e5-Math.min(h*.95,F.home))*.015;const[r,t]=F[k==='half'?'sib':k]||F.o;return esDuty(t,v-r)}
- const R=ES_TAX[ca],home=R.home&&close?Math.min(h*R.home[0],R.home[1]*(ca==='CT'?joint:1)):0,red=R.red[i]+home,b=Math.max(0,v-red),b1=Math.max(0,full-red);if(!b)return 0;
+ if(ca==='NA'){if(!i){const w=off(v,25e4);taxed(z,w);line(z,w,.008);return Math.max(0,v-25e4)*.008}if(close){taxed(z,v);esLines(z,'navarre_direct_line_death',v);return esDuty('navarre_direct_line_death',v)}
+  const r=NA_RATE[['in_laws_direct','siblings','third_degree'][i-4]||(k==='rel'?'fourth_degree':'others')][NA_UP.findIndex(u=>v<=u)]/100,f=i<7?Math.min(v,7813.16):0;taxed(z,v);line(z,f,.008);line(z,v-f,r);return f*.008+(v-f)*r}
+ if(FORAL[ca]){const F=FORAL[ca];if(close){const w=offHome(off(v,4e5),Math.min(h*.95,F.home));taxed(z,w);line(z,w,.015);return Math.max(0,v-4e5-Math.min(h*.95,F.home))*.015}
+  const[r,t]=F[k==='half'?'sib':k]||F.o,w=off(v,r);taxed(z,w);esLines(z,t,w);return esDuty(t,v-r)}
+ const R=ES_TAX[ca],home=R.home&&close?Math.min(h*R.home[0],R.home[1]*(ca==='CT'?joint:1)):0,red=R.red[i]+home,b=Math.max(0,v-red),b1=Math.max(0,full-red);taxed(z,offHome(off(v,R.red[i]),home));if(!b)return 0;
  // the bare ownership pays the average rate of the full value (Law 29/1987, art. 26)
- let t=esDuty(!close&&R.t2||R.t,b1)*b/b1*(close?1:(R.m||SM)[i-4]);
+ const name=!close&&R.t2||R.t,t0=esDuty(name,b1)*b/b1,m=close?1:(R.m||SM)[i-4],t=t0*m;if(b1===b)esLines(z,name,b);else z('x','Average rate of the table on the full value: {0}',t0,PC(t0/b));z('x','Multiplied by {0}, because this person is not close family',t-t0,m);
  let c=R.cut[close?0:i===4?3:i===5?1:i===6?2:4]||0;if(c==='m')c=b<175e3?1:b<225e3?.95:b<275e3?.9:b<3e5?.85:.8;if(c==='c')c=i?ctCut(v):.99;if(c==='k')c=n?.35:.6;
- return t*(1-c)}
+ z('x','Discount set by the region: {0}',-t*c,PC(c));return t*(1-c)}
 function taxES(s,c,amt,o){const ca=s.ca||'MD',L=c.life?.v||0,who=c.life?.who,tot=Object.values(amt).reduce((a,b)=>a+b,0),others=tot-(amt[who]||0),P=c.parts,assigned=Object.values(P).some(x=>x.h>0);
  const homeOf=i=>!s.hx||!c.home?0:Math.min(amt[i]||0,assigned?P[i]?.h||0:c.net?c.home*(amt[i]||0)/c.net:0);
  for(const i of new Set([...Object.keys(amt),...(L?[who]:[])])){const full=amt[i]||0,mine=i===who,v=mine?full+L:full*(1-(others?L/others:0));if(v<=.005)continue;const k=c.by[i].kind;
-  if(k==='char'){o.heir[i]=0;continue}
+  const z=noter(o,i),told=()=>{z('v','What this person receives',full);z('v',mine?'Value of the use for life':'Value of the use for life, which goes to the spouse or partner',v-full)};
+  if(k==='char'){o.heir[i]=0;told();nil(z);continue}
   if(k==='p3'||k==='spouse'&&i!=='C'){o.na[i]='Spain: many regions tax a registered partner like a spouse, others like a stranger. We have not confirmed it for each region.';continue}
   if(ca==='IB'&&k==='step'){o.na[i]='Balearic Islands: we could not confirm the discount for the spouse\'s child.';continue}
-  o.heir[i]=esOne(ca,k,v,mine?v:full,homeOf(i)*(full?v/full:1),c.n,full/(tot||1))}
+  told();o.heir[i]=esOne(ca,k,v,mine?v:full,homeOf(i)*(full?v/full:1),c.n,full/(tot||1),z)}
  c.dons.forEach(d=>{if(c.by[d.to].kind!=='char')o.na['g'+d.to]='Spain: the tax on gifts changes from region to region, and we have not confirmed each region\'s rules.'})}
 // what we know is missing or not fully confirmed, for the case on the screen
 function missing(s,J){const m=[],ca=s.ca||'MD',cl=s.cl||'CC';

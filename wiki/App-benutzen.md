@@ -36,7 +36,7 @@ Beginnen Sie mit einem der Beispiele unter “Beispiele” und ändern Sie es, o
 
 - Die **Grafik** oben zeigt, was jeder bekommt, auch ein Freund, eine gemeinnützige Organisation oder der Staat. Sie bleibt beim Scrollen sichtbar, sodass Sie die Wirkung jeder Änderung sofort sehen. Mit × blenden Sie sie aus. Ein roter Rahmen zeigt, wer weniger als den Pflichtteil bekommt.
 - Jeder **Balken** zeigt, was eine Person bekommt. Die Kerbe markiert den Pflichtteil.
-- “Geschätzte Steuern” gibt eine ungefähre Vorstellung der Steuer für jede Person. Steht dort “nicht berechnet: Information fehlt”, haben wir keine verlässliche Regel oder keinen Steuersatz gefunden, und die App erfindet nichts.
+- “Geschätzte Steuern” gibt eine ungefähre Vorstellung der Steuer für jede Person. Steht dort “nicht berechnet: Information fehlt”, haben wir keine verlässliche Regel oder keinen Steuersatz gefunden, und die App erfindet nichts. Öffnen Sie “Wie diese Steuer berechnet wird” unter einem Namen, um jeden Schritt zu sehen: den besteuerten Wert, den Freibetrag, die Sätze und die Seite, von der sie stammen.
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
 Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen” und “Welches Recht gilt?”.
