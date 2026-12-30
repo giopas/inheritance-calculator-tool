@@ -102,7 +102,11 @@ function reserve(P,J){
  return{r,why:w}}
 const BARE=a=>a<20?1:a>=90?9:Math.floor(a/10);
 // value of a life usufruct by age: art. 669 CGI in France, the registration scale in Luxembourg
-const USU=(J,a)=>J==='FR'?(a<21?.9:a>=91?.1:(9-Math.floor((a-1)/10)+1)/10):1-BARE(a)/10;
+// In Italy the official table gives the use for life as a percentage by age. The numbers change every year with the legal
+// interest rate (never under 2.5%), and number times rate always gives back these percentages. [up to age, percentage]
+const LIFE=[[20,95],[30,90],[40,85],[45,80],[50,75],[53,70],[56,65],[60,60],[63,55],[66,50],[69,45],[72,40],[75,35],[78,30],[82,25],[86,20],[92,15],[Infinity,10]];
+const LIFENUM=(p,rate)=>Math.floor(p*100/rate+1e-9)/100;
+const USU=(J,a)=>J==='IT'?LIFE.find(x=>a<=x[0])[1]/100:J==='FR'?(a<21?.9:a>=91?.1:(9-Math.floor((a-1)/10)+1)/10):1-BARE(a)/10;
 function calc(s,J){
  const P=people(s,J),all=[...P,{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'}],by=Object.fromEntries(all.map(p=>[p.id,p]));
  const k=!SEPARATE(J)&&s.part==='spouse'&&s.reg==='com'?.5:1,home=s.home*k,imm=s.imm*k,mov=s.mov*k,deb=s.deb*k;
@@ -128,6 +132,7 @@ function calc(s,J){
  why.push(rs.why);
  if(D&&J==='IE'&&s.part==='spouse')why.push('Past gifts are not added when working out the legal right share. A court can bring back gifts made in the last three years to avoid it (Succession Act 1965, s. 121).');
  else if(D&&!SEPARATE(J))why.push('To work out the protected share, start from the estate minus debts and add the gifts ('+(J==='IT'?'art. 556 Civil Code':'art. 922')+').');
+ if(J==='IT'&&dons.some(d=>d.nuda))why.push('A gift of the bare ownership counts here at the full value of the property. The use for life that the giver kept ends at death, so the person who received the gift now has everything (art. 979 Civil Code; Cassazione 14747/2016).');
  // what counts towards the reserved share
  const imp={};for(const i in R)imp[i]=est[i];let q=disp;
  dons.forEach(d=>{const r=isRes(d.to)&&J!=='IE';if(!r){d.q=d.val;q-=d.val}else if(free(d)){d.q=Math.min(d.val,Math.max(0,q));q-=d.q;imp[d.to]+=d.val-d.q}else{d.q=0;imp[d.to]+=d.val}});
@@ -206,8 +211,9 @@ function tax(s,J,c,amt){
   // mortgage and cadastral taxes: nothing on what goes to the State or to an exempt charity
   const P=c.parts,due=(k,j)=>{const o=Object.keys(P).find(i=>P[i][k]>0);if(o)return o==='E'?0:1;const r=Object.values(c.est).reduce((a,b)=>a+b,0);if(!r)return c.net?0:1;const ass=Object.values(P).reduce((a,x)=>a+x.h+x.i,0),e=c.est.E-(P.E?P.E.h+P.E.i:0);return r-ass>.01?1-e/(r-ass):1},dh=due('h'),di=due('i');
   o.imm=(s.pc&&ch?(dh>0?400:0):ch*.03*dh)+ci*.03*di;
-  const t={};c.dons.forEach(d=>t[d.to]=(t[d.to]||0)+d.val);for(const i in t){const[r,f]=itRate(c.by[i].kind);o.don[i]=Math.max(0,t[i]-f)*r}
-  c.dons.forEach(d=>{if(d.imm)o.don[d.to]+=d.val*.03})
+  // a gift of the bare ownership is taxed without the value of the use the giver kept
+  const tv=d=>d.nuda?d.val*(1-USU('IT',d.a||0)):d.val,t={};c.dons.forEach(d=>t[d.to]=(t[d.to]||0)+tv(d));for(const i in t){const[r,f]=itRate(c.by[i].kind);o.don[i]=Math.max(0,t[i]-f)*r}
+  c.dons.forEach(d=>{if(d.imm)o.don[d.to]+=tv(d)*.03})
  }else{const im=c.home+c.imm,fo=im?Math.min(1,s.est*c.k/im):0,rt=ratios(c,c.home*(1-fo),c.imm*(1-fo)),ratio=rt('');
   for(const i in amt){const k=c.by[i].kind,v=amt[i]*rt(i);if(v<=0)continue;let t=0;
    if(c.net<=1250||k==='spouse'||k==='p3')t=0;

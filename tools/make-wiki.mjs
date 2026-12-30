@@ -5,8 +5,8 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=new URL('../',import.meta.url),read=f=>readFileSync(new URL(f,root),'utf8');
 const ui=read('src/ui.js'),cut=(a,z)=>ui.slice(ui.indexOf(a),ui.indexOf(z));
-const E=new Function(read('src/engine.js')+';return{people,legal,reserve,calc,tax,USU,LINE,PAIR,SIB,MAJ,TAPER}')();
-const {TD,LIM,CASES,LEXT,FISC}=new Function('_','$','s',cut('const TD=','function cases(){')+cut('const LEXT=','function lex(){')+';return{TD,LIM,CASES,LEXT,FISC}')();
+const E=new Function(read('src/engine.js')+';return{people,legal,reserve,calc,tax,USU,LIFE,LIFENUM,LINE,PAIR,SIB,MAJ,TAPER}')();
+const {TD,LIM,CASES,LIFETXT,LEXT,FISC}=new Function('_','$','s',cut('const TD=','function cases(){')+cut('const LEXT=','function lex(){')+';return{TD,LIM,CASES,LIFETXT,LEXT,FISC}')();
 const I18N=JSON.parse(read('src/i18n.json')),SOURCES=JSON.parse(read('sources.json')),P=JSON.parse(read('package.json'));
 const BASE={part:'none',kids:0,dk:[],par:0,gra:0,sib:0,half:0,ds:[],rel:false,reg:'own',home:0,imm:0,mov:0,deb:0,chome:0,cimm:0,pc:true,est:0,age:55,opt:'usu',dons:[],hasW:false,will:{},wusu:false,aH:'',aI:'',minor:false,mix:false,tnrb:false};
 const LOC={en:'en-GB',it:'it-IT',fr:'fr-FR'},NAME={IT:'Italy',LU:'Luxembourg',FR:'France',GB:'England and Wales',IE:'Ireland'},STATE={L:'Legal text',U:'Official source',S:'Secondary source',D:'To be confirmed'};
@@ -57,6 +57,8 @@ export function pages(){
   const bands=(b,f)=>b.map(([m,q],i)=>[m===Infinity?t('Above')+' '+eur(b[i-1][0]):t('Up to')+' '+eur(m),f(q)]);
   if(J==='FR')o+=`### ${t('Tax bands')}\n\n${t('The bands apply to what is left after the tax-free amount.')}\n\n**${t('Children and parents')}**\n\n`+tab([t('Value'),t('Rate')],bands(E.LINE,pct))+`\n**${t('Brothers and sisters')}**\n\n`+tab([t('Value'),t('Rate')],bands(E.SIB,pct))+'\n';
   if(J==='LU')o+=`### ${t('Surcharge')}\n\n${t('The tax goes up by this much, depending on the amount received.')}\n\n`+tab([t('Value'),t('Surcharge')],bands(E.MAJ,q=>'+'+pct(q/10)))+'\n';
+  if(J==='IT'){const n=v=>v.toLocaleString(LOC[lang],{minimumFractionDigits:2,maximumFractionDigits:2}),r=E.LIFE.map(([m,p],i)=>[i===E.LIFE.length-1?E.LIFE[i-1][0]+1+'+':(i?E.LIFE[i-1][0]+1:0)+'–'+m,p+'%',100-p+'%',n(E.LIFENUM(p,2.5)),n(E.LIFENUM(p,3.4))]);
+   o+=`### ${t('What the use for life and the bare ownership are worth')}\n\n${LIFETXT.map(x=>t(x)).join(' ')}\n\n${t('Example: for a home worth {0} and a person aged 70, the use for life is worth {1} and the bare ownership {2}.',eur(2e5),eur(8e4),eur(12e4))}\n\n`+tab(['Age','Use for life','Bare ownership','Number in 2026','Number from 2027'].map(x=>t(x)),r)+'\n'}
   if(J==='LU'||J==='FR'){const a=[];for(let i=18;i<=100;i++){const v=E.USU(J,i);if(a.at(-1)?.[2]===v)a.at(-1)[1]=i;else a.push([i,i,v])}o+=`### ${t('Value of the use for life')}\n\n${t('As a part of the full value, by age of the person who has the use.')}\n\n`+tab([t('Age'),t('Value')],a.map(([x,y,v],i)=>[i===a.length-1?x+'+':x+'–'+y,pct(v)]))+'\n'}
   if(J==='GB')o+=`### ${t('Gifts in the last 7 years')}\n\n${t('Zero if you live 7 more years. Before that it uses up the £325,000 threshold; above it, the rate falls from the third year.')}\n\n`+tab([t('Years between gift and death'),t('Rate')],[0,3,4,5,6,7].map(y=>[y===0?'0–2':y===7?'7+':y,pct(.4*E.TAPER(y))]))+'\n';
   o+=`## ${t('Will or gift')}\n\n`+tab([t('Topic'),t('Will'),t('Gift')],TD[J].map(r=>r.map(say)))+'\n';

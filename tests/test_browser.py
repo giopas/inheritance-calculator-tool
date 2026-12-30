@@ -27,7 +27,8 @@ class Page(unittest.TestCase):
         cls.browser.close(); cls.pw.stop()
 
     def open(self, locale="it-IT"):
-        self.errors, self.net = [], []
+        self.errors, self.net = [], []; net = self.net
+        self.addCleanup(lambda: self.assertEqual(net, [], "the page contacted another address"))
         ctx = self.browser.new_context(viewport={"width": 390, "height": 844}, locale=locale, accept_downloads=True)
         self.addCleanup(ctx.close)
         pg = ctx.new_page()
@@ -86,7 +87,7 @@ class Page(unittest.TestCase):
 
     def test_every_example_opens_and_gives_the_data_back(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb button").count()
-        self.assertEqual(n, 12)
+        self.assertEqual(n, 13)
         for law in ("IT", "LU", "FR", "GB", "IE"):
             pg.click(f"#j{law}")
             for i in range(n):
@@ -112,6 +113,38 @@ class Page(unittest.TestCase):
         pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); pg.click("#plist [data-a=open]")
         self.assertEqual(pg.locator("img").count(), 0); self.assertEqual(self.errors, [])
 
+    def test_security_the_browser_refuses_other_sites_and_foreign_scripts(self):
+        pg = self.open("en"); self.new(pg)
+        refused = []; pg.on("requestfailed", lambda q: refused.append((q.url, q.failure)))
+        self.assertEqual(pg.evaluate("fetch('https://example.com/').then(()=>'sent',()=>'refused')"), "refused")
+        pg.evaluate('''document.body.insertAdjacentHTML('beforeend','<img src="https://example.com/a.png"><div id="hx" onclick="window.bad=1">x</div>');
+            const x=document.createElement('script');x.textContent='window.bad=1';document.body.append(x);document.getElementById('hx').click()''')
+        pg.wait_for_timeout(200); self.assertIsNone(pg.evaluate("window.bad ?? null"))
+        # the picture was tried, and stopped by the page's own policy before leaving the browser
+        self.assertEqual(refused, [("https://example.com/a.png", "csp")]); self.net.clear()
+
+    def test_security_a_hostile_profile_runs_nothing_anywhere(self):
+        bad = '"><img src=x onerror="window.bad=1"><script>window.bad=1</script>'
+        f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
+        s = {k: bad for k in ("J", "part", "kids", "home", "age", "reg", "opt", "aH", "aI", "ex", "prev", "act", "pc")}
+        s.update(dons=[{"to": "F1", "val": bad, "mode": bad, "y": bad, "a": bad, "nuda": True}, {"to": bad, "val": 1}], will={bad: 50, "__proto__": 5}, hasW=True, kids=2)
+        f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": bad, "s": s}))
+        pg = self.open("en"); before = pg.locator("script").count(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf")
+        pg.click("#plist [data-a=ren]"); pg.click("#plist [data-a=rs]"); pg.click("#plist [data-a=open]")
+        for law in ("LU", "FR", "GB", "IE", "IT"): pg.click(f"#j{law}")
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.wait_for_timeout(100)
+        self.assertEqual((pg.locator("img").count(), pg.locator("script").count(), pg.evaluate("window.bad ?? null")), (0, before, None)); self.assertEqual(self.errors, [])
+
+    def test_a_gift_of_the_bare_ownership_in_italy(self):
+        pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#addD"); pg.fill("#dv0", "200000")
+        pg.check("#db0"); self.assertTrue(pg.is_checked("#di0")); pg.fill("#da0", "80")
+        t = pg.inner_text("#tax"); self.assertIn("taxed on 75%", t); self.assertIn("4,500", t); self.assertIn("full value of the property", pg.inner_text("#why"))
+        pg.click("#uv summary"); self.assertEqual(pg.locator("#uv tbody tr").count(), 18)
+        self.assertTrue(pg.evaluate("document.querySelector('#uv table').scrollWidth<=document.querySelector('#uv').clientWidth"))
+        pg.click("#back"); pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#da0"), "80")
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); pg.click("header [data-lang=en]"); pg.evaluate("dispatchEvent(new Event('beforeprint'))")
+        self.assertIn("giver aged 80", pg.text_content("#paper")); pg.click("#jFR"); self.assertEqual(pg.locator("#db0").count(), 0); self.assertEqual(self.errors, [])
+
     def test_report_leaves_the_profile_name_out(self):
         pg = self.open(); self.new(pg, "SecretName"); pg.fill("#rmsg", "test"); pg.click("#rinc")
         self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
@@ -133,7 +166,7 @@ class Page(unittest.TestCase):
     def walk(self, lang):
         random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
-        for i in range(12): pg.click(f"#c{i}")
+        for i in range(13): pg.click(f"#c{i}")
         pg.click("#cx")
         for _ in range(200):
             pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB", "#jIE"])); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
@@ -141,6 +174,7 @@ class Page(unittest.TestCase):
             if random.random() < .3: pg.click("#rel")
             if random.random() < .4: pg.click("#hasW")
             if random.random() < .3: pg.click("#addD")
+            if pg.locator("#db0").count() and random.random() < .5: pg.click("#db0")
             n = pg.locator("[data-w]").count()
             if n and random.random() < .5: pg.locator("[data-w]").nth(random.randrange(n)).click()
             if pg.is_visible("#opt"): pg.select_option("#opt", index=random.randrange(2))

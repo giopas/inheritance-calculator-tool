@@ -24,6 +24,8 @@ export const CASES={
  'large estate, home to the children':{home:9e5,mov:16e5,kids:2},
  'gifts made 4 and 16 years before':{...est,kids:1,sib:1,dons:[{to:'S1',val:2e5,mode:'ord',y:16},{to:'F1',val:4e5,mode:'ord',y:4}]},
  'two sets of allowances':{home:6e5,mov:6e5,kids:1,tnrb:true},
+ 'home given, use kept for life':{part:'spouse',kids:2,mov:400000,dons:[{to:'F1',val:200000,mode:'ord',imm:true,nuda:true,a:70}]},
+ 'bare ownership to a friend':{part:'spouse',kids:2,mov:100000,dons:[{to:'T',val:300000,mode:'ord',imm:true,nuda:true,a:80}]},
  'property abroad':{home:200000,imm:300000,est:300000,part:'none',sib:1}
 };
 const r=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>Math.abs(v)>.005).map(([k,v])=>[k,Math.round(v*100)/100]));

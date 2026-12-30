@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
+<!-- The browser itself refuses any contact with other sites, and any script that is not the app's own. build.mjs fills in the fingerprints. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src /*CSP*/; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Inheritance calculator</title>
-<meta name="claude:search" content="Interactive inheritance calculator in Italian, French and English. Describe the family, the estate, a will and past gifts; the page works out legal shares, reserved shares, the freely disposable part, shortfalls and taxes. Italian, Luxembourg, French and English law, kept apart, each in its own language, with a live family tree, a list of sources and error reports. Named profiles stay in the browser; private mode saves nothing. Includes example families to start from. Calcolatore eredità, legittima, testamento o donazione; succession, réserve héréditaire.">
+<meta name="claude:search" content="Interactive inheritance calculator in Italian, French and English. Describe the family, the estate, a will and past gifts; the page works out legal shares, reserved shares, the freely disposable part, shortfalls and taxes. Italian, Luxembourg, French, English and Irish law, kept apart, each in its own language, with a live family tree, a list of sources and error reports. Named profiles stay in the browser; private mode saves nothing. Includes example families to start from. Calcolatore eredità, legittima, testamento o donazione; succession, réserve héréditaire.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#170a16);--ink:light-dark(#241022,#f6e9f2);--mute:light-dark(#6d5569,#bfa5b9);--deep:light-dark(#3b1236,#2b0d28);--soft:light-dark(#f8e6ef,#2a1427);--line:light-dark(#dcc6d5,#4d2f48);--hot:light-dark(#c9320f,#ff7d5c);--fill:light-dark(#3b1236,#e3a9cd)}
@@ -86,7 +89,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 .tot b{flex:none}.tot{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
 </style>
 <main class="band"><div class="in cols">
-<form id="f" onsubmit="return false">
+<form id="f">
  <p class="s">Fill in the fields or start from a ready-made case.</p>
  <fieldset><legend>Example cases</legend><p class="s">Pick one to fill in the form, then change it to match your family. The figures are invented.</p><div class="pre" id="cb"></div><div id="cn"></div></fieldset>
  <fieldset><legend>The family</legend>
@@ -137,7 +140,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 <style>
 .two{display:grid;gap:28px;margin-top:20px}@media(min-width:760px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .seg{display:flex;height:54px;border-radius:4px;overflow:hidden;margin:6px 0 4px;gap:2px}.seg i{font-style:normal;font-size:13px;font-weight:600;color:light-dark(#fff,#170a16);background:var(--fill);padding:6px;overflow:hidden;white-space:nowrap}.seg i.q{background:var(--hot)}
-table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%}#uv{margin-top:18px}#uv summary{font-weight:700;padding:10px 0;cursor:pointer}#uv th,#uv td{padding:7px 8px 7px 0;font-size:14px}#uv th{font-size:12px}#uv td:first-child{white-space:nowrap}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border-top:1px solid var(--line);padding:12px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) ": ";font-weight:600}}
 </style>
 <section class="band soft"><div class="in"><h2>The same family under five laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><div class="two" id="cmp"></div></div></section>
@@ -146,7 +149,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
 .pv{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}.pv>span{font:400 18px/1.4 "Young Serif",serif}.pv.x>span{color:var(--hot)}.pv p{margin:4px 0 0}
 .pre [aria-pressed=true]{background:var(--fill);color:light-dark(#fff,#170a16)}
 </style>
-<section class="band soft"><div class="in"><h2 id="tdT"></h2><table class="stack" style="margin-top:18px"><thead><tr><th>Topic</th><th>Will</th><th>Gift</th></tr></thead><tbody id="td"></tbody></table></div></section>
+<section class="band soft"><div class="in"><h2 id="tdT"></h2><table class="stack" style="margin-top:18px"><thead><tr><th>Topic</th><th>Will</th><th>Gift</th></tr></thead><tbody id="td"></tbody></table><div id="uv"></div></div></section>
 
 <section class="band"><div class="in"><h2>Which law applies?</h2>
 <p>EU Regulation 650/2012 decides. Normally the country where the person last lived counts, not their nationality or where the assets are.</p>
