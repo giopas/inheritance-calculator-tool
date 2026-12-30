@@ -147,7 +147,7 @@ function calc(s,J){
   const kidsOnly=J==='IE'||J==='DE'||J==='ES';let co=Object.keys(lg.sh).filter(i=>kidsOnly?/child/.test(by[i].kind):J!=='GB'&&(CIVIL(J)||n>0));const c=i=>dons.filter(d=>d.to===i&&d.mode==='ord'&&!(CIVIL(J)&&i==='C')&&!(J==='IE'&&by[i].kind!=='child')).reduce((a,d)=>a+d.val,0);
   const any=co.some(c);
   if(any){const pool=kidsOnly?net*co.reduce((a,i)=>a+lg.sh[i],0):net;if(kidsOnly)for(const i in lg.sh)if(!co.includes(i))est[i]=net*lg.sh[i];
-   why.push(J==='DE'?'A gift that set a child up in life, or that the giver said should be evened out, counts as an advance among the children. It does not change what the spouse gets (§ 2050 BGB).':J==='PT'?'Gifts to children count as an advance on their share, unless the giver said otherwise (art. 2104 Civil Code).':J==='ES'?'Gifts to children count as an advance on their share, unless the giver said otherwise'+((s.cl||'CC')==='CC'?' (art. 1035 Civil Code).':'.'):J==='IE'?'A gift that set a child up for life counts as an advance on that child\'s share, unless the deceased said otherwise. It changes how the children divide their part, not what the spouse gets (Succession Act 1965, s. 63).':J==='IT'?'Gifts to children and spouse count as an advance on their share, unless the deceased said otherwise (collazione, art. 737 Civil Code).':J==='FR'?'Gifts to heirs count as an advance on their share, except those made "hors part successorale" (rapport, art. 843).':'Gifts to heirs count as an advance on their share, unless made "par préciput" (rapport, art. 843).');
+   why.push(J==='DE'?'A gift that set a child up in life, or that the giver said should be evened out, counts as an advance among the children. It does not change what the spouse gets (§ 2050 BGB).':J==='PT'?'Gifts to children count as an advance on their share, unless the giver said otherwise (art. 2104 Civil Code).':J==='ES'?(s.cl||'CC')==='CC'?'Gifts to children count as an advance on their share, unless the giver said otherwise (art. 1035 Civil Code).':'Gifts to children count as an advance on their share, unless the giver said otherwise.':J==='IE'?'A gift that set a child up for life counts as an advance on that child\'s share, unless the deceased said otherwise. It changes how the children divide their part, not what the spouse gets (Succession Act 1965, s. 63).':J==='IT'?'Gifts to children and spouse count as an advance on their share, unless the deceased said otherwise (collazione, art. 737 Civil Code).':J==='FR'?'Gifts to heirs count as an advance on their share, except those made "hors part successorale" (rapport, art. 843).':'Gifts to heirs count as an advance on their share, unless made "par préciput" (rapport, art. 843).');
    for(;;){const S=pool+co.reduce((a,i)=>a+c(i),0),t=co.reduce((a,i)=>a+lg.sh[i],0),bad=co.filter(i=>lg.sh[i]/t*S-c(i)<-1e-6);if(!bad.length||bad.length===co.length){co.forEach(i=>est[i]=Math.max(0,lg.sh[i]/t*S-c(i)));break}co=co.filter(i=>!bad.includes(i));why.push('Anyone who already received more than their share takes nothing further: they are assumed to keep the gift.')}
   }else for(const i in lg.sh)est[i]=net*lg.sh[i]}
  why.push(rs.why);
@@ -163,7 +163,7 @@ function calc(s,J){
  dons.forEach(d=>{const r=(isRes(d.to)||grp&&desc(d.to))&&J!=='IE'&&J!=='DE';if(!d.on||J==='DE'){d.q=0;return}if(!r){d.q=d.val;q-=d.val}else if(free(d)){d.q=Math.min(d.val,Math.max(0,q));q-=d.q;imp[d.to]=(imp[d.to]||0)+d.val-d.q}else{d.q=0;imp[d.to]=(imp[d.to]||0)+d.val}});
  const tol=Math.max(2,M*2e-4),les={};let need=0;for(const i in R){const x=R[i]-imp[i];if(x>tol){les[i]=x;need+=x}}
  // Spain: the part kept for the descendants together. What is missing is shared by branch
- let short=0;if(grp){const has=g.ch.reduce((a,p)=>a+Math.max(imp[p.id]||0,R[p.id]||0),0);short=grp*M-has;if(short>tol){const add={};spread(add,g.ch,short);for(const i in add)les[i]=(les[i]||0)+add[i];need+=short}else short=0}
+ const miss={...les};let short=0;if(grp){const has=g.ch.reduce((a,p)=>a+Math.max(imp[p.id]||0,R[p.id]||0),0);short=grp*M-has;if(short>tol){const add={};spread(add,g.ch,short);for(const i in add)les[i]=(les[i]||0)+add[i];need+=short}else short=0}
  // reduction: first the estate pro rata, then the gifts from the most recent
  const fin={...est},cut=dons.map(()=>0),need0=need;
  if(need){const take=(who,most=Infinity)=>{const red={};let T=0;for(const i in est)if(who(i)){const x=isRes(i)?Math.min(fin[i],Math.max(0,imp[i]-R[i])):fin[i];if(x>0){red[i]=x;T+=x}}
@@ -201,7 +201,7 @@ function calc(s,J){
  else if(co>1&&!SEPARATE(J))rights.push('Property not left to one person ends up belonging to '+co+' people together. Selling it whole needs everyone to agree, or a court to split it. A will that gives each property to one person avoids this.');
  if(J==='IT'&&s.minor&&ownKids(s)>s.dk.length)rights.push('A child under 18 does not pay the deceased\'s debts out of their own money (beneficio d\'inventario). The surviving parent manages the assets, but needs a judge\'s permission to sell property (arts. 320 and 471 Civil Code).');
  if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('Children receive their part at 18, or earlier if they marry. Until then it is looked after for them by trustees.');
- return{P:all,by,net,life,grp,short,pr,cl:s.cl||'CC',usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k,gross:s.home+propsOf(s).reduce((a,x)=>a+x.v,0)}}
+ return{P:all,by,net,life,grp,short,miss,lost:net-Object.values(est).reduce((a,b)=>a+b,0),pr,cl:s.cl||'CC',usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k,gross:s.home+propsOf(s).reduce((a,x)=>a+x.v,0)}}
 const MAJ=[[10e3,0],[20e3,1],[30e3,2],[40e3,3],[50e3,4],[75e3,5],[100e3,6],[150e3,7],[200e3,8],[250e3,9],[380e3,12],[500e3,13],[620e3,14],[750e3,15],[870e3,16],[1e6,17],[125e4,18],[15e5,19],[175e4,20],[Infinity,22]];
 const maj=v=>MAJ.find(m=>v<=m[0])[1]/10;
 const DIR=['child','gchild','parent','grand'];
@@ -277,6 +277,17 @@ function uncite(k){const a=[];return[k.replace(CITE,(m,x)=>{a.push(x);return`({$
 function sourceOf(x,J,S){const n=(x.match(/(?:artt?\.|arts?\.|s\.|§§?|law)\s(\d+(?:-\d+)*(?:-?[A-Z]|a)?)/)||[])[1];if(!n)return;
  const L=S.filter(z=>z.J===J&&z.a&&(!z.c||x.includes(z.c))).sort((a,b)=>(b.c||'').length-(a.c||'').length),by=k=>L.find(z=>z.a.includes(k))||(/^\d+$/.test(k)?L.find(z=>z.a.some(r=>{const m=r.match(/^(\d+)-(\d+)$/);return m&&+m[1]<=+k&&+k<=+m[2]})):undefined);
  return by(n)||by(n.split('-')[0])}
+// the smallest percentage of the will that respects each protected share, after gifts and the properties left to one person. Germany: the spouse is left something, so the larger protected share applies
+function minWill(s,J){const c=calc({...s,hasW:true,will:J==='DE'?{E:99.999,C:.001}:{E:100}},J),up=v=>Math.ceil(v/c.restN*1e4-1e-6)/100,w={};if(!(c.restN>0))return{w,grp:0};
+ for(const i in c.R)w[i]=c.miss[i]?up(c.miss[i]):0;
+ // Germany: a spouse left nothing has a smaller protected share, and the children a larger one: show what is enough in both cases
+ if(J==='DE'&&s.part==='spouse'){const z=calc({...s,hasW:true,will:{E:100}},J);for(const i in z.miss)if(i!=='C')w[i]=Math.max(w[i],up(z.miss[i]))}
+ const g=c.P.filter(p=>/^(child|gchild)$/.test(p.kind)).reduce((a,p)=>a+(c.miss[p.id]||0),0);return{w,grp:c.grp&&c.short?up(g+c.short):0}}
+// the will closest to the one written that leaves nobody short; null when the properties left to one person make it impossible
+function mend(s,J,n=0){const c=calc({...s,hasW:true},J);if(!Object.keys(c.les).length||!(c.restN>0))return null;const w={};
+ for(const i in c.fin){const x=c.parts[i],v=(c.fin[i]-(x?x.h+x.i:0))/c.restN*100;if(v<-.01)return null;if(v>.004)w[i]=c.les[i]?Math.ceil(v*100-1e-6)/100:Math.round(v*100)/100}
+ const big=Object.keys(w).filter(i=>!c.les[i]).sort((a,b)=>w[b]-w[a])[0];if(big)w[big]=Math.max(0,Math.round((w[big]+100-Object.values(w).reduce((a,b)=>a+b,0))*100)/100);
+ const t={...s,hasW:true,will:w};return!Object.keys(calc(t,J).les).length?w:n<4?mend(t,J,n+1):null} // again, because in Germany a spouse who is left something is protected more
 function maxTo(s,J,X){ // percentages that give X as much as the reserve allows. Germany: the spouse is left something, so the larger protected share applies
  const c=calc({...s,aH:'',aI:'',props:(s.props||[]).map(x=>({...x,to:''})),hasW:true,will:J==='DE'&&X!=='C'?{[X]:99.999,C:.001}:{[X]:100}},J),w={};let t=0;if(!c.net)return{[X]:100};
  for(const i in c.les)if(i!==X){const p=Math.min(100-t,Math.ceil(c.les[i]/c.net*1e4)/100);w[i]=p;t+=p}

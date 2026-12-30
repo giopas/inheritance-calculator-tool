@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {calc,tax,maxTo,ES_CIVIL,ES_REGION,BASE as B} from './helpers.mjs';
+import {calc,tax,maxTo,minWill,mend,ES_CIVIL,ES_REGION,BASE as B} from './helpers.mjs';
 let bad=0;const ok=(n,a,b)=>{const x=Math.abs(a-b)<.01;if(!x){bad++;console.log('FAIL',n,a,b)}};
 const c=(o,J)=>calc({...B,...o},J);const sp='spouse';
 const T=(n,o,J,sh,rf,disp)=>{const r=c(o,J);for(const i in sh)ok(n+' sh '+i,r.sh[i]||0,sh[i]);for(const i in rf)ok(n+' rf '+i,r.rf[i]||0,rf[i]);if(disp!=null)ok(n+' disp',r.dispF,disp);ok(n+' sum',Object.values(r.sh).reduce((a,b)=>a+b,0),1)};
@@ -126,16 +126,25 @@ const d=g({part:sp,kids:2,dons:[{to:'F1',val:1e5,mode:'ord',y:5}]},J).est;ok('gi
 ok('left out '+J,Object.keys(g({kids:2,hasW:true,will:{F1:100}},J).les).join()==='F2',J!=='GB'&&J!=='IE');
 ok('died before '+J,g({kids:1,dk:[2]},J).est['N0.1'],125e3);
 ok('home and cash '+J,Object.keys(g({part:sp,kids:2,home:25e4,mov:25e4,hasW:true,aH:'C',will:{F1:50,F2:50}},J).les).length>0,J==='LU'||J==='FR');}}
+// the least each person can be left, by hand: spouse and one child a third each; with a home for the child nothing more is needed; Spain, the children's two thirds
+{const m=(o,J)=>minWill({...B,mov:3e5,hasW:true,...o},J);ok('min it C',m({part:sp,kids:1},'IT').w.C,33.34);ok('min it F1',m({part:sp,kids:1,home:3e5,aH:'F1'},'IT').w.F1,0);ok('min it C left',m({part:sp,kids:1,home:3e5,aH:'F1'},'IT').w.C,66.67);
+ok('min de',m({kids:1},'DE').w.F1,50);ok('min ie',m({part:sp,kids:1},'IE').w.C,33.34);ok('min gb',Object.keys(m({part:sp,kids:1},'GB').w).length,0);ok('min es each',m({kids:2},'ES').w.F1,16.67);ok('min es together',m({kids:2},'ES').grp,66.67);
+const f=mend({...B,mov:3e5,part:sp,kids:1,hasW:true,will:{C:50,F1:10,E:40}},'IT');ok('mend sum',f.C+f.F1+f.E,100);ok('mend F1',f.F1,33.34)}
 // invariants on random families
-const R=n=>Math.floor(Math.random()*n);let N=0;
+const R=n=>Math.floor(Math.random()*n);let N=0,TRY=0,FIX=0;
 for(let i=0;i<60000;i++){const J=['IT','LU','FR','GB','IE','DE','PT','ES','ES'][R(9)],ca=Object.keys(ES_REGION)[R(20)];s={...B,ca,cl:R(2)?Object.keys(ES_CIVIL)[R(8)]:'CC',reg:['own','com','sep','uni'][R(4)],wh:['','pre','half'][R(3)],wm:['','pre','half'][R(3)],props:[...Array(R(3))].map(()=>({v:R(3e5),cad:R(2)?R(1e5):0,w:['','inh','half'][R(3)],to:''})),hx:!R(2),part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,ori:[0,1,2,3].map(()=>'bbds'[R(4)]),dko:['bd'[R(2)]],mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
  const ids=calc(s,J).P.map(p=>p.id).filter(x=>x!=='R');s.dons=[...Array(R(4))].map(()=>({to:ids[R(ids.length)],val:1+R(4e5),y:R(20),mode:['ord','pre','imp','cnt'][R(4)]}));
  if(R(2)){s.hasW=true;let t=100;for(let k=0;k<3;k++){const v=R(t+1);s.will[ids[R(ids.length)]]=v;t-=v}s.will={...s.will};if(R(2))s.aH=ids[R(ids.length)];if(R(2))s.aI=ids[R(ids.length)];s.props.forEach(p=>{if(R(2))p.to=ids[R(ids.length)]})}
  const tx=(a,c)=>{const z=tax(s,J,c,a);return[z.th,z.td,z.imm].some(v=>!isFinite(v)||v<0)};if(tx(calc(s,J).est,calc(s,J))||tx(calc(s,J).fin,calc(s,J))){N++;console.log('TAX',J,JSON.stringify(s))}
+ // the minimum shown next to each percentage is enough, and one point less is not; the remedy leaves nobody short
+ if(s.hasW&&i%6==0){const m=minWill(s,J),t=Object.values(m.w).reduce((a,b)=>a+b,0),k=calc(s,J);
+  if(t<=100&&k.restN>1e4&&!m.grp){const w={...m.w,E:Math.round((100-t)*100)/100},run=x=>Object.keys(calc({...s,will:x},J).les);TRY++;if(run(w).length)N++,console.log('MIN',J,JSON.stringify(s),w,run(w));
+   const q=Object.keys(m.w).find(i=>m.w[i]>1);if(q&&J!=='DE'&&!run({...w,[q]:m.w[q]-1,E:w.E+1}).includes(q))N++,console.log('MIN too high',J,q,JSON.stringify(s),w)}
+  if(Object.keys(k.les).length&&k.restN>1e4&&!s.aH&&!(s.aI&&s.imm)&&!s.props.some(p=>p.to)&&!s.dons.length){FIX++;if(!mend(s,J))N++,console.log('MEND',J,JSON.stringify(s),k.les)}}
  const c1=calc(s,J);const S=o=>Object.values(o).reduce((a,b)=>a+b,0);s.will={};
  const e1=Math.abs(S(c1.est)-c1.net)>1,cut=c1.cut.reduce((a,b)=>a+b,0),e2=Math.abs(S(c1.fin)-c1.net-cut)>1,neg=Object.values(c1.fin).some(v=>v<-1);
  let les=false;for(const i in c1.R){const got=c1.fin[i]+(J==='IE'?0:1)*c1.dons.reduce((a,d,k)=>a+(d.to===i?d.val-c1.cut[k]:0),0);if(got<c1.R[i]-Math.max(3,c1.M*3e-4))les=true}
  if(e1||e2||neg||les){if(N++<3)console.log(J,{e1,e2,neg,les},JSON.stringify(s),c1.est,c1.fin,c1.R,c1.cut)}
  // preset
  if(i%10==0){const X=ids[R(ids.length)],w=maxTo(s,J,X),m=calc({...s,aH:'',aI:'',props:s.props.map(p=>({...p,to:''})),hasW:true,will:w},J);if(Object.keys(m.les).length&&m.net>1e4&&!m.dons.length)N++,console.log('preset les',X,J,m.les,w)}}
-test('rules and the official Guichet.lu examples',()=>assert.equal(bad,0));test('60,000 random families under eight laws: sums, reserves and taxes',()=>assert.equal(N,0));
+test('rules and the official Guichet.lu examples',()=>assert.equal(bad,0));test('60,000 random families under eight laws: sums, reserves and taxes',()=>{assert.equal(N,0);assert.ok(TRY>500&&FIX>100,TRY+' '+FIX)});

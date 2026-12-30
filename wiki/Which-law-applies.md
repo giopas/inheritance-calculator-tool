@@ -3,7 +3,7 @@
 
 EU Regulation 650/2012 decides in Italy, Luxembourg, France, Germany, Spain and Portugal. The United Kingdom and Ireland do not apply it.
 
-1. **Normally, the country where the person last lived.** It covers all the assets, wherever they are.
+1. **Normally, the country of habitual residence of the deceased**, that is where they normally lived when they died. The place of death does not count, for example a hospital or a holiday abroad. It covers all the assets, wherever they are.
 2. **A person can choose** the law of a country whose nationality they hold. The choice must be written in the will.
 3. **The British and Irish case.** An English or an Irish court applies to a building or land the law of the country where it is, and to everything else the law of the person's permanent home (domicile).
 4. **French assets.** If English law applies and there are assets in France, children who were left out can ask there for the share French law protects (art. 913).
@@ -13,7 +13,7 @@ Source: [EU Regulation 650/2012, articles 21 and 22](https://www.legislation.gov
 
 ## Taxes follow their own rules
 
-| The person lived in | Where tax is due |
+| Habitual residence | Where tax is due |
 | --- | --- |
 | Italy | A person resident in Italy is taxed in Italy on assets everywhere. The other countries still tax at least the property located there. |
 | Luxembourg | A person resident in Luxembourg is taxed there on everything except property abroad. The other countries still tax the assets located there. |

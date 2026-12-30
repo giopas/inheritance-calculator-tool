@@ -1,5 +1,5 @@
 import {readFileSync} from 'node:fs';
 export const FILES=['engine.js','law-de.js','law-pt.js','law-es-tables.js','law-es.js'];
 const src=FILES.map(f=>readFileSync(new URL('../src/'+f,import.meta.url),'utf8')).join('\n');
-export const {calc,tax,maxTo,legal,reserve,esOne,deDuty,missing,ES_CIVIL,ES_REGION}=new Function(src+';return{calc,tax,maxTo,legal,reserve,esOne,deDuty,missing,ES_CIVIL,ES_REGION}')();
+export const {calc,tax,maxTo,minWill,mend,legal,reserve,esOne,deDuty,missing,ES_CIVIL,ES_REGION}=new Function(src+';return{calc,tax,maxTo,minWill,mend,legal,reserve,esOne,deDuty,missing,ES_CIVIL,ES_REGION}')();
 export const BASE={part:'none',kids:0,dk:[],par:0,gra:0,sib:0,half:0,ds:[],rel:false,reg:'own',home:0,imm:0,mov:1200,deb:0,chome:0,cimm:0,pc:false,est:0,age:55,opt:'usu',dons:[],hasW:false,will:{},wusu:false,aH:'',aI:'',minor:false};
