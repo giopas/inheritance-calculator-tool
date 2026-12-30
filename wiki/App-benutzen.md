@@ -63,6 +63,20 @@ Unten auf der Kopie stehen das Datum, die Version der App und ihre Adresse, dazu
 
 Jeder, der die Datei öffnet, kann sie lesen.
 
+## 7. Installieren und ohne Internet benutzen
+
+Öffnen Sie die [App](https://giopas.github.io/inheritance-calculator-tool/) einmal mit Verbindung. Danach öffnet sie sich auch ohne Internet. Diese Schritte stehen auch unten auf der ersten Seite:
+
+- iPhone und iPad: Öffnen Sie diese Seite in Safari, drücken Sie „Teilen“ und dann „Zum Home-Bildschirm“.
+- Android: Öffnen Sie diese Seite in Chrome, drücken Sie das Menü und dann „App installieren“ oder „Zum Startbildschirm hinzufügen“.
+- Computer: Drücken Sie in Chrome oder Edge das Installationssymbol in der Adressleiste. Auf dem Mac wählen Sie in Safari „Ablage“ und dann „Zum Dock hinzufügen“.
+
+Auf iPhone, iPad oder Mac sieht die installierte App die in Safari gespeicherten Familien nicht. Exportieren Sie sie zuerst und öffnen Sie dann die Datei in der installierten App.
+
+Wenn es eine neue Version gibt, erscheint eine Meldung, sobald Sie die App das nächste Mal mit Verbindung öffnen. Drücken Sie “Jetzt aktualisieren”, um zu wechseln, oder “Später”, um weiterzumachen. Gespeicherte Familien bleiben erhalten. Im privaten Modus gehen Ihre Eingaben beim Aktualisieren verloren. Sie können auch unten auf der ersten Seite “Nach neuer Version suchen” drücken.
+
+Bei bestehender Verbindung fragt der Browser an der Adresse der App nach, ob es eine neue Version gibt. Ihre Eingaben werden nicht gesendet.
+
 ## Wenn etwas nicht stimmt
 
 Unten in der App finden Sie “Fehler melden oder etwas vorschlagen”. Oder [schreiben Sie auf GitHub](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose), gern auf Deutsch. Die Seite ist öffentlich: Schreiben Sie nie echte Namen oder Beträge.

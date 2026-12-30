@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<!-- The browser itself refuses any contact with other sites, and any script that is not the app's own. build.mjs fills in the fingerprints. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src /*CSP*/; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<!-- The browser itself refuses any contact with other sites, and any script that is not the app's own. The page at the web address may read its own icon and the file that keeps a copy on the device; the page to download may read nothing. build.mjs fills in the fingerprints. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src /*CSP*/; style-src 'unsafe-inline'; font-src data:; img-src data:/*OWN*/; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Inheritance calculator</title>
+<!--APP-->
 <meta name="claude:search" content="Interactive inheritance calculator in Italian, French, German, Spanish, Portuguese and English. Describe the family, the estate, a will and past gifts; the page works out legal shares, reserved shares, the freely disposable part, shortfalls and taxes. Italian, Luxembourg, French, German, Spanish, Portuguese, English and Irish law, kept apart, each in its own language, with a live family tree, a list of sources and error reports. Named profiles stay in the browser; private mode saves nothing. Includes example families to start from. Calcolatore eredità, legittima, testamento o donazione; succession, réserve héréditaire; Erbrecht, Pflichtteil; herencia, legítima; herança, legítima.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -20,7 +21,7 @@ input[type=checkbox]{width:22px;height:22px;accent-color:var(--hot);flex:none;ma
 .btn{border:1px solid var(--ink);background:none;border-radius:8px;padding:8px 14px;font-weight:600}
 small,.s{font-size:14px;color:var(--mute)}a{color:var(--hot)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-body{overflow-wrap:break-word}body.starting{background:var(--deep);padding:0}body.starting>:not(#start):not(style):not(script){display:none!important}body:not(.starting) #start{display:none}
+body{overflow-wrap:break-word}body.starting{background:var(--deep);padding:0}body.starting>:not(#start):not(#upd):not(style):not(script){display:none!important}body:not(.starting) #start{display:none}
 </style></head><body class="starting">
 
 <style>
@@ -52,7 +53,16 @@ body{overflow-wrap:break-word}body.starting{background:var(--deep);padding:0}bod
  <label class="s" for="pfile">Open the .json file exported from another device</label>
  <input type="file" id="pfile" accept=".json,application/json" style="display:block;margin-top:8px;width:100%;min-height:44px">
  <div id="pout"></div>
+ <div id="app" hidden><h2>On your phone or computer</h2>
+ <p class="s" id="off" hidden>The app is saved on this device: it also opens without internet.</p>
+ <div id="inst"><button type="button" class="gh" id="instB" hidden>Install the app</button>
+ <details><summary>How to install it</summary><ul class="s"><li>iPhone and iPad: open this page in Safari, press Share, then “Add to Home Screen”.</li><li>Android: open this page in Chrome, press the menu, then “Install app” or “Add to Home screen”.</li><li>Computer: in Chrome or Edge, press the install symbol in the address bar. On a Mac, in Safari, choose File, then “Add to Dock”.</li></ul>
+ <p class="s">On an iPhone, iPad or Mac, the installed app does not see the families saved in Safari. Export them first, then open the file in the installed app.</p></details></div>
+ <button type="button" class="gh" id="verB">Check for a new version</button> <span id="vst" class="s" role="status"></span>
+ <p class="s">When there is a connection, the browser asks this app's own address whether a new version is out. Nothing you entered is sent.</p></div>
 </div></section>
+<style>#upd{position:fixed;inset:auto 12px 76px;z-index:7;max-width:560px;margin:auto;background:#f8d3e6;color:#3b1236;border-radius:12px;padding:12px 14px;box-shadow:0 4px 18px #0007;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}#upd[hidden]{display:none}#upd span{flex:1 1 220px}#upd .btn{border-color:#3b1236}#vst{display:block;margin:8px 0;min-height:1.4em}#app details{margin:10px 0}@media print{#upd{display:none}}#app summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}#app ul{padding-left:20px}</style>
+<div id="upd" role="status" hidden><span id="updT" data-raw></span><button type="button" class="btn" id="updB">Update now</button><button type="button" class="btn" id="updX">Later</button></div>
 
 <style>
 header{background:var(--deep);color:#fff}

@@ -6,7 +6,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 - Released and checked: v0.4.0 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
 - Released and checked: v0.4.1 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
-- Ready, waiting for giopas to push: v0.4.2 (see `CHANGELOG.md`). Next: v0.4.3, the phone app. Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
+- Ready, waiting for giopas to push: v0.4.2 and v0.4.3 (see `CHANGELOG.md`). Next: v0.4.4, tax in a second country. Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
 - v0.3.1 and v0.3.0 were checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, and the wiki matches `wiki/`.
 - v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app shows the new texts, and the wiki matches `wiki/`.
 - v0.1.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
@@ -89,11 +89,13 @@ Checks waiting for giopas:
 - Print or save as PDF on a real iPhone, on Android and in Safari on the Mac. Claude tested it only in Chromium.
 - The web address on a real iPhone and Android phone: is a profile still there after closing the browser?
 - Export on one device, import on another.
+- v0.4.3 installed on a real iPhone and a real Android phone: does it open in airplane mode? Claude tested installing and updating only in Chromium on a computer.
 
 ## Decisions
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | The phone app looks for a new version at its own address and changes only when the person presses the button. The release keeps a single .html file, which never looks. The first by giopas, the second proposed by Claude, giopas to confirm. |
 | 30 Dec 2026 | Order of the next versions: v0.4.2 currencies, v0.4.3 the phone app, which can check for a new version, v0.4.4 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will. Decided by giopas. |
 | 30 Dec 2026 | "Which law applies?" feeds the result: shares by the law chosen in the will, taxes by the country of habitual residence. Another country can be entered; then no shares are shown. Decided by giopas. |
 | 30 Dec 2026 | The value of the use for life is worked out from the age, asked only when it is needed. Decided by giopas. |

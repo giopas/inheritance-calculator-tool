@@ -6,6 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.4.3] — 2026-12-30 — On your phone, also without internet
+
+You can install the app on a phone or a computer. It opens without internet, and tells you when a new version is out.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### New
+
+- **Install it.** The steps for iPhone, iPad, Android and computers are at the bottom of the first page, in six languages.
+- **Use it without internet.** Open the app once with a connection. After that it opens anywhere, also in airplane mode.
+- **New versions.** When there is a connection, the app checks whether a new version is out. A message appears, and nothing changes until you press “Update now”. A button on the first page checks at once.
+- **Nothing you enter is sent.** The check only asks the app's own address for its latest files.
+
+### Good to know
+
+- On an iPhone, iPad or Mac, the installed app does not see the families saved in Safari. Export them first, then open the file in the installed app.
+- In private mode, what you entered is lost when you update. The message says so.
+- The .html file below stays a single file. It never looks for a new version.
+- No result has changed since version 0.4.2.
+- As before every release, a security check looked at the app and found nothing dangerous.
+- Installing was not yet tried on a real iPhone or Android phone. If something does not work, please [tell us](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose).
+- Made with AI, and not checked by an inheritance expert. A first idea, not legal advice, and no guarantee. Comments and corrections are welcome.
+
 ## [0.4.2] — 2026-12-30 — Other currencies, and a correction for France
 
 You can enter any amount in another currency. This version also corrects the spouse's share in France after a gift.

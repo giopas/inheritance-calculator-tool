@@ -12,6 +12,7 @@ profilo-*.json
 
 # build output (npm run build; the release workflow attaches it)
 dist/
+build/
 node_modules/
 __pycache__/
 .venv/

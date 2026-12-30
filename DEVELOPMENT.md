@@ -32,10 +32,11 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | `src/law-de.js`, `src/law-pt.js`, `src/law-es.js` | The rules of Germany, Portugal and Spain. |
 | `src/law-es-tables.js` | The tax of each Spanish region. |
 | `src/ui.js`, `src/page.html` | The page. |
+| `src/pwa.js`, `src/sw.js`, `src/icons/` | Only at the web address: installing the app, the copy kept on the device, new versions. `tools/icons.py` draws the icons. |
 | `src/i18n.json` | English sentence, then Italian, French, German, Spanish and Portuguese, in this order. |
 | `tools/wiki-words.json` | The words only the wiki uses, in the same languages. |
 | `sources.json` | Each rule's source and its state. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. |
-| `build.mjs` | Joins everything into `dist/index.html`. |
+| `build.mjs` | Joins everything. `dist/` is what the web address serves: the page, `sw.js`, the manifest and the icons. `build/inheritance-calculator-tool.html` is the single file in each release, with none of these. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
 | `tests/` | Rules, golden cases, translations, browser. |
 
@@ -44,7 +45,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 1. **No rule without a source.** A rule goes into `sources.json`. States: `L` legal text, `U` official source, `S` secondary source, `D` to be confirmed. `D` is shown to the reader; it is never hidden.
 2. **The eight laws stay apart.** No rule of one country is reused for the other because it looks the same. What cannot be found is shown as missing information, never as an invented figure.
 3. **Same input, same output.** No dates or network in the engine.
-4. **Nothing leaves the page.** No requests, analytics or remote fonts. Private mode writes nothing.
+4. **Nothing leaves the page.** No requests, analytics or remote fonts. Private mode writes nothing about the family. The one exception to "no requests" is `sw.js`, at the web address only: it reads the app's own files from the app's own address, checks each against the fingerprint written by the build, and keeps them. A new version is used only after the person presses the button.
 5. **Loaded data is not trusted.** Every profile goes through `clean()`.
 6. **All six languages in the same commit.** Code, comments and source sentences are in English; the other five languages live in `src/i18n.json`. Choosing a law sets its language: Italian for Italy, French for Luxembourg and France, German for Germany, Spanish for Spain, Portuguese for Portugal, English for England and Wales and for Ireland. Names of legal institutions and citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.

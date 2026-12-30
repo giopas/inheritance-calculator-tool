@@ -39,7 +39,8 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 ## Is it safe?
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.2, found nothing dangerous in the app.
+- **It looks for a new version, and nothing else.** When you open the app at its web address with a connection, your browser asks that same address whether a new version is out. Nothing you entered goes with that question. The file you can download never asks.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.3, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
 - **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported.
 
@@ -81,7 +82,9 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 
 ## How to run it
 
-Open the address above, on a phone or a computer. Nothing you enter leaves your browser.
+Open the address above, on a phone or a computer. Nothing you enter leaves your browser. After the first time, it also opens without internet.
+
+You can install it like any other app. The steps for iPhone, Android and computers are at the bottom of the first page and [in the wiki](https://github.com/giopas/inheritance-calculator-tool/wiki/How-to-use-the-app). When a new version is out, a message asks whether you want it.
 
 You can also keep a copy: download the .html file from the [releases page](https://github.com/giopas/inheritance-calculator-tool/releases) and open it in a browser on a computer. Phones often open a downloaded page in a preview, where saving may not work.
 
@@ -89,7 +92,7 @@ To build it yourself you need Node.js 22, and nothing else:
 
 ```
 npm test
-npm run build      # writes dist/index.html
+npm run build      # dist/ is the web page, build/ the single file to download
 ```
 
 ## What it leaves out

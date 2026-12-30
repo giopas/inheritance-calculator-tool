@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.4.3** | **On the phone: install the app, use it without internet, and get told when a new version is out** |
 | **v0.4.2** | **Amounts in other currencies, old ones included, and the spouse's share in France after a gift** |
 | **v0.4.1** | **How each tax is worked out, the law chosen in a will, the value of the use for life from the age, life insurance, single items, and two deaths in a row** |
 | **v0.4.0** | **Germany, Spain with all its regions, and Portugal, in their languages. Homes bought before or after the wedding, separate properties, explanations in the form, and the chart always in sight** |
@@ -18,7 +19,6 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 A new 0.x version is for a new country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
-- **0.4.3, on the phone.** The app can be installed on the home screen and works without internet. When there is a connection, it can check whether a new version is out: it asks only its own address, and sends nothing you entered.
 - **0.4.4, tax in a second country.** Say where each property is, so the app can also show the tax of the country where it is located.
 - **0.5.0, a check of the sources every two weeks.** A scheduled job on GitHub, outside the app, reads again every linked source of every country. It looks for changes and for newer or better sources, and writes a report. It never changes a rule or a figure: giopas approves each change first. Some sites refuse automatic reading: the report lists them, giopas opens them and passes on the text or a picture. The app itself still has no server and contacts no one.
 - **After 0.5.0, the last sources.** The final 2027 budget laws of Italy, France and Portugal and the 2027 laws of some Spanish regions are read once they are published, and the legal text or an official page replaces the other sources where one exists. So is the information the app now shows as missing.

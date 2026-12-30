@@ -5,13 +5,13 @@ test('every source is translated and has a link or is marked to be confirmed',()
 const q=s=>s.replace(/\\'/g,"'").replace(/\\"/g,'"');
 const {uncite}=new Function(readFileSync(new URL('../src/engine.js',import.meta.url),'utf8')+';return{uncite}')();
 test('every literal sentence in the code is in i18n.json',()=>{const lost=[];
- for(const[f,re]of[['ui.js',/_\('((?:[^'\\]|\\.)+)'/g],['engine.js',/why\.push\('((?:[^'\\]|\\.)+)'\)/g],['engine.js',/\bw\.push\('((?:[^'\\]|\\.)+)'\)/g]]){const s=readFileSync(new URL('../src/'+f,import.meta.url),'utf8');for(const m of s.matchAll(re))if(!D[q(m[1])]&&!D[uncite(q(m[1]))[0]])lost.push(q(m[1]))}
+ for(const[f,re]of[['ui.js',/_\('((?:[^'\\]|\\.)+)'/g],['pwa.js',/\b(?:_|say)\('((?:[^'\\]|\\.)+)'/g],['engine.js',/why\.push\('((?:[^'\\]|\\.)+)'\)/g],['engine.js',/\bw\.push\('((?:[^'\\]|\\.)+)'\)/g]]){const s=readFileSync(new URL('../src/'+f,import.meta.url),'utf8');for(const m of s.matchAll(re))if(!D[q(m[1])]&&!D[uncite(q(m[1]))[0]])lost.push(q(m[1]))}
  assert.deepEqual(lost,[])});
 
 test('every rule of Germany, Portugal and Spain is in i18n.json, with its article taken out',()=>{const lost=[];
  for(const f of['law-de.js','law-pt.js','law-es.js']){const s=readFileSync(new URL('../src/'+f,import.meta.url),'utf8');for(const m of s.matchAll(/'((?:[^'\\\n]|\\.){25,})'/g)){const k=q(m[1]);if(!/^[A-Z].* .*[a-z)] ?.*\.$/.test(k))continue;if(!D[uncite(k)[0]])lost.push(k)}}
  assert.deepEqual(lost,[])});
-test('the code is in English: no translated sentence is left in it',()=>{const src=['ui.js','engine.js','law-de.js','law-pt.js','law-es.js','page.html'].map(f=>readFileSync(new URL('../src/'+f,import.meta.url),'utf8')).join('\n').replace(/\\'/g,"'");
+test('the code is in English: no translated sentence is left in it',()=>{const src=['ui.js','pwa.js','sw.js','engine.js','law-de.js','law-pt.js','law-es.js','page.html'].map(f=>readFileSync(new URL('../src/'+f,import.meta.url),'utf8')).join('\n').replace(/\\'/g,"'");
  const same=new Set(Object.keys(D));const left=Object.values(D).flat().filter(v=>v.length>12&&!same.has(v)&&["'"+v+"'",'>'+v+'<','"'+v+'"'].some(x=>src.includes(x)));assert.deepEqual(left,[])});
 
 test('plain language: legal words with a plain equivalent are not used',()=>{const no=/infring|ascendant|descendants exclude|collation|disposable|prodigality|testator|premort|\blesa\b|legittimar|successibil|prédécéd|réservataire|podcast|grano\b/i;

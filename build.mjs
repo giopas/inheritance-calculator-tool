@@ -1,9 +1,16 @@
-// Joins the sources into one HTML file with no external dependency: node build.mjs
+// Joins the sources into one HTML file with no external dependency, and adds the few files that let a phone install it: node build.mjs
 import {createHash} from 'node:crypto';import {readFileSync as f,writeFileSync as w,mkdirSync} from 'node:fs';
 const p=JSON.parse(f('package.json')),r=x=>f('src/'+x,'utf8'),b=x=>f('src/fonts/'+x).toString('base64'),j=x=>JSON.stringify(JSON.parse(f(x))).replace(/</g,'\\u003c');
 const data=`const VERSION=${JSON.stringify(p.version)},CHECKED=${JSON.stringify(p.config.checked)},REPO=${JSON.stringify(p.config.issues)},APP=${JSON.stringify(p.config.app)};\nconst I18N=${j('src/i18n.json')};\nconst SOURCES=${j('sources.json')};`;
 const face=(n,file,wt)=>`@font-face{font-family:"${n}";font-weight:${wt};font-display:swap;src:url(data:font/woff2;base64,${b(file)}) format("woff2")}`;
-const page=r('page.html').replace('/*ENGINE*/',()=>['engine.js','law-de.js','law-pt.js','law-es-tables.js','law-es.js'].map(r).join('\n')).replace('/*DATA*/',()=>data).replace('/*UI*/',()=>r('ui.js')).replace('/*FONTS*/',()=>face('Young Serif','young-serif.woff2',400)+face('Instrument Sans','instrument-sans.woff2','400 700'));
+const join=pwa=>r('page.html').replace('/*ENGINE*/',()=>['engine.js','law-de.js','law-pt.js','law-es-tables.js','law-es.js'].map(r).join('\n')).replace('/*DATA*/',()=>data).replace('/*UI*/',()=>r('ui.js')+(pwa?r('pwa.js'):'')).replace('/*FONTS*/',()=>face('Young Serif','young-serif.woff2',400)+face('Instrument Sans','instrument-sans.woff2','400 700'))
+ // the page at the web address may read three files of its own: the description for the phone, the icon and sw.js. The file to download reads none
+ .replace('<!--APP-->',pwa?'<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#3b1236">':'').replace('/*OWN*/',pwa?" 'self'; manifest-src 'self'; worker-src 'self'":'');
 // the fingerprint of each script goes into the page's security policy: the browser runs these and no other
-const csp=[...page.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)].map(m=>`'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`).join(' '),html=page.replace('/*CSP*/',()=>csp);
-mkdirSync('dist',{recursive:true});w('dist/index.html',html);console.log('dist/index.html',Math.round(html.length/1024)+' KB');
+const sha=(x,e='hex')=>createHash('sha256').update(x).digest(e),seal=page=>{const csp=[...page.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)].map(m=>`'sha256-${sha(m[1],'base64')}'`).join(' ');return page.replace('/*CSP*/',()=>csp)};
+const html=seal(join(true)),file=seal(join(false));
+const manifest=JSON.stringify({id:'./',name:'Inheritance Calculator Tool',short_name:'Inheritance',description:'A first idea of who inherits, how much, and the taxes, in eight countries. Not legal advice.',start_url:'./',scope:'./',display:'standalone',background_color:'#3b1236',theme_color:'#3b1236',icons:[...[192,512].map(n=>({src:`icon-${n}.png`,sizes:`${n}x${n}`,type:'image/png',purpose:'any'})),{src:'icon-512.png',sizes:'512x512',type:'image/png',purpose:'maskable'}]},null,1);
+const out={'./':[html,'text/html; charset=utf-8'],'manifest.webmanifest':[manifest,'application/manifest+json'],...Object.fromEntries([180,192,512].map(n=>[`icon-${n}.png`,[f(`src/icons/icon-${n}.png`),'image/png']]))},files=Object.fromEntries(Object.entries(out).map(([k,[b,t]])=>[k,{h:sha(b),t}]));
+const worker=r('sw.js').replace("/*VERSION*/''",()=>JSON.stringify(p.version)).replace("/*CACHE*/''",()=>JSON.stringify(`inheritance-calculator-tool-${p.version}-${sha(JSON.stringify(files)).slice(0,8)}`)).replace('/*FILES*/{}',()=>JSON.stringify(files));
+// dist: what is published at the web address. build: the single file to download
+mkdirSync('dist',{recursive:true});mkdirSync('build',{recursive:true});for(const[k,[b]]of Object.entries(out))w('dist/'+(k==='./'?'index.html':k),b);w('dist/sw.js',worker);w('build/inheritance-calculator-tool.html',file);console.log('dist/index.html',Math.round(html.length/1024)+' KB');

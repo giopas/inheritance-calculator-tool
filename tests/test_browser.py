@@ -3,15 +3,15 @@
 
     npm run build && python3 tests/test_browser.py --parallel
 
---parallel runs each language walk in its own process, about five minutes in all
-instead of twenty. Without it, name one test to run it alone: Page.test_export_import
+--parallel runs each half of a language walk in its own process, about six minutes
+in all instead of twenty. Without it, name one test to run it alone: Page.test_export_import
 
 Needs Playwright (dev only). CHROME=/path/to/chrome uses an installed browser.
 Covers the start screen, profiles, private mode, export and import, a hostile
 profile file, and a long random walk in every language that fails if any
 sentence has no translation.
 """
-import datetime, json, os, pathlib, random, subprocess, sys, tempfile, unittest
+import base64, datetime, hashlib, json, os, pathlib, random, re, subprocess, sys, tempfile, unittest
 from playwright.sync_api import sync_playwright
 VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
@@ -150,6 +150,36 @@ class Page(unittest.TestCase):
         pg.check("#nGB"); pg.select_option("#sc", "GB"); self.assertIn("type the exchange rate", pg.inner_text("#alerts")); pg.click("#gbB"); pg.fill("#gp", "0.8")
         self.assertIn("402,500", pg.inner_text("#gpS")); self.assertIn("501,250", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
+    def test_installed_it_opens_without_internet_and_offers_a_new_version(self):
+        import functools, http.server, shutil, threading
+        dist = pathlib.Path(__file__).resolve().parent.parent / "dist"; root = pathlib.Path(tempfile.mkdtemp()); web = root / "tool"; shutil.copytree(dist, web); asked = []
+        class Quiet(http.server.SimpleHTTPRequestHandler):
+            def log_message(self, *a): asked.append(self.path)
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(root))); threading.Thread(target=srv.serve_forever, daemon=True).start()
+        ctx = self.browser.new_context(locale="en"); pg = ctx.new_page(); errors = []; pg.on("pageerror", lambda e: errors.append(str(e))); outside = []
+        ctx.on("request", lambda q: outside.append(q.url) if "127.0.0.1" not in q.url and not q.url.startswith(("data:", "blob:")) else None)
+        def until(js):  # wait_for_function is refused by the page's own security policy
+            for _ in range(80):
+                if pg.evaluate(js): return
+                pg.wait_for_timeout(100)
+            self.fail(js)
+        try:
+            url = f"http://127.0.0.1:{srv.server_port}/tool/"; pg.goto(url); pg.wait_for_selector("#off:not([hidden])"); until("!!navigator.serviceWorker.controller")
+            pg.click("#verB"); until("document.getElementById('vst').textContent.includes('latest')")
+            # a new version: the page says so, and changes only when the person presses the button
+            old = json.loads((dist.parent / "package.json").read_text())["version"]; page = (web / "index.html").read_bytes(); new = page.replace(f'VERSION="{old}"'.encode(), b'VERSION="9.9.9"'); self.assertNotEqual(page, new)
+            script = lambda b: base64.b64encode(hashlib.sha256(re.findall(rb"<script[^>]*>([\s\S]*?)</script>", b)[-1]).digest()); new = new.replace(script(page), script(new))
+            h = lambda b: hashlib.sha256(b).hexdigest(); sw = (web / "sw.js").read_text(); good = sw.replace(h(page), h(new)).replace(f'VERSION="{old}"', 'VERSION="9.9.9"').replace(f"tool-{old}-", "tool-9.9.9-")
+            # first a copy that does not match its fingerprint: it is refused, and the old version stays
+            (web / "sw.js").write_text(good); pg.click("#verB"); until("document.getElementById('vst').textContent.includes('could not be saved')"); self.assertTrue(pg.locator("#upd").is_hidden())
+            (web / "index.html").write_bytes(new); pg.click("#verB"); until("document.getElementById('updT').textContent.includes('9.9.9')")
+            with pg.expect_navigation(): pg.click("#updB")
+            pg.wait_for_selector("#off:not([hidden])"); srv.shutdown(); srv.server_close()
+            # no connection at all: it opens, works, and says that it could not check
+            pg.goto(url); pg.click("#pIT"); pg.click("#ppriv"); pg.click("header [data-lang=en]"); self.assertIn("9.9.9", pg.text_content("#srcd")); self.assertIn("Spouse", pg.inner_text("#part"))
+            self.assertEqual((errors, outside), ([], [])); self.assertEqual(sorted(set(asked) - {"/tool/", "/tool/sw.js", "/tool/manifest.webmanifest", "/tool/icon-180.png", "/tool/icon-192.png", "/tool/icon-512.png"}), [])
+        finally: ctx.close()
+
     def test_the_value_of_the_use_for_life_comes_from_the_age(self):
         pg = self.open("en"); self.new(pg); pg.click("header [data-lang=en]"); pg.click("#p-kids"); pg.click("#addP"); pg.fill("#pv0", "200000"); self.assertFalse(pg.is_visible("#pa0"))
         pg.check("#pn0"); pg.fill("#pa0", "70"); self.assertIn("120,000", pg.inner_text("#uv")); self.assertIn("120,000", pg.inner_text("#res"))
@@ -284,12 +314,12 @@ class Page(unittest.TestCase):
         pg = self.open("de"); self.new(pg, law="DE"); pg.select_option("#part", "spouse"); pg.set_viewport_size({"width": 340, "height": 700}); pg.wait_for_timeout(100)
         self.assertIn("Zugewinngemeinschaft", pg.inner_text("#regR .full")); self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 340)
 
-    def walk(self, lang):
-        random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
+    def walk(self, lang, part=1):  # in two halves, so that they run side by side
+        random.seed(3 + part); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
         self.new(pg)
         for i in range(15): pg.click(f"#c{i}")
         pg.click("#cx")
-        for _ in range(200):
+        for _ in range(100):
             pg.click("#j" + random.choice(LAWS)); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
             for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
             if pg.locator("[data-o]").count(): pg.locator("[data-o]").last.select_option(index=random.randrange(2)); pg.locator("[data-o=ori]").count() and pg.locator("[data-o=ori]").first.select_option(index=random.randrange(3))
@@ -318,7 +348,7 @@ class Page(unittest.TestCase):
             if random.random() < .3: pg.evaluate("dispatchEvent(new Event('beforeprint'))")
             for x in ("#act", "#tnrb", "#wusu", "#two", "#lo0", "#dc0"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
-        for law in LAWS:
+        for law in LAWS if part == 1 else ():
             pg.click(f"#j{law}"); pg.click(f"header [data-lang={lang}]"); pg.select_option("#resi", law)
             for c in ("", *LAWS):
                 pg.select_option("#sc", c)
@@ -342,10 +372,15 @@ class Page(unittest.TestCase):
         pg.reload(); pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#z-aH-F2"), "30"); self.assertEqual(self.errors, [])
 
     def test_every_sentence_in_italian(self): self.walk("it")
+    def test_every_sentence_in_italian_second_half(self): self.walk("it", 2)
     def test_every_sentence_in_french(self): self.walk("fr")
+    def test_every_sentence_in_french_second_half(self): self.walk("fr", 2)
     def test_every_sentence_in_german(self): self.walk("de")
+    def test_every_sentence_in_german_second_half(self): self.walk("de", 2)
     def test_every_sentence_in_spanish(self): self.walk("es")
+    def test_every_sentence_in_spanish_second_half(self): self.walk("es", 2)
     def test_every_sentence_in_portuguese(self): self.walk("pt")
+    def test_every_sentence_in_portuguese_second_half(self): self.walk("pt", 2)
 
 
 def parallel():
