@@ -1,35 +1,23 @@
 # Development workflow
 
-The working agreement: how a piece of work starts, how it is built, tested,
-documented and released. It follows Song Notation Tool and QLC+ Swiss Knife.
-The plan and the decisions in force are in `WORKPLAN.md`.
+The working agreement: how a piece of work starts, how it is built, tested, documented and released. It follows Song Notation Tool and QLC+ Swiss Knife. The plan and the decisions in force are in `WORKPLAN.md`.
 
 ## Roles
 
-- **giopas decides** scope, order, release timing and anything that changes
-  how the app behaves. Decisions go into `WORKPLAN.md` with the date.
-- **Claude builds and checks**: code, tests, documentation, and it says
-  plainly what it could not verify.
-- **giopas pushes, and only pushes.** Claude works in giopas's own working copy
-  on the Mac, through folder access, and commits there. No zip, no bundle and
-  nothing to download. Before any push Claude prepares the release, and ends
-  with one set of commands: see "Git and releases".
-- **giopas tests on real devices.** Each check stays on the list in
-  `WORKPLAN.md` until he reports back.
+- **giopas decides** scope, order, release timing and anything that changes how the app behaves. Decisions go into `WORKPLAN.md` with the date.
+- **Claude builds and checks**: code, tests, documentation, and it says plainly what it could not verify.
+- **giopas pushes, and only pushes.** Claude works in giopas's own working copy on the Mac, through folder access, and commits there. No zip, no bundle and nothing to download. Before any push Claude prepares the release, and ends with one set of commands: see "Git and releases".
+- **giopas tests on real devices.** Each check stays on the list in `WORKPLAN.md` until he reports back.
 
 ## The goal
 
-A person who is not a lawyer understands their own case and can check every
-rule behind it. A wrong figure is worse than a missing feature.
+A person who is not a lawyer understands their own case and can check every rule behind it. A wrong figure is worse than a missing feature.
 
 ## Starting a piece of work
 
-Before the steps below, look at the branch and at any uncommitted work in the
-working copy, and never overwrite it. If the Mac cannot be reached, say so and
-wait for it: do not fall back to a zip.
+Before the steps below, look at the branch and at any uncommitted work in the working copy, and never overwrite it. If the Mac cannot be reached, say so and wait for it: do not fall back to a zip.
 
-1. Run `python3 tools/ground_truth.py` and correct `WORKPLAN.md` where the
-   two disagree.
+1. Run `python3 tools/ground_truth.py` and correct `WORKPLAN.md` where the two disagree.
 2. Read `WORKPLAN.md`, then `CHANGELOG.md` and `ROADMAP.md`.
 3. Run `npm test` before changing anything.
 4. If the request is open, ask a few multiple-choice questions first.
@@ -53,152 +41,89 @@ wait for it: do not fall back to a zip.
 
 ## Engineering rules
 
-1. **No rule without a source.** A rule goes into `sources.json`. States:
-   `L` legal text, `U` official source, `S` secondary source, `D` to be
-   confirmed. `D` is shown to the reader; it is never hidden.
-2. **The eight laws stay apart.** No rule of one country is reused for the
-   other because it looks the same.
-   What cannot be found is shown as missing information, never as an invented
-   figure.
+1. **No rule without a source.** A rule goes into `sources.json`. States: `L` legal text, `U` official source, `S` secondary source, `D` to be confirmed. `D` is shown to the reader; it is never hidden.
+2. **The eight laws stay apart.** No rule of one country is reused for the other because it looks the same. What cannot be found is shown as missing information, never as an invented figure.
 3. **Same input, same output.** No dates or network in the engine.
-4. **Nothing leaves the page.** No requests, analytics or remote fonts.
-   Private mode writes nothing.
+4. **Nothing leaves the page.** No requests, analytics or remote fonts. Private mode writes nothing.
 5. **Loaded data is not trusted.** Every profile goes through `clean()`.
-6. **All six languages in the same commit.** Code, comments and source
-   sentences are in English; the other five languages live in `src/i18n.json`.
-   Choosing a law sets its language: Italian for Italy, French for Luxembourg
-   and France, German for Germany, Spanish for Spain, Portuguese for Portugal, English
-   for England and Wales and for Ireland. Names of legal institutions and
-   citations follow the official texts of that country.
+6. **All six languages in the same commit.** Code, comments and source sentences are in English; the other five languages live in `src/i18n.json`. Choosing a law sets its language: Italian for Italy, French for Luxembourg and France, German for Germany, Spanish for Spain, Portuguese for Portugal, English for England and Wales and for Ireland. Names of legal institutions and citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.
-8. The version lives in `package.json`, and nowhere else. `config.checked`
-   is the date the sources were last read.
+8. The version lives in `package.json`, and nowhere else. `config.checked` is the date the sources were last read.
 
 ## Testing
 
 - `npm test` runs the rules, the golden cases and the translations.
-- `npm run build && python3 tests/test_browser.py` runs the page in Chromium.
-- `tests/golden/cases.json` holds approved results. Change it only on
-  purpose, with `node tools/make-golden.mjs`, and read every changed figure.
-- `python3 tools/check_links.py` opens every source address. Run it before a
-  release; it needs the network, so the tests leave it out. It ends with a
-  summary by country and the rules whose page did not open.
+- Documents have one line for each paragraph, never cut at a fixed width. `node tools/unwrap.mjs` puts them right, and `npm test` fails if a paragraph is cut.
+- `npm run build && python3 tests/test_browser.py --parallel` runs the page in Chromium.
+- `tests/golden/cases.json` holds approved results. Change it only on purpose, with `node tools/make-golden.mjs`, and read every changed figure.
+- `python3 tools/check_links.py` opens every source address. Run it before a release; it needs the network, so the tests leave it out. It ends with a summary by country and the rules whose page did not open.
 - A bug found in use gets a test that reproduces it.
 - The security check is part of `npm test` and of the browser tests: see below.
 - Test families are invented.
 
 ## Security check
 
-Part of every release. `npm run security` runs the first part alone; `npm test`
-and the release workflow always include it, so a version that fails is not
-published. `tests/security.test.mjs` checks that:
+Part of every release. `npm run security` runs the first part alone; `npm test` and the release workflow always include it, so a version that fails is not published. `tests/security.test.mjs` checks that:
 
-- the page has its security policy: no contact with other sites, and only the
-  app's own scripts, recognised by a fingerprint that `build.mjs` writes;
+- the page has its security policy: no contact with other sites, and only the app's own scripts, recognised by a fingerprint that `build.mjs` writes;
 - nothing is loaded from another address, and the code has no way to send data;
 - text is never run as code, and every address is https;
 - the app needs no package from others;
-- the GitHub workflows can only read, except the jobs that publish, and use
-  actions fixed to an exact commit;
-- the repository has no password, key, private email address, personal folder or
-  exported profile.
+- the GitHub workflows can only read, except the jobs that publish, and use actions fixed to an exact commit;
+- the repository has no password, key, private email address, personal folder or exported profile.
 
-`tests/test_browser.py` then checks, in a real browser, that a request to
-another site is refused, that a script added to the page does not run, that a
-hostile profile file does nothing, and that no test makes the page contact
-anything.
+`tests/test_browser.py` then checks, in a real browser, that a request to another site is refused, that a script added to the page does not run, that a hostile profile file does nothing, and that no test makes the page contact anything.
 
 Before each release Claude also does by hand what a test cannot:
 
-1. read the changes since the last release and ask what a hostile file, link or
-   contributor could do with them: every text from a profile goes through
-   `clean()` and `esc()`;
-2. look for secrets and personal data in the whole git history, not only in
-   the current files;
-3. see whether the actions and Playwright have a newer version. To move one,
-   put the new commit and its version in every workflow;
-4. write the result in the release note, in plain words, with what was found
-   and what was not checked. Update "Is it safe?" in the README.
+1. read the changes since the last release and ask what a hostile file, link or contributor could do with them: every text from a profile goes through `clean()` and `esc()`;
+2. look for secrets and personal data in the whole git history, not only in the current files;
+3. see whether the actions and Playwright have a newer version. To move one, put the new commit and its version in every workflow;
+4. write the result in the release note, in plain words, with what was found and what was not checked. Update "Is it safe?" in the README.
 
-Known and accepted: saved families are not encrypted in the browser, and any
-other page published at giopas.github.io shares the same browser storage. So
-nothing by someone else is ever published there. The policy cannot stop another
-site from showing the app inside a frame, because GitHub Pages does not allow
-that setting.
+Known and accepted: saved families are not encrypted in the browser, and any other page published at giopas.github.io shares the same browser storage. So nothing by someone else is ever published there. The policy cannot stop another site from showing the app inside a frame, because GitHub Pages does not allow that setting.
 
 ## Git and releases
 
-- **Version numbers.** A new 0.x version is for a new country or a major change
-  to the engine. A very large change to the engine could be x.0.0. Everything
-  else is 0.x.y.
+- **Version numbers.** A new 0.x version is for a new country or a major change to the engine. A very large change to the engine could be x.0.0. Everything else is 0.x.y.
 
 - Conventional Commits, one logical change each. Never `git add -A` blindly.
-- Never commit real names, real amounts, exported profiles, transcripts,
-  personal paths or AI working folders.
-- To release: bump the version in `package.json`, move `[Unreleased]` to
-  `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in
-  `ROADMAP.md`, run every test and the security check, retake the pictures with
-  `python3 tools/shots.py`, update `WORKPLAN.md`, then:
+- Never commit real names, real amounts, exported profiles, transcripts, personal paths or AI working folders.
+- To release: bump the version in `package.json`, move `[Unreleased]` to `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in `ROADMAP.md`, run every test and the security check, retake the pictures with `python3 tools/shots.py`, update `WORKPLAN.md`, then:
 
   ```
   git status --short                      # must print nothing
   git checkout main && git merge --ff-only feat/vX.Y.Z && git tag vX.Y.Z && git push origin main vX.Y.Z
   ```
 
-- **Every hand-over is a complete release.** Before giopas pushes, Claude does
-  all the steps above in the working copy, shows the release note, says
-  what is missing from the version, and gives one block of commands that covers
-  the merge, the tag and the push. The tag publishes the release and the app.
-  giopas can still push a branch alone, and decides when to release.
-- The release workflow tests, builds and publishes. If a test fails, nothing
-  is released.
+- **Every hand-over is a complete release.** Before giopas pushes, Claude does all the steps above in the working copy, shows the release note, says what is missing from the version, and gives one block of commands that covers the merge, the tag and the push. The tag publishes the release and the app. giopas can still push a branch alone, and decides when to release.
+- The release workflow tests, builds and publishes. If a test fails, nothing is released.
 
 ## The wiki
 
-`wiki/` in this repository is the wiki. GitHub keeps wikis in a separate git
-repository, so `.github/workflows/wiki.yml` copies the folder there whenever it
-changes on `main`. A change made on the wiki itself is overwritten.
+`wiki/` in this repository is the wiki. GitHub keeps wikis in a separate git repository, so `.github/workflows/wiki.yml` copies the folder there whenever it changes on `main`. A change made on the wiki itself is overwritten.
 
 It is up to date at every commit, in three ways:
 
-- The pages with rules, examples and sources are made from the app's own code
-  by `npm run wiki`. The commit hook in `.githooks` runs it. Turn it on once per
-  clone: `git config core.hooksPath .githooks`.
-- `npm test` fails if one of those pages does not match the code, if a link
-  between pages leads nowhere, or if a guide names a button the app does not
-  have.
-- The guides, definitions and feedback pages are written by hand. A commit that
-  changes how the app works also changes them, in all six languages.
+- The pages with rules, examples and sources are made from the app's own code by `npm run wiki`. The commit hook in `.githooks` runs it. Turn it on once per clone: `git config core.hooksPath .githooks`.
+- `npm test` fails if one of those pages does not match the code, if a link between pages leads nowhere, or if a guide names a button the app does not have.
+- The guides, definitions and feedback pages are written by hand. A commit that changes how the app works also changes them, in all six languages.
 
-The same holds for `README.md`. Before every hand-over, read the README and the
-wiki from top to bottom as someone new to the app: they describe the version
-being released, in the same plain language as the release notes. `npm test`
-fails if the README or the first page of the wiki leaves out a country.
+The same holds for `README.md`. Before every hand-over, read the README and the wiki from top to bottom as someone new to the app: they describe the version being released, in the same plain language as the release notes. `npm test` fails if the README or the first page of the wiki leaves out a country.
 
 ## Plain language
 
-Everything people read is in plain language: the app in all six languages,
-the release notes and the documents.
+Everything people read is in plain language: the app in all six languages, the release notes and the documents.
 
-- Say what happens to whom. "Everything goes to the children", not "the
-  descendants exclude the other successors".
-- When a legal name helps someone look a rule up, put it after the plain words,
-  in brackets: "the use of the home for life (usufruit)".
-- Short sentences, one idea each. `tests/i18n.test.mjs` refuses a list of
-  legal words that have a plain equivalent.
-- A release note is written for someone who uses the app and has never seen the
-  code: what they can do now, what was wrong and is fixed, what to watch out
-  for. Tests, file names and workflows stay out of it.
+- Say what happens to whom. "Everything goes to the children", not "the descendants exclude the other successors".
+- When a legal name helps someone look a rule up, put it after the plain words, in brackets: "the use of the home for life (usufruit)".
+- Short sentences, one idea each. `tests/i18n.test.mjs` refuses a list of legal words that have a plain equivalent.
+- A release note is written for someone who uses the app and has never seen the code: what they can do now, what was wrong and is fixed, what to watch out for. Tests, file names and workflows stay out of it.
 
 ## What we say about checks
 
-So far no inheritance expert has looked at the rules or the results of any
-country. The work is done on a best-effort basis, without liability, and
-comments and corrections are welcome. The app, the printed copy, the README,
-the wiki and the release notes say so. Change it for a country only when an
-expert has really read it.
+So far no inheritance expert has looked at the rules or the results of any country. The work is done on a best-effort basis, without liability, and comments and corrections are welcome. The app, the printed copy, the README, the wiki and the release notes say so. Change it for a country only when an expert has really read it.
 
 ## Writing style
 
-Plain sentences, sentence case, no marketing words, no dashes as
-connectors. The README presents the app and carries no "what's new".
+Plain sentences, sentence case, no marketing words, no dashes as connectors. The README presents the app and carries no "what's new".

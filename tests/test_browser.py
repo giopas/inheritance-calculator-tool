@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """The page as a person uses it, in Chromium, from dist/index.html.
 
-    npm run build && python3 tests/test_browser.py
+    npm run build && python3 tests/test_browser.py --parallel
+
+--parallel runs each language walk in its own process, about five minutes in all
+instead of twenty. Without it, name one test to run it alone: Page.test_export_import
 
 Needs Playwright (dev only). CHROME=/path/to/chrome uses an installed browser.
 Covers the start screen, profiles, private mode, export and import, a hostile
 profile file, and a long random walk in every language that fails if any
 sentence has no translation.
 """
-import datetime, json, os, pathlib, random, tempfile, unittest
+import datetime, json, os, pathlib, random, subprocess, sys, tempfile, unittest
 from playwright.sync_api import sync_playwright
 VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
@@ -283,5 +286,15 @@ class Page(unittest.TestCase):
     def test_every_sentence_in_portuguese(self): self.walk("pt")
 
 
+def parallel():
+    names = [f"Page.{n}" for n in unittest.defaultTestLoader.getTestCaseNames(Page)]
+    walks = [n for n in names if "every_sentence" in n]
+    groups = [[n for n in names if n not in walks], *([w] for w in walks)]
+    runs = [subprocess.Popen([sys.executable, __file__, "-v", *g], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for g in groups]
+    for r in runs:
+        print(r.communicate()[0], flush=True)
+    return int(any(r.returncode for r in runs))
+
+
 if __name__ == "__main__":
-    unittest.main()
+    sys.exit(parallel()) if sys.argv[1:] == ["--parallel"] else unittest.main()

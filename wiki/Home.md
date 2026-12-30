@@ -1,33 +1,22 @@
 # Inheritance Calculator Tool
 
-When someone dies, who gets what? The app gives you a first idea in a few
-minutes, for Italy, Luxembourg, France, Germany, Spain, Portugal, England and
-Wales, and Ireland.
+When someone dies, who gets what? The app gives you a first idea in a few minutes, for Italy, Luxembourg, France, Germany, Spain, Portugal, England and Wales, and Ireland.
 
 **[Open the app](https://giopas.github.io/inheritance-calculator-tool/)**
 
-> Made with AI. It gives a rough idea, not legal advice. So far no inheritance
-> expert has looked at the rules or the results of any country. We do our best,
-> without liability. Before you act, ask a notary or a lawyer.
+> Made with AI. It gives a rough idea, not legal advice. So far no inheritance expert has looked at the rules or the results of any country. We do our best, without liability. Before you act, ask a notary or a lawyer.
 >
 > Comments and corrections are welcome: [[Send feedback|Send-feedback]].
 
 ## Use it
 
-- [[How to use the app|How-to-use-the-app]]
-  ([italiano](Come-usare-l-app), [français](Utiliser-l-application),
-  [Deutsch](App-benutzen), [español](Usar-la-aplicacion),
-  [português](Usar-a-aplicacao))
+- [[How to use the app|How-to-use-the-app]] ([italiano](Come-usare-l-app), [français](Utiliser-l-application), [Deutsch](App-benutzen), [español](Usar-la-aplicacion), [português](Usar-a-aplicacao))
 - [[Example families|Example-families]]: fifteen families under the eight laws
 - [[Definitions]]: the legal words, explained simply
 
 ## Which country to choose
 
-The country where the person who died had their habitual residence, that is
-where they normally lived. The place of death does not count, and neither do the
-country of the heirs, the nationality or the place of the assets. In Spain, choose
-the region too. There are a few exceptions:
-[[Which law applies|Which-law-applies]].
+The country where the person who died had their habitual residence, that is where they normally lived. The place of death does not count, and neither do the country of the heirs, the nationality or the place of the assets. In Spain, choose the region too. There are a few exceptions: [[Which law applies|Which-law-applies]].
 
 ## The rules
 
@@ -42,10 +31,8 @@ the region too. There are a few exceptions:
 | England and Wales | [Rules](Rules-England-and-Wales) | |
 | Ireland | [Rules](Rules-Ireland) | |
 
-- [[Which law applies|Which-law-applies]], when a family has ties to more than
-  one country
-- [[Sources and checks|Sources-and-checks]]: where each rule comes from, and
-  what still has to be checked
+- [[Which law applies|Which-law-applies]], when a family has ties to more than one country
+- [[Sources and checks|Sources-and-checks]]: where each rule comes from, and what still has to be checked
 
 ## Help it grow
 
