@@ -59,13 +59,13 @@ class Page(unittest.TestCase):
         self.assertEqual(json.loads(f.read_text())["s"]["home"], 5000)
 
     def test_each_law_opens_with_its_own_currency_and_address(self):
-        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("GB", "england", "£")):
+        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("GB", "england", "£"), ("IE", "ireland", "€")):
             pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
             self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
     def test_each_law_speaks_its_own_language(self):
-        words = {"IT": ("it", "tolti i debiti"), "LU": ("fr", "réserve"), "FR": ("fr", "réserve"), "GB": ("en", "Estate after debts")}
+        words = {"IT": ("it", "tolti i debiti"), "LU": ("fr", "réserve"), "FR": ("fr", "réserve"), "GB": ("en", "Estate after debts"), "IE": ("en", "legal right share")}
         pg = self.open("en"); self.new(pg, law="IT")
         for law, (lang, word) in words.items():
             pg.click(f"#j{law}")
@@ -86,7 +86,7 @@ class Page(unittest.TestCase):
     def test_every_example_opens_and_gives_the_data_back(self):
         pg = self.open(); self.new(pg); pg.fill("#home", "123456"); n = pg.locator("#cb button").count()
         self.assertEqual(n, 12)
-        for law in ("IT", "LU", "FR", "GB"):
+        for law in ("IT", "LU", "FR", "GB", "IE"):
             pg.click(f"#j{law}")
             for i in range(n):
                 pg.click(f"#c{i}"); self.assertGreater(len(pg.inner_text("#cn")), 60); self.assertGreater(len(pg.inner_text("#res")), 20)
@@ -116,7 +116,7 @@ class Page(unittest.TestCase):
         self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
 
     def test_the_paper_copy_holds_the_case_and_nothing_else(self):
-        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£")):
+        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£"), ("IE", "Child 1", "€")):
             pg = self.open(); self.new(pg, "SecretName", law); pg.click("#c10")
             pg.evaluate("window.print=()=>{window.printed=true}"); pg.click("#print")
             self.assertTrue(pg.evaluate("window.printed")); self.assertFalse(pg.is_visible("#paper"))
@@ -134,7 +134,7 @@ class Page(unittest.TestCase):
         for i in range(12): pg.click(f"#c{i}")
         pg.click("#cx")
         for _ in range(200):
-            pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB"])); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
+            pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB", "#jIE"])); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
             for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
             if random.random() < .3: pg.click("#rel")
             if random.random() < .4: pg.click("#hasW")
@@ -146,9 +146,9 @@ class Page(unittest.TestCase):
             if random.random() < .3: pg.evaluate("dispatchEvent(new Event('beforeprint'))")
             for x in ("#act", "#mix", "#tnrb", "#wusu"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
-        for law in ("IT", "LU", "FR", "GB"):
+        for law in ("IT", "LU", "FR", "GB", "IE"):
             pg.click(f"#j{law}"); pg.click(f"header [data-lang={lang}]"); pg.select_option("#resi", law)
-            for c in ("", "IT", "LU", "FR", "GB"):
+            for c in ("", "IT", "LU", "FR", "GB", "IE"):
                 pg.select_option("#sc", c)
                 if c: pg.set_checked(f"#n{c}", True); pg.set_checked(f"#n{c}", False)
         pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy"); pg.click("#copy")

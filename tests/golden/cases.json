@@ -58,6 +58,22 @@
     "F1": 89000
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 333333.33,
+    "F1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 333333.33,
+    "F1": 166666.67
+   },
+   "tax": 0
   }
  },
  "spouse and two children": {
@@ -128,6 +144,24 @@
     "C": 411000,
     "F1": 44500,
     "F2": 44500
+   },
+   "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 333333.33,
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 333333.33,
+    "F1": 83333.33,
+    "F2": 83333.33
    },
    "tax": 0
   }
@@ -228,6 +262,28 @@
     "F4": 22250
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 333333.33,
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67,
+    "F4": 41666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 333333.33,
+    "F1": 41666.67,
+    "F2": 41666.67,
+    "F3": 41666.67,
+    "F4": 41666.67
+   },
+   "tax": 0
   }
  },
  "spouse, two parents, one sibling": {
@@ -294,6 +350,20 @@
     "C": 500000
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 250000
+   },
+   "disposable": 250000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
   }
  },
  "spouse alone": {
@@ -340,6 +410,20 @@
   "GB": {
    "reserved": {},
    "disposable": 500000,
+   "receives": {
+    "C": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 500000
+   },
+   "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 250000
+   },
+   "disposable": 250000,
    "receives": {
     "C": 500000
    },
@@ -404,6 +488,18 @@
     "F1": 500000
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 26400
   }
  },
  "three children, one died leaving two": {
@@ -493,6 +589,24 @@
     "N0.2": 83333.33
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 166666.67,
+    "F2": 166666.67,
+    "N0.1": 83333.33,
+    "N0.2": 83333.33
+   },
+   "tax": 25960
   }
  },
  "one parent and three siblings": {
@@ -563,6 +677,18 @@
     "G1": 500000
    },
    "tax": 70000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "G1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "G1": 500000
+   },
+   "tax": 26400
   }
  },
  "siblings and half-siblings": {
@@ -627,6 +753,22 @@
     "S2": 250000
    },
    "tax": 70000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 166666.67,
+    "S2": 166666.67,
+    "U1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 166666.67,
+    "S2": 166666.67,
+    "U1": 166666.67
+   },
+   "tax": 121440
   }
  },
  "nephews only": {
@@ -693,6 +835,22 @@
     "Z1.1": 250000
    },
    "tax": 70000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "short": {},
+   "afterClaim": {
+    "Z0.1": 166666.67,
+    "Z0.2": 166666.67,
+    "Z1.1": 166666.67
+   },
+   "tax": 121440
   }
  },
  "nobody": {
@@ -721,6 +879,14 @@
    "tax": 0
   },
   "GB": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 0
+  },
+  "IE": {
    "reserved": {},
    "disposable": 500000,
    "receives": {},
@@ -788,6 +954,14 @@
    "short": {},
    "afterClaim": {},
    "tax": 0
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 0,
+   "receives": {},
+   "short": {},
+   "afterClaim": {},
+   "tax": 22440
   }
  },
  "gift to one child": {
@@ -858,6 +1032,24 @@
     "C": 411000,
     "F1": 44500,
     "F2": 44500
+   },
+   "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 333333.33,
+    "F1": 8333.33,
+    "F2": 158333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 333333.33,
+    "F1": 8333.33,
+    "F2": 158333.33
    },
    "tax": 0
   }
@@ -933,6 +1125,20 @@
     "F2": 250000
    },
    "tax": 160000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 250000,
+    "F2": 250000
+   },
+   "tax": 75900
   }
  },
  "everything to a friend": {
@@ -1010,6 +1216,23 @@
     "T": 500000
    },
    "tax": 70000
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "T": 500000
+   },
+   "short": {
+    "C": 166666.67
+   },
+   "afterClaim": {
+    "C": 166666.67,
+    "T": 333333.33
+   },
+   "tax": 157740
   }
  },
  "half to a charity": {
@@ -1108,6 +1331,24 @@
     "E": 250000
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 83333.33,
+    "F2": 83333.33,
+    "F3": 83333.33,
+    "E": 250000
+   },
+   "tax": 0
   }
  },
  "home to the spouse, cash to the children": {
@@ -1190,6 +1431,24 @@
     "F2": 125000
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 250000,
+    "F1": 125000,
+    "F2": 125000
+   },
+   "tax": 0
   }
  },
  "three million to a sibling": {
@@ -1240,6 +1499,18 @@
     "S1": 3000000
    },
    "tax": 1070000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 3000000,
+   "receives": {
+    "S1": 3000000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 3000000
+   },
+   "tax": 975480
   }
  },
  "children from another union": {
@@ -1314,6 +1585,24 @@
     "F2": 44500
    },
    "tax": 0
+  },
+  "IE": {
+   "reserved": {
+    "C": 166666.67
+   },
+   "disposable": 333333.33,
+   "receives": {
+    "C": 333333.33,
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "short": {},
+   "afterClaim": {
+    "C": 333333.33,
+    "F1": 83333.33,
+    "F2": 83333.33
+   },
+   "tax": 0
   }
  },
  "large estate, home to the children": {
@@ -1381,6 +1670,20 @@
     "F2": 1250000
    },
    "tax": 870000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 2500000,
+   "receives": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1250000,
+    "F2": 1250000
+   },
+   "tax": 547800
   }
  },
  "gifts made 4 and 16 years before": {
@@ -1437,6 +1740,18 @@
     "F1": 500000
    },
    "tax": 148000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "F1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 500000
+   },
+   "tax": 209880
   }
  },
  "two sets of allowances": {
@@ -1493,6 +1808,18 @@
     "F1": 1200000
    },
    "tax": 80000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 1200000,
+   "receives": {
+    "F1": 1200000
+   },
+   "short": {},
+   "afterClaim": {
+    "F1": 1200000
+   },
+   "tax": 257400
   }
  },
  "property abroad": {
@@ -1543,6 +1870,18 @@
     "S1": 500000
    },
    "tax": 70000
+  },
+  "IE": {
+   "reserved": {},
+   "disposable": 500000,
+   "receives": {
+    "S1": 500000
+   },
+   "short": {},
+   "afterClaim": {
+    "S1": 500000
+   },
+   "tax": 150480
   }
  }
 }

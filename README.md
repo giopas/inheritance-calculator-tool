@@ -1,7 +1,8 @@
 # Inheritance Calculator Tool
 
 When someone dies, who gets what? This app gives you a first idea in a few
-minutes, in plain words, for Italy, Luxembourg, France, and England and Wales.
+minutes, in plain words, for Italy, Luxembourg, France, England and Wales, and
+Ireland.
 
 **Open it: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -59,8 +60,8 @@ It is public: never write real names or real amounts.
 
 ## What it does
 
-- **Four countries.** Choose one when you start and switch whenever you like.
-  One view compares the same family under all four laws.
+- **Five countries.** Choose one when you start and switch whenever you like.
+  One view compares the same family under all five laws.
 - **Example families.** Twelve to start from: a married couple with two
   children, an unmarried couple, a couple with no children and a
   father-in-law, and more.
@@ -68,7 +69,7 @@ It is public: never write real names or real amounts.
   ready-made will such as "as much as possible to the spouse".
 - **Which country's law applies**, when a family has ties to more than one.
 - **Three languages.** Italian law opens in Italian, Luxembourg and French law
-  in French, English law in English. You can switch at any time. The legal
+  in French, English and Irish law in English. You can switch at any time. The legal
   name of a rule stays next to the plain words, so you can look it up.
 - **Saved families.** They stay in your browser. You can move one to another
   device with a file. In private mode nothing is saved.
@@ -76,7 +77,7 @@ It is public: never write real names or real amounts.
   checked.
 - **Report an error.** The app writes the text, you send it.
 
-![The same family under the four laws](screenshots/03-four-laws.png)
+![The same family under the five laws](screenshots/03-five-laws.png)
 
 ## How to run it
 

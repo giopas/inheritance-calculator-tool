@@ -38,7 +38,7 @@ Start from one of the “Example cases” and change it, or fill in the form:
 - “Why this result” names the rule behind it, with a link when there is one.
 - If someone gets less than the law protects, a red box says so.
 
-Lower on the page you can compare “The same family under four laws” and see
+Lower on the page you can compare “The same family under five laws” and see
 “Which law applies?”.
 
 ## 5. Print it, or save it as a PDF

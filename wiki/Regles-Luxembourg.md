@@ -135,3 +135,5 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Donations comme avance, et qui rend en premier | [Code civil, art. 843 et 920-930](https://www.ibanet.org/document?id=international-planning-guide-Luxembourg) | Source secondaire |
 | Loi applicable | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
+| L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
+| Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |

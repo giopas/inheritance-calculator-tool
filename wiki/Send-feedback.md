@@ -30,8 +30,9 @@ You need a free GitHub account.
 ## What happens next
 
 A wrong rule comes first. A rule is changed only with a source that shows it.
-A new country is added only when each rule has a source and someone who knows
-that law has looked at the results. This is a small project run in spare time,
+A new country is added only when each rule has a source. No lawyer or notary
+has checked any of the countries yet, and the app says so: if you know one of
+these laws, your reading helps most. This is a small project run in spare time,
 so an answer can take a while.
 
 ## About this wiki

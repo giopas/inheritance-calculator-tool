@@ -141,3 +141,5 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Budget 2027 : droits de succession inchangés | Loi de finances pour 2027 | À confirmer |
 | Impôt de ceux qui prennent la place d'un parent | [BOFiP; CGI, art. 779](https://bofip.impots.gouv.fr/bofip/3369-PGP.html/identifiant=BOI-ENR-DMTG-10-50-20-20230524) | Source officielle |
 | Royaume-Uni : immeubles et autres biens | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Source officielle |
+| L'Irlande est hors du règlement UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Source officielle |
+| Irlande : immeubles et tout le reste | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Source secondaire |

@@ -41,7 +41,7 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire 
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 - Si quelqu'un reçoit moins que ce que la loi protège, un cadre rouge le dit.
 
-Plus bas, vous trouvez “La même famille sous quatre lois” et “Quelle loi
+Plus bas, vous trouvez “La même famille sous cinq lois” et “Quelle loi
 s'applique ?”.
 
 ## 5. Imprimez le résultat ou enregistrez-le en PDF

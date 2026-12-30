@@ -100,3 +100,5 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 | Testo finale della manovra 2027 | 29.12.2026 | Da confermare |
 | Legge applicabile | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |
+| L'Irlanda è fuori dal Regolamento UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte ufficiale |
+| Irlanda: immobili e tutto il resto | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fonte secondaria |

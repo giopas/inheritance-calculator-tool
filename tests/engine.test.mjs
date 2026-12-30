@@ -77,25 +77,59 @@ gb('charity 10%',{mov:825e3,hasW:true,will:{E:10,T:90}},(825e3*.9-325e3)*.36);
 gb('gift 4 years',{mov:0,dons:[{to:'T',val:425e3,y:4}]},100e3*.4*.6,'td');
 gb('gift 8 years',{mov:325e3,kids:1,dons:[{to:'T',val:425e3,y:8}]},0);
 gb('gift uses the band',{mov:1e5,kids:1,dons:[{to:'F1',val:325e3,y:1}]},40000);}
+// Ireland, worked by hand from the Succession Act 1965 and the Revenue pages
+const third=1/3;
+T('ie c+2',{part:sp,kids:2},'IE',{C:2/3,F1:1/6},{C:third,F1:0},2/3);
+T('ie c alone',{part:sp,par:2,sib:1},'IE',{C:1,G1:0},{C:.5},.5);
+T('ie 3',{kids:3},'IE',{F1:third},{},1);
+T('ie branch',{kids:2,dk:[3]},'IE',{F1:third,'N0.1':1/9},{},1);
+T('ie grandchildren only',{dk:[2,1]},'IE',{'N0.1':third,'N1.1':third},{},1);
+T('ie c+grandchildren only',{part:sp,dk:[2]},'IE',{C:2/3,'N0.1':1/6},{C:.5},.5);
+T('ie parents first',{par:1,sib:2},'IE',{G1:1,S1:0},{},1);
+T('ie sibling and nephews',{sib:1,ds:[3]},'IE',{S1:.5,'Z0.1':1/6},{},1);
+T('ie nephews only',{ds:[2,1]},'IE',{'Z0.1':third,'Z1.1':third},{},1);
+T('ie half',{sib:1,half:1},'IE',{S1:.5,U1:.5},{},1);
+T('ie grandparents before others',{gra:2,rel:true},'IE',{A1:.5,R:0},{},1);
+ok('ie no community property',calc({...B,part:sp,reg:'com',mov:4e5},'IE').net,4e5);
+// advance: spouse 400 of 600; the children share 200 + 100 given = 150 each, so 50 and 150
+{const g=o=>calc({...B,part:sp,kids:2,mov:6e5,...o},'IE'),adv=(mode,to='F1',val=1e5)=>g({dons:[{to,val,mode}]}).est;
+ok('ie adv C',adv('ord').C,4e5);ok('ie adv F1',adv('ord').F1,5e4);ok('ie adv F2',adv('ord').F2,15e4);ok('ie not adv',adv('pre').F1,1e5);
+ok('ie big adv F1',adv('ord','F1',5e5).F1,0);ok('ie big adv F2',adv('ord','F1',5e5).F2,2e5);ok('ie big adv C',adv('ord','F1',5e5).C,4e5);ok('ie gift to the spouse',adv('ord','C').C,4e5);
+// everything to a friend: the spouse takes a third, and lifetime gifts neither add to it nor pay for it
+const w=g({hasW:true,will:{T:100},dons:[{to:'C',val:1e6,mode:'ord'},{to:'T',val:1e6,mode:'ord'}]});ok('ie right',w.les.C,2e5);ok('ie right fin',w.fin.C,2e5);ok('ie right T',w.fin.T,4e5);ok('ie gifts stay',w.cut[1],0);
+ok('ie enough',Object.keys(g({hasW:true,will:{C:34,T:66}}).les).length,0)}
+{const ie=(n,o,v,k='th')=>{const S={...B,mov:0,...o},q=calc(S,'IE');ok('ie '+n,tax(S,'IE',q,q.est)[k],v)};
+ie('child',{kids:1,mov:52e4},33000);
+ie('two children',{kids:2,mov:84e4},0);
+ie('parent',{par:1,mov:52e4},33000);
+ie('sibling',{sib:1,mov:144e3},33000);
+ie('nephew',{ds:[1],mov:144e3},33000);
+ie('grandchild',{dk:[1],mov:144e3},33000);
+ie('friend',{mov:122e3,hasW:true,will:{T:100}},33000);
+ie('partner',{part:'p3',mov:122e3,hasW:true,will:{P:100}},33000);
+ie('spouse and charity',{part:sp,mov:5e6,hasW:true,will:{C:50,E:50}},0);
+ie('gift uses the amount',{kids:1,mov:4e4,dons:[{to:'F1',val:385e3,mode:'pre'}]},5000*.33); // Revenue's own example
+ie('gift alone',{kids:1,dons:[{to:'F1',val:52e4,mode:'pre'}]},33000,'td');
+ie('gift to a parent is in another group',{par:1,mov:42e4,dons:[{to:'G1',val:44e3,mode:'pre'}]},0);}
 // what the comments of the example families say
-{const g=(o,J)=>calc({...B,mov:5e5,...o},J),all=['IT','LU','FR','GB'];
+{const g=(o,J)=>calc({...B,mov:5e5,...o},J),all=['IT','LU','FR','GB','IE'];
 for(const J of all){const f=g({part:sp,par:1},J).est;ok('father-in-law '+J,f.G1>0,J==='IT'||J==='FR');
 ok('two siblings '+J,g({part:sp,sib:2},J).est.S1>0,J==='IT');
 ok('unmarried with children '+J,g({part:'p3',kids:2},J).est.P,0);ok('unmarried without '+J,g({part:'p3',par:2,sib:1},J).est.P,0);
 const d=g({part:sp,kids:2,dons:[{to:'F1',val:1e5,mode:'ord',y:5}]},J).est;ok('gift '+J,d.F1<d.F2,J!=='GB');
-ok('left out '+J,Object.keys(g({kids:2,hasW:true,will:{F1:100}},J).les).join()==='F2',J!=='GB');
+ok('left out '+J,Object.keys(g({kids:2,hasW:true,will:{F1:100}},J).les).join()==='F2',J!=='GB'&&J!=='IE');
 ok('died before '+J,g({kids:1,dk:[2]},J).est['N0.1'],125e3);
 ok('home and cash '+J,Object.keys(g({part:sp,kids:2,home:25e4,mov:25e4,hasW:true,aH:'C',will:{F1:50,F2:50}},J).les).length>0,J==='LU'||J==='FR');}}
 // invariants on random families
 const R=n=>Math.floor(Math.random()*n);let N=0;
-for(let i=0;i<40000;i++){const J=['IT','LU','FR','GB'][R(4)];s={...B,part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
+for(let i=0;i<40000;i++){const J=['IT','LU','FR','GB','IE'][R(5)];s={...B,part:['none',sp,'p3'][R(3)],kids:R(5),dk:R(3)?[]:[1+R(3)],par:R(3),gra:R(2),sib:R(3),half:R(2),ds:R(3)?[]:[1+R(2)],rel:true,mix:!R(3),tnrb:!R(3),mov:R(4)?R(1e6):0,home:R(2)?R(5e5):0,imm:R(3)?0:R(3e5),chome:R(2)?R(2e5):0,est:R(3)?0:R(3e5),deb:R(3)?0:R(5e5),opt:R(2)?'usu':'part'};
  const ids=calc(s,J).P.map(p=>p.id).filter(x=>x!=='R');s.dons=[...Array(R(4))].map(()=>({to:ids[R(ids.length)],val:1+R(4e5),y:R(20),mode:['ord','pre','imp'][R(3)]}));
  if(R(2)){s.hasW=true;let t=100;for(let k=0;k<3;k++){const v=R(t+1);s.will[ids[R(ids.length)]]=v;t-=v}s.will={...s.will};if(R(2))s.aH=ids[R(ids.length)];if(R(2))s.aI=ids[R(ids.length)]}
  const tx=(a,c)=>{const z=tax(s,J,c,a);return[z.th,z.td,z.imm].some(v=>!isFinite(v)||v<0)};if(tx(calc(s,J).est,calc(s,J))||tx(calc(s,J).fin,calc(s,J))){N++;console.log('TAX',J,JSON.stringify(s))}
  const c1=calc(s,J);const S=o=>Object.values(o).reduce((a,b)=>a+b,0);s.will={};
  const e1=Math.abs(S(c1.est)-c1.net)>1,cut=c1.cut.reduce((a,b)=>a+b,0),e2=Math.abs(S(c1.fin)-c1.net-cut)>1,neg=Object.values(c1.fin).some(v=>v<-1);
- let les=false;for(const i in c1.R){const got=c1.fin[i]+c1.dons.reduce((a,d,k)=>a+(d.to===i?d.val-c1.cut[k]:0),0);if(got<c1.R[i]-Math.max(3,c1.M*3e-4))les=true}
+ let les=false;for(const i in c1.R){const got=c1.fin[i]+(J==='IE'?0:1)*c1.dons.reduce((a,d,k)=>a+(d.to===i?d.val-c1.cut[k]:0),0);if(got<c1.R[i]-Math.max(3,c1.M*3e-4))les=true}
  if(e1||e2||neg||les){if(N++<3)console.log(J,{e1,e2,neg,les},JSON.stringify(s),c1.est,c1.fin,c1.R,c1.cut)}
  // preset
  if(i%10==0){const X=ids[R(ids.length)],w=maxTo(s,J,X),m=calc({...s,aH:'',aI:'',hasW:true,will:w},J);if(Object.keys(m.les).length&&m.net>1e4&&!m.dons.length)N++,console.log('preset les',X,J,m.les,w)}}
-test('rules and the official Guichet.lu examples',()=>assert.equal(bad,0));test('40,000 random families under four laws: sums, reserves and taxes',()=>assert.equal(N,0));
+test('rules and the official Guichet.lu examples',()=>assert.equal(bad,0));test('40,000 random families under five laws: sums, reserves and taxes',()=>assert.equal(N,0));

@@ -3,7 +3,7 @@
   "version": "0.3.0",
   "private": true,
   "type": "module",
-  "description": "Inheritance calculator for Italy, Luxembourg, France, and England and Wales",
+  "description": "Inheritance calculator for Italy, Luxembourg, France, England and Wales, and Ireland",
   "scripts": {
     "build": "node build.mjs",
     "wiki": "node tools/make-wiki.mjs",

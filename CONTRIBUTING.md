@@ -24,8 +24,9 @@ Use the **Add a country** template. You do not need to write code. What helps:
 - the tax rates and the tax-free amounts;
 - where each rule can be read, official pages first.
 
-A country is added only when each rule has a source and someone who knows that
-law has looked at the results.
+A country is added only when each rule has a source. No lawyer or notary has
+checked any of the countries yet, and the app says so. If you work with one of
+these laws, reading its results is the most useful thing you can do.
 
 ## Code
 

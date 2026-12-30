@@ -1,7 +1,7 @@
 # Inheritance Calculator Tool
 
 When someone dies, who gets what? The app gives you a first idea in a few
-minutes, for Italy, Luxembourg, France, and England and Wales.
+minutes, for Italy, Luxembourg, France, England and Wales, and Ireland.
 
 **[Open the app](https://giopas.github.io/inheritance-calculator-tool/)**
 
@@ -12,7 +12,7 @@ minutes, for Italy, Luxembourg, France, and England and Wales.
 
 - [[How to use the app|How-to-use-the-app]]
   ([italiano](Come-usare-l-app), [français](Utiliser-l-application))
-- [[Example families|Example-families]]: twelve families under the four laws
+- [[Example families|Example-families]]: twelve families under the five laws
 - [[Definitions]]: the legal words, explained simply
 
 ## The rules
@@ -23,6 +23,7 @@ minutes, for Italy, Luxembourg, France, and England and Wales.
 | Luxembourg | [Rules](Rules-Luxembourg) | [Règles](Regles-Luxembourg) |
 | France | [Rules](Rules-France) | [Règles](Regles-France) |
 | England and Wales | [Rules](Rules-England-and-Wales) | |
+| Ireland | [Rules](Rules-Ireland) | |
 
 - [[Which law applies|Which-law-applies]], when a family has ties to more than
   one country

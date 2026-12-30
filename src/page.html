@@ -35,7 +35,7 @@ body{overflow-wrap:break-word}body.starting{background:var(--deep);padding:0}bod
  <div class="lg" role="group" aria-label="Language"><button type="button" data-raw data-lang="it" lang="it">Italiano</button><button type="button" data-raw data-lang="en" lang="en">English</button><button type="button" data-raw data-lang="fr" lang="fr">Français</button></div>
  <h1>Who inherits, and how much</h1>
  <h2>Which country's law do you want to use?</h2>
- <div class="pay" role="group" aria-label="Country"><button type="button" id="pIT" aria-pressed="false">Italy</button><button type="button" id="pLU" aria-pressed="false">Luxembourg</button><button type="button" id="pFR" aria-pressed="false">France</button><button type="button" id="pGB" aria-pressed="false">England and Wales</button></div>
+ <div class="pay" role="group" aria-label="Country"><button type="button" id="pIT" aria-pressed="false">Italy</button><button type="button" id="pLU" aria-pressed="false">Luxembourg</button><button type="button" id="pFR" aria-pressed="false">France</button><button type="button" id="pGB" aria-pressed="false">England and Wales</button><button type="button" id="pIE" aria-pressed="false">Ireland</button></div>
  <p class="s">Normally the country where the person last lived counts. You can change it at any time.</p>
  <h2>New profile</h2>
  <div class="nm"><input type="text" id="pname" maxlength="40" placeholder="Profile name" aria-label="Profile name" autocomplete="off"><button type="button" class="go" id="pnew">Create and save here</button></div>
@@ -57,7 +57,7 @@ header h1{font-size:clamp(32px,5vw,52px);text-wrap:balance}
 .top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end}
 .sw{display:flex;border:1px solid #ffffff80;border-radius:10px;overflow:hidden}
 .sw button{border:0;background:none;color:#fff;padding:10px 18px;font-weight:600}.sw [aria-pressed=true]{background:#fff;color:#3b1236}
-@media(max-width:640px){.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.sw button{padding:8px 6px}}
+@media(max-width:640px){.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.sw button{padding:8px 6px}.sw button:last-child:nth-child(odd){grid-column:1/-1}}
 .yr{display:flex;align-items:center;justify-content:space-between;gap:12px}.yr input{flex:0 0 80px;width:80px!important}
 #tree{display:block;width:100%;margin-top:22px}
 .key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;border-top:1px solid #ffffff40;padding-top:14px}
@@ -66,7 +66,7 @@ header h1{font-size:clamp(32px,5vw,52px);text-wrap:balance}
 <header class="band"><div class="in">
  <div class="who"><span id="who"></span><button type="button" class="gh" id="back">Profiles and country</button><div class="lg" role="group" aria-label="Language"><button type="button" data-raw data-lang="it" lang="it">Italiano</button><button type="button" data-raw data-lang="en" lang="en">English</button><button type="button" data-raw data-lang="fr" lang="fr">Français</button></div></div>
  <div class="top"><h1>Who inherits, and how much</h1>
- <div class="sw" role="group" aria-label="Law in use"><button id="jIT">Italy</button><button id="jLU">Luxembourg</button><button id="jFR">France</button><button id="jGB">England and Wales</button></div></div>
+ <div class="sw" role="group" aria-label="Law in use"><button id="jIT">Italy</button><button id="jLU">Luxembourg</button><button id="jFR">France</button><button id="jGB">England and Wales</button><button id="jIE">Ireland</button></div></div>
  <svg id="tree" role="img" aria-label="Family tree with shares"></svg>
  <div class="key" id="key"></div>
 </div></header>
@@ -113,7 +113,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
   <div class="r" id="optR"><label for="opt">What the spouse chooses</label><select id="opt"><option value="usu">Use of the home for life (default)</option><option value="part">A child's share, at least 1/4</option></select></div>
  </fieldset>
  <fieldset><legend>Gifts already made</legend>
-  <p class="s">From oldest to most recent. Property and goods at market value on the date of death; in Italy, cash at face value. In Italy, cash given to buy a home normally counts as the home: enter what the home is worth.</p>
+  <p class="s">From oldest to most recent. Property and goods at market value on the date of death; in Italy, cash at face value. In Italy, cash given to buy a home normally counts as the home: enter what the home is worth. In Ireland, enter the value on the day of the gift.</p>
   <div id="dons"></div><button type="button" class="btn" id="addD">Add a gift</button>
  </fieldset>
  <fieldset><legend>The will</legend>
@@ -124,7 +124,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 </form>
 <section aria-live="polite">
  <h2 id="rT"></h2><div id="alerts"></div>
- <label class="ck" id="actR"><input type="checkbox" id="act"> Show the outcome if the protected heirs claim their share in court</label>
+ <label class="ck" id="actR"><input type="checkbox" id="act"> Show the outcome if the protected heirs claim their share</label>
  <p class="s">Solid bar: inheritance. Hatched: gifts already received. Notch: protected share.</p>
  <div id="res"></div>
  <h3 style="margin-top:26px">Estimated taxes</h3><div id="tax"></div>
@@ -140,7 +140,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 24px/1.2 "Young Seri
 table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border-top:1px solid var(--line);padding:12px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) ": ";font-weight:600}}
 </style>
-<section class="band soft"><div class="in"><h2>The same family under four laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><div class="two" id="cmp"></div></div></section>
+<section class="band soft"><div class="in"><h2>The same family under five laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><div class="two" id="cmp"></div></div></section>
 
 <style>
 .pv{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}.pv>span{font:400 18px/1.4 "Young Serif",serif}.pv.x>span{color:var(--hot)}.pv p{margin:4px 0 0}
@@ -151,9 +151,9 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
 <section class="band"><div class="in"><h2>Which law applies?</h2>
 <p>EU Regulation 650/2012 decides. Normally the country where the person last lived counts, not their nationality or where the assets are.</p>
 <div class="two"><div>
-<div class="r"><label for="resi">Country where the person lived</label><select id="resi"><option value="IT">Italy</option><option value="LU" selected>Luxembourg</option><option value="FR">France</option><option value="GB">England and Wales</option></select></div>
-<fieldset style="margin:0;padding:8px 0;border-top:1px solid var(--line)"><legend style="font:inherit;float:left;width:54%;margin:0;padding:8px 0">Nationality</legend><div style="display:grid"><label class="ck"><input type="checkbox" id="nIT" checked> Italian</label><label class="ck"><input type="checkbox" id="nLU"> Luxembourgish</label><label class="ck"><input type="checkbox" id="nFR"> French</label><label class="ck"><input type="checkbox" id="nGB"> British</label></div></fieldset>
-<div class="r"><label for="sc">Choice written in the will</label><select id="sc"><option value="">None</option><option value="IT">Italian law</option><option value="LU">Luxembourg law</option><option value="FR">French law</option><option value="GB">English law</option></select></div>
+<div class="r"><label for="resi">Country where the person lived</label><select id="resi"><option value="IT">Italy</option><option value="LU" selected>Luxembourg</option><option value="FR">France</option><option value="GB">England and Wales</option><option value="IE">Ireland</option></select></div>
+<fieldset style="margin:0;padding:8px 0;border-top:1px solid var(--line)"><legend style="font:inherit;float:left;width:54%;margin:0;padding:8px 0">Nationality</legend><div style="display:grid"><label class="ck"><input type="checkbox" id="nIT" checked> Italian</label><label class="ck"><input type="checkbox" id="nLU"> Luxembourgish</label><label class="ck"><input type="checkbox" id="nFR"> French</label><label class="ck"><input type="checkbox" id="nGB"> British</label><label class="ck"><input type="checkbox" id="nIE"> Irish</label></div></fieldset>
+<div class="r"><label for="sc">Choice written in the will</label><select id="sc"><option value="">None</option><option value="IT">Italian law</option><option value="LU">Luxembourg law</option><option value="FR">French law</option><option value="GB">English law</option><option value="IE">Irish law</option></select></div>
 </div><div id="lex"></div></div></div></section>
 
 <section class="band soft"><div class="in"><h2>Limits</h2>

@@ -42,7 +42,7 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo:
 - Se qualcuno riceve meno di quanto la legge protegge, lo dice un riquadro
   rosso.
 
-Più in basso trovi “La stessa famiglia sotto quattro leggi” e “Quale legge si
+Più in basso trovi “La stessa famiglia sotto cinque leggi” e “Quale legge si
 applica?”.
 
 ## 5. Stampa il risultato o salvalo in PDF

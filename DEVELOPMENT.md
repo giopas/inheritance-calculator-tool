@@ -53,7 +53,7 @@ wait for it: do not fall back to a zip.
 1. **No rule without a source.** A rule goes into `sources.json`. States:
    `L` legal text, `U` official source, `S` secondary source, `D` to be
    confirmed. `D` is shown to the reader; it is never hidden.
-2. **The four laws stay apart.** No rule of one country is reused for the
+2. **The five laws stay apart.** No rule of one country is reused for the
    other because it looks the same.
 3. **Same input, same output.** No dates or network in the engine.
 4. **Nothing leaves the page.** No requests, analytics or remote fonts.
@@ -62,7 +62,7 @@ wait for it: do not fall back to a zip.
 6. **All three languages in the same commit.** Code, comments and source
    sentences are in English; Italian and French live in `src/i18n.json`.
    Choosing a law sets its language: Italian for Italy, French for Luxembourg
-   and France, English for England and Wales. Names of legal institutions and
+   and France, English for England and Wales and for Ireland. Names of legal institutions and
    citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.
 8. The version lives in `package.json`, and nowhere else. `config.checked`

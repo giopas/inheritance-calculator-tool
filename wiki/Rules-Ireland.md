@@ -1,0 +1,121 @@
+<!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
+# Inheritance rules: Ireland
+
+> A rough idea, not legal advice. Made with AI, not checked by a lawyer or a notary.
+
+This page is made from the app's own code, so it always shows the rules the app uses.
+
+## Who inherits without a will
+
+| Family | Who gets what | The rule |
+| --- | --- | --- |
+| Spouse and one child | Spouse: 2/3<br>Children: 1/3 | The spouse takes 2/3, the children share 1/3 (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html)<br>When there are children, parents and siblings do not inherit. |
+| Spouse and two children | Spouse: 2/3<br>Children: 1/3 | The spouse takes 2/3, the children share 1/3 (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html)<br>When there are children, parents and siblings do not inherit. |
+| Spouse and three children | Spouse: 2/3<br>Children: 1/3 | The spouse takes 2/3, the children share 1/3 (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html)<br>When there are children, parents and siblings do not inherit. |
+| Spouse, no children, both parents | Spouse: everything | With no children, everything goes to the spouse. Parents and siblings do not inherit (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html) |
+| Spouse, no children, one parent | Spouse: everything | With no children, everything goes to the spouse. Parents and siblings do not inherit (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html) |
+| Spouse, no children, one brother or sister | Spouse: everything | With no children, everything goes to the spouse. Parents and siblings do not inherit (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html) |
+| Spouse only | Spouse: everything | With no children, everything goes to the spouse. Parents and siblings do not inherit (Succession Act 1965, s. 67). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html) |
+| One child | Children: everything | With no spouse, everything goes to the children (Succession Act 1965, s. 67B). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67B/revised/en/html)<br>When there are children, parents and siblings do not inherit. |
+| Two children | Children: everything | With no spouse, everything goes to the children (Succession Act 1965, s. 67B). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67B/revised/en/html)<br>When there are children, parents and siblings do not inherit. |
+| Three children | Children: everything | With no spouse, everything goes to the children (Succession Act 1965, s. 67B). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67B/revised/en/html)<br>When there are children, parents and siblings do not inherit. |
+| Unmarried partner and two children | Children: everything | With no spouse, everything goes to the children (Succession Act 1965, s. 67B). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67B/revised/en/html)<br>When there are children, parents and siblings do not inherit.<br>An unmarried partner does not inherit by law: only under a will, or if a court grants it. |
+| Unmarried partner and one brother or sister | Siblings: everything | Everything goes to the siblings. If one has died, their children split that part (Succession Act 1965, s. 69). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/69/revised/en/html)<br>An unmarried partner does not inherit by law: only under a will, or if a court grants it. |
+| Both parents, one brother or sister | Parents or grandparents: everything | Everything goes to the parents. Siblings do not inherit (Succession Act 1965, s. 68). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/68/revised/en/html) |
+| Brother or sister and a half-sibling | Siblings: everything | Everything goes to the siblings. If one has died, their children split that part (Succession Act 1965, s. 69). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/69/revised/en/html)<br>Half-siblings have the same rights as the others (Succession Act 1965, s. 72). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/72/revised/en/html) |
+| Nobody | – | No heir: the estate goes to the State (Succession Act 1965, s. 73). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/73/revised/en/html) |
+
+## What the law protects
+
+What a will cannot take away from close family, and what can be left to anyone.
+
+| Family | Protected | Free to leave | The rule |
+| --- | --- | --- | --- |
+| Spouse and one child | Spouse: 1/3 | 2/3 | Whatever the will says, the spouse has a right to 1/3 of the estate (legal right share). Children have no fixed share (Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| Spouse and two children | Spouse: 1/3 | 2/3 | Whatever the will says, the spouse has a right to 1/3 of the estate (legal right share). Children have no fixed share (Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| Spouse and three children | Spouse: 1/3 | 2/3 | Whatever the will says, the spouse has a right to 1/3 of the estate (legal right share). Children have no fixed share (Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| Spouse, no children, both parents | Spouse: 1/2 | 1/2 | Whatever the will says, the spouse has a right to 1/2 of the estate if there are no children (legal right share, Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| Spouse, no children, one parent | Spouse: 1/2 | 1/2 | Whatever the will says, the spouse has a right to 1/2 of the estate if there are no children (legal right share, Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| Spouse, no children, one brother or sister | Spouse: 1/2 | 1/2 | Whatever the will says, the spouse has a right to 1/2 of the estate if there are no children (legal right share, Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| Spouse only | Spouse: 1/2 | 1/2 | Whatever the will says, the spouse has a right to 1/2 of the estate if there are no children (legal right share, Succession Act 1965, s. 111). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) |
+| One child | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+| Two children | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+| Three children | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+| Unmarried partner and two children | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+| Unmarried partner and one brother or sister | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+| Both parents, one brother or sister | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+| Nobody | nothing | everything | With no spouse nobody has a fixed protected share: a will can leave everything to anyone. Children can still ask a court for proper provision (Succession Act 1965, s. 117). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) |
+
+## Tax
+
+Tax if one person receives the whole estate, in cash, and there were no gifts before.
+
+| Who receives | €100,000 | €300,000 | €1,000,000 | €2,000,000 |
+| --- | --- | --- | --- | --- |
+| Spouse | €0 | €0 | €0 | €0 |
+| Child | €0 | €0 | €191,400 | €521,400 |
+| Brother or sister | €18,480 | €84,480 | €315,480 | €645,480 |
+| Friend, by will | €25,740 | €91,740 | €322,740 | €652,740 |
+
+## Will or gift
+
+| Topic | Will | Gift |
+| --- | --- | --- |
+| When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
+| Form | In writing and signed at the end, before two witnesses present together, who sign too (Succession Act 1965, s. 78). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/78/revised/en/html) | Property needs a signed deed, and stamp duty is due on its market value. |
+| Protected share | The spouse has a right to 1/3, or 1/2 with no children (Succession Act 1965, s. 111). Children have no fixed share, but can ask a court. [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) | Gifts are not added back. A court can bring back those made in the last three years to avoid the rights of the spouse or children (Succession Act 1965, s. 121). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/121/revised/en/html) |
+| Tax | 33% above a tax-free amount: €420,000 for a child, or a parent who inherits; €44,000 for siblings, grandchildren, nephews and nieces; €22,000 for everyone else. Zero for a spouse and for charities. | Same rate and same tax-free amounts, shared with what is inherited later from the same group of people. The first €3,000 a year from each giver is exempt. |
+| Home | Exempt for someone who already lived there and has no other home, under strict conditions. | Exempt only for a relative who depends on the giver, under strict conditions. |
+| Protecting the spouse | A spouse who lived in the home can ask to receive it as part of their share (Succession Act 1965, s. 56). [↗](https://revisedacts.lawreform.ie/eli/1965/act/27/section/56/revised/en/html) | Gifts between spouses are exempt from gift tax and stamp duty. |
+
+## What the app leaves out
+
+- This covers the Republic of Ireland. Northern Ireland has different rules.
+- If two people own a home as "joint tenants", it passes straight to the other owner: leave it out.
+- The tax-free amounts are those in force since 7 October 2026. Older gifts are taxed here as if they were made today.
+- The tax-free amount is shared with everything received since 5 December 1991 from the same group of people, for example from both parents. Enter here only the gifts from the person who died: gifts from others make the tax higher.
+- Not calculated: the exemption for the home, the €3,000 a year for gifts, reliefs for farms and businesses, and stamp duty on gifts of property. Also left out: a parent pays nothing if the child had received a taxed gift from them in the last five years.
+- Grandchildren under 18 whose parent has died have the same tax-free amount as a child (€420,000): here they are counted as adults (€44,000).
+- If only grandchildren are left, the spouse's legal right share is taken as 1/2, because the law speaks of children.
+- Money granted by a court to a child or a partner is not calculated. A partner who receives it by court order pays no tax on it.
+- In a civil partnership, a child of the deceased alone can ask a court for more even without a will: this is not calculated.
+- A spouse can have given up the legal right share, and a divorce ends it: choose "Nobody" after a divorce.
+
+## Sources
+
+| Rule | Where | State of the check |
+| --- | --- | --- |
+| Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
+| United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
+| Spouse and children, no will | [Succession Act 1965, s. 67](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67/revised/en/html) | Legal text |
+| Children and grandchildren, no will | [Succession Act 1965, s. 67B](https://revisedacts.lawreform.ie/eli/1965/act/27/section/67B/revised/en/html) | Legal text |
+| Parents, no will | [Succession Act 1965, s. 68](https://revisedacts.lawreform.ie/eli/1965/act/27/section/68/revised/en/html) | Legal text |
+| Siblings, nephews and nieces, no will | [Succession Act 1965, s. 69](https://revisedacts.lawreform.ie/eli/1965/act/27/section/69/revised/en/html) | Legal text |
+| Other relatives, no will | [Succession Act 1965, s. 70](https://revisedacts.lawreform.ie/eli/1965/act/27/section/70/revised/en/html) | Legal text |
+| Which relative is closest | [Succession Act 1965, s. 71](https://revisedacts.lawreform.ie/eli/1965/act/27/section/71/revised/en/html) | Legal text |
+| Half-siblings | [Succession Act 1965, s. 72](https://revisedacts.lawreform.ie/eli/1965/act/27/section/72/revised/en/html) | Legal text |
+| When there is no heir | [Succession Act 1965, s. 73](https://revisedacts.lawreform.ie/eli/1965/act/27/section/73/revised/en/html) | Legal text |
+| The spouse's legal right share | [Succession Act 1965, s. 111](https://revisedacts.lawreform.ie/eli/1965/act/27/section/111/revised/en/html) | Legal text |
+| The legal right share comes before the will | [Succession Act 1965, s. 112](https://revisedacts.lawreform.ie/eli/1965/act/27/section/112/revised/en/html) | Legal text |
+| Choosing between the will and the legal right share | [Succession Act 1965, s. 115](https://revisedacts.lawreform.ie/eli/1965/act/27/section/115/revised/en/html) | Legal text |
+| Children who ask a court for more | [Succession Act 1965, s. 117](https://revisedacts.lawreform.ie/eli/1965/act/27/section/117/revised/en/html) | Legal text |
+| Gifts to a child as an advance | [Succession Act 1965, s. 63](https://revisedacts.lawreform.ie/eli/1965/act/27/section/63/revised/en/html) | Legal text |
+| Gifts made to avoid the rights of the family | [Succession Act 1965, s. 121](https://revisedacts.lawreform.ie/eli/1965/act/27/section/121/revised/en/html) | Legal text |
+| The home for the spouse | [Succession Act 1965, s. 56](https://revisedacts.lawreform.ie/eli/1965/act/27/section/56/revised/en/html) | Legal text |
+| What goes to children under 18 | [Succession Act 1965, s. 57](https://revisedacts.lawreform.ie/eli/1965/act/27/section/57/revised/en/html) | Legal text |
+| Form of the will | [Succession Act 1965, s. 78](https://revisedacts.lawreform.ie/eli/1965/act/27/section/78/revised/en/html) | Legal text |
+| Partner who asks a court for a part | [Civil Partnership Act 2010, s. 172, 194](https://revisedacts.lawreform.ie/eli/2010/act/24/section/194/revised/en/html) | Legal text |
+| Inheritance tax: tax-free amounts | [Revenue, CAT group thresholds](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-thresholds.aspx) | Official source |
+| Which tax-free amount for whom | [Revenue, CAT groups](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-groups.aspx) | Official source |
+| Inheritance tax: the rate | [Revenue, CAT rates](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-rates.aspx) | Official source |
+| Earlier gifts use up the tax-free amount | [Revenue, CAT aggregation rules](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-aggregation-rules.aspx) | Official source |
+| No tax between spouses | [Revenue](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/transfers-between-spouses-civil-partners/index.aspx) | Official source |
+| No tax for charities | [Revenue](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/charities/index.aspx) | Official source |
+| Exemption for the home | [Revenue](https://revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/dwelling-house/qualifying-conditions-inheritance-on-after-251216.aspx) | Official source |
+| €3,000 a year for gifts | [Revenue](https://revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/small-gift-exemption/index.aspx) | Official source |
+| Parents who inherit after making a gift | [Revenue](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/certain-inheritances-taken-parents/index.aspx) | Official source |
+| Tax for an unmarried partner | [Law Society of Ireland; Revenue](https://www.lawsociety.ie/public/Legal-guides/Wills--Probate/tax/) | Secondary source |
+| Stamp duty on gifts of property | [Revenue](https://www.revenue.ie/en/property/stamp-duty/gifts-and-inheritances/gifts.aspx) | Official source |
+| Residence and assets abroad | [Revenue, CATCA 2003, Part 2](https://www.revenue.ie/en/tax-professionals/documents/notes-for-guidance/cat/2025/part02.pdf) | Official source |
+| Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
+| Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |

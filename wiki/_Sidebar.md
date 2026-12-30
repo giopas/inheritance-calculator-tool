@@ -13,6 +13,7 @@
 - [[Luxembourg|Rules-Luxembourg]] · [[français|Regles-Luxembourg]]
 - [[France|Rules-France]] · [[français|Regles-France]]
 - [[England and Wales|Rules-England-and-Wales]]
+- [[Ireland|Rules-Ireland]]
 - [[Which law applies|Which-law-applies]]
 - [[Sources and checks|Sources-and-checks]]
 
