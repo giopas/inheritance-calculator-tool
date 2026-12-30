@@ -49,7 +49,7 @@ Mais abaixo pode comparar “A mesma família segundo oito leis”. No telefone,
 
 ## 5. Imprima o resultado ou guarde-o em PDF
 
-Carregue em “Imprimir ou guardar como PDF” por baixo do resultado. Obtém uma cópia limpa para levar ao notário: o que escreveu, o resultado, os impostos, as regras e só as fontes do país escolhido.
+Carregue em “Imprimir ou guardar como PDF” por baixo do resultado. Obtém uma cópia limpa para levar ao notário, com o gráfico e os números principais em cima: o que escreveu, o resultado, os impostos, as regras e só as fontes do país escolhido.
 
 Para ter um ficheiro em vez de papel, escolha guardar como PDF na janela de impressão. A cópia não leva o nome do perfil, mas contém os seus valores.
 

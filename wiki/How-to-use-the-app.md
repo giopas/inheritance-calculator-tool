@@ -47,7 +47,7 @@ Lower on the page you can compare “The same family under eight laws”. On a p
 
 ## 5. Print it, or save it as a PDF
 
-Press “Print or save as PDF” under the result. You get a clean copy to take to a notary: what you entered, the result, the taxes, the rules, and the sources of the chosen country only. For Spain, only those of the chosen region.
+Press “Print or save as PDF” under the result. You get a clean copy to take to a notary, with the chart and the main figures at the top: what you entered, the result, the taxes, the rules, and the sources of the chosen country only. For Spain, only those of the chosen region.
 
 To get a file instead of paper, choose the option to save as PDF in the print window. The copy leaves out the name of the profile, but it holds your figures.
 

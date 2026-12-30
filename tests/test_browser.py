@@ -345,6 +345,14 @@ class Page(unittest.TestCase):
             pg.emulate_media(media="screen"); pg.click("#back"); self.assertEqual(pg.inner_html("#paper"), "")
             self.assertEqual((self.errors, self.net), ([], []))
 
+    def test_the_paper_copy_starts_with_the_chart_and_the_three_figures(self):
+        pg = self.open("en"); self.new(pg); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.click("#p-sib"); pg.fill("#home", "0"); pg.fill("#mov", "600000"); self.assertFalse(pg.is_visible("#keyN"))
+        pg.click("#addD"); pg.fill("#dv0", "60000"); note = pg.inner_text("#keyN"); self.assertIn("660,000", note); self.assertIn("60,000", note); self.assertIn("440,000", pg.inner_text("#key")); self.assertIn("220,000", pg.inner_text("#key"))
+        pg.emulate_media(media="print", color_scheme="dark"); pg.evaluate("document.documentElement.dataset.theme='dark';dispatchEvent(new Event('beforeprint'))"); t = pg.inner_text("#paper .top")
+        for x in ("600,000", "440,000", "220,000", "660,000"): self.assertIn(x, t)
+        svg = pg.inner_html("#paper .chart"); self.assertIn("Spouse", svg); self.assertIn("excluded", svg); self.assertNotIn('"#fff"', svg)
+        box = lambda x: pg.locator(x).first.bounding_box(); self.assertLess(box("#paper .chart")["y"], box("#paper .note")["y"]); self.assertGreater(box("#paper .chart")["height"], 120); self.assertEqual(self.errors, [])
+
     def test_the_paper_copy_lists_only_the_sources_of_the_country_and_region(self):
         src = json.loads((pathlib.Path(URL[7:]).parent.parent / "sources.json").read_text())
         pg = self.open("en"); self.new(pg)

@@ -49,7 +49,7 @@ Más abajo puedes ver “La misma familia con ocho leyes”. En el teléfono, �
 
 ## 5. Imprime el resultado o guárdalo en PDF
 
-Pulsa “Imprimir o guardar como PDF” debajo del resultado. Obtienes una copia clara para llevar al notario: lo que has escrito, el resultado, los impuestos, las reglas y solo las fuentes del país elegido. Para España, solo las de la comunidad elegida.
+Pulsa “Imprimir o guardar como PDF” debajo del resultado. Obtienes una copia clara para llevar al notario, con el gráfico y las cifras principales arriba: lo que has escrito, el resultado, los impuestos, las reglas y solo las fuentes del país elegido. Para España, solo las de la comunidad elegida.
 
 Para tener un archivo en lugar de papel, elige guardar como PDF en la ventana de impresión. La copia no lleva el nombre del perfil, pero contiene tus cifras.
 

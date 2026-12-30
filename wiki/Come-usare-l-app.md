@@ -49,7 +49,7 @@ Più in basso trovi “La stessa famiglia con otto leggi”. Sul telefono, “To
 
 ## 5. Stampa il risultato o salvalo in PDF
 
-Premi “Stampa o salva in PDF” sotto il risultato. Ottieni una copia pulita da portare al notaio: ciò che hai inserito, il risultato, le imposte, le regole e le fonti del solo Paese scelto. Per la Spagna, solo quelle della regione scelta.
+Premi “Stampa o salva in PDF” sotto il risultato. Ottieni una copia pulita da portare al notaio, con il grafico e le cifre principali in cima: ciò che hai inserito, il risultato, le imposte, le regole e le fonti del solo Paese scelto. Per la Spagna, solo quelle della regione scelta.
 
 Per avere un file al posto della carta, scegli il salvataggio in PDF nella finestra di stampa. La copia non riporta il nome del profilo, ma contiene le tue cifre.
 

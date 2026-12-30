@@ -26,6 +26,11 @@ The form is shorter and opens in parts, you choose a light or dark look, and the
 - **Life insurance.** The app asks who receives the money, that is the beneficiary named in the policy, and how much the insurer pays them.
 - **Who gets the use of the home for life, in an Italian will.** The spouse is not one of the choices, and the app now says why: the law normally already gives them the right to live in the family home for life, without a will. It also says that it does not calculate a will that leaves this use to someone with a protected share, such as the spouse or the children.
 
+### Chart and figures
+
+- **The chart is now on the printed copy and in the PDF.** It stands at the top, in colors for white paper, with the three main figures: the estate after debts, the protected share and the free share.
+- **Why two figures add up to more than the estate.** When there are gifts already made, a note under the figures says how much the law adds. Example in Italy: a spouse, one child, an estate of €600,000 and gifts of €60,000. The protected share (two thirds) is €440,000 and the free share is €220,000, because both are worked out on €660,000.
+
 ### Easier to read
 
 - **The text follows the size set in your browser.** Before, that setting had no effect. The words inside the family chart keep their size.

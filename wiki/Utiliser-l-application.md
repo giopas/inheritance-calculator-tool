@@ -49,7 +49,7 @@ Plus bas, vous trouvez “La même famille selon huit lois”. Sur un téléphon
 
 ## 5. Imprimez le résultat ou enregistrez-le en PDF
 
-Cliquez sur “Imprimer ou enregistrer en PDF” sous le résultat. Vous obtenez une copie claire à apporter au notaire : ce que vous avez saisi, le résultat, les impôts, les règles et les sources du seul pays choisi. Pour l'Espagne, seulement celles de la région choisie.
+Cliquez sur “Imprimer ou enregistrer en PDF” sous le résultat. Vous obtenez une copie claire à apporter au notaire, avec le graphique et les chiffres principaux en haut : ce que vous avez saisi, le résultat, les impôts, les règles et les sources du seul pays choisi. Pour l'Espagne, seulement celles de la région choisie.
 
 Pour avoir un fichier au lieu du papier, choisissez l'enregistrement en PDF dans la fenêtre d'impression. La copie ne montre pas le nom du profil, mais elle contient vos chiffres.
 

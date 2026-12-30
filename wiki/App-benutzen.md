@@ -49,7 +49,7 @@ Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen”. Auf de
 
 ## 5. Drucken oder als PDF speichern
 
-Drücken Sie “Drucken oder als PDF speichern” unter dem Ergebnis. Sie bekommen eine saubere Kopie für den Notar: Ihre Eingaben, das Ergebnis, die Steuern, die Regeln und nur die Quellen des gewählten Landes.
+Drücken Sie “Drucken oder als PDF speichern” unter dem Ergebnis. Sie bekommen eine saubere Kopie für den Notar, mit der Grafik und den wichtigsten Zahlen ganz oben: Ihre Eingaben, das Ergebnis, die Steuern, die Regeln und nur die Quellen des gewählten Landes.
 
 Für eine Datei statt Papier wählen Sie im Druckfenster das Speichern als PDF. Die Kopie enthält nicht den Namen des Profils, aber Ihre Zahlen.
 
