@@ -34,7 +34,7 @@ body{overflow-wrap:break-word}body.starting{padding:0}body.starting>:not(#start)
 .menus{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin-bottom:20px}.menus label{display:grid;gap:4px;font-size:0.875rem;flex:0 1 200px}.menus label>span{display:flex;gap:6px;align-items:center}.menus svg{flex:none}
 @media(max-width:640px){.menus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}header.band{padding-top:14px}.who{margin-bottom:8px!important}}
 #warn{color:var(--hot);font-weight:600;min-height:1.5em}#start textarea{width:100%;height:110px;border-radius:8px;padding:10px;font-size:1rem;background:var(--bg);color:inherit;border:1px solid var(--edge)}
-.who{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-bottom:18px;font-size:0.9375rem}.who span{overflow-wrap:anywhere}
+.ico{display:block;flex:none;width:44px;height:44px;border-radius:10px;background:url(data:image/png;base64,/*ICON*/) center/cover}#ppwL[hidden]{display:none!important}.shr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:14px 0}.shr p{flex:1 1 220px;margin:0}.shr a.gh{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.who{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-bottom:18px;font-size:0.9375rem}.who span{overflow-wrap:anywhere}
 </style>
 <section id="start"><div>
  <div class="menus"><label><span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-6 6-6 13 0 19M12 2.5c6 6 6 13 0 19"/></svg> Change language</span><select id="langA" data-langs><option data-raw value="it" lang="it">Italiano</option><option data-raw value="en" lang="en">English</option><option data-raw value="fr" lang="fr">Français</option><option data-raw value="de" lang="de">Deutsch</option><option data-raw value="es" lang="es">Español</option><option data-raw value="pt" lang="pt">Português</option></select></label><label><span>Look</span><select id="lookA" data-looks><option value="">Automatic</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div>
@@ -51,10 +51,17 @@ body{overflow-wrap:break-word}body.starting{padding:0}body.starting>:not(#start)
  <p class="s"><span data-ver data-raw></span> <a class="gh-link" data-path="/releases" hidden href="#">What is new</a></p>
  <p id="warn" role="status"></p>
  <div id="plist"></div>
+ <div id="pout"></div>
  <h2>Has someone sent you a profile?</h2>
  <label class="s" for="pfile">Open the .json file exported from another device</label>
  <input type="file" id="pfile" accept=".json,application/json" style="display:block;margin-top:8px;width:100%;min-height:44px">
- <div id="pout"></div>
+ <label class="s" for="pcode" style="display:block;margin-top:14px">Or paste the code of a profile</label>
+ <textarea id="pcode" autocomplete="off" autocapitalize="off" spellcheck="false" style="margin-top:8px"></textarea>
+ <label class="s" id="ppwL" hidden style="display:block;margin:8px 0">Password of the code <input type="text" id="ppw" maxlength="100" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+ <button type="button" class="gh" id="pcodeB">Load the profile</button>
+ <p class="s" id="pcst" role="status"></p>
+ <h2>Tell someone about the app</h2>
+ <div class="shr"><i class="ico" aria-hidden="true"></i><p class="s">It sends the link and a short description. Nothing you entered is in it.</p><button type="button" class="gh" data-share>Share the app</button></div><div data-shout></div>
  <div id="app" hidden><h2>On your phone or computer</h2>
  <p class="s" id="off" hidden>The app is saved on this device: it also opens without internet.</p>
  <div id="inst"><button type="button" class="gh" id="instB" hidden>Install the app</button>
@@ -205,6 +212,7 @@ table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{curs
 </style>
 <section class="band soft"><div class="in"><h2>Sources and verification status</h2><p>Each rule has its source. Those still to be confirmed are highlighted.</p><div id="srcs"></div><p class="s" id="srcd"></p></div></section>
 
+<section class="band" style="padding-bottom:0"><div class="in"><h2>Tell someone about the app</h2><div class="shr"><i class="ico" aria-hidden="true"></i><p class="s">It sends the link and a short description. Nothing you entered is in it.</p><button type="button" class="gh" data-share>Share the app</button></div><div data-shout></div></div></section>
 <section class="band"><div class="in"><h2>Report an error or suggest something</h2><div class="rep">
 <p>If a rule, a calculation or a translation looks wrong, or your kind of family is missing, write it here. Nothing is sent: you copy the text and send it yourself.</p>
 <select id="rtype" aria-label="Type of message"><option>Legal rule</option><option>Calculation</option><option>Tax</option><option>Translation</option><option>Source</option><option>A case to add</option><option>Another country</option><option>Other</option></select>

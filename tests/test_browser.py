@@ -147,6 +147,47 @@ class Page(unittest.TestCase):
         pg.set_input_files("#pfile", str(f)); pg.wait_for_function("document.querySelectorAll('.pf').length===2")
         self.assertEqual(json.loads(f.read_text())["s"]["home"], 5000)
 
+    def test_a_profile_travels_as_a_code(self):
+        import gzip
+        def until(js):
+            for _ in range(200):
+                if pg.evaluate(js): return
+                pg.wait_for_timeout(50)
+            self.fail(js)
+        def make(pw=""):
+            pg.click("#plist [data-a=code] >> nth=0"); pg.fill("#cpw", pw); pg.click("#cgo"); pg.wait_for_selector("#ptxt"); return pg.input_value("#ptxt")
+        count = lambda n: until(f"document.querySelectorAll('.pf').length==={n}")
+        says = lambda t: until(f"document.querySelector('#pcst').textContent.includes('{t}')")
+        saved = "Object.values(localStorage).map(x=>{try{return JSON.parse(x)}catch{}}).find(Array.isArray).map(p=>JSON.stringify(p.s))"
+        pg = self.open("en"); self.new(pg); pg.fill("#home", "5000"); pg.click("#back")
+        code = make(); self.assertRegex(code, r"^ICT1\.[\w-]+$"); self.assertLess(len(code), 1500)
+        # a messenger may wrap the text or put words around it
+        pg.fill("#pcode", "Here it is: " + "\n".join(code[i:i + 60] for i in range(0, len(code), 60))); pg.click("#pcodeB"); count(2)
+        a, b = pg.evaluate(saved); self.assertEqual(json.loads(a)["home"], 5000); self.assertEqual(json.loads(a), json.loads(b))
+        # a code cut short, a foreign text and one that unpacks to a huge text change nothing
+        bomb = "ICT1." + base64.urlsafe_b64encode(gzip.compress(bytes(30_000_000))).decode().rstrip("=")
+        for bad in (code[:-20], "hello", "ICT1.%%%", "ICT0.e30", "ICT2.AAAA", bomb):
+            pg.fill("#pcode", bad); pg.click("#pcodeB"); says("not complete or not valid"); self.assertEqual(pg.locator(".pf").count(), 2)
+        # with a password: nothing readable in the code, never twice the same, and it opens only with that password
+        one = make("two words è"); two = make("two words è"); self.assertTrue(one.startswith("ICT2.")); self.assertNotEqual(one, two)
+        pg.fill("#pcode", one); pg.click("#pcodeB"); says("locked"); pg.fill("#ppw", "two words e"); pg.click("#pcodeB"); says("not right"); self.assertEqual(pg.locator(".pf").count(), 2)
+        pg.fill("#ppw", "two words e\u0300"); pg.click("#pcodeB"); count(3); self.assertEqual(pg.input_value("#ppw"), ""); self.assertNotIn("two words", json.dumps(pg.evaluate("({...localStorage})")))
+        # changing the password takes the old code away
+        make("x"); pg.fill("#cpw", "y"); self.assertEqual(pg.input_value("#ptxt"), "")
+        # a browser that cannot make texts smaller still gives a code, and the other one opens it
+        pg.evaluate("window.CompressionStream=undefined"); plain = make(); self.assertTrue(plain.startswith("ICT0.")); pg.fill("#pcode", plain); pg.click("#pcodeB"); count(4); self.assertEqual(self.errors, [])
+
+    def test_sharing_the_app_sends_only_the_link_and_a_fixed_text(self):
+        app = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["config"]["app"]
+        for lang, word in (("en", "Who inherits"), ("it", "Chi eredita"), ("de", "Wer erbt")):
+            pg = self.open(lang); pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:async d=>{window.sent=d}})")
+            self.new(pg); pg.fill("#home", "123457"); pg.click("[data-share] >> visible=true"); sent = pg.evaluate("window.sent")
+            self.assertEqual(sorted(sent), ["text", "title", "url"]); self.assertEqual(sent["url"], app); self.assertTrue(sent["text"].startswith(word)); self.assertNotIn("123457", json.dumps(sent))
+            # without a share window: links and a text to copy, with the same content
+            pg.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value:undefined})"); pg.click("[data-share] >> visible=true")
+            link = pg.get_attribute("[data-shout] a >> visible=true", "href"); self.assertTrue(link.startswith("https://wa.me/?text=")); self.assertNotIn("123457", link)
+            self.assertIn(app, __import__("urllib.parse").parse.unquote(link)); self.assertEqual(self.errors, [])
+
     def test_each_law_opens_with_its_own_currency_and_address(self):
         for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€")):
             pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
