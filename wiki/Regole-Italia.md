@@ -57,6 +57,33 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 | Fratello o sorella | 0 € | 12.000 € | 54.000 € | 114.000 € |
 | Amico, per testamento | 8.000 € | 24.000 € | 80.000 € | 160.000 € |
 
+### Quanto valgono l'usufrutto e la nuda proprietà
+
+Il fisco calcola i due valori dall'età di chi ha l'usufrutto: più la persona è anziana, meno vale l'usufrutto. I coefficienti ufficiali cambiano con il tasso di interesse legale, che dal 1° gennaio 2027 passa dall'1,6% al 3,4%. Le percentuali restano le stesse: coefficiente per tasso (almeno il 2,5%). Se chi è morto aveva solo l'usufrutto di un immobile, non inserirlo: finisce con la morte. Se aveva solo la nuda proprietà, inserisci il suo valore secondo questa tabella.
+
+Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutto vale 80.000 € e la nuda proprietà 120.000 €.
+
+| Età | Usufrutto | Nuda proprietà | Coefficiente 2026 | Coefficiente dal 2027 |
+| --- | --- | --- | --- | --- |
+| 0–20 | 95% | 5% | 38,00 | 27,94 |
+| 21–30 | 90% | 10% | 36,00 | 26,47 |
+| 31–40 | 85% | 15% | 34,00 | 25,00 |
+| 41–45 | 80% | 20% | 32,00 | 23,52 |
+| 46–50 | 75% | 25% | 30,00 | 22,05 |
+| 51–53 | 70% | 30% | 28,00 | 20,58 |
+| 54–56 | 65% | 35% | 26,00 | 19,11 |
+| 57–60 | 60% | 40% | 24,00 | 17,64 |
+| 61–63 | 55% | 45% | 22,00 | 16,17 |
+| 64–66 | 50% | 50% | 20,00 | 14,70 |
+| 67–69 | 45% | 55% | 18,00 | 13,23 |
+| 70–72 | 40% | 60% | 16,00 | 11,76 |
+| 73–75 | 35% | 65% | 14,00 | 10,29 |
+| 76–78 | 30% | 70% | 12,00 | 8,82 |
+| 79–82 | 25% | 75% | 10,00 | 7,35 |
+| 83–86 | 20% | 80% | 8,00 | 5,88 |
+| 87–92 | 15% | 85% | 6,00 | 4,41 |
+| 93+ | 10% | 90% | 4,00 | 2,94 |
+
 ## Testamento o donazione
 
 | Tema | Testamento | Donazione |
@@ -67,6 +94,7 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 | Imposte | Coniuge, figli e genitori: 4% oltre 1 milione di euro a testa. Fratelli: 6% oltre 100.000 €. Altri parenti: 6%. Tutti gli altri: 8%. | Stesse aliquote e stesse soglie esenti. Donazioni ed eredità hanno ciascuna la propria soglia. |
 | Casa | Imposte ipotecaria 2% e catastale 1%, o 200 € ciascuna con prima casa. | Stesse imposte. Dal 18 dicembre 2025 chi compra una casa ricevuta in dono da altri non rischia più di doverla restituire: l'erede protetto può chiedere solo denaro. |
 | Accordi tra eredi in anticipo | Vietati (patti successori, art. 458 c.c.). | Un'eccezione: l'accordo per passare l'azienda di famiglia (patto di famiglia). |
+| Usufrutto | Puoi lasciare l'usufrutto di un immobile a una persona e la nuda proprietà ad altri. Se si supera la quota libera, gli eredi protetti scelgono insieme: eseguire il testamento così com'è, oppure rinunciare alla quota libera e tenere per intero la loro quota protetta (art. 550 codice civile). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Puoi donare la nuda proprietà di un immobile e tenerti l'usufrutto (art. 796 codice civile). Quando muori l'usufrutto finisce, senza imposte da pagare su di esso. [↗](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) |
 
 ## Che cosa l'app non calcola
 
@@ -75,6 +103,7 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 - Non sono calcolati: la soglia esente di 1,5 milioni per eredi con disabilità grave, i titoli di Stato esenti e le agevolazioni per le imprese.
 - Il coniuge separato a cui il giudice ha dato la colpa della separazione (addebito) non eredita: scegli "Nessuno". Può avere solo un assegno, se già riceveva gli alimenti.
 - Le donazioni fatte in vita sono trattate come anticipo solo se non c'è un testamento.
+- Per una donazione della nuda proprietà, l'app suppone che solo il donante si sia tenuto l'usufrutto. Se l'usufrutto continua per il coniuge dopo la morte, la donazione dovrebbe contare di meno: non è calcolato.
 - Dal 2027 le regole fiscali passano in una nuova legge, con le stesse aliquote e soglie esenti. Resta da controllare il testo finale della legge di bilancio 2027.
 
 ## Fonti
@@ -97,6 +126,14 @@ Imposta se una sola persona riceve tutta l'eredità, in denaro, e non ci sono st
 | Esenzione per enti non profit | [D.lgs. 346/1990, art. 3](https://temi.camera.it/leg19/post/particolari-regimi-di-esenzione-dall-imposta-di-successione-e-donazione.html) | Fonte ufficiale |
 | Imposte ipotecaria e catastale | [D.lgs. 347/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/imposte-donazioni-successioni/) | Fonte secondaria |
 | Diritti del convivente sulla casa | [L. 76/2016, art. 1, commi 42-43](https://www.esteri.it/mae/resource/doc/2016/09/legge_20052016_n76.pdf) | Testo di legge |
+| Donare la nuda proprietà e tenersi l'usufrutto | [Codice civile, art. 796](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) | Testo di legge |
+| L'usufrutto finisce con la morte | [Codice civile, art. 979](https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html) | Testo di legge |
+| La nuda proprietà conta per intero nelle quote protette | [Cassazione 14747/2016 e 20387/2008](https://www.laleggepertutti.it/126910_lesione-di-legittima-e-donazione-con-riserva-di-proprieta) | Fonte secondaria |
+| Usufrutto o nuda proprietà oltre la quota libera | [Codice civile, art. 550](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Testo di legge |
+| Valore fiscale della nuda proprietà | [D.lgs. 346/1990, art. 14; dal 2027 d.lgs. 123/2025](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-ii/sezione-ii/art14.html) | Testo di legge |
+| Valore dell'usufrutto per età, 2026 | [Decreto MEF 24.12.2025](https://www.notaioricciardi.it/PORTALE/Tassazione/Usufrutto%20e%20rendite%20o%20pensioni%20-%20adeguamento%20delle%20modalit%C3%A0%20di%20calcolo%20per%20l%27anno%202026%20-%20normativa%20%28Ricciardi%29.pdf) | Fonte secondaria |
+| Valore dell'usufrutto per età, dal 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Fonte secondaria |
+| Imposte sulla donazione della nuda proprietà | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Fonte secondaria |
 | Testo finale della manovra 2027 | 29.12.2026 | Da confermare |
 | Legge applicabile | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |

@@ -113,6 +113,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 
 ## Ce que l'application ne calcule pas
 
+- La donation de la nue-propriété, où le donateur garde l'usage à vie, est comptée et taxée ici pour sa pleine valeur.
 - Le logement et les autres immeubles se laissent chacun en bloc à une personne. Les contrats de mariage où tout va au survivant, les sociétés et les assurances-vie ne sont pas gérés.
 - Les enfants d'une autre union peuvent s'opposer si le contrat de mariage donne au conjoint plus que ce que la loi permet entre époux (art. 1527).
 - La valeur de l'usage à vie dépend de l'âge, selon le barème des droits d'enregistrement. Elle est seulement indicative.

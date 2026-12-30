@@ -113,6 +113,7 @@ As a part of the full value, by age of the person who has the use.
 
 ## What the app leaves out
 
+- A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
 - The home and the other property can each go to one person as a whole. Marriage contracts where everything goes to the survivor, companies and life insurance are not handled.
 - Children from another relationship can object if the marriage contract gives the spouse more than the law allows between spouses (art. 1527).
 - The value of the use for life depends on age, using the scale for registration tax. It is only a rough guide.

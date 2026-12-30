@@ -29,7 +29,8 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire 
 - “Le patrimoine” : le logement, les autres immeubles, l'argent et les dettes.
   Des montants approximatifs suffisent.
 - “Les donations déjà faites” : les donations importantes du passé. Dans
-  certains pays, elles comptent comme une avance.
+  certains pays, elles comptent comme une avance. En Italie, si un logement a été
+  donné en gardant le droit d'y vivre, cochez “Seulement la nue-propriété : le donateur a gardé l'usage à vie (nuda proprietà)”.
 - “Le testament” : cochez “Il y a un testament” pour en essayer un.
 
 ## 4. Lisez le résultat

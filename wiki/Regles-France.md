@@ -110,6 +110,7 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 
 ## Ce que l'application ne calcule pas
 
+- La donation de la nue-propriété, où le donateur garde l'usage à vie, est comptée et taxée ici pour sa pleine valeur.
 - Le logement et les autres immeubles se laissent chacun en bloc à une personne. Les contrats de mariage où tout est commun, les sociétés et l'assurance-vie ne sont pas gérés.
 - Sans enfants ni parents, la moitié des biens reçus des parents par succession ou donation revient aux frères et sœurs (art. 757-3) : ce n'est pas calculé.
 - Si un seul parent est vivant et qu'il n'y a pas de frères et sœurs, les grands-parents de l'autre branche peuvent avoir la moitié : ce n'est pas calculé.
@@ -129,9 +130,10 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 | Ce que les époux peuvent se laisser | [Justice.fr; Code civil, art. 1094-1](https://www.justice.fr/fiche/faire-donation-dernier-vivant) | Source officielle |
 | Donations comme avance sur la part | [Justice.fr; Code civil, art. 843](https://www.justice.fr/fiche/rapport-civil-succession) | Source officielle |
 | Qui rend en premier si une part protégée n'est pas respectée | [Notaires; Code civil, art. 923 et 926](https://ten.notaires.fr/articles/action-reduction-comment-heritier-reservataire-peut-il-contester-liberalite-excessive-1682.htm) | Source secondaire |
-| Délai pour demander la part protégée | [Notaires de France; Code civil, art. 921](https://www.notaires.fr/fr/faq/mon-pere-donne-la-totalite-de-son-patrimoine-mes-freres-et-soeurs-au-jour-de-son-deces-il-ne-reste-plus-rien-puis-je-exiger-ma-part-reservataire-et-ai-je-un-delai-pour-le-faire) | Source secondaire |
-| Logement : droits du conjoint | [Notaires de France; Code civil, art. 763 et 764](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Source secondaire |
-| Partenaire de Pacs | [Notaires de France; Code civil, art. 515-6 et 763](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Source secondaire |
+| Délai pour demander la part protégée | [CMS Francis Lefebvre; Code civil, art. 921](https://cms.law/en/fra/news-information/precisions-sur-le-delai-de-prescription-de-l-action-en-reduction) | Source secondaire |
+| Logement : droits du conjoint | [Service Public, F1725; Code civil, art. 763 et 764](https://www.service-public.gouv.fr/particuliers/vosdroits/F1725?quest0=0) | Source officielle |
+| Logement à vie : seul un testament devant notaire peut le retirer | [Code civil, art. 764 et 971; Cour de cassation, 15.12.2010](https://www.lemondedudroit.fr/droit-civil/293-successions-et-liberalites/40543-le-conjoint-survivant-ne-peut-etre-prive-du-droit-viager-au-logement-que-par-testament-authentique.html) | Source secondaire |
+| Partenaire de Pacs | [Service Public, F1725; Code civil, art. 515-6 et 763](https://www.service-public.gouv.fr/particuliers/vosdroits/F1725?quest0=0) | Source officielle |
 | Immeubles en indivision | [Notaires de France; Code civil, art. 815-5-1](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/vendre-un-bien-indivis-en-cas-de-desaccord-des-indivisaires) | Source secondaire |
 | Droits de succession : seuils et taux | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
 | Droits de donation : seuils et taux | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Source officielle |

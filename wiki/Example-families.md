@@ -98,3 +98,11 @@ One home each, and the cash makes up the difference. No property is shared, so e
 | Italy | Luxembourg | France | England and Wales | Ireland |
 | --- | --- | --- | --- | --- |
 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 €300,000<br>Child 2 €300,000 | Child 1 £300,000<br>Child 2 £300,000 | Child 1 €300,000<br>Child 2 €300,000 |
+
+## Home given to a child, use kept for life
+
+The parent gave the home to Child 1 at the age of 70 and went on living there. In Italy the gift tax looks only at the bare ownership, 60% of the value. After the death the home counts in full, so Child 1 has already had a whole share. For the other countries the app counts the full value from the start.
+
+| Italy | Luxembourg | France | England and Wales | Ireland |
+| --- | --- | --- | --- | --- |
+| Spouse or civil union partner €200,000<br>Child 2 €200,000 | Child 1 €100,000<br>Child 2 €300,000 | Spouse: use of everything for life<br>Child 1 €100,000<br>Child 2 €300,000 | Spouse or civil partner £361,000<br>Child 1 £19,500<br>Child 2 £19,500 | Spouse or civil partner €266,667<br>Child 2 €133,333 |

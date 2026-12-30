@@ -29,7 +29,8 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo:
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano
   cifre approssimative.
 - “Le donazioni già fatte”: le donazioni importanti del passato. In alcuni
-  Paesi contano come anticipo.
+  Paesi contano come anticipo. In Italia, se la casa è stata donata tenendosi il
+  diritto di abitarci, spunta “Solo la nuda proprietà: il donante si è tenuto l'usufrutto a vita”.
 - “Il testamento”: spunta “C'è un testamento” per provarne uno.
 
 ## 4. Leggi il risultato

@@ -57,6 +57,33 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | Brother or sister | €0 | €12,000 | €54,000 | €114,000 |
 | Friend, by will | €8,000 | €24,000 | €80,000 | €160,000 |
 
+### What the use for life and the bare ownership are worth
+
+The tax office works out both values from the age of the person who has the use: the older they are, the less the use is worth. The official numbers change with the legal interest rate, which goes from 1.6% to 3.4% on 1 January 2027. The percentages stay the same: number times rate (at least 2.5%). If the person who died had only the use for life of a property, leave it out, because it ends at death. If they had only the bare ownership, enter its value from this table.
+
+Example: for a home worth €200,000 and a person aged 70, the use for life is worth €80,000 and the bare ownership €120,000.
+
+| Age | Use for life | Bare ownership | Number in 2026 | Number from 2027 |
+| --- | --- | --- | --- | --- |
+| 0–20 | 95% | 5% | 38.00 | 27.94 |
+| 21–30 | 90% | 10% | 36.00 | 26.47 |
+| 31–40 | 85% | 15% | 34.00 | 25.00 |
+| 41–45 | 80% | 20% | 32.00 | 23.52 |
+| 46–50 | 75% | 25% | 30.00 | 22.05 |
+| 51–53 | 70% | 30% | 28.00 | 20.58 |
+| 54–56 | 65% | 35% | 26.00 | 19.11 |
+| 57–60 | 60% | 40% | 24.00 | 17.64 |
+| 61–63 | 55% | 45% | 22.00 | 16.17 |
+| 64–66 | 50% | 50% | 20.00 | 14.70 |
+| 67–69 | 45% | 55% | 18.00 | 13.23 |
+| 70–72 | 40% | 60% | 16.00 | 11.76 |
+| 73–75 | 35% | 65% | 14.00 | 10.29 |
+| 76–78 | 30% | 70% | 12.00 | 8.82 |
+| 79–82 | 25% | 75% | 10.00 | 7.35 |
+| 83–86 | 20% | 80% | 8.00 | 5.88 |
+| 87–92 | 15% | 85% | 6.00 | 4.41 |
+| 93+ | 10% | 90% | 4.00 | 2.94 |
+
 ## Will or gift
 
 | Topic | Will | Gift |
@@ -67,6 +94,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | Tax | Spouse, children and parents: 4% above €1 million each. Siblings: 6% above €100,000. Other relatives: 6%. Everyone else: 8%. | Same rates and tax-free amounts. Gifts and inheritance each have their own tax-free amount. |
 | Home | Mortgage tax 2% and cadastral tax 1%, or €200 each with first-home relief. | Same taxes. Since 18 December 2025, someone who buys a home that was once a gift no longer risks having to give it back: the protected heir can only ask for money. |
 | Advance agreements between heirs | Not allowed (patti successori, art. 458 Civil Code). | One exception: an agreement to pass on a family business (patto di famiglia). |
+| Use for life | You can leave the use of a property to one person and the bare ownership to others. If this goes beyond the free share, the protected heirs choose together: carry out the will as it is, or give up the free share and keep their protected share in full (art. 550 Civil Code). [↗](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | You can give the bare ownership of a property and keep the use for life (art. 796 Civil Code). When you die the use ends, with no tax to pay on it. [↗](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) |
 
 ## What the app leaves out
 
@@ -75,6 +103,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 - Not calculated: the €1.5 million tax-free amount for heirs with a severe disability, tax-free government bonds, and business reliefs.
 - A separated spouse whom a court held responsible for the separation does not inherit: choose "Nobody". They may only get a regular payment, if they were already receiving support.
 - Past gifts are treated as an advance only when there is no will.
+- For a gift of the bare ownership, the app takes it that only the giver kept the use for life. If the use goes on for the spouse after the death, the gift should count for less: this is not calculated.
 - From 2027 the tax rules move into a new law, with the same rates and tax-free amounts. The final text of the 2027 budget law still has to be checked.
 
 ## Sources
@@ -97,6 +126,14 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | Exemption for non-profits | [D.lgs. 346/1990, art. 3](https://temi.camera.it/leg19/post/particolari-regimi-di-esenzione-dall-imposta-di-successione-e-donazione.html) | Official source |
 | Mortgage and cadastral taxes | [D.lgs. 347/1990; dal 2027 d.lgs. 123/2025](https://notaiofiorentinomarco.com/imposte-donazioni-successioni/) | Secondary source |
 | Unmarried partner's rights over the home | [L. 76/2016, art. 1, commi 42-43](https://www.esteri.it/mae/resource/doc/2016/09/legge_20052016_n76.pdf) | Legal text |
+| Giving the bare ownership and keeping the use for life | [Codice civile, art. 796](https://brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iii/art796.html) | Legal text |
+| The use for life ends at death | [Codice civile, art. 979](https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html) | Legal text |
+| Bare ownership counts in full for the protected shares | [Cassazione 14747/2016 e 20387/2008](https://www.laleggepertutti.it/126910_lesione-di-legittima-e-donazione-con-riserva-di-proprieta) | Secondary source |
+| Use for life or bare ownership beyond the free share | [Codice civile, art. 550](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Legal text |
+| Tax value of the bare ownership | [D.lgs. 346/1990, art. 14; dal 2027 d.lgs. 123/2025](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-ii/sezione-ii/art14.html) | Legal text |
+| Value of the use for life by age, 2026 | [Decreto MEF 24.12.2025](https://www.notaioricciardi.it/PORTALE/Tassazione/Usufrutto%20e%20rendite%20o%20pensioni%20-%20adeguamento%20delle%20modalit%C3%A0%20di%20calcolo%20per%20l%27anno%202026%20-%20normativa%20%28Ricciardi%29.pdf) | Secondary source |
+| Value of the use for life by age, from 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Secondary source |
+| Taxes on a gift of the bare ownership | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Secondary source |
 | Final text of the 2027 Italian budget law | 29.12.2026 | To be confirmed |
 | Applicable law | [Reg. (EU) 650/2012, art. 21-22](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |

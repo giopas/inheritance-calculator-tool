@@ -18,11 +18,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: "22"
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
       - name: Rules, golden cases, translations
@@ -31,7 +33,7 @@ jobs:
         run: npm run build
       - name: Playwright
         run: |
-          python -m pip install playwright
+          python -m pip install playwright==1.66.1
           python -m playwright install --with-deps chromium
       - name: The page in a browser, in every language
         run: python tests/test_browser.py -v

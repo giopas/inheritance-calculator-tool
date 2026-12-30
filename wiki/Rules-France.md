@@ -110,6 +110,7 @@ As a part of the full value, by age of the person who has the use.
 
 ## What the app leaves out
 
+- A gift of the bare ownership, where the giver keeps the use for life, is counted and taxed here at its full value.
 - The home and the other property can each go to one person as a whole. Marriage contracts where everything is shared, companies and life insurance are not handled.
 - With no children or parents, half of the assets inherited or received from the parents goes back to the siblings (art. 757-3): this is not calculated.
 - If only one parent is alive and there are no siblings, grandparents on the other side may get half: this is not calculated.
@@ -129,9 +130,10 @@ As a part of the full value, by age of the person who has the use.
 | What spouses can leave each other | [Justice.fr; Code civil, art. 1094-1](https://www.justice.fr/fiche/faire-donation-dernier-vivant) | Official source |
 | Gifts as an advance on the share | [Justice.fr; Code civil, art. 843](https://www.justice.fr/fiche/rapport-civil-succession) | Official source |
 | Who gives back first when a protected share is too small | [Notaires; Code civil, art. 923 et 926](https://ten.notaires.fr/articles/action-reduction-comment-heritier-reservataire-peut-il-contester-liberalite-excessive-1682.htm) | Secondary source |
-| Time limit to ask for the protected share | [Notaires de France; Code civil, art. 921](https://www.notaires.fr/fr/faq/mon-pere-donne-la-totalite-de-son-patrimoine-mes-freres-et-soeurs-au-jour-de-son-deces-il-ne-reste-plus-rien-puis-je-exiger-ma-part-reservataire-et-ai-je-un-delai-pour-le-faire) | Secondary source |
-| Home: rights of the spouse | [Notaires de France; Code civil, art. 763 et 764](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Secondary source |
-| Pacs partner | [Notaires de France; Code civil, art. 515-6 et 763](https://www.notaires.fr/fr/donation-succession/succession/succession-quel-est-le-sort-du-logement-au-moment-du-deces) | Secondary source |
+| Time limit to ask for the protected share | [CMS Francis Lefebvre; Code civil, art. 921](https://cms.law/en/fra/news-information/precisions-sur-le-delai-de-prescription-de-l-action-en-reduction) | Secondary source |
+| Home: rights of the spouse | [Service Public, F1725; Code civil, art. 763 et 764](https://www.service-public.gouv.fr/particuliers/vosdroits/F1725?quest0=0) | Official source |
+| Home for life: only a will made with a notary can remove it | [Code civil, art. 764 et 971; Cour de cassation, 15.12.2010](https://www.lemondedudroit.fr/droit-civil/293-successions-et-liberalites/40543-le-conjoint-survivant-ne-peut-etre-prive-du-droit-viager-au-logement-que-par-testament-authentique.html) | Secondary source |
+| Pacs partner | [Service Public, F1725; Code civil, art. 515-6 et 763](https://www.service-public.gouv.fr/particuliers/vosdroits/F1725?quest0=0) | Official source |
 | Jointly owned property | [Notaires de France; Code civil, art. 815-5-1](https://www.immobilier.notaires.fr/fr/articles/conseils-et-actualites/achat-vente/vendre-un-bien-indivis-en-cas-de-desaccord-des-indivisaires) | Secondary source |
 | Inheritance tax: thresholds and rates | [Service Public, F35794](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
 | Gift tax: thresholds and rates | [Service Public, F14203](https://www.service-public.gouv.fr/particuliers/vosdroits/F14203) | Official source |

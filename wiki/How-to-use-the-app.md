@@ -26,7 +26,8 @@ Start from one of the “Example cases” and change it, or fill in the form:
 - “The estate”: the home, other property, cash and debts. Rough amounts are
   enough.
 - “Gifts already made”: large gifts from the past. In some countries they count
-  as an advance.
+  as an advance. In Italy, if a home was given while keeping the right to live in
+  it, tick “Only the bare ownership: the giver kept the use for life (nuda proprietà)”.
 - “The will”: tick “There is a will” to try one.
 
 ## 4. Read the result
