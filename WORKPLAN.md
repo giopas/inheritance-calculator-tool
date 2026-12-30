@@ -6,9 +6,12 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- Released: v0.3.0 (30 December 2026), once giopas pushes the tag. It adds
-  Ireland and the printed copy. No result for the other four laws has changed
-  since v0.1.0.
+- Released: v0.3.1 (30 December 2026), once giopas pushes the tag. It adds
+  gifts of the bare ownership in Italy, the table of the use for life, and the
+  security check. No earlier approved result has changed.
+- v0.3.0 was checked on 30 December 2026: every workflow passed, the file in the
+  release is the one the code builds, the app shows Ireland, and the wiki
+  matches `wiki/`.
 - v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the
   release is the one the code builds, the app shows the new texts, and the wiki
   matches `wiki/`.
@@ -23,17 +26,18 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 Link check of 30 December 2026, on giopas's Mac: every page answered except
 three on bofip.impots.gouv.fr, which timed out twice. Those rules now point to
 Service-Public (two) and to LégiFiscal (the value of the use for life, whose
-table is the one the app uses). Three pages on notaires.fr and one on
-lawscot.org.uk turn scripts away: open them in a browser.
+table is the one the app uses). Three rules on notaires.fr refused even a normal
+browser and now point to other pages. One page on lawscot.org.uk turns scripts
+away: giopas opened it in a browser, and it supports the rule.
 
-For 0.3.1, still "to be confirmed" (`D`):
+Still "to be confirmed" (`D`):
 
 - The French budget law for 2027: adopted on 18 December 2026, before the
   Conseil constitutionnel (2026-919 DC) when read on 30 December.
 - The Italian budget law for 2027: approved on 29 December 2026, not yet in
   the Gazzetta Ufficiale when read. Read its final text on inheritance rates.
 
-For 0.3.1, sources with a link that should become legal text (`L`):
+Sources with a link that should become legal text (`L`):
 
 - The French articles. Legifrance shows a check for robots, so Claude read
   the rules on public and notaries' pages instead. giopas can open them in a
@@ -50,6 +54,21 @@ For 0.3.1, sources with a link that should become legal text (`L`):
   current one.
 - A legal reader for each country, and for the French and English terms. No
   country has had one so far, and the app says so.
+
+Italy, bare ownership and use for life:
+
+- The table for 2027 (decree of 24 December 2026) was read on a news site. The
+  Finance Department's page did not open. The numbers match the 3.4% rate and two
+  values quoted elsewhere. Read the decree in the Gazzetta when it is there.
+- That the gift counts at its full value rests on Cass. 14747/2016 and
+  20387/2008, read in a legal magazine. The notaries' study 81-2023/C prefers
+  other solutions in some cases.
+- If the husband or wife also keeps the use after the death, Cass. 18211/2020
+  counts only the bare ownership for the advance on a share. Not calculated.
+- A will with a use for life: the choice of art. 550 is explained, not
+  calculated. It needs a decision on how to show two possible outcomes.
+- The tax is worked out with the percentages of the table. With the official
+  number, which is cut to two decimals, it can differ by a few euros.
 
 For Ireland, points for that reader:
 
@@ -78,6 +97,9 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | A new 0.x version is only for a new country or a major change to the engine, which could also be x.0.0. The rest is 0.x.y. There is no 1.0.0 in the roadmap. Decided by giopas. |
+| 30 Dec 2026 | v0.4.0 adds Germany, Spain and Portugal, with languages and sources. The United States, Argentina and Brazil come later, if enough can be found. Decided by giopas. |
+| 30 Dec 2026 | A security check is part of the tests of every release, and is reported in the README and the changelog. Decided by giopas. |
 | 30 Dec 2026 | Ireland (the Republic) joins v0.3.0. It goes out without a legal reader, like the other countries, and the app says so. Decided by giopas. |
 | 30 Dec 2026 | Other currencies come in v0.4.0. The person types the rate and its date; nothing is fetched. An optional lookup of past rates may come later. Decided by giopas. |
 | 30 Dec 2026 | The printed copy comes before the phone version. Decided by giopas. It leaves out the profile name, proposed by Claude, giopas to confirm. |

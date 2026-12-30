@@ -44,6 +44,21 @@ It is inspired by
 project that explains how public money is spent in Italy and shows the source
 of every number. No code or data comes from it.
 
+## Is it safe?
+
+- **Nothing you enter leaves your browser.** There is no server, no account and
+  no tracking. The page also tells your browser to refuse any contact with
+  other sites while you use it, and to run only the app's own code.
+- **A security check before every release.** Automatic tests look for passwords
+  or personal data left in the code, anything that sends data out, and files
+  made to do harm. A version that fails is not published. The last check, for
+  version 0.3.1, found nothing dangerous in the app.
+- **What it does not promise.** The checks are made by the AI that writes the
+  app. No outside security expert has looked at it.
+- **On a shared computer, use private mode.** Saved families are not encrypted:
+  someone who uses the same browser can read them. So can anyone who has a file
+  you exported.
+
 ## Learn more
 
 The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a
@@ -65,11 +80,14 @@ It is public: never write real names or real amounts.
 
 - **Five countries.** Choose one when you start and switch whenever you like.
   One view compares the same family under all five laws.
-- **Example families.** Twelve to start from: a married couple with two
+- **Example families.** Thirteen to start from: a married couple with two
   children, an unmarried couple, a couple with no children and a
   father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a
   ready-made will such as "as much as possible to the spouse".
+- **Homes given with the use kept for life (Italy).** The app works out the tax
+  on the bare ownership (nuda proprietà) from the giver's age, and shows the
+  table of values.
 - **Which country's law applies**, when a family has ties to more than one.
 - **Three languages.** Italian law opens in Italian, Luxembourg and French law
   in French, English and Irish law in English. You can switch at any time. The legal
@@ -101,7 +119,8 @@ npm run build      # writes dist/index.html
 
 ## What it leaves out
 
-Trusts, life insurance, company shares, and marriage contracts where
+Trusts, life insurance, company shares, wills that leave someone only the use of
+a home for life, and marriage contracts where
 everything goes to the survivor. Scotland and Northern Ireland have their own
 rules and are not covered. The full list is in the app, under Limits.
 

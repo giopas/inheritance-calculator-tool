@@ -5,9 +5,73 @@ version's section is also its release note on GitHub, so it is written for
 the people who use the app.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
-Versions follow semver (MAJOR.MINOR.PATCH).
+A new 0.x version adds a country or a major change to how results are worked
+out. Everything else is a 0.x.y version.
 
 ## [Unreleased]
+
+## [0.3.1] — 2026-12-30 — Homes given with the use kept for life, and a security check
+
+In Italy many parents give their home to a child and keep the right to live in
+it. The app can now handle this. We have also checked the app for security.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### What is new
+
+- **Italy: giving the bare ownership (nuda proprietà).** When you add a gift,
+  tick "Only the bare ownership" and enter the age the giver had that day. The
+  tax is worked out only on the bare ownership. When the giver dies the use for
+  life ends, so the gift counts at the full value of the home for the shares of
+  the other heirs. The app explains this next to the result.
+- **What the use for life is worth.** A table shows, for every age, how much of
+  the value is the use for life and how much is the bare ownership. For example,
+  for a home worth €200,000 and a person aged 70, the use is worth €80,000 and
+  the bare ownership €120,000. The table has the official numbers for 2026 and
+  the new ones from 1 January 2027.
+- **A new example family**, "Home given to a child, use kept for life".
+
+### Security
+
+- We checked the app and its code for anything dangerous. We found no
+  password, no personal data, and nothing that sends out what you enter.
+- **The app is now locked more tightly.** The page tells your browser to refuse
+  any contact with other sites while you use it, and to run only the app's own
+  code. When you open a source, that site is not told where you came from.
+- The automatic steps that publish the app now have only the permissions they
+  need, and use fixed versions of the tools they rely on.
+- These checks are now repeated automatically before every release. They are
+  made by the AI that writes the app, not by an outside security expert.
+
+### Good to know
+
+- A will that leaves the use for life to one person and the bare ownership to
+  others is explained in the app, but its shares are not calculated.
+- If the use for life goes on for the husband or wife after the giver's death,
+  the gift should count for less. This is not calculated either.
+- The numbers for 2027 come from a news site, because the official page could
+  not be opened. We compared them with the official interest rate and they
+  match.
+- In Luxembourg and France a gift of this kind is still counted and taxed at its
+  full value.
+- All the results you could get before are the same.
+- Three French rules now lead to pages that open: the old ones refused visitors.
+- Saved families stay in your browser and are not encrypted. Someone who uses
+  the same browser can read them: on a shared computer, use private mode.
+- The 2027 budget laws of Italy and France have been voted, but their final
+  official texts were not out on 30 December 2026. They are still marked "To be
+  confirmed".
+- **Made with AI.** The code, the texts and the translations were written by an
+  AI (Claude, by Anthropic), guided by one person.
+- **Not checked by an expert.** So far no inheritance expert has looked at the
+  rules or the results of any country. We do our best, without liability, and
+  comments and corrections are welcome.
+- **A first idea, not legal advice.** A result may be wrong, incomplete or out
+  of date, and there is no guarantee. Before you act, ask a notary or a lawyer.
+
+Did you find a mistake, or is your kind of family missing?
+[Write here](https://github.com/giopas/inheritance-calculator-tool/issues/new/choose),
+with invented names and amounts, because everyone can read it.
 
 ## [0.3.0] — 2026-12-30 — Ireland, and a copy for the notary
 

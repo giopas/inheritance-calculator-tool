@@ -7,22 +7,27 @@ a lawyer understands their own case, and can check every rule behind it.
 
 | Version | Highlights |
 |---|---|
+| **v0.3.1** | **Italy: homes given with the use kept for life, with the table of values, and a security check for every release** |
 | **v0.3.0** | **Ireland, and the result on paper or as a PDF, to take to the notary** |
 | **v0.2.0** | **Twenty more rules with a page to check them, and how cash gifts count in Italy** |
 | **v0.1.0** | **First version: who inherits and how much under four laws, wills, gifts, taxes, example families, saved profiles** |
 
 ## Next
 
-- **0.3.1, the last sources.** The final 2027 budget laws of Italy and France
-  are read, and the legal text or an official page replaces the other sources
-  where one exists.
-- **0.4.0, on the phone and in other currencies.** The web address can be
+A new 0.x version is for a new country or a major change to how results are
+worked out. Everything else is a 0.x.y version.
+
+- **0.3.x, the last sources.** The final 2027 budget laws of Italy and France
+  are read once they are published, and the legal text or an official page
+  replaces the other sources where one exists.
+- **0.4.0, Germany, Spain and Portugal.** Each with its own rules, taxes,
+  sources, approved results and example families, and the app in German,
+  Spanish and Portuguese. In Spain some regions have their own inheritance law
+  and most set their own taxes: what is covered will be said clearly.
+- **Also in 0.4.0, on the phone and in other currencies.** The web address can be
   installed on the home screen and works offline. An amount, a past gift above
   all, can be entered in another currency: you type the exchange rate and the
   date it refers to, and the app shows both. No rate is fetched.
-- **1.0.0.** The rules and the French and English legal terms have been read
-  by a notary or a lawyer for each country.
-
 - **Cases and countries from users.** What people send decides what comes
   first.
 
@@ -49,7 +54,9 @@ Later:
 
 ## Wish list
 
-- Under Italian law, a will that leaves someone the use of a home for life.
+- Under Italian law, the shares when a will leaves someone the use of a home for
+  life, and a gift whose use goes on for the husband or wife.
+- In Luxembourg and France, a gift of the bare ownership.
 - In Luxembourg and France, marriage contracts where everything goes to the
   survivor.
 - Life insurance and company shares.
@@ -58,6 +65,7 @@ Later:
 - Two deaths in a row: what the children receive after both parents.
 - For Ireland: the tax exemption for the home, the €3,000 a year for gifts, and
   gifts received from other people in the same group.
+- The United States, Argentina and Brazil, if enough can be found to do it well.
 - More countries, each with its own approved results. Scotland and Northern
   Ireland too.
 - A password on exported profiles.

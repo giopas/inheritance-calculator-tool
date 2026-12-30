@@ -78,16 +78,60 @@ wait for it: do not fall back to a zip.
   release; it needs the network, so the tests leave it out. It ends with a
   summary by country and the rules whose page did not open.
 - A bug found in use gets a test that reproduces it.
+- The security check is part of `npm test` and of the browser tests: see below.
 - Test families are invented.
 
+## Security check
+
+Part of every release. `npm run security` runs the first part alone; `npm test`
+and the release workflow always include it, so a version that fails is not
+published. `tests/security.test.mjs` checks that:
+
+- the page has its security policy: no contact with other sites, and only the
+  app's own scripts, recognised by a fingerprint that `build.mjs` writes;
+- nothing is loaded from another address, and the code has no way to send data;
+- text is never run as code, and every address is https;
+- the app needs no package from others;
+- the GitHub workflows can only read, except the jobs that publish, and use
+  actions fixed to an exact commit;
+- the repository has no password, key, private email address, personal folder or
+  exported profile.
+
+`tests/test_browser.py` then checks, in a real browser, that a request to
+another site is refused, that a script added to the page does not run, that a
+hostile profile file does nothing, and that no test makes the page contact
+anything.
+
+Before each release Claude also does by hand what a test cannot:
+
+1. read the changes since the last release and ask what a hostile file, link or
+   contributor could do with them: every text from a profile goes through
+   `clean()` and `esc()`;
+2. look for secrets and personal data in the whole git history, not only in
+   the current files;
+3. see whether the actions and Playwright have a newer version. To move one,
+   put the new commit and its version in every workflow;
+4. write the result in the release note, in plain words, with what was found
+   and what was not checked. Update "Is it safe?" in the README.
+
+Known and accepted: saved families are not encrypted in the browser, and any
+other page published at giopas.github.io shares the same browser storage. So
+nothing by someone else is ever published there. The policy cannot stop another
+site from showing the app inside a frame, because GitHub Pages does not allow
+that setting.
+
 ## Git and releases
+
+- **Version numbers.** A new 0.x version is for a new country or a major change
+  to the engine. A very large change to the engine could be x.0.0. Everything
+  else is 0.x.y.
 
 - Conventional Commits, one logical change each. Never `git add -A` blindly.
 - Never commit real names, real amounts, exported profiles, transcripts,
   personal paths or AI working folders.
 - To release: bump the version in `package.json`, move `[Unreleased]` to
   `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in
-  `ROADMAP.md`, run every test, retake the pictures with
+  `ROADMAP.md`, run every test and the security check, retake the pictures with
   `python3 tools/shots.py`, update `WORKPLAN.md`, then:
 
   ```
