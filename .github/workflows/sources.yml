@@ -22,12 +22,15 @@ concurrency:
 
 jobs:
   read:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
       contents: read
       actions: read   # the fingerprints of the last check
       issues: read    # whether the last report was closed
+    outputs:
+      issue: ${{ steps.last.outputs.issue }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -48,19 +51,23 @@ jobs:
           run="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow sources.yml --branch main --status success --limit 1 --json databaseId -q '.[0].databaseId // empty')"
           id=""
           if [ -n "$run" ]; then id="$(gh api "$at/runs/$run/artifacts?name=sources" -q '[.artifacts[] | select(.expired | not)][0].id // empty')"; fi
-          if [ -n "$id" ]; then
-            gh api "$at/artifacts/$id/zip" > last.zip
-            unzip -q last.zip -d last
-          fi
-          state="$(gh api "repos/$GITHUB_REPOSITORY/issues?creator=github-actions%5Bbot%5D&state=all&per_page=50" -q '[.[] | select(.title | startswith("Check of the sources"))][0].state // empty')"
-          echo "Last report: ${state:-none}"
-          if [ "$state" = closed ]; then echo "accept=--accept" >> "$GITHUB_OUTPUT"; fi
+          # nothing kept: this check is a new starting point, with an issue of its own
+          [ -n "$id" ] || exit 0
+          gh api "$at/artifacts/$id/zip" > last.zip
+          unzip -q last.zip -d last
+          # only the issue written by that same run counts, so that closing an older one accepts nothing
+          issue="$(gh api "repos/$GITHUB_REPOSITORY/issues?creator=github-actions%5Bbot%5D&state=all&per_page=50" -q "[.[] | select((.body // \"\") | contains(\"<!-- run $run -->\"))][0] // empty | \"\(.state) \(.number)\"")"
+          echo "Last report: ${issue:-none}"
+          case "$issue" in
+            closed*) echo "accept=--accept" >> "$GITHUB_OUTPUT" ;;
+            open*) echo "issue=${issue#open }" >> "$GITHUB_OUTPUT" ;;
+          esac
       - name: Read every page
         env:
           ACCEPT: ${{ steps.last.outputs.accept }}
         run: python tools/check_sources.py --state last/state.json --out report $ACCEPT
       - name: The report, also here
-        run: cat report/report.md >> "$GITHUB_STEP_SUMMARY"
+        run: cat report/full.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: sources
@@ -83,16 +90,17 @@ jobs:
       - name: Write the issue
         env:
           GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ needs.read.outputs.issue }}
         run: |
           at="repos/$GITHUB_REPOSITORY/issues"
           title="$(cat report/title.txt)"
-          n="$(gh api "$at?creator=github-actions%5Bbot%5D&state=open&per_page=50" -q '[.[] | select(.title | startswith("Check of the sources"))][0].number // empty')"
-          if [ -n "$n" ]; then
-            gh api -X PATCH "$at/$n" -f title="$title" -F body=@report/report.md > /dev/null
-            gh api "$at/$n/comments" -f body="The sources were read again and the list above is up to date." > /dev/null
+          printf '\n<!-- run %s -->\n' "$GITHUB_RUN_ID" >> report/report.md
+          if [ -n "$ISSUE" ]; then
+            gh api -X PATCH "$at/$ISSUE" -f title="$title" -F body=@report/report.md > /dev/null
+            gh api "$at/$ISSUE/comments" -f body="The sources were read again and the list above is up to date." > /dev/null
           else
-            n="$(gh api "$at" -f title="$title" -F body=@report/report.md -f "assignees[]=$GITHUB_REPOSITORY_OWNER" -q .number)"
+            ISSUE="$(gh api "$at" -f title="$title" -F body=@report/report.md -f "assignees[]=$GITHUB_REPOSITORY_OWNER" -q .number)"
           fi
-          # with nothing to look at, the issue only shows that the check has run
-          if [ "$(cat report/todo.txt)" = 0 ]; then gh api -X PATCH "$at/$n" -f state=closed > /dev/null; fi
-          echo "Issue $n"
+          # with nothing left for a person, the issue only shows that the check has run
+          if [ "$(cat report/close.txt)" = yes ]; then gh api -X PATCH "$at/$ISSUE" -f state=closed > /dev/null; fi
+          echo "Issue $ISSUE"

@@ -4,7 +4,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released: v0.4.5.1. Released and checked: every version from v0.1.0 to v0.4.5.1 (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Released: v0.4.5.1. Every version from v0.1.0 on was checked after its release (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
 - Ready, waiting for giopas to push: v0.5.0, the check of the sources on the 1st and the 15th of each month. After the push, run it once by hand: `gh workflow run sources.yml`. That first run is the starting point. Next: v0.6.0, the list of what a person owns and the draft will.
 
 ## What is left

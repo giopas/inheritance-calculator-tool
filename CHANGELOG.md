@@ -16,7 +16,7 @@ Laws change. Twice a month, a program on GitHub now opens every page behind the 
 
 - **When.** On the 1st and the 15th of each month.
 - **What it looks at.** The pages of all eight countries. It lists the pages that changed, the links that no longer open, the guides that seem to have a newer edition, and new laws by their title in the official collections of the United Kingdom, Germany, Spain and Ireland.
-- **What it cannot see.** Some sites do not let a program in: a person has to open them, and the list says which ones. For Italy, France, Luxembourg and Portugal we found no official search for new laws that a program can use. There, only a change on a page already linked is seen.
+- **What it cannot see.** Some sites do not let a program in: a person has to open them, and the list says which ones. It cannot tell whether a change matters, so some entries will be about nothing. For Italy, France, Luxembourg and Portugal we found no official search for new laws that a program can use. There, only a change on a page already linked is seen.
 - **It changes nothing by itself.** No rule and no figure in the app changes without a person who has read the source.
 - **Where to read it.** Each list is public, on the [page for reports](https://github.com/giopas/inheritance-calculator-tool/issues?q=%22Check+of+the+sources%22).
 - **Your data.** The check runs on GitHub, not in the app. The app still contacts no other site.
@@ -31,7 +31,7 @@ Laws change. Twice a month, a program on GitHub now opens every page behind the 
 
 ### Checks
 
-- **Security.** The security check passed. The program that opens the pages of others cannot write anything in the project, and only fingerprints of the pages are kept, not their text.
+- **Security.** The security check passed. The program that opens the pages of others cannot write anything in the project, and it keeps only fingerprints of the pages. The list quotes a few new sentences from those that changed.
 - **Not checked by an expert.** No lawyer or notary has checked any country yet. The results are a rough idea, with no guarantee.
 
 ## [0.4.5.1] — 2026-12-30 — A name for each gift

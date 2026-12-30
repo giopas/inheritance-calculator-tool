@@ -7,19 +7,22 @@
 .github/workflows/sources.yml runs it on the 1st and the 15th of each month and
 puts the report in an issue. It never changes a rule, a figure or a link.
 
-It writes report.md, state.json, title.txt and todo.txt (how many things need a
-person) into the folder. state.json holds no text of the pages, only a short
-fingerprint of each sentence, so that the next check can tell which sentences
-are new. For each page it keeps two lists: "known", the page as a person last
-accepted it, and "seen", the page now. A change stays in the report until it is
-accepted: --accept, used when the last issue was closed, turns "seen" into
-"known".
+It writes into the folder: report.md (cut to the size of an issue), full.md (all
+of it), state.json, title.txt and close.txt ("yes" when nothing is left for a
+person). state.json holds a short fingerprint of each sentence, so that the next
+check can tell which sentences are new, and a few new sentences of the pages
+that changed. For each page it keeps two lists: "known", the page as a person
+last accepted it, and "seen", the page as it was last read. A change stays in
+the report until it is accepted, also when the site is down in the meantime:
+--accept, used when the last issue was closed, turns "seen" into "known".
 
 A page that differs is read twice, and only what is there both times counts:
-dates, counters and boxes with the latest news would otherwise look like
-changes. PDFs need pdftotext (poppler-utils). Python standard library only.
+counters and boxes that change at every visit are left out. A box that changes
+once a day is not, so some changes will be about nothing. PDFs need pdftotext
+(poppler-utils). Python standard library only.
 """
 import argparse, collections, datetime, hashlib, html, html.parser, json, pathlib, re, shutil, subprocess, sys, unicodedata, urllib.parse, urllib.request
+import threading, urllib.error
 import xml.etree.ElementTree as ET
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import check_links as links
@@ -28,19 +31,23 @@ from check_links import NAMES, ROOT
 BIG = 30_000_000   # bytes read from one page at most
 SHOWN = 3          # new sentences quoted for each page, SHORT characters each: enough to find them, not to copy the page
 SHORT = 180
+SEARCH = 180       # seconds for one official search, all its pages together
 ROOM = 60_000      # characters in one issue: GitHub takes 65,536
-SKIP = {"script", "style", "noscript", "template", "svg", "nav", "header", "footer", "aside", "form", "button", "select", "iframe"}
+SKIP = {"script", "style", "noscript", "template", "svg", "nav", "header", "footer", "aside", "button", "select", "iframe"}
 INLINE = {"a", "abbr", "b", "bdi", "cite", "code", "em", "font", "i", "mark", "q", "s", "small", "span", "strong", "sub", "sup", "u", "wbr"}
 ROBOT = re.compile(r"captcha|are you (a )?human|not a robot|just a moment|enable javascript|unusual traffic|access denied|request unsuccessful", re.I)
 FIGURE = re.compile(r"\d[\d.,\s]*\s*(%|€|£|euros?\b|per ?cent\b|por ciento\b|per cento\b|pour cent\b|prozent\b)|[€£]\s*\d", re.I)
 ENDED = re.compile(r"\b(abrogat|repealed|abrogé|aufgehoben|weggefallen|derogad|revogad|superseded|no longer in force|sostituit[oa] da|ersetzt durch)", re.I)
 
 
+SCRAP = re.compile(r"\d\s*/\s*\d|\d{1,3}([.,\s]\d{3})+|\d.*\||\|.*\d")  # short but worth keeping: a fraction, a large number, a row of a table
+
+
 class Text(html.parser.HTMLParser):
-    """The text of a page in blocks, without menus and scripts. Inside <main> or <article> when the page has one."""
+    """The text of a page in blocks, without menus and scripts. A row of a table is one block, so that a rate stays with its band."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.all, self.main, self.line, self.off, self.on = [], [], [], [], 0
+        self.all, self.main, self.line, self.off, self.on, self.row = [], [], [], [], 0, 0
 
     def flush(self):
         t = " ".join("".join(self.line).split())
@@ -50,9 +57,18 @@ class Text(html.parser.HTMLParser):
             if self.on:
                 self.main.append(t)
 
-    def handle_starttag(self, tag, attrs):
-        if tag not in INLINE:
+    def cut(self, tag):
+        if tag in INLINE:
+            return
+        if self.row and tag != "tr":
+            self.line.append(" | " if tag in ("td", "th") else " ")
+        else:
             self.flush()
+
+    def handle_starttag(self, tag, attrs):
+        self.cut(tag)
+        if tag == "table":
+            self.row += 1
         if self.off:
             if tag == self.off[-1]:
                 self.off.append(tag)
@@ -62,12 +78,13 @@ class Text(html.parser.HTMLParser):
             self.on += 1
 
     def handle_startendtag(self, tag, attrs):
-        if tag not in INLINE:
-            self.flush()
+        self.cut(tag)
 
     def handle_endtag(self, tag):
-        if tag not in INLINE:
+        self.cut(tag)
+        if tag == "table":
             self.flush()
+            self.row = max(0, self.row - 1)
         if self.off:
             if tag == self.off[-1]:
                 self.off.pop()
@@ -84,11 +101,13 @@ def blocks(raw):
     p.feed(raw)
     p.close()
     p.flush()
-    # a menu that is never closed would hide the whole page: then the tags are only taken out
-    if sum(map(len, p.all)) < 200 < len(re.sub(r"<[^>]*>", "", raw)):
-        raw = re.sub(r"(?is)<(script|style|noscript|template|svg)\b.*?</\1>", " ", raw)
+    size = lambda l: sum(map(len, l))
+    raw = re.sub(r"(?is)<(script|style|noscript|template|svg)\b.*?</\1>", " ", raw)
+    # a menu that is never closed would hide the page: then the tags are only taken out
+    if size(p.all) < 1500 and size(p.all) < .1 * len(" ".join(re.sub(r"<[^>]*>", " ", raw).split())):
         return [" ".join(html.unescape(x).split()) for x in re.split(r"<[^>]+>", raw) if x.strip()]
-    return p.main if sum(map(len, p.main)) > 400 else p.all
+    # <main> or <article>, unless they are only teasers beside the real text
+    return p.main if size(p.main) > 400 and size(p.main) > .25 * size(p.all) else p.all
 
 
 def decode(body, kind):
@@ -101,12 +120,12 @@ def decode(body, kind):
 
 
 def sentences(parts):
-    """Each sentence once, in order. Short scraps without a figure are left out: they are labels and buttons."""
+    """Each sentence once, in order. Short scraps are left out, unless they hold a figure or say that a rule ended: they are labels and buttons."""
     out = {}
     for p in parts:
         for x in re.split(r"(?<=[.;:!?])\s+", unicodedata.normalize("NFKC", p)):
-            x = " ".join(x.split())
-            if len(x) >= 40 or FIGURE.search(x):
+            x = re.sub(r"[\s|]*\|[\s|]*", " | ", " ".join(x.split())).strip("| ")
+            if len(x) >= 25 or FIGURE.search(x) or ENDED.search(x) or SCRAP.search(x):
                 out[x] = None
     return list(out)
 
@@ -116,7 +135,7 @@ def mark(x):
 
 
 def read(body, kind):
-    """(how it was read, sentences) of a page. A PDF without pdftotext is only known as a whole."""
+    """(how it was read, sentences) of a page. A PDF without pdftotext, or made of pictures, is only known as a whole."""
     if body[:1024].lstrip().startswith(b"%PDF"):
         if shutil.which("pdftotext"):
             try:
@@ -125,7 +144,7 @@ def read(body, kind):
                 if s := sentences(parts):
                     return "pdf", s
             except subprocess.TimeoutExpired:
-                pass
+                return None, "its PDF takes too long to read"
         return "file", [hashlib.sha256(body).hexdigest()]
     return "page", sentences(blocks(decode(body, kind)))
 
@@ -146,8 +165,12 @@ class Pages:
         if a.path.strip("/") and not b.path.strip("/"):
             return None, "it leads to the first page of the site"
         how, s = read(body, kind)
+        if how is None:
+            return how, s
+        if how == "page" and a.path.lower().endswith(".pdf"):
+            return None, "it opens a page instead of the file: it has moved, or the site refuses programs"
         size = sum(map(len, s))
-        if how == "page" and (size < 200 or size < 3000 and ROBOT.search(" ".join(s) + decode(body[:4000], kind))):
+        if how == "page" and (size < 50 or size < 3000 and ROBOT.search(" ".join(s) + decode(body[:4000], kind))):
             return None, "it shows no text to a program"
         return how, s
 
@@ -165,7 +188,12 @@ def laws_gb(get, now):
     out = {}
     for word in ("inheritance", "administration of estates", "intestacy"):
         for page in range(1, 9):
-            root = ET.fromstring(get(f"https://www.legislation.gov.uk/all/data.feed?title={urllib.parse.quote(word)}&page={page}"))
+            try:
+                root = ET.fromstring(get(f"https://www.legislation.gov.uk/all/data.feed?title={urllib.parse.quote(word)}&page={page}"))
+            except urllib.error.HTTPError as e:
+                if e.code == 404 and page > 1:  # past the last page
+                    break
+                raise
             ns = {"a": "http://www.w3.org/2005/Atom"}
             new = {e.findtext("a:id", "", ns): e.findtext("a:title", "", ns) for e in root.iterfind("a:entry", ns)}
             if not new.keys() - out.keys():
@@ -213,6 +241,25 @@ def fetch(url, headers=None):
         return decode(r.read(BIG), r.headers.get("Content-Type", ""))
 
 
+def within(limit, work):
+    """work(), or an error when it takes longer than limit seconds: a site that sends a little at a time never times out by itself."""
+    box = []
+
+    def go():
+        try:
+            box.append((work(), None))
+        except Exception as e:
+            box.append((None, e))
+    t = threading.Thread(target=go, daemon=True)
+    t.start()
+    t.join(limit)
+    if not box:
+        raise TimeoutError(f"nothing within {limit} seconds")
+    if box[0][1]:
+        raise box[0][1]
+    return box[0][0]
+
+
 def quiet(x):
     """Text from a page, made harmless: inside `...` GitHub shows it as it is, with no link, picture or mention."""
     x = re.sub(r"[`\x00-\x1f\x7f-\x9f\u200b-\u200f\u2028-\u202e\u2066-\u2069]", " ", x)
@@ -227,24 +274,26 @@ def run(sources, before, accept, now, say=print, searches=SEARCHES, get=fetch):
     for s in sources:
         if s.get("url"):
             by.setdefault(s["url"].split("#")[0], []).append(s)
-    asked = [{"J": l[0]["J"], "t": l[0]["t"], "url": u} for u, l in by.items()]
-    rows, stopped = links.check(asked, say, pages.take)
+    rows, stopped = links.check([{"J": l[0]["J"], "t": l[0]["t"], "url": u} for u, l in by.items()], say, pages.take)
     if stopped:
         sys.exit(130)
     f = {k: [] for k in ("changed", "small", "failed", "silent", "shut", "newer", "laws", "nosearch")}
-    state, again, first = {"pages": {}, "laws": {}}, {}, 0
+    state, again = {"pages": {}, "laws": {}}, {}
+    f["first"] = f["same"] = 0
+    f["all"] = len(by)
     for r, how, detail in rows:
         u, was = r["url"], old.get(r["url"])
-        if accept and was:
-            was = {**was, "known": was["seen"]}
         if was:
-            state["pages"][u] = was
+            if accept:
+                was = {"how": was.get("now", was["how"]), "known": was["seen"], "seen": was["seen"]}
+            state["pages"][u] = was  # what was found before stays, also when the page does not open today
         if how == "ok":
             kind, text = pages.text(u)
             if kind is None:
                 f["shut"].append((u, text))
             elif was and was["how"] == kind and set(was["known"]) == {mark(x) for x in text}:
-                was["seen"] = was["known"]
+                state["pages"][u] = {"how": kind, "known": was["known"], "seen": was["known"]}
+                f["same"] += 1
             else:
                 again[u] = (kind, text, was)
         else:
@@ -255,20 +304,30 @@ def run(sources, before, accept, now, say=print, searches=SEARCHES, get=fetch):
     for u, (kind, text, was) in again.items():
         if u in second.got and (t := second.text(u))[0] == kind:
             both = set(map(mark, t[1]))
+            if kind == "file" and t[1] != text:
+                f["shut"].append((u, "the site makes the file again at every visit, so it cannot be compared"))
+                continue
             text = [x for x in text if mark(x) in both] or text
         seen = list(dict.fromkeys(map(mark, text)))
-        if not was or was["how"] != kind:
-            first += 1
+        if not was:
+            f["first"] += 1
             state["pages"][u] = {"how": kind, "known": seen, "seen": seen}
             continue
-        state["pages"][u] = {**was, "seen": seen}
-        new, gone = [x for x in text if mark(x) not in set(was["known"])], len(set(was["known"]) - set(seen))
-        if not new and not gone:
+        known, other = set(was["known"]), kind != was["how"]
+        if not other and known == set(seen):
+            state["pages"][u] = {"how": kind, "known": was["known"], "seen": was["known"]}
+            f["same"] += 1
             continue
+        new = [] if other or kind == "file" else [x for x in text if mark(x) not in known]
         law = any(s["k"] in "LU" for s in by[u])
-        ended, figures = [x for x in new if ENDED.search(x)], [x for x in new if FIGURE.search(x)]
-        best = list(dict.fromkeys([*ended, *figures, *new]))[:SHOWN] if kind != "file" else []
-        f["changed" if law or ended or figures or kind == "file" else "small"].append((u, {"new": len(new), "gone": gone, "ended": bool(ended), "show": best, "kind": kind}))
+        ended, figures = [x for x in new if ENDED.search(x)], [x for x in new if FIGURE.search(x) or SCRAP.search(x)]
+        state["pages"][u] = {"how": was["how"], "now": kind, "known": was["known"], "seen": seen, "change": {
+            "new": len(new), "gone": 0 if other else len(known - set(seen)), "ended": bool(ended), "kind": "other" if other else kind,
+            "small": not (law or ended or figures or other or kind == "file"), "show": [x[:SHORT + 40] for x in dict.fromkeys([*ended, *figures, *new])][:SHOWN]}}
+    # every change that nobody has accepted yet, also from the checks before
+    for u, x in state["pages"].items():
+        if "change" in x:
+            f["small" if x["change"]["small"] else "changed"].append((u, x["change"]))
     # a newer edition: the same address with a later year opens, and is mostly the same text
     tries = {n: (u, y) for u, l in by.items() if any(s["k"] != "L" for s in l) and u in state["pages"] and state["pages"][u]["how"] != "file" for y, n in newer(u, now) if n not in by}
     later = Pages()
@@ -279,29 +338,32 @@ def run(sources, before, accept, now, say=print, searches=SEARCHES, get=fetch):
             continue
         kind, text = later.text(n)
         mine = set(state["pages"][u]["seen"])
-        if kind and len(same := mine & set(map(mark, text))) >= 5 and len(same) >= .3 * len(mine):
+        theirs = set(map(mark, text)) if kind else set()
+        same = len(mine & theirs)
+        # nearly all the same: the site ignores the year in the address, and it is one page
+        if same >= 5 and same >= .3 * len(mine) and same < .97 * max(len(mine), len(theirs)):
             f["newer"].append((u, (y, n)))
             done.add(u)
     for J, search in searches.items():
         was = before.get("laws", {}).get(J)
         if was and accept:
-            was = {**was, "known": was["seen"]}
+            was = {"known": [*was["known"], *was["open"]], "open": {}}
         try:
-            found = search(get, now)
+            found = within(SEARCH, lambda: search(get, now))
         except Exception as e:  # a site that is down or has changed its answer: said in the report, never hidden
             f["nosearch"].append((J, f"{type(e).__name__}: {str(e)[:100]}"))
-            if was:
-                state["laws"][J] = was
-            continue
-        known = was["known"] if was else list(found)
-        f["laws"] += [(J, found[k]) for k in found if k not in known]
-        state["laws"][J] = {"known": known, "seen": list(dict.fromkeys([*known, *found]))}
-    f["first"], f["same"], f["all"] = first, len(by) - first - sum(len(f[k]) for k in ("changed", "small", "failed", "silent", "shut")), len(by)
+            found = {}
+        if not was and found:
+            was = {"known": list(found), "open": {}}
+        if was:
+            was = {"known": was["known"], "open": {**was["open"], **{k: list(v) for k, v in found.items() if k not in was["known"]}}}
+            state["laws"][J] = was
+            f["laws"] += [(J, tuple(x)) for x in was["open"].values()]
     return f, state
 
 
 def report(f, sources, now, fresh):
-    """(title, text, how many things need a person)"""
+    """(title, whole text, whether something is left for a person)"""
     by = collections.defaultdict(list)
     for s in sources:
         by[(s.get("url") or "").split("#")[0]].append(s)
@@ -312,9 +374,9 @@ def report(f, sources, now, fresh):
     todo = sum(len(f[k]) for k in ("changed", "failed", "newer", "laws"))
     out += [f"Every page behind a rule was read again on {day}. The app was not changed: this is only a list of what to look at.", ""]
     if fresh:
-        out += ["**This is the first check, so there is nothing to compare with yet.** The pages as they are today are the starting point. Changes appear from the next check.", ""]
+        out += ["**There is nothing to compare with: this is the first check, or what the last one kept was lost.** The pages as they are today are the starting point. Changes appear from the next check.", ""]
     n = lambda k: len(f[k])
-    out += ["| | Pages |", "| --- | --- |", f"| The same as before | {f['same']} |"] + [f"| {t} | {v} |" for t, v in (("Read for the first time", f["first"]), ("Changed, look at these", n("changed")), ("Small changes, probably nothing", n("small")), ("The page is gone", n("failed")), ("Did not answer", n("silent")), ("To open by hand", n("shut"))) if v] + [f"| **All** | **{f['all']}** |", ""]
+    out += ["| | Pages |", "| --- | --- |", f"| The same as before | {f['same']} |"] + [f"| {t} | {v} |" for t, v in (("Read for the first time", f["first"]), ("Changed, look at these", n("changed")), ("Small changes, probably nothing", n("small")), ("The page is gone", n("failed")), ("Did not answer", n("silent")), ("To open by hand", n("shut"))) if v] + ["", f"{f['all']} pages in all. A page that changed before and does not open today is counted twice.", ""]
 
     def part(title, text, rows):
         if rows:
@@ -322,25 +384,30 @@ def report(f, sources, now, fresh):
     line = lambda u, more="": f"- [ ] {name(u)}. [Open the page](<{u}>){more}"
 
     def change(u, d):
-        if d["kind"] == "file":
-            return [line(u, ". The file is a different one. A program cannot read its text.")]
+        if d["kind"] in ("file", "other"):
+            return [line(u, ". The file is a different one. A program cannot read its text." if d["kind"] == "file" else ". It is now a different kind of page, so it could not be compared.")]
         what = [w for w in (f"{d['new']} new sentence(s)" if d["new"] else "", f"{d['gone']} no longer there" if d["gone"] else "") if w]
         return [line(u, ". " + ", ".join(what) + "." + (" **It may say that a rule has ended.**" if d["ended"] else ""))] + [f"  - {quiet(x)}" for x in d["show"]]
     part("Changed since you last looked", "Laws and official pages, and any page with a new figure. The first new sentences are shown. Read the page and decide whether a rule in the app changes.", [x for u, d in sorted(order(f["changed"]), key=lambda x: not x[1]["ended"]) for x in change(u, d)])
-    part("The page is gone", "The link in the app does not open. It needs a new address or another source.", [line(u, f" ({d})") for u, d in order(f["failed"])])
+    part("The page is gone", "The link in the app does not open. It needs a new address or another source.", [line(u, f" ({quiet(d)})") for u, d in order(f["failed"])])
     part("There may be a newer edition", "The same page opens with a later year in its address, and most of its text is the same.", [f"- [ ] {name(u)}. [Used now](<{u}>), [{y}](<{n}>)" for u, (y, n) in order(f["newer"])])
-    part("New laws to look at", "Found by title in the official collections of the United Kingdom, Germany, Spain and Ireland. The title alone does not say whether a rule in the app changes.", [f"- [ ] {NAMES[J]}: {quiet(t)} [Open](<{u}>)" for J, (t, u) in f["laws"] if re.match(r"https://[\w./?=&%-]+$", u)])
+    part("New laws to look at", "Found by title in the official collections of the United Kingdom, Germany, Spain and Ireland. The title alone does not say whether a rule in the app changes.", [f"- [ ] {NAMES[J]}: {quiet(t)}" + (f" [Open](<{u}>)" if re.fullmatch(r"https://[\w./?=&%:,-]+", u) else "") for J, (t, u) in f["laws"]])
     part("To open by hand", "A program cannot read these pages. Open them in a browser when you can. If something has changed, write it here or send the text.", [line(u, f" ({d})") for u, d in order(f["shut"])])
     part("Did not answer", "The site was slow or closed. The next check tries again.", [f"- {name(u)}. [Open the page](<{u}>)" for u, _ in order(f["silent"])])
     part("Still to be confirmed in the app", "These rules are shown as “to be confirmed”. Look for the published text of the law.", [f"- {NAMES.get(s['J'], s['J'])}: {s['t']} ({s['ref']})" + (f". [Open the page](<{s['url']}>)" if s.get("url") else "") for s in sources if s["k"] == "D"])
     part("Small changes, probably nothing", "Articles and guides where no figure changed.", [f"- {name(u)}. [Open the page](<{u}>)" for u, _ in order(f["small"])])
     part("What this check does not see", "", ["- New laws in Italy, France, Luxembourg and Portugal: no official search that a program can use was found. A change on the pages already linked is seen.", *[f"- New laws in {NAMES[J]} this time: the official search did not work ({quiet(d)})." for J, d in f["nosearch"]], "- Whether a change matters for the app. A person has to read it."])
     out += ["---", "", "**When you have looked at everything, close this issue.** The next check then starts from the pages as they are today. While it stays open, the next check updates it and keeps what is still to be read."]
-    text = "\n".join(out)
-    if len(text) > ROOM:
-        end = "\n\n**The report is longer than an issue can hold.** The whole text is in the files of this run, under “Actions”.\n\n" + out[-1]
-        text = text[:ROOM - len(end)].rsplit("\n", 1)[0] + end
-    return f"Check of the sources, {day}: " + (f"{todo} thing(s) to look at" if todo else "nothing new"), text + "\n", todo
+    title = f"Check of the sources, {day}: " + (f"{todo} thing(s) to look at" if todo else "nothing new") + (f", {n('shut')} page(s) to open by hand" if f["shut"] else "")
+    return title, "\n".join(out) + "\n", bool(todo or f["shut"] or fresh)
+
+
+def fit(text):
+    """The report cut to the size of an issue, with its last lines kept."""
+    if len(text) <= ROOM:
+        return text
+    end = "\n\n**The report is longer than an issue can hold.** The whole text is in the run that wrote it, under “Actions”.\n\n" + text.rstrip("\n").rsplit("\n", 1)[1] + "\n"
+    return text[:ROOM - len(end)].rsplit("\n", 1)[0] + end
 
 
 def main(argv=None):
@@ -353,9 +420,9 @@ def main(argv=None):
     before = json.loads(a.state.read_text(encoding="utf-8")) if a.state and a.state.is_file() else {}
     now = datetime.datetime.now(datetime.timezone.utc)
     f, state = run(sources, before, a.accept, now, lambda x: print(x, flush=True))
-    title, text, todo = report(f, sources, now, not before)
+    title, text, left = report(f, sources, now, not before)
     a.out.mkdir(parents=True, exist_ok=True)
-    for n, t in (("report.md", text), ("title.txt", title), ("todo.txt", str(todo)), ("state.json", json.dumps(state))):
+    for n, t in (("full.md", text), ("report.md", fit(text)), ("title.txt", title), ("close.txt", "no" if left else "yes"), ("state.json", json.dumps(state))):
         (a.out / n).write_text(t, encoding="utf-8")
     print(f"\n{title}")
 
