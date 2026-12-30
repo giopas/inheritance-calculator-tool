@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [0.4.3] — 2026-12-30 — On your phone, also without internet
 
-You can install the app on a phone or a computer. It opens without internet, and tells you when a new version is out.
+You can install the app on a phone or a computer. It opens without internet, and tells you when a new version is out. It also starts, and stays, in your own language.
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -20,6 +20,7 @@ You can install the app on a phone or a computer. It opens without internet, and
 - **Nothing you enter is sent.** The check only asks the app's own address for its latest files.
 - **Easier to change language.** “Change language” now stands above the six languages, on the first page and on the results page.
 - **It starts in your language.** The first page uses the language of your browser. If the app does not have it, the time zone of your device suggests one: French in Luxembourg, for example. Otherwise it starts in English. Nothing is asked and nothing is sent.
+- **It stays in your language.** Choosing a country no longer changes the language of the page. If you pick another language, the app remembers it together with your saved families, never in private mode. The legal names stay in the language of the country, next to the plain words.
 
 ### Good to know
 

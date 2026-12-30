@@ -1,5 +1,5 @@
 // Language: the keys are the English sentences, i18n.json holds [Italian, French, German, Spanish, Portuguese]
-const LOC={it:'it-IT',en:'en-GB',fr:'fr-FR',de:'de-DE',es:'es-ES',pt:'pt-PT'},TR=['it','fr','de','es','pt'],SPEAKS={IT:'it',LU:'fr',FR:'fr',GB:'en',IE:'en',DE:'de',ES:'es',PT:'pt'};let lang='en';const miss=window.__miss=new Set();
+const LOC={it:'it-IT',en:'en-GB',fr:'fr-FR',de:'de-DE',es:'es-ES',pt:'pt-PT'},TR=['it','fr','de','es','pt'];let lang='en';const miss=window.__miss=new Set();
 const _=(k,...a)=>{let x=k;if(lang!=='en'){let d=I18N[k];if(!d&&!a.length){const[u,,b]=uncite(k);if(b.length&&I18N[u]){d=I18N[u];a=b}}if(!d&&!a.length){const m=k.match(/[A-H]\d+|\d+/);if(m&&I18N[k.replace(m[0],'{0}')]){d=I18N[k.replace(m[0],'{0}')];a=[m[0]]}}if(d)x=d[TR.indexOf(lang)]??k;else if(/[a-zà-ü]{2}/i.test(k))miss.add(k)}return x.replace(/\{(\d)\}/g,(m,i)=>a[i]??m)};
 const $=i=>document.getElementById(i),eur=v=>Math.round(v).toLocaleString(LOC[lang],{useGrouping:'always'})+'\u00a0'+(s.J==='GB'?'£':'€'),num=v=>+String(v).replace(/[^\d]/g,'')||0;
 const pct=v=>(v*100).toLocaleString(LOC[lang],{maximumFractionDigits:1})+'%';
@@ -34,7 +34,9 @@ const load=o=>{const n=clean(o);if(n)s=n};
 // profiles: localStorage only; priv=true writes nothing
 let cur=null,priv=false,country='',mem=null;
 const read=()=>{try{const l=JSON.parse(localStorage.getItem(PK));return Array.isArray(l)?l.filter(p=>p&&typeof p.id==='string'&&typeof p.name==='string'):[]}catch{return mem||[]}};
-const write=l=>{try{localStorage.setItem(PK,JSON.stringify(l));mem=null;return true}catch{mem=l;return false}};
+// a language chosen by hand is remembered only next to saved families: never in private mode, and it goes away with the last family
+const LK='inheritance-language';let picked=false;const keepLang=l=>{try{if(!l.length)localStorage.removeItem(LK);else if(picked)localStorage.setItem(LK,lang)}catch{}};
+const write=l=>{keepLang(l);try{localStorage.setItem(PK,JSON.stringify(l));mem=null;return true}catch{mem=l;return false}};
 let okSave=true;
 const save=()=>{if(priv||!cur)return;const l=read(),p=l.find(x=>x.id===cur);if(p){p.s=s;p.t=Date.now();okSave=write(l)}who()};
 const nameOf=()=>read().find(x=>x.id===cur)?.name||'';
@@ -359,7 +361,7 @@ function lex(){const gb=lawOf(s)==='GB'&&s.J!=='GB'&&s.part==='spouse';$('gbR').
 const lawful=()=>{const{H,S}=under(s);return Object.fromEntries(Object.entries(calc(S,H).sh).map(([i,v])=>[i,Math.round(v*1e4)/100]))};
 const all=()=>{form();out();srcs();lex()};
 // choosing a law also sets its language, so names and references match the legal texts
-const setJ=j=>{s.J=j;s.res='';try{history.replaceState(null,'',HASH[j])}catch{}setLang(SPEAKS[j])};
+const setJ=j=>{s.J=j;s.res='';try{history.replaceState(null,'',HASH[j])}catch{}setLang(lang)};
 for(const j of LAWS)$('j'+j).onclick=()=>setJ(j);
 $('go').onclick=e=>{e.preventDefault();$('rT').scrollIntoView({block:'start'})};
 $('f').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset;
@@ -404,9 +406,9 @@ $('gp').oninput=()=>{s.gp=Math.min(1e3,real($('gp').value));out();lex()};$('gd')
 $('resi').onchange=()=>{const v=$('resi').value;if(v==='ZZ')s.res=v;else{s.res='';s.J=v}law2()};$('sc').onchange=()=>{s.sc=$('sc').value;law2()};for(const j of ANY)$('n'+j).onchange=()=>{s.nat=ANY.filter(k=>$('n'+k).checked);law2()};
 $('lawB').onclick=()=>$('which').scrollIntoView({block:'start'});
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),warn=t=>$('warn').textContent=t&&_(t);
-const flag=(j,pick)=>{country=j;if(pick)setLang(SPEAKS[j]);for(const k of LAWS)$('p'+k).setAttribute('aria-pressed',j===k);if(j)warn('')};
-for(const j of LAWS)$('p'+j).onclick=()=>flag(j,1);
-const enter=()=>{document.body.classList.remove('starting');try{history.replaceState(null,'',HASH[s.J])}catch{}setLang(SPEAKS[s.J]);scrollTo(0,0)};
+const flag=j=>{country=j;for(const k of LAWS)$('p'+k).setAttribute('aria-pressed',j===k);if(j)warn('')};
+for(const j of LAWS)$('p'+j).onclick=()=>flag(j);
+const enter=()=>{document.body.classList.remove('starting');try{history.replaceState(null,'',HASH[s.J])}catch{}setLang(lang);scrollTo(0,0)};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const add=(name,st)=>{const l=read(),n={id:uid(),name,s:st,t:Date.now()};l.push(n);const ok=write(l);return{n,ok}};
 const free=n=>{const l=read().map(p=>p.name);let x=n,i=2;while(l.includes(x))x=n+' '+i++;return x};
@@ -444,10 +446,10 @@ const fixed=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_
 function setLang(l){lang=LOC[l]?l:'en';document.documentElement.lang=lang;for(const x of document.querySelectorAll('.help')){x.remove()}for(const b of document.querySelectorAll('.tip'))b.setAttribute('aria-expanded','false');for(const[f,k]of fixed)f(_(k));document.title=_('Inheritance calculator');
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
  if(document.body.classList.contains('starting')){plist();warn('')}else{all();who()}}
-document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{picked=true;setLang(b.dataset.lang);if(!priv)keepLang(read())});
 // the first language: one the browser asks for, if the app has it. Otherwise the clock setting of the device hints at the country (nothing is asked or sent). Otherwise English
 const NEAR={it:'Europe/Rome Europe/Vatican Europe/San_Marino',fr:'Europe/Luxembourg Europe/Paris Europe/Monaco Europe/Brussels',de:'Europe/Berlin Europe/Busingen Europe/Vienna Europe/Vaduz Europe/Zurich',es:'Europe/Madrid Africa/Ceuta Atlantic/Canary',pt:'Europe/Lisbon Atlantic/Madeira Atlantic/Azores America/Sao_Paulo'};
-const first=()=>{const l=(navigator.languages?.length?navigator.languages:[navigator.language||'']).map(x=>x.slice(0,2).toLowerCase()).find(x=>LOC[x]);if(l)return l;let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch{}return Object.keys(NEAR).find(k=>NEAR[k].split(' ').includes(z))||'en'};
+const first=()=>{try{const k=localStorage.getItem(LK);if(k&&LOC[k]){picked=true;return k}}catch{}const l=(navigator.languages?.length?navigator.languages:[navigator.language||'']).map(x=>x.slice(0,2).toLowerCase()).find(x=>LOC[x]);if(l)return l;let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch{}return Object.keys(NEAR).find(k=>NEAR[k].split(' ').includes(z))||'en'};
 const boot=d=>{setLang(d?.lang||first());try{const o=localStorage.getItem(OLD_PK);if(o&&!localStorage.getItem(PK))localStorage.setItem(PK,o);localStorage.removeItem(OLD_PK);localStorage.removeItem('eredita-lingua')}catch{}try{const old=localStorage.getItem(KEY);if(old){const c=clean(JSON.parse(old));if(!c||add(free(_('My data')),c).ok)localStorage.removeItem(KEY)}}catch{}
  if(d?.s&&d.in&&(d.priv||read().some(p=>p.id===d.cur))){load(d.s);priv=!!d.priv;cur=priv?null:d.cur;enter();if(d.lang)setLang(d.lang);return}
  country=d?.country||byHash()||'';show();if(d?.nm)$('pname').value=d.nm};

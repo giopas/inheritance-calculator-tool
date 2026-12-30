@@ -47,7 +47,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 3. **Same input, same output.** No dates or network in the engine.
 4. **Nothing leaves the page.** No requests, analytics or remote fonts. Private mode writes nothing about the family. The one exception to "no requests" is `sw.js`, at the web address only: it reads the app's own files from the app's own address, checks each against the fingerprint written by the build, and keeps them. A new version is used only after the person presses the button.
 5. **Loaded data is not trusted.** Every profile goes through `clean()`.
-6. **All six languages in the same commit.** Code, comments and source sentences are in English; the other five languages live in `src/i18n.json`. Choosing a law sets its language: Italian for Italy, French for Luxembourg and France, German for Germany, Spanish for Spain, Portuguese for Portugal, English for England and Wales and for Ireland. Names of legal institutions and citations follow the official texts of that country.
+6. **All six languages in the same commit.** Code, comments and source sentences are in English; the other five languages live in `src/i18n.json`. The page starts in the language of the browser, else in the one the time zone suggests, else in English. Choosing a country never changes the language. Names of legal institutions and citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.
 8. The version lives in `package.json`, and nowhere else. `config.checked` is the date the sources were last read.
 

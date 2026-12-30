@@ -12,7 +12,7 @@ Choose the country where the deceased had their habitual residence, that is wher
 - The country of the heirs, the nationality and the place of the assets do not count either.
 - In Spain, choose the region too.
 
-There are exceptions: see [[Which law applies|Which-law-applies]]. The page then switches to the language of that law. You can change the language at the top.
+There are exceptions: see [[Which law applies|Which-law-applies]]. The page keeps your language. You can change it at the top.
 
 ## 2. Save your family, or not
 

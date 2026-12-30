@@ -95,6 +95,7 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | The app starts in the person's own language and keeps it when a country is chosen. Replaces "choosing a law sets its language". Decided by giopas. |
 | 30 Dec 2026 | The phone app looks for a new version at its own address and changes only when the person presses the button. The release keeps a single .html file, which never looks. The first by giopas, the second proposed by Claude, giopas to confirm. |
 | 30 Dec 2026 | Order of the next versions: v0.4.2 currencies, v0.4.3 the phone app, which can check for a new version, v0.4.4 tax in a second country, v0.5.0 the check of the sources, then the last sources, v0.6.0 the draft will. Decided by giopas. |
 | 30 Dec 2026 | "Which law applies?" feeds the result: shares by the law chosen in the will, taxes by the country of habitual residence. Another country can be entered; then no shares are shown. Decided by giopas. |

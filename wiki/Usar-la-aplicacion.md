@@ -14,7 +14,7 @@ Elige el país de residencia habitual de la persona fallecida, es decir, donde v
 - Tampoco cuentan el país de los herederos, la nacionalidad ni el lugar de los bienes.
 - En España, elige también la comunidad.
 
-Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La página pasa al idioma de esa ley. Puedes cambiar de idioma arriba.
+Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La página sigue en tu idioma. Puedes cambiarlo arriba.
 
 ## 2. Guarda la familia, o no
 

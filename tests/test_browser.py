@@ -76,17 +76,19 @@ class Page(unittest.TestCase):
             self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
 
-    def test_each_law_speaks_its_own_language(self):
-        words = {"IT": ("it", "tolti i debiti"), "LU": ("fr", "réserve"), "FR": ("fr", "réserve"), "GB": ("en", "Estate after debts"), "IE": ("en", "legal right share"), "DE": ("de", "Pflichtteil"), "ES": ("es", "legítima"), "PT": ("pt", "legítima")}
-        pg = self.open("en"); self.new(pg, law="IT")
-        for law, (lang, word) in words.items():
-            pg.click(f"#j{law}")
-            self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
-            self.assertIn(word.lower(), pg.inner_text("#key").lower())
-        pg.click("header [data-lang=it]"); pg.click("#p-kids")
-        self.assertEqual(pg.evaluate("document.documentElement.lang"), "it")
-        pg.click("#back"); pg.click("#plist [data-a=open]")
-        self.assertEqual(pg.evaluate("document.documentElement.lang"), "pt")
+    def test_the_language_stays_when_the_country_changes(self):
+        legal = {"IT": "legittima", "LU": "réserve", "FR": "réserve", "DE": "Pflichtteil", "ES": "legítima", "PT": "legítima"}
+        pg = self.open("en"); self.new(pg, law="IT"); pg.click("#p-kids"); lang = lambda: pg.evaluate("document.documentElement.lang")
+        for law in LAWS:
+            pg.click(f"#j{law}"); self.assertEqual(lang(), "en"); self.assertIn("Estate after debts", pg.inner_text("#key"))
+            # the legal name in the language of the country stays next to the plain words
+            if law in legal: self.assertIn(legal[law].lower(), pg.inner_text("#key").lower(), law)
+        pg.click("header [data-lang=it]"); pg.click("#jFR"); self.assertEqual(lang(), "it")
+        pg.click("#back"); pg.click("#pDE"); self.assertEqual(lang(), "it"); pg.click("#plist [data-a=open]"); self.assertEqual(lang(), "it")
+        # a language chosen by hand is remembered with the saved families, and forgotten with the last one
+        pg.reload(); self.assertEqual(lang(), "it"); pg.click("#plist [data-a=del]"); pg.click("#plist [data-a=del]"); pg.reload(); self.assertEqual(lang(), "en")
+        self.assertIsNone(pg.evaluate("localStorage.getItem('inheritance-language')"))
+        pg.click("#start [data-lang=de]"); pg.click("#pIT"); pg.click("#ppriv"); pg.click("header [data-lang=fr]"); self.assertEqual(lang(), "fr"); self.assertIsNone(pg.evaluate("localStorage.getItem('inheritance-language')"))
 
     def test_profiles_saved_under_the_old_name_survive(self):
         pg = self.open()

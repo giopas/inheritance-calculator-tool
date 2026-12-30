@@ -14,7 +14,7 @@ Scegli il Paese di residenza abituale del defunto, cioè dove viveva di norma. S
 - Non contano nemmeno il Paese degli eredi, la nazionalità o il luogo dei beni.
 - In Spagna scegli anche la regione.
 
-Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in inglese). La pagina passa alla lingua di quella legge. Puoi cambiare lingua in alto.
+Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in inglese). La pagina resta nella tua lingua. Puoi cambiarla in alto.
 
 ## 2. Salva la famiglia, oppure no
 

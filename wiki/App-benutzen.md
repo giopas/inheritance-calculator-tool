@@ -14,7 +14,7 @@ Wählen Sie das Land, in dem die verstorbene Person ihren gewöhnlichen Aufentha
 - Auch das Land der Erben, die Staatsangehörigkeit und der Ort des Vermögens zählen nicht.
 - Für Spanien wählen Sie auch die Region.
 
-Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch). Die Seite wechselt zur Sprache dieses Rechts. Oben können Sie die Sprache ändern.
+Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch). Die Seite bleibt in Ihrer Sprache. Oben können Sie sie ändern.
 
 ## 2. Die Familie speichern oder nicht
 

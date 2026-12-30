@@ -14,7 +14,7 @@ Choisissez le pays de résidence habituelle du défunt, c'est-à-dire celui où 
 - Le pays des héritiers, la nationalité et le lieu des biens ne comptent pas non plus.
 - Pour l'Espagne, choisissez aussi la région.
 
-Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en anglais). La page passe à la langue de cette loi. Vous pouvez changer de langue en haut.
+Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en anglais). La page reste dans votre langue. Vous pouvez en changer en haut.
 
 ## 2. Enregistrez la famille, ou non
 

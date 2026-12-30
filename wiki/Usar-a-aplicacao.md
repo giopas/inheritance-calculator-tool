@@ -14,7 +14,7 @@ Escolha o país de residência habitual do falecido, ou seja, onde vivia normalm
 - Também não contam o país dos herdeiros, a nacionalidade nem o lugar dos bens.
 - Em Espanha, escolha também a região.
 
-Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A página passa para a língua dessa lei. Pode mudar de língua em cima.
+Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A página fica na sua língua. Pode mudá-la em cima.
 
 ## 2. Guarde a família, ou não
 
