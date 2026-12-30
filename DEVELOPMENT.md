@@ -35,7 +35,7 @@ rule behind it. A wrong figure is worse than a missing feature.
 |---|---|
 | `src/engine.js` | The rules. Pure functions, no access to the page. |
 | `src/ui.js`, `src/page.html` | The page. |
-| `src/i18n.json` | Italian sentence, then English and French. |
+| `src/i18n.json` | English sentence, then Italian and French. |
 | `sources.json` | Each rule's source and its state. |
 | `build.mjs` | Joins everything into `dist/index.html`. |
 | `tests/` | Rules, golden cases, translations, browser. |
@@ -51,7 +51,11 @@ rule behind it. A wrong figure is worse than a missing feature.
 4. **Nothing leaves the page.** No requests, analytics or remote fonts.
    Private mode writes nothing.
 5. **Loaded data is not trusted.** Every profile goes through `clean()`.
-6. **All three languages in the same commit.**
+6. **All three languages in the same commit.** Code, comments and source
+   sentences are in English; Italian and French live in `src/i18n.json`.
+   Choosing a law sets its language: Italian for Italy, French for Luxembourg
+   and France, English for England and Wales. Names of legal institutions and
+   citations follow the official texts of that country.
 7. **No dependencies** in the app. Playwright is for tests only.
 8. The version lives in `package.json`, and nowhere else. `config.checked`
    is the date the sources were last read.

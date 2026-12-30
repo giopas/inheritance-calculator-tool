@@ -6,9 +6,8 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 
 ## Where we are
 
-- v0.5.0 (30 December 2026) is ready on `feat/v0.5.0`: French law, the law
-  of England and Wales, a GitHub Pages workflow. v0.4.0 is on `main` with its
-  tag. Neither had been seen on GitHub when this was written.
+- v0.5.0 (30 December 2026) is on `main`, not tagged: French law, the law
+  of England and Wales, a GitHub Pages workflow. Nothing is on GitHub yet.
 - The workflows have not run on GitHub yet.
 
 ## What is left
@@ -16,7 +15,7 @@ session reads this first, then `DEVELOPMENT.md`. Finished items are deleted;
 For v0.5.0, giopas:
 
 1. Create the public repository, set Settings > Pages > Source to
-   "GitHub Actions", and push (commands given in chat).
+   "GitHub Actions", and push (see "Git and releases" in `DEVELOPMENT.md`).
 2. Run `python3 tools/check_links.py`.
 
 For 0.6.0, sources marked "to be confirmed":
@@ -47,6 +46,7 @@ Checks waiting for giopas:
 | 29 Dec 2026 | The country is chosen first. Profiles stay local; private mode saves nothing. |
 | 29 Dec 2026 | Usable by chosen people without publishing it. |
 | 29 Dec 2026 | English and French added; sources and error reports in the app. |
+| 30 Dec 2026 | All code and comments in English. Choosing a law sets its language: Italy Italian, Luxembourg and France French, England English. |
 | 30 Dec 2026 | The repository is called `inheritance-calculator-tool` (before: `chi-eredita`). |
 | 30 Dec 2026 | French law and the law of England and Wales added; the repository and the app are public. |
 | 29 Dec 2026 | Same way of working as the other projects: tests, roadmap, work plan, releases from the changelog. |
@@ -57,3 +57,5 @@ Readings taken by Claude, giopas to confirm:
   left out and the app says so.
 - English amounts are in pounds, with no currency conversion.
 - MIT licence, author giopas.
+- The language buttons stay, so a person can read a law in another language.
+  The choice lasts until another law is chosen.

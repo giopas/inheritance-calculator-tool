@@ -24,12 +24,17 @@ not see its own case, and nobody could open the app without being sent it.
 - The comparison shows the same family under four laws.
 - "Which law applies" covers four countries and more than one nationality,
   and explains that the United Kingdom does not apply the EU regulation.
+- Each law opens in its own language: Italian for Italy, French for
+  Luxembourg and France, English for England and Wales. The language buttons
+  still change it.
 - A public web address, updated on every release.
 - A link to open an issue from the error report.
 - `tools/check_links.py` opens every source address.
 
 ### Changed
 
+- The source sentences in the code are in English; Italian and French are
+  translations. Profiles saved before are kept.
 - The golden cases run under four laws, with four new families. No Italian or
   Luxembourg result changed.
 - The EU succession regulation is now read from the legal text.

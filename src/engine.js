@@ -1,18 +1,18 @@
-// Calculation engine: pure functions, no access to the page. Texts are the Italian keys of i18n.json.
+// Calculation engine: pure functions, no access to the page. Texts are the English keys of i18n.json.
 // Laws: IT Italy, LU Luxembourg, FR France, GB England and Wales (amounts in pounds)
 const L='ABCDEFGH',CIVIL=J=>J==='LU'||J==='FR',LEGACY=322000;
 function people(s,J){
  const P=[],add=(id,kind,label,sh,st)=>P.push({id,kind,label,sh,st:st||id});
- if(s.part==='spouse')add('C','spouse',J==='IT'?'Coniuge o unito civilmente':J==='GB'?'Coniuge o partner civile':'Coniuge','Coniuge');
- else if(s.part==='p3'||s.part==='coh')add('P',s.part,s.part==='p3'?({IT:'Convivente',LU:'Partner registrato',FR:'Partner di Pacs',GB:'Convivente'})[J]:'Convivente','Partner');
- for(let i=1;i<=s.kids;i++)add('F'+i,'child','Figlio '+i,'F '+i);
- s.dk.forEach((n,i)=>{for(let j=1;j<=n;j++)add('N'+i+'.'+j,'gchild','Nipote '+L[i]+j+' (figlio di figlio premorto)','N '+L[i]+j,'DK'+i)});
- for(let i=1;i<=s.par;i++)add('G'+i,'parent','Genitore '+i,'Gen. '+i);
- for(let i=1;i<=s.gra;i++)add('A'+i,'grand','Nonno o nonna '+i,'Non. '+i);
- for(let i=1;i<=s.sib;i++)add('S'+i,'sib','Fratello o sorella '+i,'Fr. '+i);
- for(let i=1;i<=s.half;i++)add('U'+i,'half','Fratello unilaterale '+i,'Un. '+i);
- s.ds.forEach((n,i)=>{for(let j=1;j<=n;j++)add('Z'+i+'.'+j,'nephew','Nipote '+L[7-i]+j+' (figlio di fratello premorto)','N '+L[7-i]+j,'DS'+i)});
- if(s.rel)add('R','rel','Altri parenti più prossimi','Parenti');
+ if(s.part==='spouse')add('C','spouse',J==='IT'?'Spouse or civil union partner':J==='GB'?'Spouse or civil partner':'Spouse','Spouse');
+ else if(s.part==='p3'||s.part==='coh')add('P',s.part,s.part==='p3'?({IT:'Unmarried partner',LU:'Registered partner',FR:'Pacs partner',GB:'Unmarried partner'})[J]:'Unmarried partner','Partner');
+ for(let i=1;i<=s.kids;i++)add('F'+i,'child','Child '+i,'Ch. '+i);
+ s.dk.forEach((n,i)=>{for(let j=1;j<=n;j++)add('N'+i+'.'+j,'gchild','Grandchild '+L[i]+j+' (child of a deceased child)','Gc. '+L[i]+j,'DK'+i)});
+ for(let i=1;i<=s.par;i++)add('G'+i,'parent','Parent '+i,'Par. '+i);
+ for(let i=1;i<=s.gra;i++)add('A'+i,'grand','Grandparent '+i,'Gp. '+i);
+ for(let i=1;i<=s.sib;i++)add('S'+i,'sib','Sibling '+i,'Sib. '+i);
+ for(let i=1;i<=s.half;i++)add('U'+i,'half','Half-sibling '+i,'Half '+i);
+ s.ds.forEach((n,i)=>{for(let j=1;j<=n;j++)add('Z'+i+'.'+j,'nephew','Niece or nephew '+L[7-i]+j+' (child of a deceased sibling)','Nn. '+L[7-i]+j,'DS'+i)});
+ if(s.rel)add('R','rel','Next closest relatives','Relatives');
  return P}
 const spread=(sh,list,tot,w)=>{const st={};list.forEach(p=>(st[p.st]=st[p.st]||[]).push(p));const W=Object.values(st).reduce((a,g)=>a+(w?w(g[0]):1),0);Object.values(st).forEach(g=>g.forEach(p=>sh[p.id]=(sh[p.id]||0)+tot*(w?w(g[0]):1)/W/g.length))};
 const stirps=l=>new Set(l.map(p=>p.st)).size;
@@ -22,74 +22,74 @@ function legal(P,J,opt,net,mix){
  const uw=p=>p.kind==='half'?.5:1;
  if(J==='IT'){
   const asc=g.pa.length?g.pa:g.gr;
-  if(n){if(g.sp.length){const c=n===1?1/2:1/3;sh.C=c;spread(sh,g.ch,1-c);w.push(n===1?'Coniuge e un figlio dividono a metà (art. 581 c.c.).':'Al coniuge va 1/3, ai figli in parti uguali i 2/3 (art. 581 c.c.).')}else{spread(sh,g.ch,1);w.push('Senza coniuge, tutto ai figli in parti uguali (art. 566 c.c.).')}w.push('I figli escludono genitori e fratelli.')}
+  if(n){if(g.sp.length){const c=n===1?1/2:1/3;sh.C=c;spread(sh,g.ch,1-c);w.push(n===1?'Spouse and one child take half each (art. 581 Civil Code).':'The spouse takes 1/3, the children share 2/3 equally (art. 581 Civil Code).')}else{spread(sh,g.ch,1);w.push('With no spouse, everything goes to the children equally (art. 566 Civil Code).')}w.push('Children exclude parents and siblings.')}
   else if(g.sp.length){
-   if(!asc.length&&!g.si.length){sh.C=1;w.push('Senza figli, ascendenti né fratelli, tutto al coniuge (art. 583 c.c.).')}
-   else{sh.C=2/3;const a=asc.length?(g.si.length?1/4:1/3):0;if(a)spread(sh,asc,a);if(1/3-a>1e-9)spread(sh,g.si,1/3-a,uw);w.push('Al coniuge vanno 2/3; il resto ad ascendenti e fratelli, con almeno 1/4 agli ascendenti (art. 582 c.c.).')}}
+   if(!asc.length&&!g.si.length){sh.C=1;w.push('With no children, ascendants or siblings, everything goes to the spouse (art. 583 Civil Code).')}
+   else{sh.C=2/3;const a=asc.length?(g.si.length?1/4:1/3):0;if(a)spread(sh,asc,a);if(1/3-a>1e-9)spread(sh,g.si,1/3-a,uw);w.push('The spouse takes 2/3; the rest goes to ascendants and siblings, with at least 1/4 to ascendants (art. 582 Civil Code).')}}
   else if(asc.length&&g.si.length){let ws=0;const seen=new Set();g.si.forEach(p=>{if(!seen.has(p.st)){seen.add(p.st);ws+=uw(p)}});
-   const a=g.pa.length?Math.max(1/2,g.pa.length/(g.pa.length+ws)):1/2;spread(sh,asc,a);spread(sh,g.si,1-a,uw);w.push('Genitori e fratelli concorrono per teste, ma ai genitori spetta almeno la metà (art. 571 c.c.).')}
-  else if(asc.length){spread(sh,asc,1);w.push('Tutto agli ascendenti (artt. 568 e 569 c.c.).')}
-  else if(g.si.length){spread(sh,g.si,1,uw);w.push('Tutto ai fratelli (art. 570 c.c.).')}
-  else if(g.re.length){sh.R=1;w.push('Eredita il parente più prossimo, fino al sesto grado (art. 572 c.c.).')}
-  else w.push('Nessun successibile: l\'eredità va allo Stato (art. 586 c.c.).');
-  if(P.some(p=>p.kind==='half')&&!n&&g.si.some(p=>sh[p.id]))w.push('I fratelli con un solo genitore in comune ricevono la metà degli altri (artt. 570 e 571 c.c.).')
+   const a=g.pa.length?Math.max(1/2,g.pa.length/(g.pa.length+ws)):1/2;spread(sh,asc,a);spread(sh,g.si,1-a,uw);w.push('Parents and siblings share per head, but parents take at least half (art. 571 Civil Code).')}
+  else if(asc.length){spread(sh,asc,1);w.push('Everything goes to the ascendants (arts. 568 and 569 Civil Code).')}
+  else if(g.si.length){spread(sh,g.si,1,uw);w.push('Everything goes to the siblings (art. 570 Civil Code).')}
+  else if(g.re.length){sh.R=1;w.push('The closest relative inherits, up to the sixth degree (art. 572 Civil Code).')}
+  else w.push('No eligible heir: the estate goes to the State (art. 586 Civil Code).');
+  if(P.some(p=>p.kind==='half')&&!n&&g.si.some(p=>sh[p.id]))w.push('Half-siblings receive half of what full siblings do (arts. 570 and 571 Civil Code).')
  }else if(J==='FR'){
-  if(n){if(g.sp.length&&(mix||opt==='part')){sh.C=1/4;spread(sh,g.ch,3/4);w.push(mix?'Ci sono figli di un\'altra unione: al coniuge va 1/4 in proprietà, senza scelta (art. 757).':'Il coniuge ha scelto 1/4 in proprietà; ai figli vanno i 3/4 (art. 757).')}
-   else{spread(sh,g.ch,1);if(g.sp.length)w.push('Il coniuge ha l\'usufrutto di tutta l\'eredità; la nuda proprietà va ai figli (art. 757). In alternativa può scegliere 1/4 in proprietà.')}
-   w.push('I figli ereditano in parti uguali ed escludono genitori e fratelli.')}
-  else if(g.sp.length){const a=g.pa.length/4;sh.C=1-a;if(a)spread(sh,g.pa,a);w.push(a?'Senza figli, 1/4 a ciascun genitore vivente e il resto al coniuge (art. 757-1).':'Senza figli né genitori, tutto al coniuge, che precede i fratelli (art. 757-2).')}
-  else if(g.pa.length&&g.si.length){const a=g.pa.length/4;spread(sh,g.pa,a);spread(sh,g.si,1-a);w.push('1/4 a ciascun genitore vivente, il resto ai fratelli.')}
-  else if(g.pa.length){spread(sh,g.pa,1);w.push('Tutto ai genitori.')}
-  else if(g.si.length){spread(sh,g.si,1);w.push('Tutto ai fratelli e ai loro discendenti.')}
-  else if(g.gr.length){spread(sh,g.gr,1);w.push('Tutto agli altri ascendenti.')}
-  else if(g.re.length){sh.R=1;w.push('Ereditano i collaterali più prossimi, metà alla linea paterna e metà alla materna.')}
-  else w.push('Nessun erede: la successione va allo Stato.');
-  if(!n&&!g.sp.length&&P.some(p=>p.kind==='half'))w.push('I fratelli con un solo genitore in comune hanno gli stessi diritti degli altri.')
+  if(n){if(g.sp.length&&(mix||opt==='part')){sh.C=1/4;spread(sh,g.ch,3/4);w.push(mix?'There are children from another relationship: the spouse gets 1/4 outright, with no choice (art. 757).':'The spouse chose 1/4 outright; the children get 3/4 (art. 757).')}
+   else{spread(sh,g.ch,1);if(g.sp.length)w.push('The spouse has a life interest in the whole estate; the children get the bare ownership (art. 757). The spouse can choose 1/4 outright instead.')}
+   w.push('Children inherit equally and exclude parents and siblings.')}
+  else if(g.sp.length){const a=g.pa.length/4;sh.C=1-a;if(a)spread(sh,g.pa,a);w.push(a?'With no children, 1/4 to each living parent and the rest to the spouse (art. 757-1).':'With no children or parents, everything goes to the spouse, who comes before the siblings (art. 757-2).')}
+  else if(g.pa.length&&g.si.length){const a=g.pa.length/4;spread(sh,g.pa,a);spread(sh,g.si,1-a);w.push('1/4 to each living parent, the rest to the siblings.')}
+  else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything goes to the parents.')}
+  else if(g.si.length){spread(sh,g.si,1);w.push('Everything to the siblings and their descendants.')}
+  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything to the other ascendants.')}
+  else if(g.re.length){sh.R=1;w.push('The nearest relatives inherit, half to the father\'s side and half to the mother\'s.')}
+  else w.push('No heir: the estate goes to the State.');
+  if(!n&&!g.sp.length&&P.some(p=>p.kind==='half'))w.push('Half-siblings have the same rights as the others.')
  }else if(J==='GB'){
   const full=g.si.filter(p=>p.kind!=='half'),half=g.si.filter(p=>p.kind==='half');
-  if(n&&g.sp.length){const c=net>LEGACY?(LEGACY+(net-LEGACY)/2)/net:1;sh.C=c;if(c<1)spread(sh,g.ch,1-c);w.push(c<1?'Al coniuge vanno gli effetti personali, le prime 322.000 £ e metà del resto; ai figli l\'altra metà (AEA 1925, s. 46).':'Fino a 322.000 £ va tutto al coniuge, anche se ci sono figli (AEA 1925, s. 46).')}
-  else if(g.sp.length){sh.C=1;w.push('Senza figli, tutto al coniuge: genitori e fratelli sono esclusi (AEA 1925, s. 46).')}
-  else if(n){spread(sh,g.ch,1);w.push('Tutto ai figli in parti uguali (AEA 1925, s. 46).')}
-  else if(g.pa.length){spread(sh,g.pa,1);w.push('Tutto ai genitori, che escludono i fratelli (AEA 1925, s. 46).')}
-  else if(full.length){spread(sh,full,1);w.push('Tutto ai fratelli con entrambi i genitori in comune, o ai loro figli (AEA 1925, s. 46).');if(half.length)w.push('I fratelli con un solo genitore in comune ereditano solo se mancano gli altri.')}
-  else if(half.length){spread(sh,half,1);w.push('Tutto ai fratelli con un solo genitore in comune (AEA 1925, s. 46).')}
-  else if(g.gr.length){spread(sh,g.gr,1);w.push('Tutto ai nonni (AEA 1925, s. 46).')}
-  else if(g.re.length){sh.R=1;w.push('Ereditano gli zii o i loro discendenti. Parenti più lontani non ereditano (AEA 1925, s. 46).')}
-  else w.push('Nessun erede: tutto va alla Corona (AEA 1925, s. 46).')
+  if(n&&g.sp.length){const c=net>LEGACY?(LEGACY+(net-LEGACY)/2)/net:1;sh.C=c;if(c<1)spread(sh,g.ch,1-c);w.push(c<1?'The spouse gets the personal belongings, the first £322,000 and half of the rest; the children get the other half (AEA 1925, s. 46).':'Up to £322,000 everything goes to the spouse, even if there are children (AEA 1925, s. 46).')}
+  else if(g.sp.length){sh.C=1;w.push('With no children, everything goes to the spouse: parents and siblings are excluded (AEA 1925, s. 46).')}
+  else if(n){spread(sh,g.ch,1);w.push('Everything to the children in equal shares (AEA 1925, s. 46).')}
+  else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything to the parents, who exclude the siblings (AEA 1925, s. 46).')}
+  else if(full.length){spread(sh,full,1);w.push('Everything to full siblings, or to their children (AEA 1925, s. 46).');if(half.length)w.push('Half-siblings inherit only if there are no full siblings.')}
+  else if(half.length){spread(sh,half,1);w.push('Everything to the half-siblings (AEA 1925, s. 46).')}
+  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything to the grandparents (AEA 1925, s. 46).')}
+  else if(g.re.length){sh.R=1;w.push('Uncles and aunts or their descendants inherit. More distant relatives do not (AEA 1925, s. 46).')}
+  else w.push('No heirs: everything goes to the Crown (AEA 1925, s. 46).')
  }else{
   const half=(l,t)=>{const f=l.filter(p=>p.kind!=='half'),h=l.filter(p=>p.kind==='half');if(!f.length||!h.length)return spread(sh,l,t);spread(sh,l,t/2);spread(sh,f,t/2)};
-  if(n){if(g.sp.length&&opt==='part'){const c=Math.max(1/4,1/(n+1));sh.C=c;spread(sh,g.ch,1-c);w.push('Il coniuge ha scelto la quota di figlio, mai sotto 1/4 (part d\'enfant, art. 767-1).')}
-   else{spread(sh,g.ch,1);if(g.sp.length)w.push('Il coniuge ha l\'usufrutto della casa comune e dei mobili; la proprietà va ai figli (art. 767-1). È la scelta presunta se non opta entro 3 mesi e 40 giorni.')}
-   w.push('I figli ereditano in parti uguali ed escludono genitori e fratelli.')}
-  else if(g.sp.length){sh.C=1;w.push('Senza figli, il coniuge eredita tutto e precede genitori e fratelli.')}
-  else if(g.pa.length&&g.si.length){const a=g.pa.length/4;spread(sh,g.pa,a);half(g.si,1-a);w.push('1/4 a ciascun genitore vivente, il resto ai fratelli.')}
-  else if(g.pa.length){spread(sh,g.pa,1);w.push('Tutto ai genitori.')}
-  else if(g.si.length){half(g.si,1);w.push('Tutto ai fratelli e ai loro discendenti.')}
-  else if(g.gr.length){spread(sh,g.gr,1);w.push('Tutto agli altri ascendenti.')}
-  else if(g.re.length){sh.R=1;w.push('Ereditano i collaterali, metà alla linea paterna e metà alla materna.')}
-  else w.push('Nessun erede: la successione va allo Stato.');
+  if(n){if(g.sp.length&&opt==='part'){const c=Math.max(1/4,1/(n+1));sh.C=c;spread(sh,g.ch,1-c);w.push('The spouse has chosen a child\'s share, never below 1/4 (part d\'enfant, art. 767-1).')}
+   else{spread(sh,g.ch,1);if(g.sp.length)w.push('The spouse has the usufruct of the shared home and its furniture; ownership goes to the children (art. 767-1). This is presumed if no choice is made within 3 months and 40 days.')}
+   w.push('Children inherit equally and exclude parents and siblings.')}
+  else if(g.sp.length){sh.C=1;w.push('With no children, the spouse inherits everything, ahead of parents and siblings.')}
+  else if(g.pa.length&&g.si.length){const a=g.pa.length/4;spread(sh,g.pa,a);half(g.si,1-a);w.push('1/4 to each living parent, the rest to the siblings.')}
+  else if(g.pa.length){spread(sh,g.pa,1);w.push('Everything goes to the parents.')}
+  else if(g.si.length){half(g.si,1);w.push('Everything to the siblings and their descendants.')}
+  else if(g.gr.length){spread(sh,g.gr,1);w.push('Everything to the other ascendants.')}
+  else if(g.re.length){sh.R=1;w.push('Collateral relatives inherit, half on the father\'s side and half on the mother\'s.')}
+  else w.push('No heir: the estate goes to the State.');
  }
- if([...g.ch,...g.si].some(p=>/gchild|nephew/.test(p.kind)&&sh[p.id]))w.push('I discendenti di un premorto ne prendono il posto e dividono la sua quota (rappresentazione).');
- if(P.some(p=>p.id==='P'))w.push({IT:'Il convivente non è erede per legge: riceve solo per testamento. Se la casa era del defunto può restarvi per un periodo limitato (L. 76/2016).',GB:'Il convivente non è erede per legge: riceve solo per testamento, o se un giudice glielo riconosce.'}[J]||'Il partner, anche registrato, non è erede per legge: riceve solo per testamento.');
+ if([...g.ch,...g.si].some(p=>/gchild|nephew/.test(p.kind)&&sh[p.id]))w.push('Descendants of someone who died earlier take their place and split their share (representation).');
+ if(P.some(p=>p.id==='P'))w.push({IT:'An unmarried partner is not an heir by law and receives only under a will. If the home belonged to the deceased, they may stay for a limited time (Law 76/2016).',GB:'An unmarried partner does not inherit by law: only under a will, or if a court grants it.'}[J]||'A partner, even registered, is not an heir by law and receives only under a will.');
  return{sh,why:w}}
 function reserve(P,J){
  const g=groups(P),r={},n=stirps(g.ch),sp=g.sp.length;let w;
  if(J==='IT'){const asc=g.pa.length?g.pa:g.gr;
-  if(n&&sp){r.C=n===1?1/3:1/4;spread(r,g.ch,n===1?1/3:1/2);w=n===1?'Legittima: 1/3 al coniuge, 1/3 al figlio, 1/3 disponibile (art. 542 c.c.).':'Legittima: 1/4 al coniuge, 1/2 ai figli insieme, 1/4 disponibile (art. 542 c.c.).'}
-  else if(n){spread(r,g.ch,n===1?1/2:2/3);w=n===1?'Legittima del figlio unico: 1/2 (art. 537 c.c.).':'Legittima dei figli: 2/3 insieme, 1/3 disponibile (art. 537 c.c.).'}
-  else if(sp){r.C=1/2;if(asc.length)spread(r,asc,1/4);w=asc.length?'Legittima: 1/2 al coniuge, 1/4 agli ascendenti, 1/4 disponibile (art. 544 c.c.).':'Legittima del coniuge: 1/2 (art. 540 c.c.).'}
-  else if(asc.length){spread(r,asc,1/3);w='Legittima degli ascendenti: 1/3 (art. 538 c.c.).'}
-  else w='Nessun legittimario: si può disporre di tutto. I fratelli non hanno legittima.';
- }else if(J==='GB')w='In Inghilterra e Galles non esiste una quota riservata: si può disporre di tutto.';
- else{if(n){const t=n===1?1/2:n===2?2/3:3/4;spread(r,g.ch,t);w='Réserve héréditaire dei figli: '+(n===1?'1/2':n===2?'2/3':'3/4')+' (art. 913). Il coniuge non è riservatario.'}
-  else if(J==='FR'&&sp){r.C=1/4;w='Senza discendenti, la riserva del coniuge è 1/4 (art. 914-1). Genitori e fratelli non hanno riserva.'}
-  else w='Senza discendenti non c\'è riserva: si può disporre di tutto, anche escludendo coniuge e genitori.'}
+  if(n&&sp){r.C=n===1?1/3:1/4;spread(r,g.ch,n===1?1/3:1/2);w=n===1?'Reserved shares: 1/3 to the spouse, 1/3 to the child, 1/3 freely disposable (art. 542 Civil Code).':'Reserved shares: 1/4 to the spouse, 1/2 to the children together, 1/4 freely disposable (art. 542 Civil Code).'}
+  else if(n){spread(r,g.ch,n===1?1/2:2/3);w=n===1?'Reserved share of an only child: 1/2 (art. 537 Civil Code).':'Children\'s reserved share: 2/3 together, 1/3 freely disposable (art. 537 Civil Code).'}
+  else if(sp){r.C=1/2;if(asc.length)spread(r,asc,1/4);w=asc.length?'Reserved shares: 1/2 to the spouse, 1/4 to ascendants, 1/4 freely disposable (art. 544 Civil Code).':'Spouse\'s reserved share: 1/2 (art. 540 Civil Code).'}
+  else if(asc.length){spread(r,asc,1/3);w='Ascendants\' reserved share: 1/3 (art. 538 Civil Code).'}
+  else w='No protected heir: everything can be freely disposed of. Siblings have no reserved share.';
+ }else if(J==='GB')w='England and Wales have no reserved share: you can leave everything as you wish.';
+ else{if(n){const t=n===1?1/2:n===2?2/3:3/4;spread(r,g.ch,t);w='Children\'s réserve héréditaire: '+(n===1?'1/2':n===2?'2/3':'3/4')+' (art. 913). The spouse has no reserved share.'}
+  else if(J==='FR'&&sp){r.C=1/4;w='With no descendants, the spouse\'s reserved share is 1/4 (art. 914-1). Parents and siblings have none.'}
+  else w='Without descendants there is no reserve: everything can be freely disposed of, even excluding spouse and parents.'}
  return{r,why:w}}
 const BARE=a=>a<20?1:a>=90?9:Math.floor(a/10);
 // value of a life usufruct by age: art. 669 CGI in France, the registration scale in Luxembourg
 const USU=(J,a)=>J==='FR'?(a<21?.9:a>=91?.1:(9-Math.floor((a-1)/10)+1)/10):1-BARE(a)/10;
 function calc(s,J){
- const P=people(s,J),all=[...P,{id:'T',kind:'third',label:'Terza persona (amico, altro)'},{id:'E',kind:'char',label:'Ente benefico'}],by=Object.fromEntries(all.map(p=>[p.id,p]));
+ const P=people(s,J),all=[...P,{id:'T',kind:'third',label:'Third party (friend, other)'},{id:'E',kind:'char',label:'Charity'}],by=Object.fromEntries(all.map(p=>[p.id,p]));
  const k=J!=='GB'&&s.part==='spouse'&&s.reg==='com'?.5:1,home=s.home*k,imm=s.imm*k,mov=s.mov*k,deb=s.deb*k;
  const net=Math.max(0,home+imm+mov-deb),dons=s.dons.filter(d=>by[d.to]&&d.val>0).map(d=>({...d})),D=dons.reduce((a,d)=>a+d.val,0),M=J==='GB'?net:net+D; // no reserved share in England: gifts stay out
  const lg=legal(P,J,s.opt,net,s.mix),rs=reserve(P,J),R={};let sumR=0;for(const i in rs.r){R[i]=rs.r[i]*M;sumR+=rs.r[i]}
@@ -101,16 +101,16 @@ function calc(s,J){
   const give=(i,k,v)=>{if(i){est[i]+=v*af;(parts[i]=parts[i]||{h:0,i:0})[k]+=v*af}};give(aH,'h',home);give(aI,'i',imm);restN=Math.max(0,net-as*af);
   const f=sumW>1.0001?(scaled=true,1/sumW):1;for(const i in W)est[i]+=restN*W[i]*f;
   const rest=1-Math.min(1,sumW);if(rest>1e-6)for(const i in lg.sh)est[i]+=restN*rest*lg.sh[i];
-  if(rest<=1e-4||!restN)why.length=0;if(as)why.unshift('I beni assegnati a una persona sola escono dalla divisione; le percentuali valgono su ciò che resta.');why.unshift(rest>1e-4&&restN?'Il testamento copre solo una parte: il resto segue la legge.':'Decide il testamento; le quote di legge restano sullo sfondo.');
+  if(rest<=1e-4||!restN)why.length=0;if(as)why.unshift('Assets given to one person leave the division; the percentages apply to what remains.');why.unshift(rest>1e-4&&restN?'The will covers only part of the estate: the rest follows the law.':'The will decides; the statutory shares stay in the background.');
  }else{
   // collation / rapport: only when the law divides the estate
   let co=Object.keys(lg.sh).filter(i=>J!=='GB'&&(CIVIL(J)||n>0));const c=i=>dons.filter(d=>d.to===i&&d.mode==='ord'&&!(CIVIL(J)&&i==='C')).reduce((a,d)=>a+d.val,0);
   const any=co.some(c);
-  if(any){why.push(J==='IT'?'Le donazioni a figli e coniuge si conteggiano nella divisione, salvo dispensa (collazione, art. 737 c.c.).':J==='FR'?'Le donazioni agli eredi si conteggiano nella divisione, salvo quelle "hors part successorale" (rapport, art. 843).':'Le donazioni agli eredi si conteggiano nella divisione, salvo clausola "par préciput" (rapport, art. 843).');
-   for(;;){const S=net+co.reduce((a,i)=>a+c(i),0),t=co.reduce((a,i)=>a+lg.sh[i],0),bad=co.filter(i=>lg.sh[i]/t*S-c(i)<-1e-6);if(!bad.length||bad.length===co.length){co.forEach(i=>est[i]=Math.max(0,lg.sh[i]/t*S-c(i)));break}co=co.filter(i=>!bad.includes(i));why.push('Chi ha già ricevuto più della propria quota non prende altro: si assume che tenga la donazione.')}
+  if(any){why.push(J==='IT'?'Gifts to children and spouse count in the division unless exempted (collation, art. 737 Civil Code).':J==='FR'?'Gifts to heirs count in the division, except those made "hors part successorale" (rapport, art. 843).':'Gifts to heirs count in the division unless made "par préciput" (rapport, art. 843).');
+   for(;;){const S=net+co.reduce((a,i)=>a+c(i),0),t=co.reduce((a,i)=>a+lg.sh[i],0),bad=co.filter(i=>lg.sh[i]/t*S-c(i)<-1e-6);if(!bad.length||bad.length===co.length){co.forEach(i=>est[i]=Math.max(0,lg.sh[i]/t*S-c(i)));break}co=co.filter(i=>!bad.includes(i));why.push('Anyone who already received more than their share takes nothing further: they are assumed to keep the gift.')}
   }else for(const i in lg.sh)est[i]=net*lg.sh[i]}
  why.push(rs.why);
- if(D&&J!=='GB')why.push('La quota riservata si calcola su patrimonio netto più donazioni ('+(J==='IT'?'riunione fittizia, art. 556 c.c.':'art. 922')+').');
+ if(D&&J!=='GB')why.push('The reserved share is computed on the net estate plus gifts ('+(J==='IT'?'art. 556 Civil Code':'art. 922')+').');
  // what counts towards the reserved share
  const imp={};for(const i in R)imp[i]=est[i];let q=disp;
  dons.forEach(d=>{const r=isRes(d.to);if(!r){d.q=d.val;q-=d.val}else if(free(d)){d.q=Math.min(d.val,Math.max(0,q));q-=d.q;imp[d.to]+=d.val-d.q}else{d.q=0;imp[d.to]+=d.val}});
@@ -123,18 +123,18 @@ function calc(s,J){
   const got=need0-need;for(const i in les)fin[i]+=les[i]/need0*got}
  const usu=s.part==='spouse'?USU(J,s.age):0,rights=[],allU=J==='FR'&&s.part==='spouse'&&n>0&&(s.hasW?s.wusu:!s.mix&&s.opt!=='part');
  if(s.part==='spouse'&&net>0){
-  if(J==='IT'&&home>0)rights.push('Il coniuge ha anche il diritto di abitare la casa familiare e di usarne i mobili, qualunque sia la sua quota (art. 540, comma 2, c.c.).');
-  if(J==='LU'&&n&&!s.hasW&&s.opt!=='part'&&home>0)rights.push({t:'Usufrutto della casa: valore indicativo',v:home*usu});
-  if(J==='LU'&&n&&s.hasW&&s.wusu)rights.push({t:'Usufrutto al coniuge sulla quota degli altri: valore indicativo',v:(net-est.C)*usu,x:'La disponibile tra coniugi comprende la quota ordinaria in proprietà e l\'usufrutto del resto (art. 1094).'});
-  if(J==='FR'&&allU)rights.push({t:'Usufrutto al coniuge sulla quota degli altri: valore indicativo',v:(net-est.C)*usu,x:s.hasW?'La disponibile tra coniugi può comprendere la quota ordinaria in proprietà e l\'usufrutto del resto (art. 1094-1).':''});
-  if(J==='FR'&&home>0)rights.push('Il coniuge può restare gratis nella casa per un anno (art. 763). Può chiedere entro lo stesso anno di restarci a vita, salvo che un testamento notarile lo escluda (art. 764).')}
- if(J==='FR'&&s.part==='p3'&&home>0)rights.push('Il partner di Pacs può restare gratis nella casa comune per un anno, salvo testamento contrario.');
- if(J==='GB'&&net>0&&(s.part!=='none'&&s.part!=='coh'||n))rights.push('Chi non riceve abbastanza può chiedere al giudice una parte adeguata: coniuge, figli, chi conviveva da almeno due anni e chi era mantenuto. Di norma entro sei mesi dal grant (Inheritance Act 1975).');
+  if(J==='IT'&&home>0)rights.push('The spouse also has the right to live in the family home and use its furniture, whatever their share (art. 540(2) Civil Code).');
+  if(J==='LU'&&n&&!s.hasW&&s.opt!=='part'&&home>0)rights.push({t:'Usufruct of the home: indicative value',v:home*usu});
+  if(J==='LU'&&n&&s.hasW&&s.wusu)rights.push({t:'Spouse\'s usufruct over the others\' share: indicative value',v:(net-est.C)*usu,x:'What spouses may leave each other covers the ordinary disposable share outright plus the usufruct of the rest (art. 1094).'});
+  if(J==='FR'&&allU)rights.push({t:'Spouse\'s usufruct over the others\' share: indicative value',v:(net-est.C)*usu,x:s.hasW?'The free share between spouses can include the ordinary share outright and a life interest in the rest (art. 1094-1).':''});
+  if(J==='FR'&&home>0)rights.push('The spouse can stay in the home for free for one year (art. 763). Within that year they can ask to stay for life, unless a notarial will excludes it (art. 764).')}
+ if(J==='FR'&&s.part==='p3'&&home>0)rights.push('The Pacs partner can stay in the shared home for free for one year, unless the will says otherwise.');
+ if(J==='GB'&&net>0&&(s.part!=='none'&&s.part!=='coh'||n))rights.push('Anyone not left enough can ask the court for reasonable provision: spouse, children, a partner of at least two years, and dependants. Normally within six months of the grant (Inheritance Act 1975).');
  const own=o=>o?0:Object.values(est).filter(v=>v>1).length,co=Math.max(home>0?own(parts[s.aH]?.h):0,imm>0?own(parts[s.aI]?.i):0);
- if(co>1&&J==='FR')rights.push('Gli immobili non assegnati finiscono in comune tra '+co+' persone. Per venderli interi di norma serve l\'accordo di tutte; chi ha almeno due terzi può chiederlo al tribunale (art. 815-5-1).');
- else if(co>1&&J!=='GB')rights.push('Gli immobili non assegnati finiscono in comune tra '+co+' persone. Per venderli interi serve l\'accordo di tutte, altrimenti si passa dalla divisione in tribunale. Un testamento che assegna ogni casa a una persona lo evita.');
- if(J==='IT'&&s.minor&&s.kids&&s.kids<9)rights.push('Il figlio minorenne eredita con beneficio d\'inventario. Amministra il genitore superstite, ma per vendere un immobile serve l\'autorizzazione del giudice tutelare (artt. 320 e 471 c.c.).');
- if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('I figli ricevono la loro parte a 18 anni, o prima se si sposano. Fino ad allora la gestiscono dei trustee.');
+ if(co>1&&J==='FR')rights.push('Property not left to anyone in particular ends up jointly owned by '+co+' people. Selling it whole normally needs everyone to agree; those holding at least two thirds can ask the court (art. 815-5-1).');
+ else if(co>1&&J!=='GB')rights.push('Unassigned property ends up jointly owned by '+co+' people. Selling it whole needs everyone\'s agreement, or a court partition. A will that gives each property to one person avoids this.');
+ if(J==='IT'&&s.minor&&s.kids&&s.kids<9)rights.push('A child under 18 inherits with the benefit of inventory. The surviving parent manages the assets, but selling property needs the guardianship judge\'s authorisation (arts. 320 and 471 Civil Code).');
+ if(J==='GB'&&s.minor&&s.kids&&!s.hasW&&P.some(p=>p.kind==='child'&&lg.sh[p.id]))rights.push('Children receive their part at 18, or earlier if they marry. Until then trustees manage it.');
  return{P:all,by,net,usu:allU?usu:0,parts,restN,D,M,sh:lg.sh,rf:rs.r,R,disp,dispF:1-sumR,est,fin,les,dons,cut,why,rights,scaled,sumW,n,home,imm,mov,deb,k}}
 const MAJ=[[10e3,0],[20e3,1],[30e3,2],[40e3,3],[50e3,4],[75e3,5],[100e3,6],[150e3,7],[200e3,8],[250e3,9],[380e3,12],[500e3,13],[620e3,14],[750e3,15],[870e3,16],[1e6,17],[125e4,18],[15e5,19],[175e4,20],[Infinity,22]];
 const maj=v=>MAJ.find(m=>v<=m[0])[1]/10;

@@ -14,7 +14,7 @@ read by others.
 1. Fork, and make your change on a branch with a clear name.
 2. A change to a rule comes with its source in `sources.json` and a case in
    `tests/golden.mjs`.
-3. A new or changed sentence comes with its English and French in
+3. A new or changed sentence is written in English in the code, with its Italian and French in
    `src/i18n.json`, in the same commit.
 4. `npm test` passes. One change per pull request.
 

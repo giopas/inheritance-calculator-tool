@@ -35,16 +35,16 @@ class Page(unittest.TestCase):
         pg.goto(URL)
         return pg
 
-    def new(self, pg, name="Prova", law="IT"):
+    def new(self, pg, name="Test", law="IT"):
         pg.click(f"#p{law}"); pg.fill("#pname", name); pg.click("#pnew")
 
     def test_country_first_then_profile_saved(self):
         pg = self.open()
-        pg.click("#pnew"); self.assertIn("Paese", pg.inner_text("#warn"))
+        pg.click("#pnew"); self.assertTrue(pg.inner_text("#warn"))
         self.new(pg, law="LU"); self.assertEqual(pg.get_attribute("#jLU", "aria-pressed"), "true")
         pg.click("#p-kids"); pg.fill("#home", "300000"); pg.reload()
         self.assertTrue(pg.is_visible("#start"))
-        pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#home"), "300.000")
+        pg.click("#plist [data-a=open]"); self.assertEqual(pg.input_value("#home"), "300\u202f000")
         self.assertEqual((self.errors, self.net), ([], []))
 
     def test_private_mode_writes_nothing(self):
@@ -59,10 +59,29 @@ class Page(unittest.TestCase):
         self.assertEqual(json.loads(f.read_text())["s"]["home"], 5000)
 
     def test_each_law_opens_with_its_own_currency_and_address(self):
-        for law, name, sign in (("IT", "italia", "€"), ("LU", "lussemburgo", "€"), ("FR", "francia", "€"), ("GB", "inghilterra", "£")):
+        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("GB", "england", "£")):
             pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
             self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
+
+    def test_each_law_speaks_its_own_language(self):
+        words = {"IT": ("it", "Eredità netta"), "LU": ("fr", "réserve"), "FR": ("fr", "réserve"), "GB": ("en", "Net estate")}
+        pg = self.open("en"); self.new(pg, law="IT")
+        for law, (lang, word) in words.items():
+            pg.click(f"#j{law}")
+            self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
+            self.assertIn(word.lower(), pg.inner_text("#key").lower())
+        pg.click("header [data-lang=it]"); pg.click("#p-kids")
+        self.assertEqual(pg.evaluate("document.documentElement.lang"), "it")
+        pg.click("#back"); pg.click("#plist [data-a=open]")
+        self.assertEqual(pg.evaluate("document.documentElement.lang"), "en")
+
+    def test_profiles_saved_under_the_old_name_survive(self):
+        pg = self.open()
+        pg.evaluate("""localStorage.setItem('eredita-profili-v2', JSON.stringify([{id:'a',name:'Old',s:{J:'LU',kids:2},t:1}]))""")
+        pg.reload(); self.assertIn("Old", pg.inner_text("#plist")); pg.click("#plist [data-a=open]")
+        self.assertEqual(pg.get_attribute("#jLU", "aria-pressed"), "true")
+        self.assertIsNone(pg.evaluate("localStorage.getItem('eredita-profili-v2')"))
 
     def test_choice_of_law_needs_the_nationality(self):
         pg = self.open(); self.new(pg); pg.select_option("#resi", "FR"); pg.select_option("#sc", "GB")
@@ -71,13 +90,13 @@ class Page(unittest.TestCase):
 
     def test_hostile_file_is_cleaned(self):
         f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
-        f.write_text(json.dumps({"app": "eredita", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>'}}))
+        f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>'}}))
         pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); pg.click("#plist [data-a=open]")
         self.assertEqual(pg.locator("img").count(), 0); self.assertEqual(self.errors, [])
 
     def test_report_leaves_the_profile_name_out(self):
-        pg = self.open(); self.new(pg, "SegretoNome"); pg.fill("#rmsg", "prova"); pg.click("#rinc")
-        self.assertNotIn("SegretoNome", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
+        pg = self.open(); self.new(pg, "SecretName"); pg.fill("#rmsg", "test"); pg.click("#rinc")
+        self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
 
     def walk(self, lang):
         random.seed(4); pg = self.open(lang); self.assertEqual(pg.evaluate("document.documentElement.lang"), lang)
@@ -85,7 +104,7 @@ class Page(unittest.TestCase):
         for i in range(5): pg.click(f"#c{i}")
         pg.click("#cx")
         for _ in range(200):
-            pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB"])); pg.select_option("#part", index=random.randrange(3))
+            pg.click(random.choice(["#jIT", "#jLU", "#jFR", "#jGB"])); pg.click(f"header [data-lang={lang}]"); pg.select_option("#part", index=random.randrange(3))
             for x in random.sample(STEPS, 3): pg.click(("#p-" if random.random() < .45 else "#m-") + x)
             if random.random() < .3: pg.click("#rel")
             if random.random() < .4: pg.click("#hasW")
@@ -97,17 +116,17 @@ class Page(unittest.TestCase):
             for x in ("#act", "#mix", "#tnrb", "#wusu"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
         for law in ("IT", "LU", "FR", "GB"):
-            pg.click(f"#j{law}"); pg.select_option("#resi", law)
+            pg.click(f"#j{law}"); pg.click(f"header [data-lang={lang}]"); pg.select_option("#resi", law)
             for c in ("", "IT", "LU", "FR", "GB"):
                 pg.select_option("#sc", c)
                 if c: pg.set_checked(f"#n{c}", True); pg.set_checked(f"#n{c}", False)
         pg.click("#rcopy"); pg.fill("#rmsg", "x"); pg.click("#rcopy"); pg.click("#copy")
         pg.click("#back"); pg.click("[data-a=ren]"); pg.click("[data-a=rs]"); pg.click("[data-a=del]")
-        pg.click("#ppriv"); pg.click("#back"); pg.click("#back")
+        pg.click("#ppriv"); pg.click(f"header [data-lang={lang}]"); pg.click("#back"); pg.click("#back")
         self.assertEqual(pg.evaluate("[...__miss]"), []); self.assertEqual(self.errors, [])
         self.assertLessEqual(pg.evaluate("document.documentElement.scrollWidth"), 390)
 
-    def test_every_sentence_in_english(self): self.walk("en")
+    def test_every_sentence_in_italian(self): self.walk("it")
     def test_every_sentence_in_french(self): self.walk("fr")
 
 

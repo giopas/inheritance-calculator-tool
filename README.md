@@ -21,6 +21,9 @@ anything.
 
 - **Four laws, kept apart.** Choose the country when you start and switch
   whenever you like. One view compares the same family under all four.
+- **Each law in its own language.** Italian law opens in Italian, Luxembourg
+  and French law in French, English law in English, so names and references
+  match the legal texts. You can still read any of them in another language.
 - **Which law applies.** Residence, nationality and a choice made in the
   will decide it. The app shows the outcome, including the British case.
 - **Wills and gifts.** Percentages, a home to one person, ready-made
