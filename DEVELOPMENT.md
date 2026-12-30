@@ -92,7 +92,7 @@ Known and accepted: saved families are not encrypted in the browser, and any oth
 - To release: bump the version in `package.json`, move `[Unreleased]` to `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in `ROADMAP.md`, run every test and the security check, retake the pictures with `python3 tools/shots.py`, update `WORKPLAN.md`, then:
 
   ```
-  git status --short                      # must print nothing
+  git status --short
   git checkout main && git merge --ff-only feat/vX.Y.Z && git tag vX.Y.Z && git push origin main vX.Y.Z
   ```
 
