@@ -5,7 +5,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 ## Where we are
 
 - Released and checked: v0.4.0 (30 December 2026). Every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
-- In progress: v0.4.1, the tax steps for each person and nine more cases (see `ROADMAP.md`). Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
+- Ready, waiting for giopas to push: v0.4.1 (see `CHANGELOG.md`). Next: v0.4.2, other currencies. Contents of v0.4.0: Germany, Spain (Civil Code, regional inheritance laws, tax of every region) and Portugal; property regimes and assets from before or after the wedding; separate properties; "?" explanations shared with the wiki; the protected minimum next to each percentage of a will; everyone in the chart, which stays in sight; the country chosen by habitual residence; only the relevant sources in the printed copy. No approved result of the five earlier laws has changed.
 - v0.3.1 and v0.3.0 were checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, and the wiki matches `wiki/`.
 - v0.2.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app shows the new texts, and the wiki matches `wiki/`.
 - v0.1.0 was checked on 30 December 2026: every workflow passed, the file in the release is the one the code builds, the app opens at its address, and the wiki matches `wiki/`.
@@ -59,6 +59,14 @@ Germany, Spain and Portugal, information not found (the app says so):
 - Germany: the 2027 table for the value of a use for life on the ministry's own site, and the outcome of the case on the inheritance tax (1 BvR 804/22).
 - Germany, § 2327 BGB: how a person's own gifts count is our reading of the text.
 
+Law and tax of different countries (v0.4.1), information not found:
+
+- Luxembourg: whether the share free of tax is the one of Luxembourg law or of the chosen law. No figure where the two differ.
+- German law with the property regime of another country: whether the spouse gets the extra quarter of § 1371 BGB. CJEU C-558/16 says it belongs to inheritance law, but does not settle this case. Not counted, and said.
+- How each country values a use for life created by a foreign law. The tax leaves it out, and the app says so.
+- The tax of a second country on property located there needs the place of each asset. Proposed for a 0.4.x version, giopas to confirm.
+- The French budget for 2027 changes life insurance: read again once it is promulgated.
+
 For Ireland, points for that reader:
 
 - With only grandchildren left, the spouse's legal right share is taken as 1/2: s. 111 speaks of children, not of all descendants.
@@ -82,6 +90,10 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 30 Dec 2026 | "Which law applies?" feeds the result: shares by the law chosen in the will, taxes by the country of habitual residence. Another country can be entered; then no shares are shown. Decided by giopas. |
+| 30 Dec 2026 | The value of the use for life is worked out from the age, asked only when it is needed. Decided by giopas. |
+| 30 Dec 2026 | Company shares are divided and taxed at full value; the app explains the relief and does not calculate it. Decided by giopas. |
+| 30 Dec 2026 | Every amount shows its currency, and the form says plainly who lived in the home. Decided by giopas. |
 | 30 Dec 2026 | The country to choose is that of habitual residence, not the place of death. Said on the first page, in the form, in the wiki and in the README. Decided by giopas. |
 | 30 Dec 2026 | The percentages of a will describe what is written, so a will below a protected share can be entered. A warning appears next to the percentage, with a button to correct it. Decided by giopas; the button proposed by Claude. |
 | 30 Dec 2026 | The chart shows everyone who receives something, also friends, charities and the State, and stays at the top while scrolling. Decided by giopas. |

@@ -29,8 +29,11 @@ Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. 
 - “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra.
 - “Regime de bens do casal”: para um casal casado, escolha o que era comum. Onde faz diferença, a aplicação pergunta se cada bem foi comprado antes ou depois do casamento. Se não tem a certeza, deixe “Indico só a parte do falecido” e escreva só o que era do falecido.
 - Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
+- “Adicionar um bem concreto”: um carro, um quadro ou quotas de uma empresa, cada um com o seu herdeiro. “Adicionar uma apólice”: um seguro de vida, com a pessoa indicada. Em geral fica fora da herança.
+- “O falecido tinha só a nua-propriedade: outra pessoa tem o uso vitalício” (só Itália, Luxemburgo e França): assinale-o por baixo de um imóvel. A aplicação pede a idade dessa pessoa e calcula o valor.
 - “Doações já feitas”: as doações importantes do passado. Muitas vezes contam como um adiantamento.
-- “O testamento”: marque “Há um testamento” para experimentar um. Indique quem recebe cada imóvel e divida o resto em percentagem. Ao lado de cada pessoa protegida lê o mínimo que a lei lhe reserva. Pode escrever menos: um testamento assim continua válido até alguém reclamar. A aplicação marca então a percentagem a vermelho e diz quanto falta. “Respeitar as partes protegidas” corrige as percentagens.
+- “O testamento”: marque “Há um testamento” para experimentar um. Indique quem recebe cada imóvel e divida o resto em percentagem. Ao lado de cada pessoa protegida lê o mínimo que a lei lhe reserva. Pode escrever menos: um testamento assim continua válido até alguém reclamar. A aplicação marca então a percentagem a vermelho e diz quanto falta. “Respeitar as partes protegidas” corrige as percentagens. Uma casa pode ir para “Várias pessoas”, cada uma com uma percentagem. “Estado, município ou outra entidade pública” é uma entrada à parte.
+- “Se o sobrevivente morrer mais tarde”: escreva o que o sobrevivente já tem, e o resultado mostra também o que cada filho tem depois das duas mortes.
 
 ## 4. Leia o resultado
 
@@ -40,6 +43,8 @@ Comece por um dos “Casos de exemplo” e altere-o, ou preencha o formulário. 
 - “Porquê este resultado” indica a regra, com uma ligação quando existe.
 
 Mais abaixo pode comparar “A mesma família segundo oito leis” e ver “Que lei se aplica?”.
+
+“Que lei se aplica?” altera os valores acima. Indique o país de residência habitual, as nacionalidades e a lei escolhida no testamento, se houver. As partes seguem então a lei escolhida, e os impostos o país de residência habitual. Se for a lei de um país que a aplicação não conhece, ela di-lo e não mostra partes.
 
 ## 5. Imprima o resultado ou guarde-o em PDF
 

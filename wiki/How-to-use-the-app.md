@@ -27,8 +27,11 @@ Start from one of the “Example cases” and change it, or fill in the form. A 
 - “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains.
 - “Property regime of the couple”: for a married couple, choose what the couple shared. Where it matters, the app then asks whether each thing was bought before or after the wedding. If you are not sure, leave “I enter only the deceased's part” and write only what belonged to the deceased.
 - For Spain, choose “Region of habitual residence of the deceased” and “Inheritance rules”.
+- “Add a single item”: a car, a painting or company shares, each with its own heir. “Add a policy”: life insurance, with the person named in it. It usually stays outside the estate.
+- “The deceased had only the bare ownership: someone else uses it for life” (Italy, Luxembourg and France): tick it under a property, and the app asks the age of that person and works out the value.
 - “Gifts already made”: large gifts from the past. In some countries they count as an advance. In Italy, if a home was given while keeping the right to live in it, tick “Only the bare ownership: the giver kept the use for life (nuda proprietà)”.
-- “The will”: tick “There is a will” to try one. Say who gets each property, and split the rest by percentage. Next to each protected person you read the least the law keeps for them. You can write less: a will like that stands until someone claims. The app then marks the percentage in red and says how much is missing. “Respect the protected shares” corrects the percentages.
+- “The will”: tick “There is a will” to try one. Say who gets each property, and split the rest by percentage. Next to each protected person you read the least the law keeps for them. You can write less: a will like that stands until someone claims. The app then marks the percentage in red and says how much is missing. “Respect the protected shares” corrects the percentages. A home can go to “Several people”, each with a percentage. “State, town or other public body” is an entry of its own.
+- “If the survivor dies later”: write what the survivor already owns, and the result also shows what each child has after both deaths.
 
 ## 4. Read the result
 
@@ -38,6 +41,8 @@ Start from one of the “Example cases” and change it, or fill in the form. A 
 - “Why this result” names the rule behind it, with a link when there is one.
 
 Lower on the page you can compare “The same family under eight laws” and see “Which law applies?”.
+
+“Which law applies?” changes the numbers above it. Enter the country of habitual residence, the citizenships, and the law chosen in the will if there is one. The shares then follow the chosen law, and the taxes the country of habitual residence. If the law is that of a country the app does not know, it says so and shows no shares.
 
 ## 5. Print it, or save it as a PDF
 

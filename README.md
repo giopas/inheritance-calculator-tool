@@ -39,7 +39,7 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 ## Is it safe?
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.0, found nothing dangerous in the app.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.4.1, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
 - **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported.
 
@@ -65,8 +65,11 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **As many properties as you need**, each with its own value and its own heir.
 - **"?" buttons** explain the difficult words, with examples.
 - **Whose child each one is.** Of both, only of the person who died, or only of the surviving spouse or partner, by birth or by adoption.
-- **Homes given with the use kept for life (Italy).** The app works out the tax on the bare ownership (nuda proprietà) from the giver's age, and shows the table of values.
-- **Which country's law applies**, when a family has ties to more than one.
+- **Single items, company shares and life insurance.** Leave a car or a painting to one person, split a home between several, or name a town or the State in the will.
+- **Two deaths in a row.** See what each child has after both parents.
+- **The use of a home for life (Italy, Luxembourg, France).** Enter the age of the person who uses it, and the app works out what the use and the bare ownership (nuda proprietà) are worth.
+- **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.
+- **How each tax is worked out**, step by step, under each person.
 - **Six languages.** Each law opens in its own: Italian, French, German, Spanish, Portuguese or English. You can switch at any time. The legal name of a rule stays next to the plain words, so you can look it up.
 - **Saved families.** They stay in your browser. You can move one to another device with a file. In private mode nothing is saved.
 - **Sources.** Each rule names its source and says whether it has been fully checked. The printed copy lists only those of the country you chose.
@@ -90,7 +93,7 @@ npm run build      # writes dist/index.html
 
 ## What it leaves out
 
-Trusts, life insurance, company shares, wills that leave someone only the use of a home for life, and marriage contracts where everything goes to the survivor. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
+Trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on property located there. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
 
 ## Licence
 

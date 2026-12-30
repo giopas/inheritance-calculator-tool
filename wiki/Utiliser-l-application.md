@@ -29,8 +29,11 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire.
 - “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne.
 - “Régime matrimonial du couple” : pour un couple marié, choisissez ce qui était en commun. Là où cela change quelque chose, l'application demande si chaque bien a été acheté avant ou après le mariage. Si vous n'êtes pas sûr, laissez “J'indique seulement la part du défunt” et indiquez seulement ce qui appartenait au défunt.
 - Pour l'Espagne, choisissez “Région de résidence habituelle du défunt” et “Règles de succession”.
+- “Ajouter un bien particulier” : une voiture, un tableau ou des parts de société, chacun avec son héritier. “Ajouter un contrat” : une assurance-vie, avec la personne désignée. Elle reste en général hors de la succession.
+- “Le défunt n'avait que la nue-propriété : quelqu'un d'autre en a l'usage à vie” (Italie, Luxembourg et France) : cochez la case sous un bien immobilier. L'application demande l'âge de cette personne et calcule la valeur.
 - “Les donations déjà faites” : les donations importantes du passé. Dans certains pays, elles comptent comme une avance. En Italie, si le logement a été donné en gardant le droit d'y vivre, cochez “Seulement la nue-propriété : le donateur a gardé l'usage à vie (nuda proprietà)”.
-- “Le testament” : cochez “Il y a un testament” pour en essayer un. Indiquez à qui va chaque bien immobilier et partagez le reste en pourcentage. À côté de chaque personne protégée, vous lisez le minimum que la loi lui garde. Vous pouvez écrire moins : un tel testament reste valable tant que personne ne réclame. L'application marque alors le pourcentage en rouge et dit combien il manque. “Respecter les parts protégées” corrige les pourcentages.
+- “Le testament” : cochez “Il y a un testament” pour en essayer un. Indiquez à qui va chaque bien immobilier et partagez le reste en pourcentage. À côté de chaque personne protégée, vous lisez le minimum que la loi lui garde. Vous pouvez écrire moins : un tel testament reste valable tant que personne ne réclame. L'application marque alors le pourcentage en rouge et dit combien il manque. “Respecter les parts protégées” corrige les pourcentages. Un logement peut aller à “Plusieurs personnes”, chacune avec un pourcentage. “État, commune ou autre organisme public” est une entrée à part.
+- “Si le survivant meurt plus tard” : indiquez ce que le survivant possède déjà, et le résultat montre aussi ce que chaque enfant a après les deux décès.
 
 ## 4. Lisez le résultat
 
@@ -40,6 +43,8 @@ Partez d'un des “Cas d'exemple” et modifiez-le, ou remplissez le formulaire.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
 Plus bas, vous trouvez “La même famille selon huit lois” et “Quelle loi s'applique ?”.
+
+“Quelle loi s'applique ?” change les chiffres au-dessus. Indiquez le pays de résidence habituelle, les nationalités et la loi choisie dans le testament, s'il y en a une. Les parts suivent alors la loi choisie, et les impôts le pays de résidence habituelle. Si c'est la loi d'un pays que l'application ne connaît pas, elle le dit et n'affiche pas de parts.
 
 ## 5. Imprimez le résultat ou enregistrez-le en PDF
 

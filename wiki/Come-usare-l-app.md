@@ -29,8 +29,11 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo. I
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna.
 - “Regime patrimoniale della coppia”: per una coppia sposata, scegli che cosa era in comune. Dove cambia qualcosa, l'app chiede se ogni bene è stato comprato prima o dopo le nozze. Se non sei sicuro, lascia “Inserisco solo la parte del defunto” e scrivi solo ciò che era del defunto.
 - Per la Spagna, scegli “Regione di residenza abituale del defunto” e “Regole sull'eredità”.
+- “Aggiungi un singolo bene”: un'auto, un quadro o quote di una società, ognuno con il suo erede. “Aggiungi una polizza”: un'assicurazione sulla vita, con la persona indicata. Di solito resta fuori dall'eredità.
+- “Il defunto aveva solo la nuda proprietà: l'usufrutto è di un'altra persona” (Italia, Lussemburgo e Francia): spuntalo sotto un immobile. L'app chiede l'età di quella persona e calcola il valore.
 - “Le donazioni già fatte”: le donazioni importanti del passato. In alcuni Paesi contano come anticipo. In Italia, se la casa è stata donata tenendosi il diritto di abitarci, spunta “Solo la nuda proprietà: il donante si è tenuto l'usufrutto a vita”.
-- “Il testamento”: spunta “C'è un testamento” per provarne uno. Indica a chi va ogni immobile e dividi il resto in percentuale. Accanto a ogni persona protetta leggi il minimo che la legge le riserva. Puoi scrivere meno: un testamento così resta valido finché qualcuno non chiede la sua parte. L'app segna in rosso la percentuale e dice quanto manca. “Rispetta le quote protette” corregge le percentuali.
+- “Il testamento”: spunta “C'è un testamento” per provarne uno. Indica a chi va ogni immobile e dividi il resto in percentuale. Accanto a ogni persona protetta leggi il minimo che la legge le riserva. Puoi scrivere meno: un testamento così resta valido finché qualcuno non chiede la sua parte. L'app segna in rosso la percentuale e dice quanto manca. “Rispetta le quote protette” corregge le percentuali. Una casa può andare a “Più persone”, ognuna con una percentuale. “Stato, comune o altro ente pubblico” è una voce a parte.
+- “Se poi muore chi è rimasto”: scrivi che cosa possiede già chi resta, e il risultato mostra anche quanto ha ogni figlio dopo le due morti.
 
 ## 4. Leggi il risultato
 
@@ -40,6 +43,8 @@ Parti da uno dei “Casi di esempio” e modificalo, oppure compila il modulo. I
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
 Più in basso trovi “La stessa famiglia con otto leggi” e “Quale legge si applica?”.
+
+“Quale legge si applica?” cambia i numeri qui sopra. Inserisci il Paese di residenza abituale, le cittadinanze e la legge scelta nel testamento, se c'è. Le quote seguono allora la legge scelta, le imposte il Paese di residenza abituale. Se la legge è quella di un Paese che l'app non conosce, l'app lo dice e non mostra quote.
 
 ## 5. Stampa il risultato o salvalo in PDF
 

@@ -128,7 +128,7 @@ class Page(unittest.TestCase):
 
     def test_hostile_file_is_cleaned(self):
         f = pathlib.Path(tempfile.mkdtemp()) / "x.json"
-        f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>'}}))
+        f.write_text(json.dumps({"app": "inheritance-calculator-tool", "name": "<img src=x>", "s": {"kids": "<img>", "dons": [{"to": '"><img>', "val": 1}], "will": {'"><img>': 5}, "aH": '"><img>', "aS": {'"><img>': 50}, "nat": ['"><img>'], "sc": '"><img>', "res": '"><img>', "own2": '<img>', "px": {'"><img>': {"d": True, "p": '<img>'}}, "two": True, "items": [{"k": '"><img>', "v": '<img>', "to": '"><img>', "sp": {'"><img>': 5}, "w": '"><img>'}], "ins": [{"to": '"><img>', "val": '<img>', "prem": '<img>'}], "props": [{"v": 1000, "n": True, "a": '"><img>', "to": "*", "sp": {'"><img>': 5}}]}}))
         pg = self.open(); pg.set_input_files("#pfile", str(f)); pg.wait_for_selector(".pf"); pg.click("#plist [data-a=open]")
         self.assertEqual(pg.locator("img").count(), 0); self.assertEqual(self.errors, [])
 

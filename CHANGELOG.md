@@ -6,13 +6,50 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.4.1] — 2026-12-30 — How each tax is worked out, and more cases
+
+You can now follow every tax step by step. The section on which law applies changes the result, and the app handles many cases it used to leave out.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
 ### New in the result
 
-- **How each tax is worked out.** Under each person, open "How this tax is worked out". You see every step: what they receive, the taxed value, the tax-free amount, each rate and what it adds, earlier gifts, and the discounts of the Spanish regions. Links lead to the pages the rates come from. The printed copy has it too.
+- **How each tax is worked out.** Under each person, open "How this tax is worked out". You see what they receive, the taxed value, the tax-free amount, each rate and what it adds, earlier gifts, and the discounts of the Spanish regions. Links lead to the pages the rates come from. The printed copy has it too.
+- **"Which law applies?" now changes the numbers.** If the will validly chooses the law of a citizenship, the shares follow that law. The taxes stay those of the country of habitual residence.
+- **Other countries.** You can enter a residence, a citizenship or a chosen law outside the eight countries. The app does not know those laws: it says so and shows no shares, instead of showing wrong ones.
+- **The value of the use for life, worked out for you (Italy, Luxembourg, France).** The app takes the values and ages from your case and asks for an age only when it is needed. You can try other values, and the whole table is still there.
+- **When the survivor dies too.** See what each child has after both deaths.
+
+### New in the form
+
+- **Every amount shows its currency.**
+- **The home is clearer.** Say whether the couple lived there together, or only one of them.
+- **Single items**, such as a car, a painting or company shares, each left to a different person. Company shares are counted and taxed at their full value, and the app explains which relief may exist.
+- **Life insurance**, with the person named in it and the tax where there is one.
+- **A home left to several people**, each with a percentage.
+- **The State, a town or another public body** has its own entry in a will.
+- **A property of which the person had only the bare ownership**, because someone else uses it for life (Italy, Luxembourg, France).
+
+### New rules
+
+- **Italy:** the shares when a will leaves someone the use of the home for life, a gift whose use goes on for the husband or wife, and the €1,500,000 tax-free amount for heirs with a severe disability.
+- **Luxembourg and France:** gifts of the bare ownership, and marriage contracts where everything goes to the survivor.
+- **Ireland:** the tax exemption for the home, the €3,000 a year free on gifts, and gifts received from other people in the same group.
+
+### Results that change
+
+Some taxes are lower than in version 0.4.0, because the app now applies rules it left out. The shares do not change.
+
+- **Ireland:** past gifts are taxed after taking off €3,000 for each year. Someone who had received one gift can pay €990 less, and with two gifts €1,980 less.
+- **Luxembourg and France:** for a home given while keeping the use for life, only the bare ownership is taxed.
 
 ### Good to know
 
+- **Still missing.** A second country can also tax property located there: the app says so but does not calculate it. When someone lived in Luxembourg and chose a foreign law, we did not find which law sets the share free of tax. Where it matters, the app shows no figure.
+- The French budget for 2027 was not in force on 30 December 2026. The app says where it may change something.
+- As before every release, a security check looked at the app and found nothing dangerous.
 - The documents, the wiki and the release notes now use the whole width of the window.
+- Made with AI, and not checked by an inheritance expert. A first idea, not legal advice, and no guarantee. Comments and corrections are welcome.
 
 ## [0.4.0] — 2026-12-30 — Germany, Spain and Portugal
 

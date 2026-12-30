@@ -29,8 +29,11 @@ Beginnen Sie mit einem der Beispiele unter “Beispiele” und ändern Sie es, o
 - “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen.
 - “Güterstand des Paares”: Wählen Sie bei einem Ehepaar, was gemeinsam war. In Deutschland macht es keinen Unterschied, ob etwas vor oder nach der Hochzeit gekauft wurde: Es zählt, wem es gehört.
 - Für Spanien wählen Sie “Region des gewöhnlichen Aufenthalts der verstorbenen Person” und “Erbregeln”.
+- “Einzelnen Gegenstand hinzufügen”: ein Auto, ein Bild oder Firmenanteile, jeweils mit eigenem Erben. “Police hinzufügen”: eine Lebensversicherung mit der benannten Person. Sie gehört meist nicht zum Nachlass.
+- “Die verstorbene Person hatte nur das Eigentum: Jemand anderes nutzt es lebenslang” (nur Italien, Luxemburg und Frankreich): Kreuzen Sie das unter einer Immobilie an. Die App fragt nach dem Alter dieser Person und berechnet den Wert.
 - “Frühere Schenkungen”: größere Schenkungen aus der Vergangenheit. Sie können den Pflichtteil erhöhen oder als Vorschuss zählen.
-- “Das Testament”: Kreuzen Sie “Es gibt ein Testament” an, um eines auszuprobieren. Geben Sie an, wer jede Immobilie bekommt, und teilen Sie den Rest in Prozent auf. Neben jeder geschützten Person steht, was ihr mindestens zusteht. Sie können weniger eintragen: Ein solches Testament bleibt gültig, bis jemand seinen Teil verlangt. Die App markiert den Prozentsatz dann rot und sagt, wie viel fehlt. “Pflichtteile einhalten” korrigiert die Prozentsätze.
+- “Das Testament”: Kreuzen Sie “Es gibt ein Testament” an, um eines auszuprobieren. Geben Sie an, wer jede Immobilie bekommt, und teilen Sie den Rest in Prozent auf. Neben jeder geschützten Person steht, was ihr mindestens zusteht. Sie können weniger eintragen: Ein solches Testament bleibt gültig, bis jemand seinen Teil verlangt. Die App markiert den Prozentsatz dann rot und sagt, wie viel fehlt. “Pflichtteile einhalten” korrigiert die Prozentsätze. Ein Haus kann an “Mehrere Personen” gehen, jeweils mit einem Prozentsatz. “Staat, Gemeinde oder andere öffentliche Stelle” ist ein eigener Eintrag.
+- “Wenn der Überlebende später stirbt”: Schreiben Sie, was der Überlebende schon besitzt. Das Ergebnis zeigt dann auch, was jedes Kind nach beiden Todesfällen hat.
 
 ## 4. Das Ergebnis lesen
 
@@ -40,6 +43,8 @@ Beginnen Sie mit einem der Beispiele unter “Beispiele” und ändern Sie es, o
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
 Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen” und “Welches Recht gilt?”.
+
+“Welches Recht gilt?” ändert die Zahlen darüber. Geben Sie das Land des gewöhnlichen Aufenthalts, die Staatsangehörigkeiten und das im Testament gewählte Recht ein, falls es eines gibt. Die Anteile folgen dann dem gewählten Recht, die Steuern dem Land des gewöhnlichen Aufenthalts. Kennt die App das Recht eines Landes nicht, sagt sie es und zeigt keine Anteile.
 
 ## 5. Drucken oder als PDF speichern
 

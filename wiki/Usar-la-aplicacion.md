@@ -29,8 +29,11 @@ Empieza por uno de los “Casos de ejemplo” y cámbialo, o rellena el formular
 - “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña.
 - “Comunidad de residencia habitual de la persona fallecida” fija los impuestos. “Reglas de herencia” fija quién hereda: normalmente dependen de la vecindad civil, y pueden ser de otra comunidad.
 - “Régimen económico del matrimonio”: para un matrimonio, elige qué era común. Donde importa, la aplicación pregunta si cada bien se compró antes o después de la boda. Si no estás seguro, deja “Indico solo la parte de la persona fallecida” y escribe solo lo que era de la persona fallecida.
+- “Añadir un bien concreto”: un coche, un cuadro o participaciones de una empresa, cada uno con su heredero. “Añadir una póliza”: un seguro de vida, con la persona designada. Normalmente queda fuera de la herencia.
+- “La persona fallecida solo tenía la nuda propiedad: otra persona lo usa de por vida” (solo Italia, Luxemburgo y Francia): márcalo debajo de un inmueble. La aplicación pide la edad de esa persona y calcula el valor.
 - “Donaciones ya hechas”: las donaciones importantes del pasado. A menudo cuentan como un anticipo.
-- “El testamento”: marca “Hay testamento” para probar uno. Indica quién recibe cada inmueble y reparte el resto por porcentajes. Junto a cada persona protegida lees el mínimo que la ley le reserva. Puedes escribir menos: un testamento así sigue siendo válido hasta que alguien reclame. La aplicación marca entonces el porcentaje en rojo y dice cuánto falta. “Respetar las partes protegidas” corrige los porcentajes.
+- “El testamento”: marca “Hay testamento” para probar uno. Indica quién recibe cada inmueble y reparte el resto por porcentajes. Junto a cada persona protegida lees el mínimo que la ley le reserva. Puedes escribir menos: un testamento así sigue siendo válido hasta que alguien reclame. La aplicación marca entonces el porcentaje en rojo y dice cuánto falta. “Respetar las partes protegidas” corrige los porcentajes. Una vivienda puede ir a “Varias personas”, cada una con un porcentaje. “Estado, municipio u otra entidad pública” es una entrada aparte.
+- “Si el superviviente muere después”: escribe lo que ya tiene el superviviente, y el resultado muestra también lo que tiene cada hijo después de los dos fallecimientos.
 
 ## 4. Lee el resultado
 
@@ -40,6 +43,8 @@ Empieza por uno de los “Casos de ejemplo” y cámbialo, o rellena el formular
 - “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
 
 Más abajo puedes ver “La misma familia con ocho leyes” y “¿Qué ley se aplica?”.
+
+“¿Qué ley se aplica?” cambia las cifras de arriba. Indica el país de residencia habitual, las nacionalidades y la ley elegida en el testamento, si la hay. Las partes siguen entonces la ley elegida, y los impuestos el país de residencia habitual. Si es la ley de un país que la aplicación no conoce, lo dice y no muestra partes.
 
 ## 5. Imprime el resultado o guárdalo en PDF
 
