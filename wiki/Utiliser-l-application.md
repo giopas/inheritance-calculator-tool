@@ -12,7 +12,7 @@ Choisissez le pays de résidence habituelle du défunt, c'est-à-dire celui où 
 
 - Le lieu du décès ne compte pas. Une personne vivait en France et est morte en vacances en Espagne : choisissez la France.
 - Le pays des héritiers, la nationalité et le lieu des biens ne comptent pas non plus.
-- Pour l'Espagne, choisissez aussi la région.
+- Pour l'Espagne et la Belgique, choisissez aussi la région, et pour la Suisse le canton.
 
 Il y a des exceptions : voir [[Quelle loi s'applique|Which-law-applies]] (en anglais). La page reste dans votre langue. Vous pouvez en changer en haut. Vous y choisissez aussi l'“Apparence” : automatique (comme sur votre appareil), claire ou sombre.
 
@@ -30,6 +30,7 @@ Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplis
 - “Le patrimoine” : le logement, les autres biens immobiliers, l'argent et les dettes. Des montants approximatifs suffisent. Cliquez sur “Ajouter un bien immobilier” pour chaque autre logement ou terrain, par exemple une maison à la mer et une autre à la montagne. Si l'un d'eux est dans un autre pays, choisissez-le sous “Où il se trouve”.
 - “Régime matrimonial du couple” : pour un couple marié, choisissez ce qui était en commun. Là où cela change quelque chose, l'application demande si chaque bien a été acheté avant ou après le mariage. Si vous n'êtes pas sûr, laissez “J'indique seulement la part du défunt” et indiquez seulement ce qui appartenait au défunt.
 - Pour l'Espagne, choisissez “Région de résidence habituelle du défunt” et “Règles de succession”.
+- Pour la Suisse, choisissez “Canton où vivait le défunt”. Pour la Belgique, choisissez “Région de Belgique où vivait le défunt”. L'impôt en dépend.
 - “Ajouter un bien particulier” : une voiture, un tableau ou des parts de société, chacun avec son héritier. “Ajouter un contrat” : une assurance-vie, avec la personne désignée. Elle reste en général hors de la succession.
 - “Le défunt n'avait que la nue-propriété : quelqu'un d'autre en a l'usage à vie” (Italie, Luxembourg et France) : cochez la case sous un bien immobilier. L'application demande l'âge de cette personne et calcule la valeur.
 - Un montant dans une autre monnaie : appuyez sur le signe € ou £ à côté du montant. Choisissez la monnaie et écrivez le montant, le taux de change et sa date. Pour les monnaies remplacées par l'euro, comme le franc, le taux est déjà là.

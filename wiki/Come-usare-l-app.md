@@ -12,7 +12,7 @@ Scegli il Paese di residenza abituale del defunto, cioè dove viveva di norma. S
 
 - Il luogo della morte non conta. Chi viveva in Italia ed è morto in vacanza in Spagna: scegli l'Italia.
 - Non contano nemmeno il Paese degli eredi, la nazionalità o il luogo dei beni.
-- In Spagna scegli anche la regione.
+- In Spagna e in Belgio scegli anche la regione, e in Svizzera il cantone.
 
 Ci sono eccezioni: le trovi in [[Quale legge si applica|Which-law-applies]] (in inglese). La pagina resta nella tua lingua. Puoi cambiarla in alto. Lì scegli anche l'“Aspetto”: automatico (come sul tuo dispositivo), chiaro o scuro.
 
@@ -30,6 +30,7 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - “Il patrimonio”: la casa, gli altri immobili, il denaro e i debiti. Bastano cifre approssimative. Premi “Aggiungi un immobile” per ogni altra casa o terreno, per esempio la casa al mare e quella in montagna. Se uno di questi è in un altro Paese, sceglilo sotto “Dove si trova”.
 - “Regime patrimoniale della coppia”: per una coppia sposata, scegli che cosa era in comune. Dove cambia qualcosa, l'app chiede se ogni bene è stato comprato prima o dopo le nozze. Se non sei sicuro, lascia “Inserisco solo la parte del defunto” e scrivi solo ciò che era del defunto.
 - Per la Spagna, scegli “Regione di residenza abituale del defunto” e “Regole sull'eredità”.
+- Per la Svizzera scegli “Cantone in cui viveva il defunto”. Per il Belgio scegli “Regione del Belgio in cui viveva il defunto”. L'imposta dipende da questo.
 - “Aggiungi un singolo bene”: un'auto, un quadro o quote di una società, ognuno con il suo erede. “Aggiungi una polizza”: un'assicurazione sulla vita, con la persona indicata. Di solito resta fuori dall'eredità.
 - “Il defunto aveva solo la nuda proprietà: l'usufrutto è di un'altra persona” (Italia, Lussemburgo e Francia): spuntalo sotto un immobile. L'app chiede l'età di quella persona e calcola il valore.
 - Un importo in un'altra valuta: premi il simbolo € o £ accanto all'importo. Scegli la valuta e scrivi l'importo, il tasso di cambio e la sua data. Per le monete sostituite dall'euro, come la lira, il tasso c'è già.

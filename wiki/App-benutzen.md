@@ -12,7 +12,7 @@ Wählen Sie das Land, in dem die verstorbene Person ihren gewöhnlichen Aufentha
 
 - Der Sterbeort zählt nicht. Jemand lebte in Deutschland und starb im Urlaub in Spanien: Wählen Sie Deutschland.
 - Auch das Land der Erben, die Staatsangehörigkeit und der Ort des Vermögens zählen nicht.
-- Für Spanien wählen Sie auch die Region.
+- Für Spanien und Belgien wählen Sie auch die Region, für die Schweiz den Kanton.
 
 Es gibt Ausnahmen: siehe [[Welches Recht gilt|Which-law-applies]] (auf Englisch). Die Seite bleibt in Ihrer Sprache. Oben können Sie sie ändern. Dort wählen Sie auch die “Darstellung”: automatisch (wie auf Ihrem Gerät), hell oder dunkel.
 
@@ -30,6 +30,7 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - “Der Nachlass”: Wohnung oder Haus, andere Immobilien, Geld und Schulden. Ungefähre Beträge genügen. Drücken Sie “Immobilie hinzufügen” für jede weitere Immobilie, zum Beispiel ein Haus am Meer und eines in den Bergen. Liegt eine davon in einem anderen Land, wählen Sie es unter “Wo sie liegt”.
 - “Güterstand des Paares”: Wählen Sie bei einem Ehepaar, was gemeinsam war. In Deutschland macht es keinen Unterschied, ob etwas vor oder nach der Hochzeit gekauft wurde: Es zählt, wem es gehört.
 - Für Spanien wählen Sie “Region des gewöhnlichen Aufenthalts der verstorbenen Person” und “Erbregeln”.
+- Für die Schweiz wählen Sie “Kanton, in dem die verstorbene Person lebte”, für Belgien “Region Belgiens, in der die verstorbene Person lebte”. Davon hängt die Steuer ab.
 - “Einzelnen Gegenstand hinzufügen”: ein Auto, ein Bild oder Firmenanteile, jeweils mit eigenem Erben. “Police hinzufügen”: eine Lebensversicherung mit der benannten Person. Sie gehört meist nicht zum Nachlass.
 - “Die verstorbene Person hatte nur das Eigentum: Jemand anderes nutzt es lebenslang” (nur Italien, Luxemburg und Frankreich): Kreuzen Sie das unter einer Immobilie an. Die App fragt nach dem Alter dieser Person und berechnet den Wert.
 - Ein Betrag in einer anderen Währung: Drücken Sie das Zeichen € oder £ neben dem Betrag. Wählen Sie die Währung und geben Sie den Betrag, den Wechselkurs und sein Datum ein. Bei Währungen, die der Euro ersetzt hat, wie der D-Mark, ist der Kurs schon da.

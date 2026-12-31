@@ -12,7 +12,7 @@ Elige el país de residencia habitual de la persona fallecida, es decir, donde v
 
 - El lugar de la muerte no cuenta. Alguien vivía en España y murió de vacaciones en Italia: elige España.
 - Tampoco cuentan el país de los herederos, la nacionalidad ni el lugar de los bienes.
-- En España, elige también la comunidad.
+- En España y Bélgica elige también la comunidad o región, y en Suiza el cantón.
 
 Hay excepciones: mira [[Qué ley se aplica|Which-law-applies]] (en inglés). La página sigue en tu idioma. Puedes cambiarlo arriba. Allí eliges también el “Aspecto”: automático (como en tu dispositivo), claro u oscuro.
 
@@ -29,6 +29,7 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - Nombres, si quieres: abre “Nombres de las personas (opcional)” en “La familia”. La vivienda, cada otro inmueble, cada bien concreto y cada donación tienen un campo para un nombre o una dirección. Tus nombres sustituyen a «Hijo 1» y similares en el formulario, el resultado y la copia impresa, y los de las personas también en el gráfico.
 - “La herencia”: la vivienda, otros inmuebles, el dinero y las deudas. Basta con cifras aproximadas. Pulsa “Añadir un inmueble” para cada inmueble más, por ejemplo una casa en la playa y otra en la montaña. Si alguno está en otro país, elígelo en “Dónde está”.
 - “Comunidad de residencia habitual de la persona fallecida” fija los impuestos. “Reglas de herencia” fija quién hereda: normalmente dependen de la vecindad civil, y pueden ser de otra comunidad.
+- Para Suiza elige “Cantón donde vivía la persona fallecida”. Para Bélgica elige “Región de Bélgica donde vivía la persona fallecida”. El impuesto depende de ello.
 - “Régimen económico del matrimonio”: para un matrimonio, elige qué era común. Donde importa, la aplicación pregunta si cada bien se compró antes o después de la boda. Si no estás seguro, deja “Indico solo la parte de la persona fallecida” y escribe solo lo que era de la persona fallecida.
 - “Añadir un bien concreto”: un coche, un cuadro o participaciones de una empresa, cada uno con su heredero. “Añadir una póliza”: un seguro de vida, con la persona designada. Normalmente queda fuera de la herencia.
 - “La persona fallecida solo tenía la nuda propiedad: otra persona lo usa de por vida” (solo Italia, Luxemburgo y Francia): márcalo debajo de un inmueble. La aplicación pide la edad de esa persona y calcula el valor.

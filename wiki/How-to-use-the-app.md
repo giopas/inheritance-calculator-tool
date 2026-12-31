@@ -10,7 +10,7 @@ Choose the country where the deceased had their habitual residence, that is wher
 
 - The place of death does not count. Someone who lived in Italy and died on holiday in Spain: choose Italy.
 - The country of the heirs, the nationality and the place of the assets do not count either.
-- In Spain, choose the region too.
+- In Spain and Belgium choose the region too, and in Switzerland the canton.
 
 There are exceptions: see [[Which law applies|Which-law-applies]]. The page keeps your language. You can change it at the top. There you can also choose the “Look”: automatic (as on your device), light or dark.
 
@@ -28,6 +28,7 @@ Choose a family under “Start from an example” and change it, or fill in the 
 - “The estate”: the home, other property, cash and debts. Rough amounts are enough. Press “Add a property” for each other home or piece of land, for example a house by the sea and one in the mountains. If one of them is in another country, choose it under “Where it is”.
 - “Property regime of the couple”: for a married couple, choose what the couple shared. Where it matters, the app then asks whether each thing was bought before or after the wedding. If you are not sure, leave “I enter only the deceased's part” and write only what belonged to the deceased.
 - For Spain, choose “Region of habitual residence of the deceased” and “Inheritance rules”.
+- For Switzerland, choose “Canton where the deceased lived”. For Belgium, choose “Region of Belgium where the deceased lived”. The tax depends on it.
 - “Add a single item”: a car, a painting or company shares, each with its own heir. “Add a policy”: life insurance, with the person named in it. It usually stays outside the estate.
 - “The deceased had only the bare ownership: someone else uses it for life” (Italy, Luxembourg and France): tick it under a property, and the app asks the age of that person and works out the value.
 - An amount in another currency: press the € or £ sign next to it. Choose the currency and type the amount, the exchange rate and its date. For currencies replaced by the euro, such as the lira, the rate is already there.

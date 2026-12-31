@@ -10,4 +10,4 @@ with sync_playwright() as p:
     pg.screenshot(path=str(ROOT / "screenshots/01-start.png"))
     pg.click("#ppriv"); pg.select_option("#langB", "en"); pg.select_option("#cb", "3"); pg.evaluate("scrollTo(0,0)"); pg.wait_for_timeout(300)
     pg.screenshot(path=str(ROOT / "screenshots/02-family.png"))
-    pg.locator("#cmp").scroll_into_view_if_needed(); pg.screenshot(path=str(ROOT / "screenshots/03-all-laws.png"))
+    pg.evaluate("document.querySelector('#cmp').scrollIntoView()"); pg.screenshot(path=str(ROOT / "screenshots/03-all-laws.png"))

@@ -85,7 +85,7 @@ def main():
         laws = re.split(r"\b(Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
         laws = dict(zip(laws[1::2], laws[2::2]))
         facts["quarter_siblings"] = all("Siblings 1/4" in laws.get(c, "") for c in ("Germany", "Switzerland"))
-        facts["spouse_all"] = len(laws) == 13 and sum("Spouse all" in laws[c] for c in laws) == 8
+        facts["spouse_all"] = len(laws) == 13 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") == 8
         shot("compare", y("#cmp") - 176, y("#cmp", "bottom") + 10)
 
         # A will that leaves out a child, €400,000

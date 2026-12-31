@@ -12,7 +12,7 @@ Escolha o país de residência habitual do falecido, ou seja, onde vivia normalm
 
 - O lugar da morte não conta. Alguém vivia em Portugal e morreu de férias em Espanha: escolha Portugal.
 - Também não contam o país dos herdeiros, a nacionalidade nem o lugar dos bens.
-- Em Espanha, escolha também a região.
+- Em Espanha e na Bélgica escolha também a região, e na Suíça o cantão.
 
 Há exceções: veja [[Que lei se aplica|Which-law-applies]] (em inglês). A página fica na sua língua. Pode mudá-la em cima. Aí escolhe também o “Aspeto”: automático (como no seu dispositivo), claro ou escuro.
 
@@ -30,6 +30,7 @@ Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o 
 - “A herança”: a casa, outros imóveis, o dinheiro e as dívidas. Bastam valores aproximados. Carregue em “Adicionar um imóvel” para cada outro imóvel, por exemplo uma casa na praia e outra na serra. Se algum deles fica noutro país, escolha-o em “Onde fica”.
 - “Regime de bens do casal”: para um casal casado, escolha o que era comum. Onde faz diferença, a aplicação pergunta se cada bem foi comprado antes ou depois do casamento. Se não tem a certeza, deixe “Indico só a parte do falecido” e escreva só o que era do falecido.
 - Para Espanha, escolha “Região de residência habitual do falecido” e “Regras de herança”.
+- Para a Suíça escolha “Cantão onde vivia o falecido”. Para a Bélgica escolha “Região da Bélgica onde vivia o falecido”. O imposto depende disso.
 - “Adicionar um bem concreto”: um carro, um quadro ou quotas de uma empresa, cada um com o seu herdeiro. “Adicionar uma apólice”: um seguro de vida, com a pessoa indicada. Em geral fica fora da herança.
 - “O falecido tinha só a nua-propriedade: outra pessoa tem o uso vitalício” (só Itália, Luxemburgo e França): assinale-o por baixo de um imóvel. A aplicação pede a idade dessa pessoa e calcula o valor.
 - Um valor noutra moeda: carregue no sinal € ou £ ao lado do valor. Escolha a moeda e escreva o valor, a taxa de câmbio e a data dela. Para as moedas substituídas pelo euro, como o escudo, a taxa já lá está.
