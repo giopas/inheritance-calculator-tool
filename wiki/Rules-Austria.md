@@ -181,7 +181,7 @@ The same explanations open in the app with the “?” buttons.
 | No inheritance tax | [oesterreich.gv.at, 1 January 2026](https://www.oesterreich.gv.at/de/themen/gesetze_und_recht/erben_und_vererben/1/Seite.792050) | Official source |
 | No gift tax since 1 August 2008 | [oesterreich.gv.at](https://www.oesterreich.gv.at/de/themen/gesetze_und_recht/erben_und_vererben/3/Seite.794010) | Official source |
 | Land transfer tax, rates | [Ministry of Finance](https://www.bmf.gv.at/themen/steuern/immobilien-grundstuecke/grunderwerbsteuer/steuersatz.html) | Official source |
-| Land transfer tax, exemptions | [Ministry of Finance](https://www.bmf.gv.at/steuern/immobilien-grundstuecke/grunderwerbsteuer/grunderwerbsteuerbefreiung.html) | Official source |
+| Land transfer tax, exemptions | [Ministry of Finance](https://www.bmf.gv.at/themen/steuern/immobilien-grundstuecke/grunderwerbsteuer/grunderwerbsteuerbefreiung.html) | Official source |
 | Land transfer tax, rates in the law | [GrEStG, § 7](https://gesetzefinden.at/bundesrecht/bundesgesetze/grestg-1987/para-7) | Secondary source |
 | Land transfer tax, change of 1 October 2027 | [BGBl I 129/2026, art. 5](https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_129/BGBLA_2026_I_129.html) | Legal text |
 | Land register fee | [oesterreich.gv.at, 1 August 2026](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/grundstueckskauf_und_grundbuch/grundbuch/1/Seite.600201) | Official source |

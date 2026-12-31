@@ -181,7 +181,7 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 | Keine Erbschaftssteuer | [oesterreich.gv.at, 1 January 2026](https://www.oesterreich.gv.at/de/themen/gesetze_und_recht/erben_und_vererben/1/Seite.792050) | Amtliche Quelle |
 | Keine Schenkungssteuer seit 1. August 2008 | [oesterreich.gv.at](https://www.oesterreich.gv.at/de/themen/gesetze_und_recht/erben_und_vererben/3/Seite.794010) | Amtliche Quelle |
 | Grunderwerbsteuer, Sätze | [Ministry of Finance](https://www.bmf.gv.at/themen/steuern/immobilien-grundstuecke/grunderwerbsteuer/steuersatz.html) | Amtliche Quelle |
-| Grunderwerbsteuer, Befreiungen | [Ministry of Finance](https://www.bmf.gv.at/steuern/immobilien-grundstuecke/grunderwerbsteuer/grunderwerbsteuerbefreiung.html) | Amtliche Quelle |
+| Grunderwerbsteuer, Befreiungen | [Ministry of Finance](https://www.bmf.gv.at/themen/steuern/immobilien-grundstuecke/grunderwerbsteuer/grunderwerbsteuerbefreiung.html) | Amtliche Quelle |
 | Grunderwerbsteuer, Sätze im Gesetz | [GrEStG, § 7](https://gesetzefinden.at/bundesrecht/bundesgesetze/grestg-1987/para-7) | Zweitquelle |
 | Grunderwerbsteuer, Änderung zum 1. Oktober 2027 | [BGBl I 129/2026, art. 5](https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_129/BGBLA_2026_I_129.html) | Gesetzestext |
 | Grundbuchgebühr | [oesterreich.gv.at, 1 August 2026](https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/grundstueckskauf_und_grundbuch/grundbuch/1/Seite.600201) | Amtliche Quelle |
