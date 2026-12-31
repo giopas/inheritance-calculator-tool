@@ -159,7 +159,7 @@ What we could not find or confirm. The app says so next to the result.
 - Lucerne and Basel-Stadt: the surcharge is counted on the whole tax, as the pages we read suggest.
 - Switzerland: in this canton small amounts are free of tax. The app reads this as a limit: whoever receives more is taxed on all of it.
 - Fribourg: the commune can add up to 70% of the tax of the canton. Type its rate, or the commune's part is missing.
-- Solothurn: the canton announced a change to its tax law for 2027. We could not read whether it touches the inheritance tax.
+- Solothurn: a change decided in November 2026 leaves rates and tax-free amounts as they are, and adds a relief for taking over a company. We did not find when it starts.
 - Graubünden: the commune can add up to 5% on what siblings, nieces and nephews receive, and up to 25% on what others receive. Type its rates, or the commune's part is missing.
 - Neuchâtel: the official page prints a smallest tax of CHF 100. We did not find when it applies.
 
@@ -226,8 +226,10 @@ The same explanations open in the app with the “?” buttons.
 | Inheritance and gift tax, Nidwalden 2027 | [StG 521.1, version from 1 January 2027](https://gesetze.nw.ch/app/de/texts_of_law/521.1/versions/1553) | Legal text |
 | Inheritance and gift tax, St. Gallen | [StG 811.1](https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/811.1) | Legal text |
 | Inheritance and gift tax, Solothurn | [StG 614.11, §§ 217-222, 232](https://bgs.so.ch/app/de/texts_of_law/614.11) | Legal text |
+| Inheritance and gift tax, Solothurn, change decided for 2027 | [Kantonsratsbeschluss RG 0181/2026, §§ 232bis, 239, 242](https://so.ch/fileadmin/internet/staatskanzlei/stk-regierungsdienste/pdf/FakRef/2026/Kantonsratsbeschluss_RG_0181_2026__Zustimmung_.pdf) | Legal text |
 | Inheritance and gift tax, Thurgau | [ESchG 641.8](https://www.rechtsbuch.tg.ch/app/de/texts_of_law/641.8) | Legal text |
-| Inheritance and gift tax, Ticino | [LT, arts. 154, 155, 156a, 164 (change in force 2024)](https://www4.ti.ch/fileadmin/DFE/DC/DOC-TRIBUTARIA/2024/Bollettino_ufficiale_26-_2024.pdf) | To be confirmed |
+| Inheritance and gift tax, Ticino | [LT 640.100, arts. 154-165, version of 1 January 2026](https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/pdfatto/atto/12885) | Legal text |
+| Inheritance and gift tax, Ticino, change in force since 2024 | [LT, arts. 154, 155, 156a, 164 (change in force 2024)](https://www4.ti.ch/fileadmin/DFE/DC/DOC-TRIBUTARIA/2024/Bollettino_ufficiale_26-_2024.pdf) | Legal text |
 | Inheritance and gift tax, Vaud | [LMSD, from 1 January 2025](https://www.lexfind.ch/tolv/251370/fr) | Legal text |
 | Inheritance and gift tax, Valais | [LF 642.1](https://lex.vs.ch/app/fr/texts_of_law/642.1) | Legal text |
 | Inheritance and gift tax, Zug | [StG 632.1](https://bgs.zg.ch/app/de/texts_of_law/632.1) | Legal text |

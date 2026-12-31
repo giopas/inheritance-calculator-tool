@@ -11,13 +11,13 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 Switzerland, Liechtenstein, Austria, Belgium and the Netherlands (v0.7.0). Not found or not confirmed, and said in the app:
 
-- The Swiss tables are those of 2026. Not checked for 2027: Zurich, Uri, Schwyz, Obwalden, Schaffhausen, Ticino, Vaud, Neuchâtel, Geneva, Jura. Solothurn announced a change to its tax law for 2027, and its page refuses programs.
-- No figure: Vaud for everyone but the spouse and the children (the table has one row for each CHF 1,000), Glarus for nephews and nieces, and for anyone above CHF 200,000, Ticino for uncles, aunts and step-parents, Lucerne for children unless the rate of the commune is typed.
+- The Swiss tables are those of 2026. Not checked for 2027: Zurich, Uri, Schwyz, Obwalden, Schaffhausen, Ticino, Vaud, Neuchâtel, Geneva, Jura. Solothurn decided a change on 4 November 2026 that leaves the rates alone and adds a relief for taking over a company: its start date is not known.
+- No figure: Vaud for everyone but the spouse and the children (the table has one row for each CHF 1,000), Glarus for nephews and nieces, and for anyone above CHF 200,000, Ticino for other relatives (uncles, aunts and first cousins pay 1.8 times the table, more distant ones 3 times, and the app does not ask which) and for anyone with a gift in the last ten years, Lucerne for children unless the rate of the commune is typed.
 - Fribourg and Graubünden: the commune's rate is typed by the person. Neuchâtel: what the smallest tax of CHF 100 applies to.
 - Years a couple must have lived together in Zug, Graubünden, Basel-Stadt and Appenzell Ausserrhoden for the better rate: not on the pages. The app applies it from five.
 - Switzerland: whether two people can write one handwritten will together.
 - Liechtenstein: a share by law for an unmarried partner is hinted at in § 766d(2) ABGB, and named nowhere else.
-- Austria: how a marriage or partnership made abroad is recognised. Most articles were read on Jusline, because the official site asks for a check against robots. The official text is at https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622 for giopas to open.
+- Austria: how a marriage or partnership made abroad is recognised. The Civil Code was reread on the official site (RIS), which asks for a check against robots, so the program that checks the sources may not read it.
 - Belgium: the article that opened marriage to couples of the same sex, what a partnership registered abroad counts as, the current text of the Walloon and Brussels tax codes, the Flemish amount for an heir with a disability. The Walloon change of 2028 is not adopted.
 - Belgium: the value of the use for life when the spouse and the children agree on money instead. The official tables were not found.
 - Netherlands: what changes in Book 1 of the Civil Code on 1 January 2027.

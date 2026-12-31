@@ -30,7 +30,7 @@ The app now covers thirteen countries. The five new ones have the same things as
 
 ### What is missing
 
-- **Vaud and Glarus** have no figure for some relatives, because we could not read the table or were not sure which rate applies.
+- **Vaud, Glarus and Ticino** have no figure for some relatives, because we could not read the table or were not sure which rate applies.
 - **Fribourg, Graubünden and Lucerne** let the commune add its own tax. Type its rate, or the app says what is missing.
 - **Belgium.** Some reductions are explained and not calculated, for example the Flemish one for a bequest to a friend.
 - **Homes and land in Switzerland** owned by someone who lived in another country: no figure, because each canton has its own rule. For someone who lived in Switzerland, the Netherlands, Wallonia or Brussels, the app does not say how much of the tax paid abroad is taken off.

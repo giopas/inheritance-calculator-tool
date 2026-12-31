@@ -9,20 +9,20 @@ Diese Seite wird aus dem Code der App erzeugt und zeigt daher immer die Regeln, 
 
 | Familie | Wer was bekommt | Die Regel |
 | --- | --- | --- |
-| Ehegatte und ein Kind | Ehegatte: 1/3<br>Kinder: 2/3 | Der Ehegatte bekommt 1/3, die Kinder teilen sich 2/3 zu gleichen Teilen (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
-| Ehegatte und zwei Kinder | Ehegatte: 1/3<br>Kinder: 2/3 | Der Ehegatte bekommt 1/3, die Kinder teilen sich 2/3 zu gleichen Teilen (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
-| Ehegatte und drei Kinder | Ehegatte: 1/3<br>Kinder: 2/3 | Der Ehegatte bekommt 1/3, die Kinder teilen sich 2/3 zu gleichen Teilen (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
-| Ehegatte, keine Kinder, beide Eltern | Ehegatte: 2/3<br>Eltern oder Großeltern: 1/3 | Ohne Kinder bekommen die Eltern je 1/6 und der Ehegatte den Rest, auch den Teil eines verstorbenen Elternteils. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Ehegatte, keine Kinder, ein Elternteil | Ehegatte: 5/6<br>Eltern oder Großeltern: 1/6 | Ohne Kinder bekommen die Eltern je 1/6 und der Ehegatte den Rest, auch den Teil eines verstorbenen Elternteils. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Ehegatte, keine Kinder, ein Bruder oder eine Schwester | Ehegatte: alles | Ohne Kinder und Eltern geht alles an den Ehegatten. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Nur der Ehegatte | Ehegatte: alles | Ohne Kinder und Eltern geht alles an den Ehegatten. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Ein Kind | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
-| Zwei Kinder | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
-| Drei Kinder | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
-| Unverheirateter Partner und zwei Kinder | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht.<br>Ein unverheirateter Partner erbt kraft Gesetzes nur, wenn es überhaupt keinen anderen gesetzlichen Erben gibt (§ 748 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/748) |
-| Unverheirateter Partner und ein Bruder oder eine Schwester | Geschwister: alles | Ohne Ehegatten und Kinder bekommen die Eltern je die Hälfte. Die Hälfte eines verstorbenen Elternteils geht an dessen Abkömmlinge, sonst an den anderen Elternteil (§§ 735, 737 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735)<br>Ein unverheirateter Partner erbt kraft Gesetzes nur, wenn es überhaupt keinen anderen gesetzlichen Erben gibt (§ 748 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/748) |
-| Beide Eltern, ein Bruder oder eine Schwester | Eltern oder Großeltern: alles | Ohne Ehegatten und Kinder bekommen die Eltern je die Hälfte. Die Hälfte eines verstorbenen Elternteils geht an dessen Abkömmlinge, sonst an den anderen Elternteil (§§ 735, 737 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735) |
-| Bruder oder Schwester und ein Halbgeschwister | Geschwister: alles | Ohne Ehegatten und Kinder bekommen die Eltern je die Hälfte. Die Hälfte eines verstorbenen Elternteils geht an dessen Abkömmlinge, sonst an den anderen Elternteil (§§ 735, 737 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735)<br>Halbgeschwister teilen nur die Hälfte des Elternteils, den sie mit der verstorbenen Person gemeinsam haben (§ 735 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735) |
+| Ehegatte und ein Kind | Ehegatte: 1/3<br>Kinder: 2/3 | Der Ehegatte bekommt 1/3, die Kinder teilen sich 2/3 zu gleichen Teilen (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
+| Ehegatte und zwei Kinder | Ehegatte: 1/3<br>Kinder: 2/3 | Der Ehegatte bekommt 1/3, die Kinder teilen sich 2/3 zu gleichen Teilen (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
+| Ehegatte und drei Kinder | Ehegatte: 1/3<br>Kinder: 2/3 | Der Ehegatte bekommt 1/3, die Kinder teilen sich 2/3 zu gleichen Teilen (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
+| Ehegatte, keine Kinder, beide Eltern | Ehegatte: 2/3<br>Eltern oder Großeltern: 1/3 | Ohne Kinder bekommen die Eltern je 1/6 und der Ehegatte den Rest, auch den Teil eines verstorbenen Elternteils. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte, keine Kinder, ein Elternteil | Ehegatte: 5/6<br>Eltern oder Großeltern: 1/6 | Ohne Kinder bekommen die Eltern je 1/6 und der Ehegatte den Rest, auch den Teil eines verstorbenen Elternteils. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte, keine Kinder, ein Bruder oder eine Schwester | Ehegatte: alles | Ohne Kinder und Eltern geht alles an den Ehegatten. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Nur der Ehegatte | Ehegatte: alles | Ohne Kinder und Eltern geht alles an den Ehegatten. Geschwister erben nicht (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ein Kind | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
+| Zwei Kinder | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
+| Drei Kinder | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht. |
+| Unverheirateter Partner und zwei Kinder | Kinder: alles | Ohne Ehegatten geht alles zu gleichen Teilen an die Kinder (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Wenn es Kinder gibt, erben Eltern und Geschwister nicht.<br>Ein unverheirateter Partner erbt kraft Gesetzes nur, wenn es überhaupt keinen anderen gesetzlichen Erben gibt (§ 748 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Unverheirateter Partner und ein Bruder oder eine Schwester | Geschwister: alles | Ohne Ehegatten und Kinder bekommen die Eltern je die Hälfte. Die Hälfte eines verstorbenen Elternteils geht an dessen Abkömmlinge, sonst an den anderen Elternteil (§§ 735, 737 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Ein unverheirateter Partner erbt kraft Gesetzes nur, wenn es überhaupt keinen anderen gesetzlichen Erben gibt (§ 748 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Beide Eltern, ein Bruder oder eine Schwester | Eltern oder Großeltern: alles | Ohne Ehegatten und Kinder bekommen die Eltern je die Hälfte. Die Hälfte eines verstorbenen Elternteils geht an dessen Abkömmlinge, sonst an den anderen Elternteil (§§ 735, 737 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Bruder oder Schwester und ein Halbgeschwister | Geschwister: alles | Ohne Ehegatten und Kinder bekommen die Eltern je die Hälfte. Die Hälfte eines verstorbenen Elternteils geht an dessen Abkömmlinge, sonst an den anderen Elternteil (§§ 735, 737 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Halbgeschwister teilen nur die Hälfte des Elternteils, den sie mit der verstorbenen Person gemeinsam haben (§ 735 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
 | Niemand | – | Kein Erbe: Der Nachlass geht an den Staat (§ 750 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/750) |
 
 ## Was das Gesetz schützt
@@ -31,20 +31,20 @@ Was ein Testament engen Angehörigen nicht nehmen kann, und was man frei hinterl
 
 | Familie | Geschützt | Frei verfügbar | Die Regel |
 | --- | --- | --- | --- |
-| Ehegatte und ein Kind | Ehegatte: 1/6<br>Kinder: 1/3 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Ehegatte und zwei Kinder | Ehegatte: 1/6<br>Kinder: 1/3 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Ehegatte und drei Kinder | Ehegatte: 1/6<br>Kinder: 1/3 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Ehegatte, keine Kinder, beide Eltern | Ehegatte: 1/3 | 2/3 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Ehegatte, keine Kinder, ein Elternteil | Ehegatte: 5/12 | 7/12 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Ehegatte, keine Kinder, ein Bruder oder eine Schwester | Ehegatte: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Nur der Ehegatte | Ehegatte: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Ein Kind | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Zwei Kinder | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Drei Kinder | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Unverheirateter Partner und zwei Kinder | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Unverheirateter Partner und ein Bruder oder eine Schwester | nichts | alles | Hier hat niemand einen Pflichtteil: Ein Testament kann alles jedem hinterlassen. Eltern und Geschwister sind nicht geschützt (§ 757 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Beide Eltern, ein Bruder oder eine Schwester | nichts | alles | Hier hat niemand einen Pflichtteil: Ein Testament kann alles jedem hinterlassen. Eltern und Geschwister sind nicht geschützt (§ 757 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Niemand | nichts | alles | Hier hat niemand einen Pflichtteil: Ein Testament kann alles jedem hinterlassen. Eltern und Geschwister sind nicht geschützt (§ 757 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
+| Ehegatte und ein Kind | Ehegatte: 1/6<br>Kinder: 1/3 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte und zwei Kinder | Ehegatte: 1/6<br>Kinder: 1/3 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte und drei Kinder | Ehegatte: 1/6<br>Kinder: 1/3 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte, keine Kinder, beide Eltern | Ehegatte: 1/3 | 2/3 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte, keine Kinder, ein Elternteil | Ehegatte: 5/12 | 7/12 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ehegatte, keine Kinder, ein Bruder oder eine Schwester | Ehegatte: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Nur der Ehegatte | Ehegatte: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Ein Kind | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Zwei Kinder | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Drei Kinder | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Unverheirateter Partner und zwei Kinder | Kinder: 1/2 | 1/2 | Pflichtteil: Kinder und Ehegatte haben Anspruch auf die Hälfte des Werts ihres gesetzlichen Erbteils. Es ist ein Anspruch auf Geld, nicht auf ein Stück vom Nachlass. Eltern und Geschwister haben keinen (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Unverheirateter Partner und ein Bruder oder eine Schwester | nichts | alles | Hier hat niemand einen Pflichtteil: Ein Testament kann alles jedem hinterlassen. Eltern und Geschwister sind nicht geschützt (§ 757 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Beide Eltern, ein Bruder oder eine Schwester | nichts | alles | Hier hat niemand einen Pflichtteil: Ein Testament kann alles jedem hinterlassen. Eltern und Geschwister sind nicht geschützt (§ 757 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Niemand | nichts | alles | Hier hat niemand einen Pflichtteil: Ein Testament kann alles jedem hinterlassen. Eltern und Geschwister sind nicht geschützt (§ 757 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
 
 ## Steuer
 
@@ -72,16 +72,16 @@ Die gleichen Beträge, in Häusern und Grundstücken:
 | Thema | Testament | Schenkung |
 | --- | --- | --- |
 | Wann es wirkt | Erst mit dem Tod. Es kann jederzeit geändert oder widerrufen werden. | Sofort, und in der Regel endgültig. |
-| Form | Von Hand geschrieben und unterschrieben (§ 578 ABGB), oder vor drei Zeugen unterschrieben (§ 579 ABGB), oder beim Notar oder Gericht gemacht. [↗](https://www.jusline.at/gesetz/abgb/paragraf/578) | Die Formvorschriften für eine Schenkung haben wir nicht gelesen: Fragen Sie einen Notar. |
-| Pflichtteil | Die Hälfte des gesetzlichen Erbteils, in Geld, für Nachkommen und Ehegatten (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) | Schenkungen an Ehegatten und Nachkommen zählen immer. Schenkungen an andere zählen zwei Jahre lang (§§ 782, 783 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/782) |
+| Form | Von Hand geschrieben und unterschrieben (§ 578 ABGB), oder vor drei Zeugen unterschrieben (§ 579 ABGB), oder beim Notar oder Gericht gemacht. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Die Formvorschriften für eine Schenkung haben wir nicht gelesen: Fragen Sie einen Notar. |
+| Pflichtteil | Die Hälfte des gesetzlichen Erbteils, in Geld, für Nachkommen und Ehegatten (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Schenkungen an Ehegatten und Nachkommen zählen immer. Schenkungen an andere zählen zwei Jahre lang (§§ 782, 783 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
 | Steuer | Keine seit 2008. Für Häuser und Grundstücke fällt Grunderwerbsteuer an: 0,5 % bis 250.000 €, 2 % bis 400.000 €, darüber 3,5 %. | Keine Schenkungssteuer. Es gilt dieselbe Grunderwerbsteuer. Große Schenkungen müssen innerhalb von drei Monaten gemeldet werden: über 50.000 € in einem Jahr an Angehörige, über 15.000 € in fünf Jahren an alle anderen. |
 
 ## Gut zu wissen über Testamente
 
-- Ein Testament ohne Notar gilt nur, wenn Sie alles von Hand schreiben und unterschreiben. Schreiben Sie auch Ort und Datum dazu (§ 578 ABGB). Eine gedruckte Seite mit Ihrer Unterschrift gilt nicht. [↗](https://www.jusline.at/gesetz/abgb/paragraf/578)
-- Ein gedrucktes Testament gilt nur, wenn Sie es vor drei gleichzeitig anwesenden Zeugen unterschreiben und diese auch unterschreiben (§ 579 ABGB). Der Entwurf ist für ein handgeschriebenes Testament. [↗](https://www.jusline.at/gesetz/abgb/paragraf/579)
-- Ehegatten und eingetragene Partner können ein gemeinschaftliches Testament schreiben (§ 586 ABGB). Der Entwurf ist für eine Person. [↗](https://www.jusline.at/gesetz/abgb/paragraf/586)
-- Nach einer Scheidung hat das, was Sie dem früheren Ehepartner hinterlassen haben, keine Wirkung (§ 725 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/725)
+- Ein Testament ohne Notar gilt nur, wenn Sie alles von Hand schreiben und unterschreiben. Schreiben Sie auch Ort und Datum dazu (§ 578 ABGB). Eine gedruckte Seite mit Ihrer Unterschrift gilt nicht. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
+- Ein gedrucktes Testament gilt nur, wenn Sie es vor drei gleichzeitig anwesenden Zeugen unterschreiben und diese auch unterschreiben (§ 579 ABGB). Der Entwurf ist für ein handgeschriebenes Testament. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
+- Ehegatten und eingetragene Partner können ein gemeinschaftliches Testament schreiben (§ 586 ABGB). Der Entwurf ist für eine Person. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
+- Nach einer Scheidung hat das, was Sie dem früheren Ehepartner hinterlassen haben, keine Wirkung (§ 725 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
 - Stirbt eine genannte Person vor Ihnen und das Testament sagt nichts dazu: Wir haben hier nicht die ganze Regel gelesen, schreiben Sie also ins Testament, was geschehen soll.
 - Wenn Sie etwas vor dem Tod verkaufen: Die Regel zur Zeile dazu im Testament haben wir nicht gefunden.
 - Wer den Kredit auf einem Heim zahlt, das an eine Person geht: Die Regel haben wir hier nicht gelesen. Schreiben Sie es ins Testament.
@@ -109,7 +109,6 @@ Die gleichen Beträge, in Häusern und Grundstücken:
 Was wir nicht finden oder bestätigen konnten. Die App sagt es neben dem Ergebnis.
 
 - Österreich: Wir haben nicht gefunden, wie eine im Ausland geschlossene Ehe oder Partnerschaft anerkannt wird.
-- Österreich: Die meisten Paragrafen des ABGB wurden in einer juristischen Datenbank gelesen, weil die amtliche Seite das automatische Lesen ablehnt.
 
 ## Was die Wörter bedeuten
 
@@ -149,44 +148,32 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 | Vereinigtes Königreich: Gebäude, Land und alles andere | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Amtliche Quelle |
 | Irland steht außerhalb der EU-Verordnung | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Amtliche Quelle |
 | Irland: Gebäude, Land und alles andere | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Zweitquelle |
-| Eigenhändiges Testament | [ABGB, § 578](https://www.jusline.at/gesetz/abgb/paragraf/578) | Zweitquelle |
-| Testament mit drei Zeugen | [ABGB, § 579](https://www.jusline.at/gesetz/abgb/paragraf/579) | Zweitquelle |
-| Notarielles Testament | [ABGB, § 583](https://www.jusline.at/gesetz/abgb/paragraf/583) | Zweitquelle |
-| Gemeinschaftliches Testament | [ABGB, § 586](https://www.jusline.at/gesetz/abgb/paragraf/586) | Zweitquelle |
-| Scheidung hebt ein Testament auf | [ABGB, § 725](https://www.jusline.at/gesetz/abgb/paragraf/725) | Zweitquelle |
+| Eigenhändiges Testament | [ABGB, § 578](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Testament mit drei Zeugen | [ABGB, § 579](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Notarielles Testament | [ABGB, § 583](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Gemeinschaftliches Testament | [ABGB, § 586](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Scheidung hebt ein Testament auf | [ABGB, § 725](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
 | Erben ohne Testament | [ABGB, § 731](https://www.jusline.at/gesetz/abgb/paragraf/731) | Zweitquelle |
-| Kinder | [ABGB, § 732](https://www.jusline.at/gesetz/abgb/paragraf/732) | Zweitquelle |
-| Eltern und Geschwister | [ABGB, § 735](https://www.jusline.at/gesetz/abgb/paragraf/735) | Zweitquelle |
-| Linie der Eltern, eine Seite | [ABGB, § 737](https://www.jusline.at/gesetz/abgb/paragraf/737) | Zweitquelle |
-| Großeltern | [ABGB, § 738](https://www.jusline.at/gesetz/abgb/paragraf/738) | Zweitquelle |
-| Urgroßeltern | [ABGB, § 741](https://www.jusline.at/gesetz/abgb/paragraf/741) | Zweitquelle |
-| Ehegatte oder eingetragener Lebenspartner | [ABGB, § 744](https://www.jusline.at/gesetz/abgb/paragraf/744) | Zweitquelle |
-| Wohnung und Hausrat | [ABGB, § 745](https://www.jusline.at/gesetz/abgb/paragraf/745) | Zweitquelle |
-| Unverheirateter Partner als letzter Erbe | [ABGB, § 748](https://www.jusline.at/gesetz/abgb/paragraf/748) | Zweitquelle |
-| Vermächtnisnehmer | [ABGB, § 749](https://www.jusline.at/gesetz/abgb/paragraf/749) | Zweitquelle |
+| Kinder | [ABGB, § 732](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Eltern und Geschwister | [ABGB, § 735](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Linie der Eltern, eine Seite | [ABGB, § 737](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Großeltern | [ABGB, § 738](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Urgroßeltern | [ABGB, § 741](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Ehegatte oder eingetragener Lebenspartner | [ABGB, § 744](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Wohnung und Hausrat | [ABGB, § 745](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Unverheirateter Partner als letzter Erbe | [ABGB, § 748](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Vermächtnisnehmer | [ABGB, § 749](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
 | Keine Erben: der Staat | [ABGB, § 750](https://www.jusline.at/gesetz/abgb/paragraf/750) | Zweitquelle |
-| Ausgleichung unter Kindern | [ABGB, § 752](https://www.jusline.at/gesetz/abgb/paragraf/752) | Zweitquelle |
-| Ausgleichung unter Kindern | [ABGB, § 753](https://www.jusline.at/gesetz/abgb/paragraf/753) | Zweitquelle |
-| Ausgleichung unter Kindern | [ABGB, § 755](https://www.jusline.at/gesetz/abgb/paragraf/755) | Zweitquelle |
-| Pflichtteil | [ABGB, § 756](https://www.jusline.at/gesetz/abgb/paragraf/756) | Zweitquelle |
-| Wer einen Pflichtteil hat | [ABGB, § 757](https://www.jusline.at/gesetz/abgb/paragraf/757) | Zweitquelle |
-| Pflichtteil, Voraussetzungen | [ABGB, § 758](https://www.jusline.at/gesetz/abgb/paragraf/758) | Zweitquelle |
-| Höhe des Pflichtteils | [ABGB, § 759](https://www.jusline.at/gesetz/abgb/paragraf/759) | Zweitquelle |
-| Wann er gezahlt wird | [ABGB, § 765](https://www.jusline.at/gesetz/abgb/paragraf/765) | Zweitquelle |
-| Halbierung des Pflichtteils | [ABGB, § 776](https://www.jusline.at/gesetz/abgb/paragraf/776) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 781](https://www.jusline.at/gesetz/abgb/paragraf/781) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 782](https://www.jusline.at/gesetz/abgb/paragraf/782) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 783](https://www.jusline.at/gesetz/abgb/paragraf/783) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 784](https://www.jusline.at/gesetz/abgb/paragraf/784) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 785](https://www.jusline.at/gesetz/abgb/paragraf/785) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 787](https://www.jusline.at/gesetz/abgb/paragraf/787) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 788](https://www.jusline.at/gesetz/abgb/paragraf/788) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 789](https://www.jusline.at/gesetz/abgb/paragraf/789) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 790](https://www.jusline.at/gesetz/abgb/paragraf/790) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 791](https://www.jusline.at/gesetz/abgb/paragraf/791) | Zweitquelle |
-| Frühere Schenkungen | [ABGB, § 792](https://www.jusline.at/gesetz/abgb/paragraf/792) | Zweitquelle |
-| Ehepakt | [ABGB, § 1233](https://www.jusline.at/gesetz/abgb/paragraf/1233) | Zweitquelle |
-| Gütertrennung als Regel | [ABGB, § 1237](https://www.jusline.at/gesetz/abgb/paragraf/1237) | Zweitquelle |
+| Ausgleichung unter Kindern | [ABGB, §§ 752, 753, 755](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Pflichtteil | [ABGB, § 756](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Wer einen Pflichtteil hat | [ABGB, § 757](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Pflichtteil, Voraussetzungen | [ABGB, § 758](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Höhe des Pflichtteils | [ABGB, § 759](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Wann er gezahlt wird | [ABGB, § 765](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Halbierung des Pflichtteils | [ABGB, § 776](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Frühere Schenkungen | [ABGB, §§ 781, 782, 783, 784, 785, 787, 788, 789, 790, 791, 792](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Ehepakt | [ABGB, § 1233](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
+| Gütertrennung als Regel | [ABGB, § 1237](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gesetzestext |
 | Erbrechtsreform 2015 | [BGBl I 87/2015](https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2015_I_87/BGBLA_2015_I_87.html) | Gesetzestext |
 | Pflichtteil | [oesterreich.gv.at, 1 July 2026](https://www.oesterreich.gv.at/de/lebenslagen/Ich-habe-etwas-zu-vererben-oder-habe-geerbt/pflichtteilsrecht) | Amtliche Quelle |
 | Ein Testament machen | [oesterreich.gv.at, 1 August 2026](https://www.oesterreich.gv.at/de/lebenslagen/Ich-habe-etwas-zu-vererben-oder-habe-geerbt/letztwillige-verfuegung) | Amtliche Quelle |

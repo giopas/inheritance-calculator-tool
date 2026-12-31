@@ -9,20 +9,20 @@ This page is made from the app's own code, so it always shows the rules the app 
 
 | Family | Who gets what | The rule |
 | --- | --- | --- |
-| Spouse and one child | Spouse: 1/3<br>Children: 2/3 | The spouse takes 1/3, the children share 2/3 equally (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744)<br>When there are children, parents and siblings do not inherit. |
-| Spouse and two children | Spouse: 1/3<br>Children: 2/3 | The spouse takes 1/3, the children share 2/3 equally (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744)<br>When there are children, parents and siblings do not inherit. |
-| Spouse and three children | Spouse: 1/3<br>Children: 2/3 | The spouse takes 1/3, the children share 2/3 equally (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744)<br>When there are children, parents and siblings do not inherit. |
-| Spouse, no children, both parents | Spouse: 2/3<br>Parents or grandparents: 1/3 | With no children, the parents take 1/6 each and the spouse the rest, the part of a parent who has died included. Siblings do not inherit (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Spouse, no children, one parent | Spouse: 5/6<br>Parents or grandparents: 1/6 | With no children, the parents take 1/6 each and the spouse the rest, the part of a parent who has died included. Siblings do not inherit (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Spouse, no children, one brother or sister | Spouse: everything | With no children or parents, everything goes to the spouse. Siblings do not inherit (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| Spouse only | Spouse: everything | With no children or parents, everything goes to the spouse. Siblings do not inherit (§ 744 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/744) |
-| One child | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>When there are children, parents and siblings do not inherit. |
-| Two children | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>When there are children, parents and siblings do not inherit. |
-| Three children | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>When there are children, parents and siblings do not inherit. |
-| Unmarried partner and two children | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/732)<br>When there are children, parents and siblings do not inherit.<br>An unmarried partner inherits by law only when there is no other legal heir at all (§ 748 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/748) |
-| Unmarried partner and one brother or sister | Siblings: everything | With no spouse or children, the parents take half each. The half of a parent who has died goes to that parent's descendants, or else to the other parent (§§ 735, 737 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735)<br>An unmarried partner inherits by law only when there is no other legal heir at all (§ 748 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/748) |
-| Both parents, one brother or sister | Parents or grandparents: everything | With no spouse or children, the parents take half each. The half of a parent who has died goes to that parent's descendants, or else to the other parent (§§ 735, 737 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735) |
-| Brother or sister and a half-sibling | Siblings: everything | With no spouse or children, the parents take half each. The half of a parent who has died goes to that parent's descendants, or else to the other parent (§§ 735, 737 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735)<br>Half-siblings share only in the half of the parent they have in common with the deceased (§ 735 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/735) |
+| Spouse and one child | Spouse: 1/3<br>Children: 2/3 | The spouse takes 1/3, the children share 2/3 equally (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit. |
+| Spouse and two children | Spouse: 1/3<br>Children: 2/3 | The spouse takes 1/3, the children share 2/3 equally (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit. |
+| Spouse and three children | Spouse: 1/3<br>Children: 2/3 | The spouse takes 1/3, the children share 2/3 equally (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit. |
+| Spouse, no children, both parents | Spouse: 2/3<br>Parents or grandparents: 1/3 | With no children, the parents take 1/6 each and the spouse the rest, the part of a parent who has died included. Siblings do not inherit (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse, no children, one parent | Spouse: 5/6<br>Parents or grandparents: 1/6 | With no children, the parents take 1/6 each and the spouse the rest, the part of a parent who has died included. Siblings do not inherit (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse, no children, one brother or sister | Spouse: everything | With no children or parents, everything goes to the spouse. Siblings do not inherit (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse only | Spouse: everything | With no children or parents, everything goes to the spouse. Siblings do not inherit (§ 744 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| One child | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit. |
+| Two children | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit. |
+| Three children | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit. |
+| Unmarried partner and two children | Children: everything | With no spouse, everything goes to the children in equal parts (§ 732 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>When there are children, parents and siblings do not inherit.<br>An unmarried partner inherits by law only when there is no other legal heir at all (§ 748 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Unmarried partner and one brother or sister | Siblings: everything | With no spouse or children, the parents take half each. The half of a parent who has died goes to that parent's descendants, or else to the other parent (§§ 735, 737 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>An unmarried partner inherits by law only when there is no other legal heir at all (§ 748 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Both parents, one brother or sister | Parents or grandparents: everything | With no spouse or children, the parents take half each. The half of a parent who has died goes to that parent's descendants, or else to the other parent (§§ 735, 737 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Brother or sister and a half-sibling | Siblings: everything | With no spouse or children, the parents take half each. The half of a parent who has died goes to that parent's descendants, or else to the other parent (§§ 735, 737 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)<br>Half-siblings share only in the half of the parent they have in common with the deceased (§ 735 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
 | Nobody | – | No heir: the estate goes to the State (§ 750 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/750) |
 
 ## What the law protects
@@ -31,20 +31,20 @@ What a will cannot take away from close family, and what can be left to anyone.
 
 | Family | Protected | Free to leave | The rule |
 | --- | --- | --- | --- |
-| Spouse and one child | Spouse: 1/6<br>Children: 1/3 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Spouse and two children | Spouse: 1/6<br>Children: 1/3 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Spouse and three children | Spouse: 1/6<br>Children: 1/3 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Spouse, no children, both parents | Spouse: 1/3 | 2/3 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Spouse, no children, one parent | Spouse: 5/12 | 7/12 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Spouse, no children, one brother or sister | Spouse: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Spouse only | Spouse: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| One child | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Two children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Three children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Unmarried partner and two children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Unmarried partner and one brother or sister | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§ 757 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Both parents, one brother or sister | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§ 757 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
-| Nobody | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§ 757 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) |
+| Spouse and one child | Spouse: 1/6<br>Children: 1/3 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse and two children | Spouse: 1/6<br>Children: 1/3 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse and three children | Spouse: 1/6<br>Children: 1/3 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse, no children, both parents | Spouse: 1/3 | 2/3 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse, no children, one parent | Spouse: 5/12 | 7/12 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse, no children, one brother or sister | Spouse: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Spouse only | Spouse: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| One child | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Two children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Three children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Unmarried partner and two children | Children: 1/2 | 1/2 | Protected share (Pflichtteil): the children and the spouse have a right to half the value of their share by law. It is a claim for money, not for a piece of the estate. Parents and siblings have none (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Unmarried partner and one brother or sister | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§ 757 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Both parents, one brother or sister | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§ 757 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
+| Nobody | nothing | everything | Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§ 757 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
 
 ## Tax
 
@@ -72,16 +72,16 @@ The same amounts, in homes and land:
 | Topic | Will | Gift |
 | --- | --- | --- |
 | When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
-| Form | Written and signed by hand (§ 578 ABGB), or signed in front of three witnesses (§ 579 ABGB), or made with a notary or the court. [↗](https://www.jusline.at/gesetz/abgb/paragraf/578) | We did not read the rules on the form of a gift: ask a notary. |
-| Protected share (Pflichtteil) | Half of the share by law, in money, for descendants and for the spouse (§§ 757, 759 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/757) | Gifts to the spouse and to descendants always count. Gifts to others count for two years (§§ 782, 783 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/782) |
+| Form | Written and signed by hand (§ 578 ABGB), or signed in front of three witnesses (§ 579 ABGB), or made with a notary or the court. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | We did not read the rules on the form of a gift: ask a notary. |
+| Protected share (Pflichtteil) | Half of the share by law, in money, for descendants and for the spouse (§§ 757, 759 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Gifts to the spouse and to descendants always count. Gifts to others count for two years (§§ 782, 783 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) |
 | Tax | None since 2008. Homes and land pay the land transfer tax: 0.5% up to €250,000, 2% up to €400,000, 3.5% above. | No gift tax. The same land transfer tax applies. Large gifts must be reported within three months: above €50,000 in a year to a relative, above €15,000 in five years to anyone else. |
 
 ## Good to know about wills
 
-- A will made without a notary is valid only if you write all of it by hand and sign it. Write the place and the date too (§ 578 ABGB). A printed page with your signature is not valid. [↗](https://www.jusline.at/gesetz/abgb/paragraf/578)
-- A printed will is valid only if you sign it in front of three witnesses who are present together, and they sign too (§ 579 ABGB). The draft is for a will written by hand. [↗](https://www.jusline.at/gesetz/abgb/paragraf/579)
-- Spouses and registered partners can write one will together (§ 586 ABGB). The draft is for one person. [↗](https://www.jusline.at/gesetz/abgb/paragraf/586)
-- After a divorce, what you left to your former spouse has no effect (§ 725 ABGB). [↗](https://www.jusline.at/gesetz/abgb/paragraf/725)
+- A will made without a notary is valid only if you write all of it by hand and sign it. Write the place and the date too (§ 578 ABGB). A printed page with your signature is not valid. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
+- A printed will is valid only if you sign it in front of three witnesses who are present together, and they sign too (§ 579 ABGB). The draft is for a will written by hand. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
+- Spouses and registered partners can write one will together (§ 586 ABGB). The draft is for one person. [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
+- After a divorce, what you left to your former spouse has no effect (§ 725 ABGB). [↗](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622)
 - If someone you name dies before you and the will says nothing: we did not read the whole rule here, so say in the will what should happen.
 - If you sell something before the death: we did not find the rule on its line in the will.
 - Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
@@ -109,7 +109,6 @@ The same amounts, in homes and land:
 What we could not find or confirm. The app says so next to the result.
 
 - Austria: we did not find how a marriage or a partnership made abroad is recognised.
-- Austria: most articles of the Civil Code were read in a legal database, because the official site refuses automatic reading.
 
 ## What the words mean
 
@@ -149,44 +148,32 @@ The same explanations open in the app with the “?” buttons.
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
-| Handwritten will | [ABGB, § 578](https://www.jusline.at/gesetz/abgb/paragraf/578) | Secondary source |
-| Will with three witnesses | [ABGB, § 579](https://www.jusline.at/gesetz/abgb/paragraf/579) | Secondary source |
-| Notary will | [ABGB, § 583](https://www.jusline.at/gesetz/abgb/paragraf/583) | Secondary source |
-| Joint will | [ABGB, § 586](https://www.jusline.at/gesetz/abgb/paragraf/586) | Secondary source |
-| Divorce revokes a will | [ABGB, § 725](https://www.jusline.at/gesetz/abgb/paragraf/725) | Secondary source |
+| Handwritten will | [ABGB, § 578](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Will with three witnesses | [ABGB, § 579](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Notary will | [ABGB, § 583](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Joint will | [ABGB, § 586](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Divorce revokes a will | [ABGB, § 725](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
 | Heirs without a will | [ABGB, § 731](https://www.jusline.at/gesetz/abgb/paragraf/731) | Secondary source |
-| Children | [ABGB, § 732](https://www.jusline.at/gesetz/abgb/paragraf/732) | Secondary source |
-| Parents and siblings | [ABGB, § 735](https://www.jusline.at/gesetz/abgb/paragraf/735) | Secondary source |
-| Parents' line, one side | [ABGB, § 737](https://www.jusline.at/gesetz/abgb/paragraf/737) | Secondary source |
-| Grandparents | [ABGB, § 738](https://www.jusline.at/gesetz/abgb/paragraf/738) | Secondary source |
-| Great-grandparents | [ABGB, § 741](https://www.jusline.at/gesetz/abgb/paragraf/741) | Secondary source |
-| Spouse or registered partner | [ABGB, § 744](https://www.jusline.at/gesetz/abgb/paragraf/744) | Secondary source |
-| Home and household goods | [ABGB, § 745](https://www.jusline.at/gesetz/abgb/paragraf/745) | Secondary source |
-| Unmarried partner as last heir | [ABGB, § 748](https://www.jusline.at/gesetz/abgb/paragraf/748) | Secondary source |
-| Legatees | [ABGB, § 749](https://www.jusline.at/gesetz/abgb/paragraf/749) | Secondary source |
+| Children | [ABGB, § 732](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Parents and siblings | [ABGB, § 735](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Parents' line, one side | [ABGB, § 737](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Grandparents | [ABGB, § 738](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Great-grandparents | [ABGB, § 741](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Spouse or registered partner | [ABGB, § 744](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Home and household goods | [ABGB, § 745](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Unmarried partner as last heir | [ABGB, § 748](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Legatees | [ABGB, § 749](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
 | No heirs: the State | [ABGB, § 750](https://www.jusline.at/gesetz/abgb/paragraf/750) | Secondary source |
-| Gifts among children | [ABGB, § 752](https://www.jusline.at/gesetz/abgb/paragraf/752) | Secondary source |
-| Gifts among children | [ABGB, § 753](https://www.jusline.at/gesetz/abgb/paragraf/753) | Secondary source |
-| Gifts among children | [ABGB, § 755](https://www.jusline.at/gesetz/abgb/paragraf/755) | Secondary source |
-| Protected share | [ABGB, § 756](https://www.jusline.at/gesetz/abgb/paragraf/756) | Secondary source |
-| Who has a protected share | [ABGB, § 757](https://www.jusline.at/gesetz/abgb/paragraf/757) | Secondary source |
-| Protected share, conditions | [ABGB, § 758](https://www.jusline.at/gesetz/abgb/paragraf/758) | Secondary source |
-| Size of the protected share | [ABGB, § 759](https://www.jusline.at/gesetz/abgb/paragraf/759) | Secondary source |
-| When it is paid | [ABGB, § 765](https://www.jusline.at/gesetz/abgb/paragraf/765) | Secondary source |
-| Halving the protected share | [ABGB, § 776](https://www.jusline.at/gesetz/abgb/paragraf/776) | Secondary source |
-| Earlier gifts | [ABGB, § 781](https://www.jusline.at/gesetz/abgb/paragraf/781) | Secondary source |
-| Earlier gifts | [ABGB, § 782](https://www.jusline.at/gesetz/abgb/paragraf/782) | Secondary source |
-| Earlier gifts | [ABGB, § 783](https://www.jusline.at/gesetz/abgb/paragraf/783) | Secondary source |
-| Earlier gifts | [ABGB, § 784](https://www.jusline.at/gesetz/abgb/paragraf/784) | Secondary source |
-| Earlier gifts | [ABGB, § 785](https://www.jusline.at/gesetz/abgb/paragraf/785) | Secondary source |
-| Earlier gifts | [ABGB, § 787](https://www.jusline.at/gesetz/abgb/paragraf/787) | Secondary source |
-| Earlier gifts | [ABGB, § 788](https://www.jusline.at/gesetz/abgb/paragraf/788) | Secondary source |
-| Earlier gifts | [ABGB, § 789](https://www.jusline.at/gesetz/abgb/paragraf/789) | Secondary source |
-| Earlier gifts | [ABGB, § 790](https://www.jusline.at/gesetz/abgb/paragraf/790) | Secondary source |
-| Earlier gifts | [ABGB, § 791](https://www.jusline.at/gesetz/abgb/paragraf/791) | Secondary source |
-| Earlier gifts | [ABGB, § 792](https://www.jusline.at/gesetz/abgb/paragraf/792) | Secondary source |
-| Property contract of spouses | [ABGB, § 1233](https://www.jusline.at/gesetz/abgb/paragraf/1233) | Secondary source |
-| Separate property by default | [ABGB, § 1237](https://www.jusline.at/gesetz/abgb/paragraf/1237) | Secondary source |
+| Gifts among children | [ABGB, §§ 752, 753, 755](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Protected share | [ABGB, § 756](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Who has a protected share | [ABGB, § 757](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Protected share, conditions | [ABGB, § 758](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Size of the protected share | [ABGB, § 759](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| When it is paid | [ABGB, § 765](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Halving the protected share | [ABGB, § 776](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Earlier gifts | [ABGB, §§ 781, 782, 783, 784, 785, 787, 788, 789, 790, 791, 792](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Property contract of spouses | [ABGB, § 1233](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
+| Separate property by default | [ABGB, § 1237](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622) | Legal text |
 | Inheritance law reform 2015 | [BGBl I 87/2015](https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2015_I_87/BGBLA_2015_I_87.html) | Legal text |
 | Protected share | [oesterreich.gv.at, 1 July 2026](https://www.oesterreich.gv.at/de/lebenslagen/Ich-habe-etwas-zu-vererben-oder-habe-geerbt/pflichtteilsrecht) | Official source |
 | Making a will | [oesterreich.gv.at, 1 August 2026](https://www.oesterreich.gv.at/de/lebenslagen/Ich-habe-etwas-zu-vererben-oder-habe-geerbt/letztwillige-verfuegung) | Official source |
