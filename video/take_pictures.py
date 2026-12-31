@@ -62,7 +62,7 @@ def main():
         first = text("#start")
         version = re.search(r"Version (\d+(?:\.\d+)+)", first).group(1)
         facts["countries"] = [x.strip() for x in pg.eval_on_selector_all(".pay button", "e => e.map(x => x.innerText)")] == [
-            "Italy", "Luxembourg", "France", "Belgium", "Netherlands", "Germany", "Austria", "Switzerland", "Liechtenstein", "Spain", "Portugal",
+            "Italy", "Luxembourg", "France", "Belgium", "Netherlands", "Germany", "Austria", "Switzerland", "Liechtenstein", "Denmark", "Sweden", "Finland", "Norway", "Iceland", "Spain", "Portugal",
             "England and Wales", "Ireland"]
         facts["languages"] = pg.eval_on_selector_all("#langA option", "e => e.length") == 6
         shot("start", 0, y("#ppriv") - 60)
@@ -82,10 +82,10 @@ def main():
         shot("family", y("#famR") - 4, y("#nmD") - 4)
         shot("estate", y("#estR") - 4, y("#donR") - 4)
         shot("shares", y("#rT") - 16, y("#tax") - 44)
-        laws = re.split(r"\b(Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
+        laws = re.split(r"\b(Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands|Denmark|Sweden|Finland|Norway|Iceland)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
         laws = dict(zip(laws[1::2], laws[2::2]))
         facts["quarter_siblings"] = all("Siblings 1/4" in laws.get(c, "") for c in ("Germany", "Switzerland"))
-        facts["spouse_all"] = len(laws) == 13 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") == 8
+        facts["spouse_all"] = len(laws) == 18 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") == 12
         shot("compare", y("#cmp") - 176, y("#cmp", "bottom") + 10)
 
         # A will that leaves out a child, €400,000

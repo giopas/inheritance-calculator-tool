@@ -1,6 +1,6 @@
 {
   "name": "inheritance-calculator-tool",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "description": "Inheritance calculator for Italy, Luxembourg, France, England and Wales, Ireland, Germany, Spain and Portugal",
@@ -13,7 +13,7 @@
   },
   "config": {
     "app": "https://giopas.github.io/inheritance-calculator-tool/",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "issues": "https://github.com/giopas/inheritance-calculator-tool"
   }
 }

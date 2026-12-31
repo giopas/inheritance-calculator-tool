@@ -49,7 +49,7 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - “Immobili in un altro Paese” compare sotto le imposte quando una casa o un terreno è all'estero. Leggi l'imposta in quel Paese, quanto toglie il Paese di residenza e il totale di tutti i Paesi. Conti e azioni all'estero non sono compresi.
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
-Più in basso trovi “La stessa famiglia con tredici leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
+Più in basso trovi “La stessa famiglia con diciotto leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
 
 “Quale legge si applica?”, all'inizio del modulo, apre alcune domande che cambiano il risultato. Quando hai risposto, premi “Continua con la famiglia e gli importi”. Inserisci il Paese di residenza abituale, le cittadinanze e la legge scelta nel testamento, se c'è. Le quote seguono allora la legge scelta, le imposte il Paese di residenza abituale. Se la legge è quella di un Paese che l'app non conosce, l'app lo dice e non mostra quote.
 
@@ -65,7 +65,7 @@ Se pensi al tuo testamento, “il defunto” nel modulo sei tu. Inserisci la fam
 
 “Stampa la bozza, o salvala in PDF” dà prima gli appunti, poi il testo del testamento su una pagina a parte.
 
-**La bozza non è un testamento.** In Italia, Lussemburgo, Francia, Belgio, Germania, Austria, Svizzera, Liechtenstein e Spagna un testamento fatto senza notaio vale solo se lo copi tutto a mano e lo firmi. Per la Galizia non abbiamo potuto confermare nemmeno questo. In Portogallo serve sempre un notaio. Per i Paesi Bassi l'app dà le regole e nessuna bozza: lì serve un notaio, e l'olandese non è tra le lingue dell'app. In Inghilterra e Galles e in Irlanda puoi stamparlo e firmarlo davanti a due testimoni. L'app dice qual è il tuo caso. Prima fallo leggere a un notaio o a un avvocato.
+**La bozza non è un testamento.** In Italia, Lussemburgo, Francia, Belgio, Germania, Austria, Svizzera, Liechtenstein e Spagna un testamento fatto senza notaio vale solo se lo copi tutto a mano e lo firmi. Per la Galizia non abbiamo potuto confermare nemmeno questo. In Portogallo serve sempre un notaio. Per i Paesi Bassi l'app dà le regole e nessuna bozza: lì serve un notaio, e l'olandese non è tra le lingue dell'app. Anche per Danimarca, Svezia, Finlandia, Norvegia e Islanda dà le regole e nessuna bozza: lì servono due testimoni, oppure in Danimarca e Islanda un notaio, e le loro lingue non ci sono nell'app. In Inghilterra e Galles e in Irlanda puoi stamparlo e firmarlo davanti a due testimoni. L'app dice qual è il tuo caso. Prima fallo leggere a un notaio o a un avvocato.
 
 La bozza non comprende chi si occupa dei figli minorenni, condizioni, funerale, account digitali e animali, e vale per una sola persona.
 

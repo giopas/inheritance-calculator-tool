@@ -17,7 +17,7 @@ from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAMES = {"IT": "Italy", "LU": "Luxembourg", "FR": "France", "GB": "England and Wales", "IE": "Ireland",
-         "DE": "Germany", "ES": "Spain", "PT": "Portugal", "CH": "Switzerland", "LI": "Liechtenstein", "AT": "Austria", "BE": "Belgium", "NL": "Netherlands", "*": "All countries"}
+         "DE": "Germany", "ES": "Spain", "PT": "Portugal", "CH": "Switzerland", "LI": "Liechtenstein", "AT": "Austria", "BE": "Belgium", "NL": "Netherlands", "DK": "Denmark", "SE": "Sweden", "FI": "Finland", "NO": "Norway", "IS": "Iceland", "*": "All countries"}
 WAITS = (3, 5)    # seconds before the second and the third try
 TRY = 20          # seconds a site may stay silent in one try
 LIMIT = 75        # seconds for one address, all tries together. A silent site cannot go past it

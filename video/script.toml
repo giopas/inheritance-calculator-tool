@@ -11,7 +11,7 @@
 # changelog, correct what changed, then write the new version here.
 # npm test fails until it is the version in package.json.
 
-reread_for = "0.7.0"
+reread_for = "0.8.0"
 voice = "en-US-AndrewNeural"      # the voice of the earlier videos
 rate = "+0%"
 
@@ -29,11 +29,11 @@ checks = ["free"]
 
 [[scene]]
 kicker = "1 · THE COUNTRY"
-title = "Thirteen countries"
+title = "Eighteen countries"
 sub = "Choose where the person normally lived."
 pictures = ["countries"]
 points = ["Not where they died, and not where the heirs live", "For Spain and Belgium the region too, for Switzerland the canton"]
-say = "First, choose the country where the person normally lived: Italy, Luxembourg, France, Belgium, the Netherlands, Germany, Austria, Switzerland, Liechtenstein, Spain, Portugal, England and Wales, or Ireland."
+say = "First, choose the country where the person normally lived: Italy, Luxembourg, France, Belgium, the Netherlands, Germany, Austria, Switzerland, Liechtenstein, Denmark, Sweden, Finland, Norway, Iceland, Spain, Portugal, England and Wales, or Ireland."
 checks = ["countries"]
 
 [[scene]]
@@ -55,12 +55,12 @@ say = "Take a married person with no children, in Italy. Many people think the s
 checks = ["italy_siblings"]
 
 [[scene]]
-kicker = "4 · THE SAME FAMILY, THIRTEEN LAWS"
+kicker = "4 · THE SAME FAMILY, EIGHTEEN LAWS"
 title = "Cross a border and it changes"
 sub = "One view compares the same family in every country."
 pictures = ["compare"]
 points = ["Shares set by law, when there is no will", "The part you can leave to anyone"]
-say = "The same family, under thirteen laws. In Germany and Switzerland the siblings get a quarter. In eight countries, the spouse takes everything."
+say = "The same family, under eighteen laws. In Germany and Switzerland the siblings get a quarter. In twelve countries, the spouse takes everything."
 checks = ["quarter_siblings", "spouse_all"]
 
 [[scene]]

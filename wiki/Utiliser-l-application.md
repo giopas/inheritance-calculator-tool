@@ -49,7 +49,7 @@ Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplis
 - “Biens immobiliers dans un autre pays” s'affiche sous les impôts quand une maison ou un terrain est à l'étranger. Vous lisez l'impôt dans ce pays, ce que déduit le pays de résidence et le total de tous les pays. Les comptes et les actions à l'étranger ne sont pas couverts.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
-Plus bas, vous trouvez “La même famille selon treize lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
+Plus bas, vous trouvez “La même famille selon dix-huit lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
 
 “Quelle loi s'applique ?”, en haut du formulaire, ouvre quelques questions qui changent le résultat. Une fois les réponses données, appuyez sur “Continuer avec la famille et les montants”. Indiquez le pays de résidence habituelle, les nationalités et la loi choisie dans le testament, s'il y en a une. Les parts suivent alors la loi choisie, et les impôts le pays de résidence habituelle. Si c'est la loi d'un pays que l'application ne connaît pas, elle le dit et n'affiche pas de parts.
 
@@ -65,7 +65,7 @@ Si vous pensez à votre propre testament, le défunt dans le formulaire, c'est v
 
 “Imprimer le brouillon, ou l'enregistrer en PDF” donne d'abord les notes, puis le texte du testament sur une page à part.
 
-**Le brouillon n'est pas un testament.** En Italie, au Luxembourg, en France, en Belgique, en Allemagne, en Autriche, en Suisse, au Liechtenstein et en Espagne, un testament fait sans notaire n'est valable que si vous le recopiez entièrement à la main et le signez. Pour la Galice, nous n'avons même pas pu confirmer cela. Au Portugal, il faut toujours un notaire. Pour les Pays-Bas, l'application donne les règles et aucun brouillon : il y faut un notaire, et le néerlandais ne fait pas partie des langues de l'application. En Angleterre et au pays de Galles, et en Irlande, vous pouvez l'imprimer et le signer devant deux témoins. L'application dit quel est votre cas. Faites-le d'abord lire par un notaire ou un avocat.
+**Le brouillon n'est pas un testament.** En Italie, au Luxembourg, en France, en Belgique, en Allemagne, en Autriche, en Suisse, au Liechtenstein et en Espagne, un testament fait sans notaire n'est valable que si vous le recopiez entièrement à la main et le signez. Pour la Galice, nous n'avons même pas pu confirmer cela. Au Portugal, il faut toujours un notaire. Pour les Pays-Bas, l'application donne les règles et aucun brouillon : il y faut un notaire, et le néerlandais ne fait pas partie des langues de l'application. Pour le Danemark, la Suède, la Finlande, la Norvège et l'Islande aussi, elle donne les règles et aucun brouillon : il y faut deux témoins, ou un notaire au Danemark et en Islande, et leurs langues ne sont pas dans l'application. En Angleterre et au pays de Galles, et en Irlande, vous pouvez l'imprimer et le signer devant deux témoins. L'application dit quel est votre cas. Faites-le d'abord lire par un notaire ou un avocat.
 
 Le brouillon ne traite pas de la garde des enfants, des conditions, des obsèques, des comptes numériques et des animaux, et il est pour une seule personne.
 

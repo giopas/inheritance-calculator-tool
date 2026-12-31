@@ -1,16 +1,17 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Which law applies
 
-EU Regulation 650/2012 decides in Italy, Luxembourg, France, Germany, Spain, Portugal, Austria, Belgium and the Netherlands. The United Kingdom, Ireland, Switzerland and Liechtenstein do not apply it.
+EU Regulation 650/2012 decides in Italy, Luxembourg, France, Germany, Spain, Portugal, Austria, Belgium, the Netherlands, Sweden and Finland. The United Kingdom, Ireland, Denmark, Norway, Iceland, Switzerland and Liechtenstein do not apply it.
 
 1. **Normally, the country of habitual residence of the deceased**, that is where they normally lived when they died. The place of death does not count, for example a hospital or a holiday abroad. It covers all the assets, wherever they are.
 2. **A person can choose** the law of a country whose nationality they hold. The choice must be written in the will. The app then divides the estate by the chosen law and works out the tax of the country of habitual residence.
 3. **The British and Irish case.** An English or an Irish court applies to a building or land the law of the country where it is, and to everything else the law of the person's permanent home (domicile).
 4. **Switzerland and Liechtenstein.** Swiss law applies to a person who lived in Switzerland. A will can choose the law of a nationality instead. A Swiss citizen who chooses it keeps the protected shares of Swiss law (arts. 90, 91 IPRG). A court in Liechtenstein that handles the estate uses Liechtenstein law, unless the will chose the law of a nationality or of the last habitual residence (art. 29 IPRG).
-5. **French assets.** If English law applies and there are assets in France, children who were left out can ask there for the share French law protects (art. 913).
-6. **Inside Spain.** Spain has several sets of rules. Which one applies depends on the person's regional civil status (vecindad civil), not only on where they lived.
-7. **Another country.** The person may live in a country that is not in the app, or choose its law. Then the app shows no shares, because it does not know that law. The rules of a country outside the Regulation can also send the case back to a country in the app (art. 34). Denmark and Ireland are in the EU but do not take part in the Regulation.
-8. **What stays open.** If the chosen law gives someone the use of assets for life, the tax of the other country leaves it out. In Luxembourg the share set by law is exempt, and we did not find which law that means: where it matters, no figure is shown.
+5. **Denmark, Norway and Iceland.** Each uses its own law for someone whose last home was there. In Norway a will can choose the law of a nationality instead, but a Norwegian citizen cannot (§§ 78, 79 arveloven). For Denmark and Iceland the app accepts only the choice of the law of another Nordic country whose nationality the person holds (Nordic convention, arts. 2, 3): we found no official text on any other choice.
+6. **French assets.** If English law applies and there are assets in France, children who were left out can ask there for the share French law protects (art. 913).
+7. **Inside Spain.** Spain has several sets of rules. Which one applies depends on the person's regional civil status (vecindad civil), not only on where they lived.
+8. **Another country.** The person may live in a country that is not in the app, or choose its law. Then the app shows no shares, because it does not know that law. The rules of a country outside the Regulation can also send the case back to a country in the app (art. 34). Denmark and Ireland are in the EU but do not take part in the Regulation.
+9. **What stays open.** If the chosen law gives someone the use of assets for life, the tax of the other country leaves it out. In Luxembourg the share set by law is exempt, and we did not find which law that means: where it matters, no figure is shown.
 
 Source: [EU Regulation 650/2012, articles 20 to 22 and 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III).
 
@@ -31,3 +32,8 @@ Source: [EU Regulation 650/2012, articles 20 to 22 and 34](https://www.legislati
 | Austria | Austria has no tax on inheritances and gifts, only a land transfer tax on homes and land in Austria. Other countries still tax at least the property located there. |
 | Belgium | Belgium taxes a person who lived there on assets everywhere. For someone who lived abroad it taxes only homes and land in Belgium. The region sets the rates. |
 | Netherlands | The Netherlands tax everything left by someone who lived there, wherever it is. For ten years after leaving, a Dutch national is taxed as if they still lived there. |
+| Denmark | Denmark taxes everything left by someone whose last home was there, wherever it is. If they lived elsewhere it taxes only homes, land and business property in Denmark. |
+| Sweden | Sweden has no tax on inheritances. The country where a home or land is, or where the person who inherits lives, can still ask for its own. |
+| Finland | Finland taxes everything if the deceased or the person who inherits lived there. Otherwise it taxes only homes, land and shares in housing companies in Finland. |
+| Norway | Norway has no tax on inheritances. The country where a home or land is, or where the person who inherits lives, can still ask for its own. |
+| Iceland | Iceland taxes what is left by someone who lived there. Homes and land in Iceland are taxed wherever the people live. |

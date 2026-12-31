@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
 URL = (pathlib.Path(__file__).resolve().parent.parent / "dist/index.html").as_uri()
-LAWS = ("IT", "LU", "FR", "DE", "ES", "PT", "GB", "IE", "CH", "LI", "AT", "BE", "NL")
+LAWS = ("IT", "LU", "FR", "DE", "ES", "PT", "GB", "IE", "CH", "LI", "AT", "BE", "NL", "DK", "SE", "FI", "NO", "IS")
 STEPS = ["kids", "dk", "par", "gra", "sib", "half", "ds"]
 
 
@@ -265,10 +265,24 @@ class Page(unittest.TestCase):
             self.assertIn(app, __import__("urllib.parse").parse.unquote(link)); self.assertEqual(self.errors, [])
 
     def test_each_law_opens_with_its_own_currency_and_address(self):
-        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€"), ("CH", "switzerland", "CHF"), ("LI", "liechtenstein", "CHF"), ("AT", "austria", "€"), ("BE", "belgium", "€"), ("NL", "netherlands", "€")):
+        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€"), ("CH", "switzerland", "CHF"), ("LI", "liechtenstein", "CHF"), ("AT", "austria", "€"), ("BE", "belgium", "€"), ("NL", "netherlands", "€"), ("DK", "denmark", "DKK"), ("SE", "sweden", "SEK"), ("FI", "finland", "€"), ("NO", "norway", "NOK"), ("IS", "iceland", "ISK")):
             pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
             self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
+
+    def test_kroner_examples_and_fixed_sums(self):
+        pg = self.open("en"); self.new(pg, law="DK"); pg.select_option("#cb", "0"); self.assertEqual(pg.input_value("#home"), "3,000,000")
+        # an example nobody changed follows the country; amounts typed by the person stay as they are
+        pg.select_option("#law", "FI"); self.assertEqual(pg.input_value("#home"), "300,000"); pg.select_option("#law", "IS"); self.assertEqual(pg.input_value("#home"), "30,000,000")
+        pg.fill("#home", "1234567"); pg.select_option("#law", "DK"); self.assertEqual(pg.input_value("#home"), "1,234,567")
+        pg.select_option("#law", "IT"); pg.select_option("#cb", "0"); pg.evaluate("document.getElementById('which').open=true"); pg.select_option("#resi", "NO"); self.assertEqual(pg.input_value("#home"), "3,000,000"); pg.select_option("#law", "DK")
+        # Denmark, small estate with shared property: the amount of 2027 is missing, so no figures
+        pg.fill("#home", "300000"); pg.fill("#mov", "200000"); pg.select_option("#reg", "com"); self.assertIn("DKK 950,000 in 2026", pg.inner_text("#alerts")); self.assertEqual(pg.inner_text("#res").strip(), "")
+        # Norwegian law chosen by someone who lived in Italy: the fixed sums need the exchange rate
+        pg.select_option("#law", "IT"); pg.select_option("#cb", "0"); pg.evaluate("document.getElementById('which').open=true"); pg.check("#nNO"); pg.select_option("#sc", "NO")
+        self.assertIn("type the exchange rate", pg.inner_text("#alerts")); pg.click("#gbB"); pg.fill("#nop", "11.5"); self.assertNotIn("exchange rate", pg.inner_text("#alerts")); self.assertIn("37.5%", pg.inner_text("#res"))
+        # Swedish law protects the spouse with a fixed sum also when there are no children
+        pg.uncheck("#nNO"); pg.check("#nSE"); pg.select_option("#sc", "SE"); pg.select_option("#cb", "3"); pg.evaluate("document.getElementById('which').open=true"); pg.check("#nSE"); pg.select_option("#sc", "SE"); self.assertIn("type the exchange rate", pg.inner_text("#alerts")); self.assertEqual(self.errors, [])
 
     def test_the_language_stays_when_the_country_changes(self):
         legal = {"IT": "legittima", "LU": "réserve", "FR": "réserve", "DE": "Pflichtteil", "ES": "legítima", "PT": "legítima"}
@@ -450,7 +464,7 @@ class Page(unittest.TestCase):
         self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
 
     def test_the_paper_copy_holds_the_case_and_nothing_else(self):
-        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£"), ("IE", "Child 1", "€"), ("DE", "Kind 1", "€"), ("ES", "Hijo 1", "€"), ("PT", "Filho 1", "€"), ("CH", "Child 1", "CHF"), ("AT", "Child 1", "€"), ("BE", "Child 1", "€"), ("NL", "Child 1", "€")):
+        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£"), ("IE", "Child 1", "€"), ("DE", "Kind 1", "€"), ("ES", "Hijo 1", "€"), ("PT", "Filho 1", "€"), ("CH", "Child 1", "CHF"), ("AT", "Child 1", "€"), ("BE", "Child 1", "€"), ("NL", "Child 1", "€"), ("DK", "Child 1", "DKK"), ("FI", "Child 1", "€"), ("NO", "Child 1", "NOK")):
             pg = self.open({"IT": "it", "LU": "fr", "FR": "fr", "DE": "de", "ES": "es", "PT": "pt"}.get(law, "en")); self.new(pg, "SecretName", law); pg.select_option("#cb", "10")
             pg.evaluate("window.print=()=>{window.printed=true}"); pg.click("#print")
             self.assertTrue(pg.evaluate("window.printed")); self.assertFalse(pg.is_visible("#paper"))
@@ -608,7 +622,7 @@ class Page(unittest.TestCase):
                 if pg.is_visible(x) and random.random() < .5: pg.fill(x, random.choice(["", "0", "1", "6"]))
             if pg.is_visible("#ca"): pg.select_option("#ca", index=random.randrange(20)); pg.select_option("#cl", index=random.randrange(8))
             for x in ("#reg", "#wh", "#wm", "#wd", "#pw0", "#pt0", "#liv", "#aH", "#wuh", "#ik0", "#iw0", "#it0", "#lt0", "#how", "#htp", "#po0", "#px0", "#io0", "#ix0", "#sb-C", "#sb-F1"):
-                if pg.is_visible(x) and random.random() < .5: pg.select_option(x, index=random.randrange(pg.locator(x + " option").count()))
+                if pg.is_visible(x) and random.random() < .5: pg.select_option(x, index=random.randrange(pg.locator(x + " option:not([disabled])").count()))
             if random.random() < .3: pg.locator(".tip:visible").nth(random.randrange(pg.locator(".tip:visible").count())).click()
             if pg.locator("#draft [data-mv]").count() and random.random() < .3: pg.locator("#draft [data-mv]").first.click()
             if random.random() < .2 and pg.locator("#draft [data-dp]").count(): pg.evaluate("window.print=()=>0"); pg.locator("#draft [data-dp]").last.click(); pg.evaluate("dispatchEvent(new Event('afterprint'))")

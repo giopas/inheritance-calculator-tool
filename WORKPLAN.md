@@ -4,10 +4,21 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released: v0.6.1. Every version from v0.1.0 to v0.6.1 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, not pushed yet: v0.7.0, Switzerland, Liechtenstein, Austria, Belgium and the Netherlands.
+- Released: v0.7.0. Every version from v0.1.0 to v0.7.0 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, not pushed yet: v0.8.0, Denmark, Sweden, Finland, Norway and Iceland.
 
 ## What is left
+
+Denmark, Sweden, Finland, Norway and Iceland (v0.8.0). Not found or not confirmed, and said in the app:
+
+- Denmark: the order with the amounts of the inheritance act for 2027 (§ 11, spouse, DKK 950,000 in 2026, and § 5, cap for a child, DKK 1,580,000 in 2026). Until it is found, small estates have no figures. Recognition of marriages and partnerships made abroad. An official text on the law of an estate with a link abroad.
+- Finland: the Inheritance Code and the Marriage Act were read in the ministry's translation of 2001, with later changes read apart. Read the version in force on Finlex, and the official text of Act 1349/2025 on the tax.
+- Norway: the Inheritance Act was read as voted in 2019. Lovdata refuses programs. The basic amount G (NOK 136,549) changes on 1 May 2027.
+- Iceland: whether the spouse's part of the tax-free amount is lost for the others. The app gives no figure where it matters. Which law applies to an estate, and partnerships registered abroad.
+- Sweden: partnerships registered abroad. The price base amount changes every January.
+- Life insurance in Denmark, Finland and Iceland: the tax was not read, and no figure is shown.
+- Draft wills in Danish, Swedish, Finnish, Norwegian and Icelandic: later, because the app does not have those languages.
+- Proposed, not adopted on 31 December 2026: SOU 2025:91 in Sweden (wills, couples living together), and bills on the inheritance tax in Iceland.
 
 Switzerland, Liechtenstein, Austria, Belgium and the Netherlands (v0.7.0). Not found or not confirmed, and said in the app:
 

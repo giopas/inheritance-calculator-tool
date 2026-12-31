@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.8.0** | **Five more countries: Denmark, Sweden, Finland, Norway and Iceland. Amounts in their currencies** |
 | **v0.7.0** | **Five more countries: Switzerland with the tax of its 26 cantons, Liechtenstein, Austria, Belgium with its three regions, and the Netherlands. Amounts in Swiss francs** |
 | **v0.6.1** | **Which couples inherit like spouses in each country, same-sex couples and couples married or registered abroad included. The 2027 budget laws of Italy and France, and official pages in place of articles that a program could not check** |
 | **v0.6.0** | **A list of what you own, with who receives each thing and a sum for each person next to the protected share, and a first draft of the will, in two languages if you want** |
@@ -26,11 +27,10 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 A new 0.x version is for a new country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
-- **The other countries of the European Economic Area.** Three releases, grouped by laws that resemble each other. The app stays in its six languages, and shows the legal names in the language of each country too. The draft will comes later for a country whose language the app does not have.
+- **The other countries of the European Economic Area.** Two more releases, grouped by laws that resemble each other. The app stays in its six languages, and shows the legal names in the language of each country too. The draft will comes later for a country whose language the app does not have.
 
 | Version | Countries |
 |---|---|
-| v0.8.0 | Denmark, Sweden, Finland, Norway, Iceland |
 | v0.9.0 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia |
 | v0.10.0 | Greece, Cyprus, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania |
 

@@ -6,6 +6,36 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.8.0] — 2026-12-31 — Denmark, Sweden, Finland, Norway and Iceland
+
+The app now covers eighteen countries. The five new ones have the same things as the others: who inherits without a will, what a will cannot take away, earlier gifts, the tax, and the source of each rule. **No result of the thirteen earlier countries changes.** As for the others, no inheritance expert has checked them yet.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### New countries
+
+- **Denmark.** With children, the spouse gets half. A will can take away most of it: only a quarter of each share is protected. The tax is taken from the whole estate, with one tax-free amount, and people outside the close family pay more. From 2027 brothers and sisters no longer do.
+- **Sweden.** The spouse comes before the children the couple had together, who inherit when the spouse dies too. A child from another relationship can take their part at once. There is no inheritance tax.
+- **Finland.** Next to children the spouse inherits nothing, but keeps their half of the couple's property and can stay in the home. Each heir pays tax on what they receive. The amounts are those in force since 2026.
+- **Norway.** With children, the spouse gets a quarter and at least a fixed sum. A partner who had a child with the deceased gets a fixed sum too, without a will. There is no inheritance tax.
+- **Iceland.** With children, the spouse gets a third. Two thirds of the estate are protected. The tax is 10% above one tax-free amount.
+
+### Changes in the app
+
+- **Kroner, kronor and krónur.** For Denmark, Sweden, Norway and Iceland all amounts are in their own currency. Finland uses the euro. To compare with another currency, type the exchange rate, as before.
+- **The example families** use larger amounts in these currencies, so that they stay realistic. If you change country before you change an example, its amounts follow.
+- **What the couple shared.** In Denmark, Sweden, Finland and Iceland this is normally everything, also what each one had before the wedding. Half belongs to the survivor and is not part of the estate. The app explains it and asks.
+- **Wills.** In these five countries a will needs two witnesses, or in Denmark and Iceland a notary. One only written by hand is normally not valid. The app gives the rules and no draft, because it does not have their languages.
+- **A home in one of the new countries.** Sweden and Norway do not tax it. Denmark, Finland and Iceland do: the app says so, and does not calculate it yet.
+
+### What is still missing
+
+The app says each of these where it matters, and shows no figure:
+
+- **Denmark, 2027.** Two fixed amounts of the inheritance law were not found for 2027: the least the spouse can always reach, and the most a will can leave as a child's protected share. For a small Danish estate where you enter what the couple shared, the app shows no shares.
+- **Iceland.** We did not find whether the part of the tax-free amount that falls on the spouse is lost for the others.
+- **Norway and Finland.** Some laws were read in the text voted by parliament or in an official translation, not in the version in force today.
+
 ## [0.7.0] — 2026-12-31 — Switzerland, Liechtenstein, Austria, Belgium and the Netherlands
 
 The app now covers thirteen countries. The five new ones have the same things as the others: who inherits without a will, what a will cannot take away, earlier gifts, the tax, and the source of each rule. **No result of the eight earlier countries changes.** As for the others, no inheritance expert has checked them yet.
