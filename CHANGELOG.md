@@ -14,7 +14,7 @@ The app now covers thirteen countries. The five new ones have the same things as
 
 ### New countries
 
-- **Switzerland.** The shares are the same everywhere, the tax is not. Choose the canton: the app has the tables of all 26. In most cantons the spouse and the children pay nothing. The tables are those of 2026: for several cantons we could not check whether 2027 changes them, and the app says so.
+- **Switzerland.** The shares are the same everywhere, the tax is not. Choose the canton: the app has the tables of all 26. In most cantons the spouse and the children pay nothing. The tables are those of 2026, and of 2027 for Nidwalden: for several cantons we could not check whether 2027 changes them, and the app says so.
 - **Liechtenstein.** There is no inheritance tax, and no gift tax.
 - **Austria.** There is no inheritance tax, but homes and land pay the land transfer tax. The app works it out.
 - **Belgium.** With children, the spouse can use the whole estate for life and the children own it. Choose the region, because Flanders, Wallonia and Brussels each have their own tax.
@@ -33,6 +33,7 @@ The app now covers thirteen countries. The five new ones have the same things as
 - **Vaud and Glarus** have no figure for some relatives, because we could not read the table or were not sure which rate applies.
 - **Fribourg, Graubünden and Lucerne** let the commune add its own tax. Type its rate, or the app says what is missing.
 - **Belgium.** Some reductions are explained and not calculated, for example the Flemish one for a bequest to a friend.
+- **Homes and land in Switzerland** owned by someone who lived in another country: no figure, because each canton has its own rule. For someone who lived in Switzerland, the Netherlands, Wallonia or Brussels, the app does not say how much of the tax paid abroad is taken off.
 - The full list is in the app under Limits, and in the [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki).
 
 ### Checks

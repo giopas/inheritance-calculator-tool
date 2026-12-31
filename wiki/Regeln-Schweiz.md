@@ -50,7 +50,7 @@ Was ein Testament engen Angehörigen nicht nehmen kann, und was man frei hinterl
 
 Steuer, wenn eine Person den ganzen Nachlass in Geld bekommt und es vorher keine Schenkungen gab.
 
-Tarife von 2026. Für mehrere Kantone sind die Zahlen für 2027 nicht bestätigt. Wo die Gemeinde eine eigene Steuer erheben kann, ist sie nicht eingerechnet.
+Tarife von 2026, für Nidwalden von 2027. Für mehrere Kantone sind die Zahlen für 2027 nicht bestätigt. Wo die Gemeinde eine eigene Steuer erheben kann, ist sie nicht eingerechnet.
 
 ### 300.000 CHF
 
@@ -76,7 +76,7 @@ Tarife von 2026. Für mehrere Kantone sind die Zahlen für 2027 nicht bestätigt
 | Graubünden | 0 CHF | 0 CHF | 14.615 CHF | 43.845 CHF |
 | Aargau | 0 CHF | 0 CHF | 34.200 CHF | 54.000 CHF |
 | Thurgau | 0 CHF | 0 CHF | 30.000 CHF | 60.000 CHF |
-| Tessin | 0 CHF | 0 CHF | 29.343 CHF | 88.029 CHF |
+| Tessin | 0 CHF | 0 CHF | 29.337 CHF | 88.012 CHF |
 | Waadt | 0 CHF | 0 CHF | nicht bekannt | nicht bekannt |
 | Wallis | 0 CHF | 0 CHF | 30.000 CHF | 75.000 CHF |
 | Neuenburg | 0 CHF | 7.500 CHF | 45.000 CHF | 135.000 CHF |
@@ -107,7 +107,7 @@ Tarife von 2026. Für mehrere Kantone sind die Zahlen für 2027 nicht bestätigt
 | Graubünden | 0 CHF | 0 CHF | 49.615 CHF | 148.845 CHF |
 | Aargau | 0 CHF | 0 CHF | 182.000 CHF | 262.400 CHF |
 | Thurgau | 0 CHF | 0 CHF | 140.000 CHF | 280.000 CHF |
-| Tessin | 0 CHF | 0 CHF | 143.661 CHF | 346.500 CHF |
+| Tessin | 0 CHF | 0 CHF | 143.655 CHF | 346.500 CHF |
 | Waadt | 0 CHF | 0 CHF | nicht bekannt | nicht bekannt |
 | Wallis | 0 CHF | 0 CHF | 100.000 CHF | 250.000 CHF |
 | Neuenburg | 0 CHF | 28.500 CHF | 150.000 CHF | 450.000 CHF |
@@ -121,7 +121,7 @@ Tarife von 2026. Für mehrere Kantone sind die Zahlen für 2027 nicht bestätigt
 | Wann es wirkt | Erst mit dem Tod. Es kann jederzeit geändert oder widerrufen werden. | Sofort, und in der Regel endgültig. |
 | Form | Ganz von Hand geschrieben, mit Jahr, Monat, Tag und Unterschrift, oder vor einem Notar oder einer anderen Urkundsperson mit zwei Zeugen (arts. 499, 505 ZGB). [↗](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) | Die Formvorschriften für eine Schenkung haben wir nicht gelesen: Fragen Sie einen Notar. |
 | Pflichtteil (réserve) | Die Hälfte des gesetzlichen Erbteils, für Nachkommen und Ehegatten. Ein Testament, das ihn verletzt, gilt, bis jemand klagt, und zwar innerhalb eines Jahres nach Kenntnis (art. 533 ZGB). [↗](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) | Schenkungen der letzten fünf Jahre werden hinzugezählt, außer Gelegenheitsgeschenken. Vorschüsse auf den Anteil ebenfalls (arts. 475, 527 ZGB). [↗](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) |
-| Steuer | Vom Kanton festgelegt. Der Ehegatte zahlt nie. Kinder zahlen in den meisten Kantonen nichts. Geschwister, Partner und Freunde zahlen sehr unterschiedliche Beträge. | Die meisten Kantone besteuern Schenkungen wie Erbschaften. Schwyz und Obwalden besteuern beides nicht, Luzern keine Schenkungen. |
+| Steuer | Vom Kanton festgelegt. Der Ehegatte zahlt nichts, außer der Abgabe von Solothurn auf den ganzen Nachlass. Kinder zahlen in den meisten Kantonen nichts. Geschwister, Partner und Freunde zahlen sehr unterschiedliche Beträge. | Die meisten Kantone besteuern Schenkungen wie Erbschaften. Schwyz und Obwalden besteuern beides nicht, Luzern keine Schenkungen. |
 | Häuser und Grundstücke | Besteuert von dem Kanton, in dem sie liegen. | Besteuert von dem Kanton, in dem sie liegen. |
 
 ## Gut zu wissen über Testamente

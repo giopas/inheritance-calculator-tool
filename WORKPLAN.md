@@ -13,7 +13,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 Switzerland, Liechtenstein, Austria, Belgium and the Netherlands (v0.7.0). Not found or not confirmed, and said in the app:
 
 - The Swiss tables are those of 2026. Not checked for 2027: Zurich, Uri, Schwyz, Obwalden, Schaffhausen, Ticino, Vaud, Neuchâtel, Geneva, Jura. Solothurn announced a change to its tax law for 2027, and its page refuses programs.
-- No figure: Vaud for everyone but the spouse and the children (the table has one row for each CHF 1,000), Glarus for siblings and their children, Ticino for uncles, aunts and step-parents, Lucerne for children unless the rate of the commune is typed.
+- No figure: Vaud for everyone but the spouse and the children (the table has one row for each CHF 1,000), Glarus for nephews and nieces, and for anyone above CHF 200,000, Ticino for uncles, aunts and step-parents, Lucerne for children unless the rate of the commune is typed.
 - Fribourg and Graubünden: the commune's rate is typed by the person. Neuchâtel: what the smallest tax of CHF 100 applies to.
 - Years a couple must have lived together in Zug, Graubünden, Basel-Stadt and Appenzell Ausserrhoden for the better rate: not on the pages. The app applies it from five.
 - Switzerland: whether two people can write one handwritten will together.
@@ -182,7 +182,6 @@ Checks waiting for giopas:
 | 30 Dec 2026 | The app is a small public service. It says that it is made with AI, that there is no guarantee, and invites cases and new countries. |
 | 30 Dec 2026 | The wiki lives in `wiki/`, is up to date at every commit, and is published from `main`. |
 | 30 Dec 2026 | Everything people read is in plain language: the app in all its languages, the release notes and the documents. |
-| 30 Dec 2026 | No reference to the podcast. The app has example families instead. |
 | 30 Dec 2026 | The licence is GNU GPL v3, chosen by giopas on GitHub (before: MIT). |
 
 Readings taken by Claude, giopas to confirm:

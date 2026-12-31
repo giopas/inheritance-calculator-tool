@@ -512,6 +512,14 @@ class Page(unittest.TestCase):
             self.assertIn("State", pg.inner_text("#res"))
         pg.uncheck("#hasW"); self.assertIn("State100%", pg.text_content("#tree")); pg.click("#rel"); self.assertIn("Relatives100%", pg.text_content("#tree")); self.assertNotIn("State", pg.text_content("#tree")); self.assertEqual(self.errors, [])
 
+    def test_a_new_canton_or_country_forgets_what_belonged_to_the_old_one(self):
+        pg = self.open("en"); self.new(pg); pg.click("#p-kids"); pg.fill("#home", "200000"); pg.click("#addP"); pg.fill("#pv0", "300000")
+        at, ca = "[data-r='0'][data-k=at]", "[data-r='0'][data-k=ca]"
+        for first, region, then in (("BE", "WA", "ES"), ("ES", "MD", "BE")):
+            pg.select_option(at, first); pg.select_option(ca, region); self.assertIn("Tax there", pg.inner_text("#away"))
+            pg.select_option(at, then); self.assertEqual(pg.input_value(ca), ""); self.assertIn("not calculated", pg.inner_text("#away")); self.assertNotIn("(", pg.inner_text("#away p b"))
+        pg.select_option("#law", "CH"); pg.select_option("#kt", "FR"); pg.fill("#cr", "70"); pg.select_option("#kt", "LU"); self.assertEqual(pg.input_value("#cr"), ""); self.assertEqual(self.errors, [])
+
     def test_the_chart_stays_on_top_while_scrolling(self):
         pg = self.open("en"); self.new(pg); pg.select_option("#langB", "en"); pg.select_option("#part", "spouse"); pg.click("#p-kids"); pg.fill("#home", "300000"); pg.check("#hasW")
         for size in ({"width": 360, "height": 780}, {"width": 1200, "height": 800}):

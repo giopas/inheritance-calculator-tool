@@ -50,7 +50,7 @@ What a will cannot take away from close family, and what can be left to anyone.
 
 Tax if one person receives the whole estate, in cash, and there were no gifts before.
 
-The tables of 2026. The figures of 2027 are not confirmed for several cantons. Where the commune can add its own tax, it is left out.
+The tables of 2026, and of 2027 for Nidwalden. The figures of 2027 are not confirmed for several cantons. Where the commune can add its own tax, it is left out.
 
 ### CHF 300,000
 
@@ -76,7 +76,7 @@ The tables of 2026. The figures of 2027 are not confirmed for several cantons. W
 | Graubünden | CHF 0 | CHF 0 | CHF 14,615 | CHF 43,845 |
 | Aargau | CHF 0 | CHF 0 | CHF 34,200 | CHF 54,000 |
 | Thurgau | CHF 0 | CHF 0 | CHF 30,000 | CHF 60,000 |
-| Ticino | CHF 0 | CHF 0 | CHF 29,343 | CHF 88,029 |
+| Ticino | CHF 0 | CHF 0 | CHF 29,337 | CHF 88,012 |
 | Vaud | CHF 0 | CHF 0 | not known | not known |
 | Valais | CHF 0 | CHF 0 | CHF 30,000 | CHF 75,000 |
 | Neuchâtel | CHF 0 | CHF 7,500 | CHF 45,000 | CHF 135,000 |
@@ -107,7 +107,7 @@ The tables of 2026. The figures of 2027 are not confirmed for several cantons. W
 | Graubünden | CHF 0 | CHF 0 | CHF 49,615 | CHF 148,845 |
 | Aargau | CHF 0 | CHF 0 | CHF 182,000 | CHF 262,400 |
 | Thurgau | CHF 0 | CHF 0 | CHF 140,000 | CHF 280,000 |
-| Ticino | CHF 0 | CHF 0 | CHF 143,661 | CHF 346,500 |
+| Ticino | CHF 0 | CHF 0 | CHF 143,655 | CHF 346,500 |
 | Vaud | CHF 0 | CHF 0 | not known | not known |
 | Valais | CHF 0 | CHF 0 | CHF 100,000 | CHF 250,000 |
 | Neuchâtel | CHF 0 | CHF 28,500 | CHF 150,000 | CHF 450,000 |
@@ -121,7 +121,7 @@ The tables of 2026. The figures of 2027 are not confirmed for several cantons. W
 | When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
 | Form | Written entirely by hand, with year, month, day and signature, or made before a notary or another official with two witnesses (arts. 499, 505 ZGB). [↗](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) | We did not read the rules on the form of a gift: ask a notary. |
 | Protected share (Pflichtteil, réserve) | Half of the share by law, for descendants and for the spouse. A will that breaks it stands until someone goes to court, within one year of finding out (art. 533 ZGB). [↗](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) | Gifts of the last five years are added back, except customary ones. Advances on a share are added too (arts. 475, 527 ZGB). [↗](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de) |
-| Tax | Set by the canton. The spouse never pays. Children pay nothing in most cantons. Siblings, partners and friends pay very different amounts. | Most cantons tax gifts like inheritances. Schwyz and Obwalden tax neither, Lucerne does not tax gifts. |
+| Tax | Set by the canton. The spouse pays nothing, except the levy of Solothurn on the whole estate. Children pay nothing in most cantons. Siblings, partners and friends pay very different amounts. | Most cantons tax gifts like inheritances. Schwyz and Obwalden tax neither, Lucerne does not tax gifts. |
 | Homes and land | Taxed by the canton where they are. | Taxed by the canton where they are. |
 
 ## Good to know about wills
