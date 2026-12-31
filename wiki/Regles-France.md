@@ -128,7 +128,8 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 - Si un seul parent est vivant et qu'il n'y a pas de frères et sœurs, les grands-parents de l'autre branche peuvent avoir la moitié : ce n'est pas calculé.
 - Pour les neveux et nièces qui héritent par la loi, on utilise l'abattement du frère ou de la sœur, partagé entre eux.
 - Les héritiers handicapés et les frères et sœurs vivant ensemble ont des règles plus favorables, non calculées.
-- Les droits de donation ne tiennent pas compte des exonérations spéciales sur l'argent, qui changent en 2027.
+- Les droits de donation ne tiennent pas compte des règles spéciales pour l'argent donné à des enfants, petits-enfants ou arrière-petits-enfants majeurs, ou à des neveux et nièces en l'absence de descendants. Pour les dons faits en 2027, chaque donateur peut donner à chaque personne jusqu'à 70 000 € sans droits, quel que soit l'âge du donateur. Une autre somme, jusqu'à 150 000 € de chaque donateur à chaque personne, est taxée à 6 % et n'est pas ajoutée ensuite à la succession. Le total reçu par chaque personne est aussi plafonné. L'application compte ces dons de façon ordinaire : les droits réels sur le don et sur la succession peuvent donc être différents.
+- Pour les décès à partir du 1er juillet 2027, un contrat d'assurance-vie qui ne remplit pas de nouvelles conditions est taxé comme la succession. Cela concerne par exemple les primes versées depuis le 1er octobre 2026 autrement qu'en argent, ou un contrat qui contient des titres de la société familiale. L'application suppose que le contrat remplit ces conditions.
 - Les autres parents paient 55 % jusqu'au quatrième degré (les cousins germains, par exemple), comme ici, et 60 % s'ils sont plus éloignés.
 - Régime matrimonial : si de l'argent commun a payé un logement acheté avant le mariage, ou si l'argent propre du défunt a payé un logement acheté après, l'un peut devoir quelque chose à l'autre. Ce n'est pas calculé.
 
@@ -162,7 +163,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 
 | Règle | Où | État |
 | --- | --- | --- |
-| Donations au conjoint et part fixée par la loi | [Code civil, art. 758-6; CMS Francis Lefebvre](https://cms.law/fr/fra/news-information/l-imputation-des-liberalites-recues-par-le-conjoint-survivant) | Source secondaire |
+| Donations au conjoint et part fixée par la loi | [Code civil, art. 758-6; Sénat, rapport n° 343 (2005-2006)](https://www.senat.fr/rap/l05-343-1/l05-343-1163.html) | Source officielle |
 | Ce que le conjoint peut recevoir en propriété | [Code civil, art. 758-5; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/la-liquidation-des-droits-en-propriete) | Source secondaire |
 | Loi applicable | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Texte de loi |
 | Taux fixes des monnaies remplacées par l'euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Texte de loi |
@@ -183,7 +184,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Valeur de l'usage à vie, selon l'âge | [LégiFiscal; CGI, art. 669](https://www.legifiscal.fr/reperes-fiscaux/bareme-fiscal-usufruit-art-669-cgi.html) | Source secondaire |
 | Abattement de 20 % sur le logement | [Service-Public; CGI, art. 764 bis](https://www.service-public.gouv.fr/particuliers/vosdroits/F14198?lang=fr) | Source officielle |
 | Biens en France et loi étrangère | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Source secondaire |
-| Budget 2027 : droits de succession inchangés | Loi de finances pour 2027 | À confirmer |
+| Budget 2027 : abattements et taux inchangés | [Loi n° 2026-1330 du 30.12.2026, texte définitif (Sénat)](https://www.senat.fr/tableau-historique/pjlf2027.html) | Source officielle |
 | Impôt de ceux qui prennent la place d'un parent | [Service-Public; CGI, art. 779](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Source officielle |
 | Enfants du conjoint seulement | [Boursorama, 6.11.2023](https://www.boursorama.com/patrimoine/fiches-pratiques/succession-dans-les-familles-recomposees-qui-herite-de-quoi-49379c840ef5fa056293c101fa4f755c) | Source secondaire |
 | Enfants du conjoint seulement : impôts | [Fortuny Conseil](https://fortunyconseil.fr/blog/abattement-beaux-enfants-succession-donation/) | Source secondaire |
@@ -199,13 +200,13 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Tout au survivant par contrat de mariage | [Notaires; Code civil, art. 1524 et 1527](https://vianney-coudiere.notaires.fr/guides/communaute-universelle-attribution-integrale) | Source secondaire |
 | Enfants d'un seul conjoint : récupérer l'excédent | [Code civil, art. 1527 et 1094-1](https://kohenavocats.com/action-en-retranchement-article-1527-avantages-matrimoniaux-excessifs/) | Source secondaire |
 | Assurance-vie : impôt | [impots.gouv.fr; CGI, art. 757 B et 990 I](https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees) | Source officielle |
-| Assurance-vie et part protégée | [Code des assurances, art. L. 132-13; Actu-Juridique](https://www.actu-juridique.fr/assurances/assurance-vie-attention-a-ne-pas-desheriter-vos-heritiers/) | Source secondaire |
+| Assurance-vie et part protégée | [Code des assurances, art. L. 132-13; Sénat, question n° 15361 (2020)](https://www.senat.fr/questions/base/2020/qSEQ200415361.html) | Source officielle |
 | Parts de société | [Notaires; CGI, art. 787 B](https://www.archersnotaires.fr/actualites-conseils/pacte-dutreil-2026-transmission-entreprise) | Source secondaire |
 | État, communes et organismes publics : pas d'impôt | [BOFiP; CGI, art. 794, 795 et 1040](https://bofip.impots.gouv.fr/bofip/3366-PGP.html/identifiant%3DBOI-ENR-DMTG-10-20-20-20220614) | Source officielle |
 | Un bien particulier laissé par testament | [Code civil, art. 1024](https://www.justifit.fr/b/guides/droit-famille/legs-particulier/) | Source secondaire |
 | Deux personnes qui meurent ensemble | [Code civil, art. 725-1](https://gdroit.fr/droit-des-successions/les-regles-de-devolution-successorale-en-cas-de-deces-simultanes-ou-la-situation-des-comourants/) | Source secondaire |
-| Assurance-vie dans le budget 2027 (pas encore promulgué) | [Senturio, 28.12.2026](https://www.senturio.fr/post/assurance-vie-transmission-budget-2027) | Source secondaire |
-| Dons d'argent en 2027 (loi pas encore promulguée) | [Maxcompta, 19.12.2026](https://www.maxcompta.com/blogs/investissement/budget-2027-adopte-epargne-placements-fiscalite) | Source secondaire |
+| Assurance-vie à partir du 1er juillet 2027 | [Loi n° 2026-1330, art. 16; CGI, art. 757 B, II bis](https://www.senat.fr/tableau-historique/pjlf2027.html) | Source officielle |
+| Dons d'argent en 2027 | [Loi n° 2026-1330, art. 9; CGI, art. 790 G](https://www.senat.fr/tableau-historique/pjlf2027.html) | Source officielle |
 | Biens immobiliers situés dans ce pays d'une personne qui vivait à l'étranger | [BOI-ENR-DMTG-10-10-30, CGI, art. 750 ter](https://bofip.impots.gouv.fr/doctrine/pgp/3543-PGP) | Source officielle |
 | Impôt payé à l'étranger et comment il est déduit | [BOI-ENR-DMTG-10-50-60, CGI, art. 784 A](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTG-10-50-60) | Source officielle |
 | Impôt payé à l'étranger et comment il est déduit | [Formulaire 2740](https://www.impots.gouv.fr/sites/default/files/formulaires/2740-sd/2020/2740-sd_3162.pdf) | Source officielle |

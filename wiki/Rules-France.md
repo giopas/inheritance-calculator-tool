@@ -128,7 +128,8 @@ As a part of the full value, by age of the person who has the use.
 - If only one parent is alive and there are no siblings, grandparents on the other side may get half: this is not calculated.
 - For nephews and nieces who inherit by law, the sibling's tax-free amount is used, divided among them.
 - Heirs with a disability and siblings who lived together have more favourable rules, which are not calculated.
-- Gift tax does not include the special exemptions for cash, which change in 2027.
+- Gift tax does not include the special rules for money given to adult children, grandchildren or great-grandchildren, or to nieces and nephews when there are no descendants. For gifts made in 2027, each giver can give each person up to €70,000 free of tax, whatever the giver's age. A further amount, up to €150,000 from each giver to each person, is taxed at 6% and is not added later to the inheritance. There is also a limit on the total each person receives. The app counts these gifts in the ordinary way, so the real tax on the gift and on the inheritance can be different.
+- For deaths from 1 July 2027, a life insurance policy that does not meet new conditions is taxed like the estate. This concerns, for example, premiums paid since 1 October 2026 with something other than money, or a policy that holds shares of the family's own company. The app takes it that the policy meets the conditions.
 - Other relatives pay 55% up to the fourth degree (first cousins, for example), as here, and 60% if more distant.
 - Property regime: if shared money paid for a home bought before the wedding, or the deceased's own money paid for one bought after, one side may owe the other something. This is not calculated.
 
@@ -162,7 +163,7 @@ The same explanations open in the app with the “?” buttons.
 
 | Rule | Where | State of the check |
 | --- | --- | --- |
-| Gifts to the spouse and the share set by law | [Code civil, art. 758-6; CMS Francis Lefebvre](https://cms.law/fr/fra/news-information/l-imputation-des-liberalites-recues-par-le-conjoint-survivant) | Secondary source |
+| Gifts to the spouse and the share set by law | [Code civil, art. 758-6; Sénat, rapport n° 343 (2005-2006)](https://www.senat.fr/rap/l05-343-1/l05-343-1163.html) | Official source |
 | How much the spouse can take in ownership | [Code civil, art. 758-5; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/la-liquidation-des-droits-en-propriete) | Secondary source |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | Fixed rates of the currencies replaced by the euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Legal text |
@@ -183,7 +184,7 @@ The same explanations open in the app with the “?” buttons.
 | Value of the use for life, by age | [LégiFiscal; CGI, art. 669](https://www.legifiscal.fr/reperes-fiscaux/bareme-fiscal-usufruit-art-669-cgi.html) | Secondary source |
 | 20% reduction on the home | [Service-Public; CGI, art. 764 bis](https://www.service-public.gouv.fr/particuliers/vosdroits/F14198?lang=fr) | Official source |
 | Assets in France and foreign law | [Notaires; Code civil, art. 913](https://tournaire.notaires.fr/guides/reserve-hereditaire-internationale) | Secondary source |
-| 2027 budget: inheritance tax unchanged | Loi de finances pour 2027 | To be confirmed |
+| 2027 budget: thresholds and rates unchanged | [Loi n° 2026-1330 du 30.12.2026, texte définitif (Sénat)](https://www.senat.fr/tableau-historique/pjlf2027.html) | Official source |
 | Tax for those who take a parent's place | [Service-Public; CGI, art. 779](https://www.service-public.gouv.fr/particuliers/vosdroits/F35794) | Official source |
 | Children of the spouse alone | [Boursorama, 6.11.2023](https://www.boursorama.com/patrimoine/fiches-pratiques/succession-dans-les-familles-recomposees-qui-herite-de-quoi-49379c840ef5fa056293c101fa4f755c) | Secondary source |
 | Children of the spouse alone: tax | [Fortuny Conseil](https://fortunyconseil.fr/blog/abattement-beaux-enfants-succession-donation/) | Secondary source |
@@ -199,13 +200,13 @@ The same explanations open in the app with the “?” buttons.
 | Everything to the survivor by marriage contract | [Notaires; Code civil, art. 1524 et 1527](https://vianney-coudiere.notaires.fr/guides/communaute-universelle-attribution-integrale) | Secondary source |
 | Children of one spouse only: getting the excess back | [Code civil, art. 1527 et 1094-1](https://kohenavocats.com/action-en-retranchement-article-1527-avantages-matrimoniaux-excessifs/) | Secondary source |
 | Life insurance: tax | [impots.gouv.fr; CGI, art. 757 B et 990 I](https://www.impots.gouv.fr/international-particulier/questions/je-suis-beneficiaire-dune-assurance-vie-comment-sont-imposees) | Official source |
-| Life insurance and the protected share | [Code des assurances, art. L. 132-13; Actu-Juridique](https://www.actu-juridique.fr/assurances/assurance-vie-attention-a-ne-pas-desheriter-vos-heritiers/) | Secondary source |
+| Life insurance and the protected share | [Code des assurances, art. L. 132-13; Sénat, question n° 15361 (2020)](https://www.senat.fr/questions/base/2020/qSEQ200415361.html) | Official source |
 | Company shares | [Notaires; CGI, art. 787 B](https://www.archersnotaires.fr/actualites-conseils/pacte-dutreil-2026-transmission-entreprise) | Secondary source |
 | State, towns and public bodies: no tax | [BOFiP; CGI, art. 794, 795 et 1040](https://bofip.impots.gouv.fr/bofip/3366-PGP.html/identifiant%3DBOI-ENR-DMTG-10-20-20-20220614) | Official source |
 | One thing left by will | [Code civil, art. 1024](https://www.justifit.fr/b/guides/droit-famille/legs-particulier/) | Secondary source |
 | Two people who die together | [Code civil, art. 725-1](https://gdroit.fr/droit-des-successions/les-regles-de-devolution-successorale-en-cas-de-deces-simultanes-ou-la-situation-des-comourants/) | Secondary source |
-| Life insurance in the 2027 budget (not yet promulgated) | [Senturio, 28.12.2026](https://www.senturio.fr/post/assurance-vie-transmission-budget-2027) | Secondary source |
-| Gifts of money in 2027 (not yet promulgated) | [Maxcompta, 19.12.2026](https://www.maxcompta.com/blogs/investissement/budget-2027-adopte-epargne-placements-fiscalite) | Secondary source |
+| Life insurance from 1 July 2027 | [Loi n° 2026-1330, art. 16; CGI, art. 757 B, II bis](https://www.senat.fr/tableau-historique/pjlf2027.html) | Official source |
+| Gifts of money in 2027 | [Loi n° 2026-1330, art. 9; CGI, art. 790 G](https://www.senat.fr/tableau-historique/pjlf2027.html) | Official source |
 | Property in this country of someone who lived abroad | [BOI-ENR-DMTG-10-10-30, CGI, art. 750 ter](https://bofip.impots.gouv.fr/doctrine/pgp/3543-PGP) | Official source |
 | Tax paid abroad and how it is taken off | [BOI-ENR-DMTG-10-50-60, CGI, art. 784 A](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTG-10-50-60) | Official source |
 | Tax paid abroad and how it is taken off | [Formulaire 2740](https://www.impots.gouv.fr/sites/default/files/formulaires/2740-sd/2020/2740-sd_3162.pdf) | Official source |

@@ -6,6 +6,37 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.6.1] — 2026-12-31 — The 2027 budget laws of Italy and France
+
+Italy and France published their 2027 budget laws on 30 December. We read what they say about inheritance and gifts. **No result in the app changes.** Some cases in France have new rules, and the app now explains them.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### France
+
+- **Gifts of money made in 2027.** Each giver can give each person up to €70,000 free of tax, and up to €150,000 more taxed at 6%. This is for adult children, grandchildren and great-grandchildren, or for nieces and nephews when there are no descendants. The app explains this but counts these gifts in the ordinary way, so the real tax can be different.
+- **Life insurance.** For deaths from 1 July 2027, a policy that does not meet new conditions is taxed like the estate. The app takes it that the policy meets them, and says so.
+- **Unchanged.** The tax-free amounts and the rates for inheritance and gifts.
+
+### Italy
+
+- **Unchanged.** The 2027 budget law does not touch the rates or the tax-free amounts for inheritance and gifts. The official site has the law only as a scanned document so far, so we searched the text that Parliament approved.
+
+### Sources
+
+- **Pages that could not be checked by a program.** Seven sources were articles on sites that refuse programs. Five now point to the text of the law or to a page of the French Senate, and one was taken out because the law itself was already listed. The seventh, about gifts to the spouse in Portugal, stays: we found no official page that settles that question.
+- **Ireland.** The guide on company shares is now the 2025 edition. The relief and its conditions are the same.
+- **Still to be confirmed.** The Portuguese budget law for 2027. We did not find the published text.
+
+### For those who work on the project
+
+- **German laws.** The site of the German laws does not answer GitHub, so the check twice a month could not read them. They are now read with one command from a computer at home, and each report says so.
+
+### Checks
+
+- **Security.** The security check passed. The page still contacts no other site and sends nothing you enter.
+- **Not checked by an expert.** No lawyer or notary has checked any country yet. There is no guarantee.
+
 ## [0.6.0] — 2026-12-31 — A list of what you own, and a draft will
 
 Write down what you own, say who should receive each thing, and see whether everyone gets at least what the law protects. The app then writes a first draft of the will.

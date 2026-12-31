@@ -117,7 +117,7 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 - A separated spouse whom a court held responsible for the separation does not inherit: choose "Nobody". They may only get a regular payment, if they were already receiving support.
 - Past gifts are treated as an advance only when there is no will.
 - For a gift whose use for life goes on for the spouse, and for the use of a home left by will, the value follows the tax table by age: no ruling sets a method. The right only to live in a home (abitazione), left by will, is not calculated: we found no source on how to compare it with the free part.
-- From 2027 the tax rules move into a new law, with the same rates and tax-free amounts. The final text of the 2027 budget law still has to be checked.
+- From 2027 the tax rules move into a new law, with the same rates and tax-free amounts. The 2027 budget law does not change them.
 - Property regime: if shared money paid for a home bought before the wedding, or the deceased's own money paid for one bought after, one side may owe the other something. This is not calculated.
 
 ## What the words mean
@@ -178,21 +178,21 @@ The same explanations open in the app with the “?” buttons.
 | Value of the use for life by age, 2026 | [Decreto MEF 24.12.2025](https://www.studiolegalecastello.it/guida-nuda-proprieta-usufrutto/) | Secondary source |
 | Value of the use for life by age, from 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Secondary source |
 | Taxes on a gift of the bare ownership | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Secondary source |
-| Final text of the 2027 Italian budget law | 29.12.2026 | To be confirmed |
+| 2027 budget: inheritance tax unchanged | [L. 30.12.2026, n. 242 (testo approvato dal Parlamento)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-30;242) | Official source |
 | Children of the spouse alone | [Codice civile, artt. 536 e 565](https://www.laleggepertutti.it/468092_eredita-i-figliastri-uguali-ai-figli) | Secondary source |
-| Children of the spouse alone: tax | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Secondary source |
+| Children of the spouse alone: tax | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-i/art7.html) | Legal text |
 | Adopted children | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Legal text |
 | Applicable law | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Legal text |
 | Fixed rates of the currencies replaced by the euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Legal text |
 | Denmark and Ireland do not take part in the Regulation | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Official source |
-| Italy taxes only what is in Italy when the person lived abroad | [D.Lgs. 346/1990, art. 2](https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/) | Secondary source |
+| Italy taxes only what is in Italy when the person lived abroad | [D.Lgs. 346/1990, art. 2](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-i/art2.html) | Legal text |
 | United Kingdom: buildings, land and everything else | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Official source |
 | Ireland is outside the EU Regulation | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Official source |
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Property bought before or after the wedding | [Codice civile, art. 179](https://brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art179.html) | Legal text |
 | What the couple shares | [Codice civile, art. 177](https://www.brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art177.html) | Legal text |
 | Inheritance tax from 2027, severe disability | [D.lgs. 123/2025, art. 93](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123) | Legal text |
-| Severe disability, until 31 December 2026 | [D.lgs. 346/1990, art. 7](https://leggeinchiaro.it/articolo-7-imposta-successioni-determinazione-dell-imposta/) | Secondary source |
+| Severe disability, until 31 December 2026 | [D.lgs. 346/1990, art. 7](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-i/art7.html) | Legal text |
 | Use of a home left by will: the choice | [Codice civile, art. 550](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Legal text |
 | The choice compares income | [Codice civile, art. 550; Studio Cataldi](https://www.studiocataldi.it/guide_legali/successione/eredita-la-cautela-sociniana.asp) | Secondary source |
 | A home bought in someone else's name: how it counts | [Codice civile, art. 809; Cass. 17604/2015 e 13619/2017](https://www.brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iv/art809.html) | Legal text |
@@ -211,7 +211,6 @@ The same explanations open in the app with the “?” buttons.
 | Right to live in the home when the couple had separated | [Cass. 22566/2023](https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/) | Secondary source |
 | A use for life ends with the person | [Codice civile, art. 979](https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html) | Legal text |
 | Property in this country of someone who lived abroad | [D.Lgs. 346/1990, art. 2](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-i/art2.html) | Legal text |
-| Property in this country of someone who lived abroad | [D.Lgs. 346/1990, art. 2, casi pratici](https://leggeinchiaro.it/territorialita-imposta-successione-residente-estero-casi-pratici-art-2-dlgs-346-1990/) | Secondary source |
 | Tax paid abroad and how it is taken off | [D.Lgs. 346/1990, art. 26](https://brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-iii/art26.html) | Legal text |
 | Treaty against paying inheritance tax twice | [Italy and the United Kingdom, 1966, arts. IV, VI and VII](https://treaties.fcdo.gov.uk/data/Library2/pdf/1968-TS0044.pdf) | Legal text |
 | Draft will: form | [Codice civile, art. 602](https://brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-iv/sezione-i/art602.html) | Legal text |

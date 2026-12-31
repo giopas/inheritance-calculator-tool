@@ -167,7 +167,7 @@ The same explanations open in the app with the “?” buttons.
 | €3,000 a year, also in the two years before the death | [Revenue, CAT manual, part 9 (s. 69)](https://www.revenue.ie/en/tax-professionals/tdm/capital-acquisitions-tax/cat-manual/part-09-exemptions/part-9-exemptions.pdf) | Official source |
 | Life insurance: tax | [mylife.ie guide](https://www.mylife.ie/guides/taxation-of-protection-ireland) | Secondary source |
 | Insurance that pays the tax | [Revenue, CAT manual, ss. 72-73](https://www.revenue.ie/en/tax-professionals/tdm/capital-acquisitions-tax/cat-manual/part-09-exemptions/sections-72-73-relief-in-respect-of-certain-policies-of-insurance.pdf) | Official source |
-| Company shares | [Revenue, CATCA 2003, Part 10](https://revenue.ie/en/tax-professionals/documents/notes-for-guidance/cat/2024/part10.pdf) | Official source |
+| Company shares | [Revenue, CATCA 2003, Part 10](https://revenue.ie/en/tax-professionals/documents/notes-for-guidance/cat/2025/part10.pdf) | Official source |
 | Public purposes: no tax | [CATCA 2003, s. 76 (as enacted)](https://www.irishstatutebook.ie/2003/en/act/pub/0001/sec0076.html) | Legal text |
 | A gift of something no longer owned | [The Irish Times](https://www.irishtimes.com/your-money/2023/11/26/house-we-were-to-inherit-was-sold-before-the-owner-died) | Secondary source |
 | Two people who die together | [Succession Act 1965, s. 5](https://revisedacts.lawreform.ie/eli/1965/act/27/section/5/revised/en/html) | Legal text |

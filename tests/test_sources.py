@@ -49,6 +49,19 @@ class Sources(unittest.TestCase):
         pages["/law"] = b"%PDF-1.4 a scan"; f, six, (_, text, todo) = self.go(src, two); self.assertIn("a different kind of page", text); self.assertEqual(six["pages"][self.at("/law")]["known"], two["pages"][self.at("/law")]["known"])
         f, seven, (_, _, todo) = self.go(src, six, True); self.assertFalse(todo); pages["/law"] = b"%PDF-1.4 another scan"; self.assertIn("The file is a different one", self.go(src, seven)[2][1])
 
+    def test_sites_that_do_not_answer_github_are_read_at_home(self):
+        import contextlib, io, tempfile, unittest.mock as mock
+        pages["/law"] = wrap(*RULE); pages["/de"] = wrap(*RULE); away = {**self.src("/de", J="DE"), "url": self.at("/de").replace("127.0.0.1", "localhost")}; all_ = [self.src("/law"), away]; asked = []
+        find = lambda J: lambda get, now: asked.append(J) or {}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(c, "ROOT", pathlib.Path(d)), mock.patch.object(c, "HOME", {"localhost"}), mock.patch.object(c, "SEARCHES", {"DE": find("DE"), "GB": find("GB")}):
+            d = pathlib.Path(d); (d / "sources.json").write_text(json.dumps(all_)); home = d / "sources-check" / "home"
+            def run(*a):
+                with contextlib.redirect_stdout(io.StringIO()) as o: c.main(list(a))
+                return o.getvalue()
+            run("--out", str(d / "x")); text = (d / "x" / "full.md").read_text(); self.assertEqual(list(json.loads((d / "x" / "state.json").read_text())["pages"]), [self.at("/law")]); self.assertIn("Not read here", text); self.assertIn("--home", text); self.assertEqual(asked, ["GB"])
+            out = run("--home"); self.assertEqual(asked, ["GB", "DE"]); self.assertEqual(list(json.loads((home / "state.json").read_text())["pages"]), [away["url"]]); [self.assertIn(x, out) for x in ("first check", "--home --accept", "do not answer GitHub")]; self.assertNotIn("close this issue", out)
+            pages["/de"] = wrap(*RULE, "The tax is now 12%."); self.assertIn("now 12%", run("--home")); self.assertIn("now 12%", run("--home")); self.assertNotIn("now 12%", run("--home", "--accept")); self.assertNotIn("now 12%", run("--home"))
+
     def test_dates_and_news_boxes_are_not_changes(self):
         pages["/s"] = lambda: wrap(*RULE, f"This page was opened {count[0]} times, and the price today is {count[0]}%, thank you for coming."); src = [self.src("/s", "S")]
         one = self.go(src)[1]; self.assertEqual(self.go(src, one)[0]["same"], 1)

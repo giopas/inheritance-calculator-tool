@@ -4,8 +4,8 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released: v0.4.5.1. Every version from v0.1.0 on was checked after its release (30 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, waiting for giopas to push: v0.5.0, the check of the sources on the 1st and the 15th of each month. After the push, run it once by hand: `gh workflow run sources.yml`. That first run is the starting point. Ready after it: v0.6.0, the list of what a person owns and the draft will, on `feat/v0.6.0`, on top of `feat/v0.5.0`.
+- Released: v0.6.0. Every version from v0.1.0 to v0.5.0 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, waiting for giopas to push: v0.6.1, the 2027 budget laws of Italy and France, official pages in place of articles on sites that refuse programs, and the German laws read from a home computer.
 
 ## What is left
 
@@ -32,8 +32,12 @@ Reading the sources:
 
 Still "to be confirmed" (`D`):
 
-- The French budget law for 2027: adopted on 18 December 2026, before the Conseil constitutionnel (2026-919 DC) when read on 30 December.
-- The Italian budget law for 2027: approved on 29 December 2026, not yet in the Gazzetta Ufficiale when read. Read its final text on inheritance rates.
+- The Portuguese budget law for 2027: not found in the Diário da República on 31 December 2026.
+
+Read on 31 December 2026:
+
+- France, Loi n° 2026-1330: the final text on the Senate's site, because Légifrance refuses programs. The Conseil constitutionnel (2026-919 DC) struck out no article on gifts, inheritance or life insurance. Art. 9 (gifts of money in 2027) and art. 16 (life insurance, deaths from 1 July 2027) are explained in the app and not calculated: the app does not know whether a gift was of money, in which calendar year it was made, or what a policy holds.
+- Italy, L. 242/2026: the Gazzetta publishes it only as a PDF, so the text approved by the Camera on 22 December was searched, the one the Senate then passed. Nothing in it touches inheritance or gift tax. Commas 158 and 159 give two years instead of eighteen months or one year for some first-home conditions, which the app does not mention.
 
 Sources with a link that should become legal text (`L`):
 
@@ -96,7 +100,6 @@ Property in a second country (v0.4.5), information not found or not covered:
 - The full list of the German inheritance tax treaties. Only the one with France was read.
 - Accounts, shares and other things abroad: decided by giopas to leave them out for now.
 - Gifts made earlier do not count in the second country, because the app does not know where the thing given was.
-- The French budget for 2027 changes life insurance: read again once it is promulgated.
 
 For Ireland, points for that reader:
 

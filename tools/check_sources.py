@@ -7,6 +7,14 @@
 .github/workflows/sources.yml runs it on the 1st and the 15th of each month and
 puts the report in an issue. It never changes a rule, a figure or a link.
 
+    python3 tools/check_sources.py --home
+    python3 tools/check_sources.py --home --accept
+
+Some official sites never answer GitHub's computers but do answer a home
+connection (HOME). The check on GitHub leaves them out and says so. --home reads
+only those, shows the report and keeps it in sources-check/home; --accept says
+that the last one was read.
+
 It writes into the folder: report.md (cut to the size of an issue), full.md (all
 of it), state.json, title.txt and close.txt ("yes" when nothing is left for a
 person). state.json holds a short fingerprint of each sentence, so that the next
@@ -32,6 +40,10 @@ BIG = 30_000_000   # bytes read from one page at most
 SHOWN = 3          # new sentences quoted for each page, SHORT characters each: enough to find them, not to copy the page
 SHORT = 180
 SEARCH = 180       # seconds for one official search, all its pages together
+# sites and searches that do not answer GitHub's computers: read from a home connection, with --home
+HOME = {"www.gesetze-im-internet.de"}
+HOME_SEARCH = {"DE"}
+HOME_RUN = "python3 tools/check_sources.py --home"
 ROOM = 60_000      # characters in one issue: GitHub takes 65,536
 SKIP = {"script", "style", "noscript", "template", "svg", "nav", "header", "footer", "aside", "button", "select", "iframe"}
 INLINE = {"a", "abbr", "b", "bdi", "cite", "code", "em", "font", "i", "mark", "q", "s", "small", "span", "strong", "sub", "sup", "u", "wbr"}
@@ -362,8 +374,12 @@ def run(sources, before, accept, now, say=print, searches=SEARCHES, get=fetch):
     return f, state
 
 
-def report(f, sources, now, fresh):
-    """(title, whole text, whether something is left for a person)"""
+def at_home(s):
+    return urllib.parse.urlsplit(s.get("url") or "").hostname in HOME
+
+
+def report(f, sources, now, fresh, home=None):
+    """(title, whole text, whether something is left for a person). home: True for the check from a home connection, False for the one that leaves those sites out, None when nothing is left out"""
     by = collections.defaultdict(list)
     for s in sources:
         by[(s.get("url") or "").split("#")[0]].append(s)
@@ -372,7 +388,7 @@ def report(f, sources, now, fresh):
     order = lambda l: sorted(l, key=lambda x: (place.get(by[x[0]][0]["J"], 99), by[x[0]][0]["t"]))
     out, day = [], f"{now.day} {now:%B %Y}"
     todo = sum(len(f[k]) for k in ("changed", "failed", "newer", "laws"))
-    out += [f"Every page behind a rule was read again on {day}. The app was not changed: this is only a list of what to look at.", ""]
+    out += [f"{'The pages that do not answer GitHub were' if home else 'Every page behind a rule was' if home is None else 'Every page behind a rule, except those under “Not read here”, was'} read again on {day}. The app was not changed: this is only a list of what to look at.", ""]
     if fresh:
         out += ["**There is nothing to compare with: this is the first check, or what the last one kept was lost.** The pages as they are today are the starting point. Changes appear from the next check.", ""]
     n = lambda k: len(f[k])
@@ -391,14 +407,16 @@ def report(f, sources, now, fresh):
     part("Changed since you last looked", "Laws and official pages, and any page with a new figure. The first new sentences are shown. Read the page and decide whether a rule in the app changes.", [x for u, d in sorted(order(f["changed"]), key=lambda x: not x[1]["ended"]) for x in change(u, d)])
     part("The page is gone", "The link in the app does not open. It needs a new address or another source.", [line(u, f" ({quiet(d)})") for u, d in order(f["failed"])])
     part("There may be a newer edition", "The same page opens with a later year in its address, and most of its text is the same.", [f"- [ ] {name(u)}. [Used now](<{u}>), [{y}](<{n}>)" for u, (y, n) in order(f["newer"])])
-    part("New laws to look at", "Found by title in the official collections of the United Kingdom, Germany, Spain and Ireland. The title alone does not say whether a rule in the app changes.", [f"- [ ] {NAMES[J]}: {quiet(t)}" + (f" [Open](<{u}>)" if re.fullmatch(r"https://[\w./?=&%:,-]+", u) else "") for J, (t, u) in f["laws"]])
+    part("New laws to look at", f"Found by title in the official collections of {', '.join(NAMES[J] for J in SEARCHES if home is None or (J in HOME_SEARCH) == home)}. The title alone does not say whether a rule in the app changes.", [f"- [ ] {NAMES[J]}: {quiet(t)}" + (f" [Open](<{u}>)" if re.fullmatch(r"https://[\w./?=&%:,-]+", u) else "") for J, (t, u) in f["laws"]])
     part("To open by hand", "A program cannot read these pages. Open them in a browser when you can. If something has changed, write it here or send the text.", [line(u, f" ({d})") for u, d in order(f["shut"])])
     part("Did not answer", "The site was slow or closed. The next check tries again.", [f"- {name(u)}. [Open the page](<{u}>)" for u, _ in order(f["silent"])])
     part("Still to be confirmed in the app", "These rules are shown as “to be confirmed”. Look for the published text of the law.", [f"- {NAMES.get(s['J'], s['J'])}: {s['t']} ({s['ref']})" + (f". [Open the page](<{s['url']}>)" if s.get("url") else "") for s in sources if s["k"] == "D"])
+    if home is False and (away := [s for s in sources if at_home(s)]):
+        part("Not read here", "", [f"- {len({s['url'].split('#')[0] for s in away})} pages of {', '.join(sorted(HOME))} ({', '.join(sorted({NAMES[s['J']] for s in away}))}), and the search for new laws there: the site does not answer GitHub. Read them from a computer at home, in the folder of the app: `{HOME_RUN}`"])
     part("Small changes, probably nothing", "Articles and guides where no figure changed.", [f"- {name(u)}. [Open the page](<{u}>)" for u, _ in order(f["small"])])
-    part("What this check does not see", "", ["- New laws in Italy, France, Luxembourg and Portugal: no official search that a program can use was found. A change on the pages already linked is seen.", *[f"- New laws in {NAMES[J]} this time: the official search did not work ({quiet(d)})." for J, d in f["nosearch"]], "- Whether a change matters for the app. A person has to read it."])
-    out += ["---", "", "**When you have looked at everything, close this issue.** The next check then starts from the pages as they are today. While it stays open, the next check updates it and keeps what is still to be read."]
-    title = f"Check of the sources, {day}: " + (f"{todo} thing(s) to look at" if todo else "nothing new") + (f", {n('shut')} page(s) to open by hand" if f["shut"] else "")
+    part("What this check does not see", "", [*([] if home else ["- New laws in Italy, France, Luxembourg and Portugal: no official search that a program can use was found. A change on the pages already linked is seen."]), *[f"- New laws in {NAMES[J]} this time: the official search did not work ({quiet(d)})." for J, d in f["nosearch"]], "- Whether a change matters for the app. A person has to read it."])
+    out += ["---", "", f"**When you have looked at everything, run `{HOME_RUN} --accept`.** The next check then starts from the pages as they are today. Until then it keeps what is still to be read."] if home else ["---", "", "**When you have looked at everything, close this issue.** The next check then starts from the pages as they are today. While it stays open, the next check updates it and keeps what is still to be read."]
+    title = f"Check of the sources, {day}: " + (f"{todo} thing(s) to look at" if todo else "nothing new") + (f", {n('shut')} page(s) to open by hand" if f["shut"] else "") + (f", {n('silent')} did not answer" if f["silent"] else "")
     return title, "\n".join(out) + "\n", bool(todo or f["shut"] or fresh)
 
 
@@ -413,18 +431,26 @@ def fit(text):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--state", type=pathlib.Path, help="state.json of the last check; without it, this check is the first")
-    p.add_argument("--out", type=pathlib.Path, required=True)
+    p.add_argument("--out", type=pathlib.Path)
+    p.add_argument("--home", action="store_true", help="read only the sites that do not answer GitHub's computers")
     p.add_argument("--accept", action="store_true", help="the last report was closed: what it showed is known now")
     a = p.parse_args(argv)
+    if a.home:
+        a.out = a.out or ROOT / "sources-check" / "home"
+        a.state = a.state or a.out / "state.json"
+    elif not a.out:
+        p.error("say where to write the report: --out folder")
     sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    mine = [s for s in sources if at_home(s) == a.home]
+    searches = {k: v for k, v in SEARCHES.items() if (k in HOME_SEARCH) == a.home}
     before = json.loads(a.state.read_text(encoding="utf-8")) if a.state and a.state.is_file() else {}
     now = datetime.datetime.now(datetime.timezone.utc)
-    f, state = run(sources, before, a.accept, now, lambda x: print(x, flush=True))
-    title, text, left = report(f, sources, now, not before)
+    f, state = run(mine, before, a.accept, now, lambda x: print(x, flush=True), searches)
+    title, text, left = report(f, mine if a.home else sources, now, not before.get("pages"), a.home)
     a.out.mkdir(parents=True, exist_ok=True)
     for n, t in (("full.md", text), ("report.md", fit(text)), ("title.txt", title), ("close.txt", "no" if left else "yes"), ("state.json", json.dumps(state))):
         (a.out / n).write_text(t, encoding="utf-8")
-    print(f"\n{title}")
+    print(f"\n{text}" if a.home else f"\n{title}")
 
 
 if __name__ == "__main__":

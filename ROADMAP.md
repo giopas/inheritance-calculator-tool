@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.6.1** | **The 2027 budget laws of Italy and France, and official pages in place of articles that a program could not check** |
 | **v0.6.0** | **A list of what you own, with who receives each thing and a sum for each person next to the protected share, and a first draft of the will, in two languages if you want** |
 | **v0.5.0** | **A check of the sources twice a month: what changed, which links are gone, newer editions and new laws. A two-minute video** |
 | **v0.4.5.1** | **A name for each gift, the way back and the share button next to the result, and a simpler “If the survivor dies later”, which counts only this estate** |
@@ -24,7 +25,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 A new 0.x version is for a new country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
-- **The last sources.** The final 2027 budget laws of Italy, France and Portugal and the 2027 laws of some Spanish regions are read once they are published, and the legal text or an official page replaces the other sources where one exists. So is the information the app now shows as missing.
+- **The last sources.** The Portuguese budget law for 2027 and the 2027 laws of some Spanish regions are read once they can be found, and the legal text or an official page replaces the other sources where one exists. So is the information the app now shows as missing.
 - **Cases and countries from users.** What people send decides what comes first.
 
 ## Asked for by giopas, no version yet

@@ -117,7 +117,7 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 - Il coniuge separato a cui il giudice ha dato la colpa della separazione (addebito) non eredita: scegli "Nessuno". Può avere solo un assegno, se già riceveva gli alimenti.
 - Le donazioni fatte in vita sono trattate come anticipo solo se non c'è un testamento.
 - Per una donazione il cui usufrutto continua per il coniuge, e per l'usufrutto di una casa lasciato per testamento, il valore segue la tabella fiscale per età: nessuna sentenza fissa un metodo. Il solo diritto di abitazione, lasciato per testamento, non è calcolato: non abbiamo trovato una fonte su come confrontarlo con la quota libera.
-- Dal 2027 le regole fiscali passano in una nuova legge, con le stesse aliquote e soglie esenti. Resta da controllare il testo finale della legge di bilancio 2027.
+- Dal 2027 le regole fiscali passano in una nuova legge, con le stesse aliquote e soglie esenti. La legge di bilancio 2027 non le cambia.
 - Regime patrimoniale: se una casa comprata prima delle nozze è stata pagata con denaro comune, o una comprata dopo con denaro proprio del defunto, uno dei due può dover qualcosa all'altro. Non è calcolato.
 
 ## Che cosa significano le parole
@@ -178,21 +178,21 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Valore dell'usufrutto per età, 2026 | [Decreto MEF 24.12.2025](https://www.studiolegalecastello.it/guida-nuda-proprieta-usufrutto/) | Fonte secondaria |
 | Valore dell'usufrutto per età, dal 2027 | [Decreto MEF 24.12.2026; d.lgs. 123/2025, allegato 4](https://www.sbircialanotizia.it/articoli/2026/12/29/usufrutto-rendite-2027-coefficienti-mef-x8m3p/) | Fonte secondaria |
 | Imposte sulla donazione della nuda proprietà | [D.lgs. 346/1990 e 347/1990](https://notaionline.it/guida/donazione-con-riserva-usufrutto/) | Fonte secondaria |
-| Testo finale della manovra 2027 | 29.12.2026 | Da confermare |
+| Bilancio 2027: imposta di successione invariata | [L. 30.12.2026, n. 242 (testo approvato dal Parlamento)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-12-30;242) | Fonte ufficiale |
 | Figli solo del coniuge | [Codice civile, artt. 536 e 565](https://www.laleggepertutti.it/468092_eredita-i-figliastri-uguali-ai-figli) | Fonte secondaria |
-| Figli solo del coniuge: imposte | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.money.it/quando-ereditano-gli-affini) | Fonte secondaria |
+| Figli solo del coniuge: imposte | [D.lgs. 346/1990, art. 7 (affini in linea retta)](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-i/art7.html) | Testo di legge |
 | Figli adottivi | [Codice civile, art. 567](https://www.brocardi.it/codice-civile/libro-secondo/titolo-ii/capo-i/art567.html) | Testo di legge |
 | Legge applicabile | [Reg. (EU) 650/2012, art. 20-22, 34](https://www.legislation.gov.uk/eur/2012/650/chapter/III) | Testo di legge |
 | Tassi fissi delle monete sostituite dall'euro | [Reg. (EC) 2866/98, art. 1](https://eur-lex.europa.eu/eli/reg/1998/2866/2023-01-01/eng) | Testo di legge |
 | Danimarca e Irlanda non partecipano al Regolamento | [European e-Justice Portal, Succession](https://e-justice.europa.eu/166/EN/succession) | Fonte ufficiale |
-| L'Italia tassa solo i beni in Italia se la persona viveva all'estero | [D.Lgs. 346/1990, art. 2](https://leggeinchiaro.it/successione-defunto-residente-estero-cosa-si-paga-italia/) | Fonte secondaria |
+| L'Italia tassa solo i beni in Italia se la persona viveva all'estero | [D.Lgs. 346/1990, art. 2](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-i/art2.html) | Testo di legge |
 | Regno Unito: immobili e altri beni | [HMRC RDRM20050](https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm20050) | Fonte ufficiale |
 | L'Irlanda è fuori dal Regolamento UE | [European e-Justice Portal](https://e-justice.europa.eu/topics/family-matters-inheritance/inheritance/succession/ie_en) | Fonte ufficiale |
 | Irlanda: immobili e tutto il resto | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Fonte secondaria |
 | Beni comprati prima o dopo le nozze | [Codice civile, art. 179](https://brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art179.html) | Testo di legge |
 | Che cosa è in comune nella coppia | [Codice civile, art. 177](https://www.brocardi.it/codice-civile/libro-primo/titolo-vi/capo-vi/sezione-iii/art177.html) | Testo di legge |
 | Imposta di successione dal 2027, disabilità grave | [D.lgs. 123/2025, art. 93](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2025-08-01;123) | Testo di legge |
-| Disabilità grave, fino al 31 dicembre 2026 | [D.lgs. 346/1990, art. 7](https://leggeinchiaro.it/articolo-7-imposta-successioni-determinazione-dell-imposta/) | Fonte secondaria |
+| Disabilità grave, fino al 31 dicembre 2026 | [D.lgs. 346/1990, art. 7](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-i/art7.html) | Testo di legge |
 | Usufrutto di una casa lasciato per testamento: la scelta | [Codice civile, art. 550](https://brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-i/art550.html) | Testo di legge |
 | La scelta confronta i redditi | [Codice civile, art. 550; Studio Cataldi](https://www.studiocataldi.it/guide_legali/successione/eredita-la-cautela-sociniana.asp) | Fonte secondaria |
 | Casa comprata a nome di un'altra persona: come conta | [Codice civile, art. 809; Cass. 17604/2015 e 13619/2017](https://www.brocardi.it/codice-civile/libro-secondo/titolo-v/capo-iv/art809.html) | Testo di legge |
@@ -211,7 +211,6 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Diritto di abitazione se la coppia si era separata | [Cass. 22566/2023](https://www.diritto.it/coniuge-separato-senza-addebito-diritto-abitazione/) | Fonte secondaria |
 | L'usufrutto finisce con la persona | [Codice civile, art. 979](https://www.brocardi.it/codice-civile/libro-terzo/titolo-v/capo-i/sezione-i/art979.html) | Testo di legge |
 | Immobili in questo Paese di chi viveva all'estero | [D.Lgs. 346/1990, art. 2](https://www.brocardi.it/testo-unico-successioni-donazioni/titolo-i/art2.html) | Testo di legge |
-| Immobili in questo Paese di chi viveva all'estero | [D.Lgs. 346/1990, art. 2, casi pratici](https://leggeinchiaro.it/territorialita-imposta-successione-residente-estero-casi-pratici-art-2-dlgs-346-1990/) | Fonte secondaria |
 | Imposta pagata all'estero e come si detrae | [D.Lgs. 346/1990, art. 26](https://brocardi.it/testo-unico-successioni-donazioni/titolo-ii/capo-iii/art26.html) | Testo di legge |
 | Convenzione per non pagare due volte l'imposta di successione | [Italy and the United Kingdom, 1966, arts. IV, VI and VII](https://treaties.fcdo.gov.uk/data/Library2/pdf/1968-TS0044.pdf) | Testo di legge |
 | Bozza del testamento: forma | [Codice civile, art. 602](https://brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-iv/sezione-i/art602.html) | Testo di legge |
