@@ -477,6 +477,13 @@ Cada heredero cuenta como mayor de 21 años y con poco patrimonio propio, y la r
 - Si vendes algo antes de la muerte: no hemos encontrado la regla sobre su línea en el testamento.
 - Quién paga la hipoteca de una vivienda que se deja a una persona: aquí no hemos leído la regla. Dilo en el testamento.
 
+## ¿Matrimonio, pareja registrada o convivencia?
+
+- Elige «Cónyuge» para toda pareja casada, del mismo sexo o no. Dos españoles del mismo sexo casados en el extranjero también cuentan como casados. Para otras parejas del mismo sexo casadas en el extranjero, confírmalo con un notario.
+- Una pareja de hecho registrada o estable hereda como un cónyuge solo con las reglas de Cataluña, el País Vasco, Galicia y Baleares. La aplicación lo aplica a las partes, pero no calcula el impuesto de la pareja.
+- Una pareja registrada en el extranjero, como un Pacs, no siempre se acepta. Para el impuesto en Baleares, la Audiencia Nacional aceptó una civil partnership británica (3 de julio de 2026). Es una sola sentencia: pregunta a un notario.
+- Una pareja puede contar en un país y no en otro. Ejemplo: en el derecho inglés un Pacs francés da los mismos derechos que una civil partnership, y en el derecho francés no da ninguna parte sin testamento. La aplicación usa tu única respuesta con cada ley: si no estáis casados, pregunta a un notario.
+
 ## Lo que la aplicación deja fuera
 
 - No se calculan las reglas de los siete derechos civiles sobre tierras y bienes familiares que vuelven a la familia de la que venían (troncalidad).
@@ -529,6 +536,7 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 - **Parte libre**: La parte de la herencia que un testamento puede dejar a cualquiera. Ejemplo: con una parte libre de un tercio, 100.000 de 300.000 pueden ir a un amigo o a una asociación.
 - **Anticipo de la parte**: Una donación hecha en vida que vuelve a contar al repartir la herencia, para que los hijos queden igualados. Ejemplo: un hijo recibió 50.000 para comprar un coche. En el reparto recibe 50.000 menos que su hermana.
 - **Ocupar el lugar de un progenitor**: Cuando un hijo de la persona fallecida ya ha muerto, sus propios hijos se reparten lo que le habría tocado. Ejemplo: un hijo murió y dejó dos hijas. Cada una recibe la mitad de su parte.
+- **Pareja de la persona fallecida**: Lo que cuenta es el vínculo entre las dos personas: matrimonio, unión civil, pareja registrada o solo convivencia. Las parejas casadas cuentan igual, sean o no del mismo sexo. En las parejas registradas puede cambiar algo. Lo que da cada uno depende del país. Ejemplo: en Francia, dos personas con un Pacs no heredan una de la otra sin testamento, y un matrimonio sí.
 - **Pareja de hecho registrada o estable**: Una pareja que no está casada pero sí registrada, o que la ley reconoce tras unos años de convivencia. Sus efectos dependen del país y de la comunidad. Ejemplo: dos personas inscritas como pareja de hecho en el ayuntamiento.
 - **Reglas de herencia dentro de España**: España tiene varios conjuntos de reglas. Cuál se aplica depende de la vecindad civil de la persona. Suele seguir la de los padres y cambia tras diez años viviendo en otro lugar, o tras dos años con una declaración. Ejemplo: alguien de Barcelona que se mudó a Madrid hace tres años normalmente sigue todavía las reglas catalanas.
 
@@ -596,3 +604,5 @@ Las mismas explicaciones se abren en la aplicación con los botones «?».
 | Borrador del testamento: las reglas juntas | [Ley 5/2015, arts. 19-24, 48-58, 127-145](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8273) | Texto legal |
 | Borrador del testamento: las reglas juntas | [Ley 2/2006, arts. 183-189, 205-207, 243-251](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563) | Texto legal |
 | Borrador del testamento: las reglas juntas | [Decreto Legislativo 79/1990, arts. 14-24, 42-52, 65, 69, 81](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001) | Texto legal |
+| Parejas: matrimonio entre personas del mismo sexo | [Resolución-circular DGRN, 29.7.2005](https://www.boe.es/buscar/act.php?id=BOE-A-2005-13609) | Fuente oficial |
+| Parejas: vínculo formado en otro país | [Audiencia Nacional, 3.7.2026, 579/2026, in Macrosuma](https://www.macrosuma.es/post/isd-sucesiones-en-parejas-de-hecho-que-ocurre-cuando-la-pareja-esta-registrada-en-otro-pais) | Fuente secundaria |

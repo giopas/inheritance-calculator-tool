@@ -122,6 +122,13 @@ As a part of the full value, by age of the person who has the use.
 - Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (art. 1020). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
 - Two people cannot make one will together (art. 968). Each needs their own. [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
 
+## Married, registered or living together?
+
+- Choose “Spouse” for every married couple, of the same sex or not, also when they married abroad.
+- A registered partnership (partenariat, often called Pacs) does not make the partners heirs: without a will they receive nothing. With a will, there is no inheritance tax once the partnership has been registered for three years. Choose “Registered partner for 3 years or more”, or “Unmarried partner, or registered for under 3 years” if it is less.
+- A partnership registered abroad can be entered in the Luxembourg register (répertoire civil) if both partners met the Luxembourg conditions when it was formed. We did not find whether the years before that count for the tax: ask the tax office (AED).
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - A child adopted by simple adoption (adoption simple) is counted and taxed like the others. That is right if they are the spouse's child or were adopted before the age of 16. Otherwise they pay more: 9% on the share set by law and 15% on the rest, before the surcharge.
@@ -158,6 +165,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
@@ -195,3 +203,5 @@ The same explanations open in the app with the “?” buttons.
 | Tax for towns and public bodies | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Official source |
 | Property in this country of someone who lived abroad | [guichet.lu, droit de mutation par décès](https://guichet.public.lu/en/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Official source |
 | Draft will: the rules together | [Code civil, art. 843, 844, 898, 913-927, 968-976, 1001-1003, 1010-1024, 1038-1045, 1075-1080, 1401, 1405, 1423](https://legilux.public.lu/eli/etat/leg/code/civil/20261201) | Legal text |
+| Couples: same-sex marriage | [Gouvernement, 19.6.2014](https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2014/06-juin/19-mariage-homosexuel.html) | Official source |
+| Couples: formed in another country | [Loi du 9 juillet 2004, art. 4-1](https://mj.gouvernement.lu/dam-assets/le-minist%C3%A8re/Version-consolidee-de-la-Loi-du-9-juillet-2004-relative-aux-effets-legaux-de-certains-partenariats-Version-1908.pdf) | Legal text |

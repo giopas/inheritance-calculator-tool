@@ -477,6 +477,13 @@ Every heir is counted as aged 21 or over and with little property of their own, 
 - If you sell something before the death: we did not find the rule on its line in the will.
 - Who pays the mortgage on a home left to one person: we did not read the rule here. Say it in the will.
 
+## Married, registered or living together?
+
+- Choose “Spouse” for every married couple, of the same sex or not. Two Spaniards of the same sex who married abroad count as married too. For other same-sex couples who married abroad, ask a notary to be sure.
+- A registered or stable couple (pareja de hecho) inherits like a spouse only under the rules of Catalonia, the Basque Country, Galicia and the Balearics. The app applies this to the shares, but does not calculate the partner's tax.
+- A partnership registered abroad, such as a Pacs, is not always accepted. For the tax in the Balearics, a national court accepted a British civil partnership (Audiencia Nacional, 3 July 2026). It is one ruling, so ask a notary.
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - The seven sets of rules on family land and assets that go back to the family they came from (troncalidad) are not calculated.
@@ -529,6 +536,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 - **Inheritance rules inside Spain**: Spain has several sets of rules. Which one applies depends on the person's regional civil status (vecindad civil). It usually follows the parents, and changes after ten years of living elsewhere, or after two years with a declaration. Example: someone from Barcelona who moved to Madrid three years ago normally still follows Catalan rules.
 
@@ -596,3 +604,5 @@ The same explanations open in the app with the “?” buttons.
 | Draft will: the rules together | [Ley 5/2015, arts. 19-24, 48-58, 127-145](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8273) | Legal text |
 | Draft will: the rules together | [Ley 2/2006, arts. 183-189, 205-207, 243-251](https://www.boe.es/buscar/act.php?id=BOE-A-2006-14563) | Legal text |
 | Draft will: the rules together | [Decreto Legislativo 79/1990, arts. 14-24, 42-52, 65, 69, 81](https://www.boe.es/buscar/act.php?id=BOIB-i-1990-90001) | Legal text |
+| Couples: same-sex marriage | [Resolución-circular DGRN, 29.7.2005](https://www.boe.es/buscar/act.php?id=BOE-A-2005-13609) | Official source |
+| Couples: formed in another country | [Audiencia Nacional, 3.7.2026, 579/2026, in Macrosuma](https://www.macrosuma.es/post/isd-sucesiones-en-parejas-de-hecho-que-ocurre-cuando-la-pareja-esta-registrada-en-otro-pais) | Secondary source |

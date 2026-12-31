@@ -120,6 +120,11 @@ class Page(unittest.TestCase):
         pg.fill("#mov", "5000"); pg.click("#go"); pg.wait_for_timeout(150); self.assertFalse(seen("#mov")); self.assertFalse(pg.is_visible("#go"))
         pg.click("#goF"); pg.wait_for_timeout(150); self.assertTrue(seen("#mov")); self.assertEqual(pg.evaluate("document.activeElement.id"), "mov"); self.assertTrue(pg.is_visible("#go")); self.assertEqual(self.errors, [])
 
+    def test_which_couples_inherit_is_explained_for_each_country(self):
+        pg = self.open("en"); self.new(pg); pg.select_option("#law", "IT"); self.assertFalse(pg.is_visible("#cplN")); pg.click("#cplD summary"); self.assertIn("for example in Spain", pg.inner_text("#cplN"))
+        for law, text in (("FR", "Pacs does not make"), ("GB", "Luxembourg partnership"), ("DE", "Lebenspartnerschaft"), ("IE", "Irish lists")): pg.select_option("#law", law); self.assertIn(text, pg.inner_text("#cplN"))
+        self.assertEqual(pg.text_content("#cmpN"), ""); pg.select_option("#part", "p3"); self.assertIn("in one country and not in another", pg.text_content("#cmpN")); self.assertEqual(self.errors, [])
+
     def test_the_ready_made_will_in_use_is_highlighted(self):
         pg = self.open("en"); self.new(pg); pg.select_option("#part", "p3"); pg.click("#p-kids"); pg.click("#p-kids"); pg.fill("#mov", "300000"); pg.check("#hasW"); on = lambda: pg.evaluate("[...document.querySelectorAll('#will .pre [aria-pressed=true]')].map(x=>x.dataset.w)")
         self.assertEqual(on(), ["law"]); pg.click("[data-w=P]"); self.assertEqual(on(), ["P"]); pg.select_option("#langB", "it"); self.assertEqual(on(), ["P"]); pg.click("[data-w=T]"); self.assertEqual(on(), ["T"])

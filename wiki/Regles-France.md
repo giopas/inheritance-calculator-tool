@@ -118,6 +118,13 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 - Si vous laissez à quelqu'un un bien commun à vous et à votre conjoint, cette personne peut recevoir de l'argent à la place du bien (art. 1423). [↗](https://gdroit.fr/droit-de-la-famille/regime-legal-le-legs-de-biens-communs-1423-c-civ/)
 - En principe, la personne qui reçoit un logement avec un emprunt garanti dessus le reprend aussi, ou ne peut pas demander qu'il soit d'abord remboursé (art. 1020). [↗](https://gdroit.fr/clausier/successions-et-liberalites/legs-particulier/)
 
+## Mariage, partenariat ou vie commune ?
+
+- Choisissez « Conjoint » pour tout couple marié, de même sexe ou non. Si vous vous êtes mariés à l'étranger et doutez que le mariage soit valable en France, demandez à un notaire.
+- Le Pacs ne fait pas des partenaires des héritiers : sans testament, ils ne reçoivent rien. Avec un testament, il n'y a pas de droits de succession.
+- Un partenariat valablement enregistré à l'étranger est taxé comme un Pacs : choisissez « Partenaire de Pacs ». Que le partenaire hérite dépend de la loi qui partage la succession : en droit français, pas sans testament.
+- Un couple peut compter dans un pays et pas dans un autre. Exemple : en droit anglais, un Pacs français donne les mêmes droits qu'un civil partnership, alors qu'en droit français il ne donne aucune part sans testament. L'application utilise votre seule réponse avec chaque loi : si vous n'êtes pas mariés, demandez à un notaire.
+
 ## Ce que l'application ne calcule pas
 
 - Un enfant adopté par adoption simple est taxé ici comme les autres. Ce n'est exact que dans certains cas, par exemple pour l'enfant du conjoint ou une personne élevée au moins 5 ans pendant sa minorité. Sinon l'impôt peut être aussi élevé que pour des personnes sans lien de parenté.
@@ -157,6 +164,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 - **Part libre**: La partie de la succession qu'un testament peut laisser à n'importe qui. Exemple : avec une part libre d'un tiers, 100 000 sur 300 000 peuvent aller à un ami ou à une association.
 - **Avance sur la part**: Une donation faite de son vivant, comptée de nouveau au partage pour que les enfants soient finalement à égalité. Exemple : un fils a reçu 50 000 pour acheter une voiture. Au partage, il reçoit 50 000 de moins que sa sœur.
 - **Prendre la place d'un parent**: Quand un enfant du défunt est déjà décédé, ses propres enfants se partagent la part que leur parent aurait eue. Exemple : un fils est décédé et a laissé deux filles. Chacune reçoit la moitié de sa part.
+- **Aux côtés du défunt**: Ce qui compte est le lien entre les deux personnes : mariage, union civile, partenariat enregistré ou simple vie commune. Les couples mariés comptent de la même façon, de même sexe ou non. Pour les partenariats, cela peut changer quelque chose. Ce que chacun donne dépend du pays. Exemple : en France, deux personnes pacsées n'héritent pas l'une de l'autre sans testament, alors que des époux héritent.
 - **Partenaire enregistré ou stable**: Un couple non marié mais enregistré, ou que la loi reconnaît après quelques années ensemble. Ce que cela donne dépend du pays et de la région. Exemple : deux personnes enregistrées comme partenaires à la mairie.
 
 ## Sources
@@ -221,3 +229,5 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Brouillon du testament : biens que l'on ne possède plus | [Code civil, art. 1038; CA Paris, 26.11.2014](https://www.toutsurmesfinances.com/patrimoine/a/legs-succession-la-vente-d-un-bien-immobilier-annule-sa-transmission) | Source secondaire |
 | Brouillon du testament : biens communs d'un couple | [Code civil, art. 1423; Cass. 1re civ., 16.5.2000, 98-11.977 and 97-20.839](https://gdroit.fr/droit-de-la-famille/regime-legal-le-legs-de-biens-communs-1423-c-civ/) | Source secondaire |
 | Brouillon du testament : valeur au jour du décès | [Code civil, art. 922; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/masse-de-calcul-de-la-quotite-disponible-et-de-la-reserve) | Source secondaire |
+| Couples : mariage entre personnes du même sexe | [Service Public, F930](https://www.service-public.gouv.fr/particuliers/vosdroits/F930?lang=fr) | Source officielle |
+| Couples : lien formé dans un autre pays | [Assemblée nationale, question n° 53004 (2009); CGI, art. 796-0 bis](https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE53004.pdf) | Source officielle |

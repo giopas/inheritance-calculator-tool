@@ -6,7 +6,7 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';import {fileURLToPa
 const root=new URL('../',import.meta.url),read=f=>readFileSync(new URL(f,root),'utf8');
 const ui=read('src/ui.js'),cut=(a,z)=>ui.slice(ui.indexOf(a),ui.indexOf(z));
 const E=new Function(['engine.js','law-de.js','law-pt.js','law-es-tables.js','law-es.js','abroad.js','will.js'].map(f=>read('src/'+f)).join('\n')+';return{people,legal,reserve,calc,tax,USU,LIFE,LIFENUM,LINE,PAIR,SIB,MAJ,TAPER,DE_UP,DE_RATE,sourceOf,uncite,missing,ES_CIVIL,ES_REGION,civilOf,notesOf,noteSource}')();
-const {TD,LIM,CASES,LIFETXT,LEXT,FISC,HELP}=new Function('_','$','s',cut('const HELP=','const why=k')+cut('const TD=','function cases(){')+cut('const LEXT=','function lex(){')+';return{TD,LIM,CASES,LIFETXT,LEXT,FISC,HELP}')();
+const {TD,LIM,COUPLE,TWOWAYS,CASES,LIFETXT,LEXT,FISC,HELP}=new Function('_','$','s',cut('const HELP=','const why=k')+cut('const TD=','function cases(){')+cut('const LEXT=','function lex(){')+';return{TD,LIM,COUPLE,TWOWAYS,CASES,LIFETXT,LEXT,FISC,HELP}')();
 const I18N=JSON.parse(read('src/i18n.json')),SOURCES=JSON.parse(read('sources.json')),P=JSON.parse(read('package.json'));
 const BASE={part:'none',kids:0,dk:[],par:0,gra:0,sib:0,half:0,ds:[],rel:false,reg:'own',home:0,imm:0,mov:0,deb:0,chome:0,cimm:0,pc:true,est:0,age:55,opt:'usu',dons:[],hasW:false,will:{},wusu:false,aH:'',aI:'',minor:false,mix:false,tnrb:false,props:[],ca:'MD',cl:'CC'};
 const LOC={en:'en-GB',it:'it-IT',fr:'fr-FR',de:'de-DE',es:'es-ES',pt:'pt-PT'},NAME={IT:'Italy',LU:'Luxembourg',FR:'France',DE:'Germany',ES:'Spain',PT:'Portugal',GB:'England and Wales',IE:'Ireland'},STATE={L:'Legal text',U:'Official source',S:'Secondary source',D:'To be confirmed'};
@@ -67,6 +67,7 @@ export function pages(){
   // the rules on wills behind the draft
   const wills=cl=>E.notesOf(J,cl).map(n=>{const l=E.noteSource(n,J,cl,SOURCES)?.url;return'- '+t(n.k,n.a||'')+(l?` [↗](${l})`:'')}).join('\n')+'\n\n';
   o+=`## ${t('Good to know about wills')}\n\n`;if(J==='ES')for(const cl in E.ES_CIVIL)o+=`### ${t(E.ES_CIVIL[cl])}\n\n`+wills(cl);else o+=wills('');
+  o+=`## ${t('Married, registered or living together?')}\n\n${[...COUPLE[J],TWOWAYS].map(x=>'- '+t(x)).join('\n')}\n\n`;
   o+=`## ${t('What the app leaves out')}\n\n${LIM[J].map(x=>'- '+t(x)).join('\n')}\n\n`;
   const lost=J==='ES'?[...new Set(Object.keys(E.ES_REGION).flatMap(ca=>E.missing({ca,cl:E.civilOf(ca)},J)))]:E.missing({},J);
   if(lost.length)o+=`## ${t('Missing information')}\n\n${t('What we could not find or confirm. The app says so next to the result.')}\n\n${lost.map(x=>'- '+t(x)).join('\n')}\n\n`;

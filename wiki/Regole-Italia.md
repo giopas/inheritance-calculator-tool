@@ -107,6 +107,14 @@ Esempio: per una casa che vale 200.000 € e una persona di 70 anni, l'usufrutt
 - Due persone non possono fare un solo testamento insieme (art. 589). Ognuna ha bisogno del proprio. [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
 - Se dopo il testamento arriva, o si scopre, un primo figlio, la legge annulla il testamento, salvo che lo avesse previsto (art. 687). [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
 
+## Matrimonio, unione o convivenza?
+
+- Scegli «Coniuge o unione civile» se la coppia era sposata, o se due persone dello stesso sesso erano unite civilmente. Ereditano allo stesso modo e hanno la stessa soglia esente.
+- Due persone dello stesso sesso sposate all'estero, per esempio in Spagna: se almeno una è italiana, in Italia il matrimonio vale come unione civile. Se nessuna delle due è italiana, vale come matrimonio (Cassazione 11696/2018). Le quote sono le stesse: scegli «Coniuge o unione civile».
+- Un'unione registrata all'estero, come un Pacs francese: tra due italiani dello stesso sesso che vivono in Italia vale come unione civile. Per le altre coppie non abbiamo trovato una regola chiara: chiedi a un notaio.
+- Chi convive soltanto (convivenza di fatto) non eredita senza testamento: scegli «Convivente».
+- Una coppia può contare in un Paese e non in un altro. Esempio: per la legge inglese un Pacs francese dà gli stessi diritti di una civil partnership, mentre per la legge francese non dà alcuna quota senza testamento. L'app usa la tua unica risposta con ogni legge: se non siete sposati, chiedi a un notaio.
+
 ## Che cosa l'app non calcola
 
 - Per una casa comprata a nome di un'altra persona, l'app considera che il defunto abbia pagato tutto il prezzo, o la metà se ha pagato la coppia. Se ne ha pagato solo una parte, i giudici non sono d'accordo se conti la casa o il denaro (Cassazione 10759/2019 e 16329/2024). Anche l'usufrutto pagato per il coniuge può essere una donazione al coniuge: non è contato.
@@ -147,6 +155,7 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 - **Quota libera**: La parte dell'eredità che un testamento può lasciare a chiunque. Esempio: con una quota libera di un terzo, 100.000 su 300.000 possono andare a un amico o a un'associazione.
 - **Anticipo sulla quota**: Una donazione fatta in vita che si conta di nuovo quando si divide l'eredità, così alla fine i figli sono alla pari. Esempio: un figlio ha ricevuto 50.000 per comprare un'auto. Alla divisione riceve 50.000 in meno della sorella.
 - **Prendere il posto del genitore**: Quando un figlio del defunto è già morto, i suoi figli si dividono la parte che sarebbe toccata al loro genitore. Esempio: un figlio è morto e ha lasciato due figlie. Ognuna riceve metà della sua parte.
+- **Accanto al defunto**: Conta il legame tra le due persone: matrimonio, unione civile, unione registrata o semplice convivenza. Le coppie sposate contano allo stesso modo, dello stesso sesso o no. Per le unioni registrate può fare differenza. Che cosa dà ciascuno dipende dal Paese. Esempio: in Francia due persone con un Pacs non ereditano l'una dall'altra senza testamento, due persone sposate sì.
 - **Partner registrato o stabile**: Una coppia non sposata ma registrata, o che la legge riconosce dopo alcuni anni insieme. Che cosa comporta dipende dal paese e dalla regione. Esempio: due persone registrate come conviventi in Comune.
 
 ## Fonti
@@ -219,3 +228,6 @@ Le stesse spiegazioni si aprono nell'app con i pulsanti “?”.
 | Bozza del testamento: beni posseduti in parte | [Codice civile, art. 652](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-v/sezione-iii/art652.html) | Testo di legge |
 | Bozza del testamento: valore del giorno della morte | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Testo di legge |
 | Bozza del testamento: dividere i beni tra gli eredi | [Codice civile, artt. 733-735, 763](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_IV.asp) | Fonte secondaria |
+| Coppie: unione civile o registrata | [L. 76/2016, art. 1, commi 20-21](https://www.esteri.it/mae/resource/doc/2016/09/legge_20052016_n76.pdf) | Testo di legge |
+| Coppie: legame nato in un altro Paese | [L. 218/1995, artt. 32-bis e 32-quinquies (D.lgs. 7/2017)](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2017-01-27&atto.codiceRedazionale=17G00013&atto.tipoProvvedimento=DECRETO+LEGISLATIVO) | Testo di legge |
+| Coppie: legame nato in un altro Paese | [Cass. 11696/2018, in Diritti Comparati](https://www.diritticomparati.it/matrimonio-sex-celebrato-allestero-e-downgrading-unione-civile-una-prima-lettura-di-cass-14-maggio-2018-n-11696/) | Fonte secondaria |

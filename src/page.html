@@ -129,7 +129,8 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
 <div id="lex"></div></div></details>
  <div id="exR"><label for="cb"><b>Start from an example</b></label><p class="s">Pick one to fill in the form, then change it to match your family. The figures are invented.</p><select id="cb"></select><div id="cn"></div></div>
  <details class="sec" id="famR" open><summary><h3>The family</h3><small id="famRN" data-raw></small></summary><div class="sb">
-  <div class="r"><label for="part">Partner of the deceased</label><button type="button" class="tip" data-h="reg" aria-expanded="false" aria-label="What does this mean?">?</button><select id="part"></select></div>
+  <div class="r"><label for="part">Partner of the deceased</label><button type="button" class="tip" data-h="part" aria-expanded="false" aria-label="What does this mean?">?</button><select id="part"></select></div>
+  <details id="cplD"><summary>Married, registered or living together?</summary><div id="cplN" data-raw></div></details>
   <div id="fam"></div>
   <details id="nmD"><summary>Names of the people (optional)</summary><p class="s">They take the place of “Child 1” and the like in the form, the chart, the result and the printed copy. Anyone who gets the printed copy, the exported file or the code can read them.</p><div id="nms"></div></details>
   <label class="ck" id="minR"><input type="checkbox" id="minor"> There is a child under 18</label>
@@ -210,7 +211,7 @@ fieldset{border:0;padding:0;margin:0 0 30px}legend{font:400 1.5rem/1.2 "Young Se
 table{border-collapse:collapse;width:100%}.how{margin:0 0 12px}.how summary{cursor:pointer;font-size:0.875rem;padding:6px 0;min-height:32px}.how td{padding:5px 10px 5px 0;font-size:0.875rem}.how td.n{text-align:right;white-space:nowrap;padding-right:0}.how .b td,.how .t td{font-weight:700;border-top:1px solid var(--line)}#second td,#second th{padding:7px 8px 7px 0;font-size:0.875rem}#second .n{text-align:right;white-space:nowrap;padding-right:0;padding-left:8px}#uv{margin-top:18px}#uv .on td{font-weight:700;background:var(--bg)}.uvi{display:flex;flex-wrap:wrap;gap:14px}.uvi label{flex:1 1 200px;display:grid;gap:4px;font-size:0.9375rem}.uvi input{width:100%}#uv summary{font-weight:700;padding:10px 0;cursor:pointer}#uv th,#uv td{padding:7px 8px 7px 0;font-size:0.875rem}#uv th{font-size:0.75rem}#uv td:first-child{white-space:nowrap}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;border-top:1px solid var(--line);padding:12px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) ": ";font-weight:600}}
 </style>
-<section class="band soft"><div class="in"><h2>The same family under eight laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><div class="two" id="cmp"></div></div></section>
+<section class="band soft"><div class="in"><h2>The same family under eight laws</h2><p>Shares with no will and no gifts, and the part you can leave freely. For England and Wales the same numbers are read as pounds.</p><p class="s" id="cmpN" data-raw></p><div class="two" id="cmp"></div></div></section>
 
 <style>
 .pv{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}.pv>span{font:400 1.125rem/1.4 "Young Serif",serif}.pv.x>span{color:var(--hot)}.pv p{margin:4px 0 0}

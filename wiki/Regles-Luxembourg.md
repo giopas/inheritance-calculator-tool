@@ -122,6 +122,13 @@ En part de la pleine valeur, selon l'âge de la personne qui a l'usage.
 - En principe, la personne qui reçoit un logement avec un emprunt garanti dessus le reprend aussi, ou ne peut pas demander qu'il soit d'abord remboursé (art. 1020). [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
 - Deux personnes ne peuvent pas faire un seul testament ensemble (art. 968). Chacune a besoin du sien. [↗](https://legilux.public.lu/eli/etat/leg/code/civil/20261201)
 
+## Mariage, partenariat ou vie commune ?
+
+- Choisissez « Conjoint » pour tout couple marié, de même sexe ou non, même marié à l'étranger.
+- Le partenariat enregistré (souvent appelé Pacs) ne fait pas des partenaires des héritiers : sans testament, ils ne reçoivent rien. Avec un testament, il n'y a pas de droits de succession si le partenariat est inscrit depuis au moins trois ans. Choisissez « Partenaire enregistré depuis 3 ans ou plus », ou « Concubin, ou partenaire depuis moins de 3 ans » si la durée est plus courte.
+- Un partenariat enregistré à l'étranger peut être inscrit au répertoire civil luxembourgeois si les deux partenaires remplissaient les conditions luxembourgeoises lors de sa conclusion. Nous n'avons pas trouvé si les années précédentes comptent pour les droits : demandez à l'administration (AED).
+- Un couple peut compter dans un pays et pas dans un autre. Exemple : en droit anglais, un Pacs français donne les mêmes droits qu'un civil partnership, alors qu'en droit français il ne donne aucune part sans testament. L'application utilise votre seule réponse avec chaque loi : si vous n'êtes pas mariés, demandez à un notaire.
+
 ## Ce que l'application ne calcule pas
 
 - Un enfant adopté par adoption simple est compté et taxé comme les autres. C'est exact s'il est l'enfant du conjoint ou s'il a été adopté avant 16 ans. Sinon il paie plus : 9 % sur la part légale et 15 % sur le reste, avant la majoration.
@@ -158,6 +165,7 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 - **Part libre**: La partie de la succession qu'un testament peut laisser à n'importe qui. Exemple : avec une part libre d'un tiers, 100 000 sur 300 000 peuvent aller à un ami ou à une association.
 - **Avance sur la part**: Une donation faite de son vivant, comptée de nouveau au partage pour que les enfants soient finalement à égalité. Exemple : un fils a reçu 50 000 pour acheter une voiture. Au partage, il reçoit 50 000 de moins que sa sœur.
 - **Prendre la place d'un parent**: Quand un enfant du défunt est déjà décédé, ses propres enfants se partagent la part que leur parent aurait eue. Exemple : un fils est décédé et a laissé deux filles. Chacune reçoit la moitié de sa part.
+- **Aux côtés du défunt**: Ce qui compte est le lien entre les deux personnes : mariage, union civile, partenariat enregistré ou simple vie commune. Les couples mariés comptent de la même façon, de même sexe ou non. Pour les partenariats, cela peut changer quelque chose. Ce que chacun donne dépend du pays. Exemple : en France, deux personnes pacsées n'héritent pas l'une de l'autre sans testament, alors que des époux héritent.
 - **Partenaire enregistré ou stable**: Un couple non marié mais enregistré, ou que la loi reconnaît après quelques années ensemble. Ce que cela donne dépend du pays et de la région. Exemple : deux personnes enregistrées comme partenaires à la mairie.
 
 ## Sources
@@ -195,3 +203,5 @@ Les mêmes explications s'ouvrent dans l'application avec les boutons « ? ».
 | Impôt pour les communes et organismes publics | [AED, Portail de la fiscalité indirecte](https://pfi.public.lu/fr/citoyen/successions/tarif.html) | Source officielle |
 | Biens immobiliers situés dans ce pays d'une personne qui vivait à l'étranger | [guichet.lu, droit de mutation par décès](https://guichet.public.lu/en/citoyens/fiscalite/heritage-donation/succession/droits-succession-heritage.html) | Source officielle |
 | Brouillon du testament : l'ensemble des règles | [Code civil, art. 843, 844, 898, 913-927, 968-976, 1001-1003, 1010-1024, 1038-1045, 1075-1080, 1401, 1405, 1423](https://legilux.public.lu/eli/etat/leg/code/civil/20261201) | Texte de loi |
+| Couples : mariage entre personnes du même sexe | [Gouvernement, 19.6.2014](https://gouvernement.lu/fr/actualites/toutes_actualites/articles/2014/06-juin/19-mariage-homosexuel.html) | Source officielle |
+| Couples : lien formé dans un autre pays | [Loi du 9 juillet 2004, art. 4-1](https://mj.gouvernement.lu/dam-assets/le-minist%C3%A8re/Version-consolidee-de-la-Loi-du-9-juillet-2004-relative-aux-effets-legaux-de-certains-partenariats-Version-1908.pdf) | Texte de loi |

@@ -107,6 +107,14 @@ Example: for a home worth €200,000 and a person aged 70, the use for life is w
 - Two people cannot make one will together (art. 589). Each needs their own. [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
 - If a first child arrives, or becomes known, after the will, the law cancels the will, unless it had provided for this (art. 687). [↗](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_III.asp)
 
+## Married, registered or living together?
+
+- Choose “Spouse or civil union” if the couple was married, or if two people of the same sex had a civil union (unione civile). Both inherit in the same way and have the same tax-free amount.
+- Two people of the same sex who married abroad, for example in Spain: if at least one of them is Italian, the marriage counts in Italy as a civil union. If neither is Italian, it counts as a marriage (Cassazione 11696/2018). The shares are the same, so choose “Spouse or civil union”.
+- A partnership registered abroad, such as a French Pacs: between two Italians of the same sex who live in Italy, it counts as a civil union. For other couples we did not find a clear rule: ask a notary.
+- Two people who only live together (convivenza di fatto) do not inherit without a will: choose “Unmarried partner”.
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - For a home bought in someone else's name, the app takes it that the deceased paid the whole price, or half when the couple paid. If only a part was paid, the courts disagree on whether the home or the money counts (Cassazione 10759/2019 and 16329/2024). The use for life paid for the spouse can be a gift to the spouse too: this is not counted.
@@ -147,6 +155,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
@@ -219,3 +228,6 @@ The same explanations open in the app with the “?” buttons.
 | Draft will: things owned in part | [Codice civile, art. 652](https://www.brocardi.it/codice-civile/libro-secondo/titolo-iii/capo-v/sezione-iii/art652.html) | Legal text |
 | Draft will: value on the day of the death | [Codice civile, art. 556](https://www.brocardi.it/codice-civile/libro-secondo/titolo-i/capo-x/sezione-ii/art556.html) | Legal text |
 | Draft will: dividing things among the heirs | [Codice civile, artt. 733-735, 763](https://www.studiocataldi.it/codicecivile/codice_civile_II_titolo_IV.asp) | Secondary source |
+| Couples: civil union or registered partnership | [L. 76/2016, art. 1, commi 20-21](https://www.esteri.it/mae/resource/doc/2016/09/legge_20052016_n76.pdf) | Legal text |
+| Couples: formed in another country | [L. 218/1995, artt. 32-bis e 32-quinquies (D.lgs. 7/2017)](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2017-01-27&atto.codiceRedazionale=17G00013&atto.tipoProvvedimento=DECRETO+LEGISLATIVO) | Legal text |
+| Couples: formed in another country | [Cass. 11696/2018, in Diritti Comparati](https://www.diritticomparati.it/matrimonio-sex-celebrato-allestero-e-downgrading-unione-civile-una-prima-lettura-di-cass-14-maggio-2018-n-11696/) | Secondary source |

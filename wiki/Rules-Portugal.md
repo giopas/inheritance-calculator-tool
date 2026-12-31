@@ -79,6 +79,12 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 - Two people cannot make one will together (art. 2181). Each needs their own. [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
 - After a divorce, what you left to your former spouse has no effect (art. 2317). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
 
+## Married, registered or living together?
+
+- Choose “Spouse” for every married couple, of the same sex or not. Portugal has had same-sex marriage since 2010.
+- Portugal has no registered partnership. We did not find how it treats one from abroad, such as a Pacs: ask a notary. A couple who live together (união de facto) do not inherit without a will. For them, choose the answer about living together. After two years, what a will leaves the partner is free of tax.
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - Only assets located in Portugal are taxed there. For homes and land elsewhere, choose the country. Leave out accounts and shares abroad to see the Portuguese tax.
@@ -122,6 +128,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
@@ -149,3 +156,5 @@ The same explanations open in the app with the “?” buttons.
 | State and local authorities: no tax | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Legal text |
 | Civil Code: single items, shares, dying together | [Código Civil, artigos 68.º, 1403.º, 2030.º, 2174.º, 2254.º, 2316.º](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis) | Legal text |
 | Draft will: the rules together | [Código Civil, arts. 1685, 2030, 2039-2041, 2131, 2162-2174, 2181, 2204-2208, 2251-2317](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis) | Legal text |
+| Couples: same-sex marriage | [Lei n.º 9/2010](https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1249&so_miolo=&tabela=leis) | Legal text |
+| Couples: civil union or registered partnership | [e-Justice; Lei n.º 7/2001](https://e-justice.europa.eu/pdf-export/2691_pt) | Official source |

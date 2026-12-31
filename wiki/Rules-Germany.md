@@ -92,6 +92,12 @@ The whole amount left after the tax-free part pays the rate of its band.
 - If something no longer belongs to you at the death, its line in the will normally has no effect (§ 2169 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2169.html)
 - Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (§ 2165 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2165.html)
 
+## Married, registered or living together?
+
+- Choose “Spouse or registered partner” for every married couple, and for two people of the same sex with a registered partnership (eingetragene Lebenspartnerschaft). Both inherit in the same way. Since October 2017 same-sex couples marry instead.
+- A partnership registered abroad, such as a Pacs: the highest tax court counts as partners only those under the German partnership law, which was for two people of the same sex (BFH, II B 23/15). The ruling was not about a partnership from abroad. A man and a woman with a Pacs are therefore probably taxed as unrelated: choose “Unmarried partner”. For two people of the same sex, ask a notary.
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - Household goods and the wedding presents, which go to the spouse on top, are not taken out of the estate.
@@ -134,6 +140,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
@@ -223,3 +230,5 @@ The same explanations open in the app with the “?” buttons.
 | Draft will: mortgage | [BGB, § 2165](https://www.gesetze-im-internet.de/bgb/__2165.html) | Legal text |
 | Draft will: on top of the share, or part of it | [BGB, § 2048](https://www.gesetze-im-internet.de/bgb/__2048.html) | Legal text |
 | Draft will: a named person dies first | [BGB, § 2160](https://www.gesetze-im-internet.de/bgb/__2160.html) | Legal text |
+| Couples: same-sex marriage | [Bundesportal](https://verwaltung.bund.de/leistungsverzeichnis/de/rechte-und-pflichten/102837942) | Official source |
+| Couples: formed in another country | [BFH, 1.10.2015, II B 23/15](https://www.bundesfinanzhof.de/en/entscheidungen/entscheidungen-online/decision-detail/STRE201550395/) | Legal text |

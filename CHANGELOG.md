@@ -6,11 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
-## [0.6.1] — 2026-12-31 — The 2027 budget laws of Italy and France
+## [0.6.1] — 2026-12-31 — Married, registered or living together, and the 2027 budget laws
 
-Italy and France published their 2027 budget laws on 30 December. We read what they say about inheritance and gifts. **No result in the app changes.** Some cases in France have new rules, and the app now explains them.
+It was not clear which answer a couple should choose, above all a same-sex couple or one that married abroad. The app now explains it for each country. Italy and France also published their 2027 budget laws on 30 December: we read what they say about inheritance and gifts. **No result in the app changes.** Some cases in France have new rules, and the app now explains them.
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Couples
+
+- **Which answer to choose.** Under “Partner of the deceased” there is now a part called “Married, registered or living together?”. For each of the eight countries it says which couples inherit like spouses, which ones need a will and, for some countries, what changes for the tax. It covers same-sex marriage, civil unions, registered partnerships, the Pacs and living together.
+- **Couples married or registered in another country.** Example: two people of the same sex who live in Italy and married in Spain. In Italy they inherit like any married couple, so the answer is “Spouse or civil union”.
+- **One couple, two countries.** A French Pacs can count like a marriage in England and give no share in France. The app now says so next to the comparison of the eight laws, and when the law of another country divides the estate.
+- **What we did not find.** For some partnerships registered abroad there is no clear rule. The app says which ones, and sends you to a notary.
 
 ### France
 

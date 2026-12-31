@@ -81,6 +81,12 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 - After a divorce, what you left to your former spouse has no effect (Wills Act 1837, s. 18A). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A)
 - A change made by hand after signing counts only if it is signed and witnessed again (Wills Act 1837, s. 21). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21)
 
+## Married, registered or living together?
+
+- Choose “Spouse or civil partner” for every married couple, of the same sex or not, and for civil partners. A same-sex marriage made abroad counts too.
+- Some partnerships registered abroad count as a civil partnership, so the partner inherits like a spouse. A French Pacs and a Luxembourg partnership are on the list in the law, and so is a German registered partnership between two people of the same sex. Choose “Spouse or civil partner” for these. For others, ask a solicitor.
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - This covers England and Wales. Scotland and Northern Ireland have different rules.
@@ -114,6 +120,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
@@ -159,3 +166,5 @@ The same explanations open in the app with the “?” buttons.
 | Draft will: changes after signing | [Wills Act 1837, s. 21](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21) | Legal text |
 | Draft will: homes owned by two people | [GOV.UK](https://www.gov.uk/joint-property-ownership) | Official source |
 | Draft will: what to write | [GOV.UK, Making a will](https://www.gov.uk/make-will/writing-your-will) | Official source |
+| Couples: same-sex marriage | [Marriage (Same Sex Couples) Act 2013, s. 10](https://legislation.gov.uk/ukpga/2013/30/section/10) | Legal text |
+| Couples: formed in another country | [Civil Partnership Act 2004, s. 214, sch. 20](https://www.legislation.gov.uk/ukpga/2004/33/schedule/20) | Legal text |

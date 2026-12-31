@@ -118,6 +118,13 @@ As a part of the full value, by age of the person who has the use.
 - If you leave someone a thing that you and your spouse own together, that person may receive money instead of the thing (art. 1423). [↗](https://gdroit.fr/droit-de-la-famille/regime-legal-le-legs-de-biens-communs-1423-c-civ/)
 - Whoever gets a home with a mortgage normally takes on the mortgage too, or cannot ask for it to be paid off first (art. 1020). [↗](https://gdroit.fr/clausier/successions-et-liberalites/legs-particulier/)
 
+## Married, registered or living together?
+
+- Choose “Spouse” for every married couple, of the same sex or not. If you married abroad and are not sure the marriage is valid in France, ask a notary.
+- A Pacs does not make the partners heirs: without a will they receive nothing. With a will, there is no inheritance tax.
+- A partnership validly registered abroad is taxed like a Pacs: choose “Pacs partner”. Whether the partner inherits depends on the law that divides the estate: under French law, not without a will.
+- A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
+
 ## What the app leaves out
 
 - A child adopted by simple adoption (adoption simple) is taxed here like the others. That is right in some cases only, for example for the spouse's child or someone looked after for at least 5 years as a minor. Otherwise the tax can be as high as for unrelated people.
@@ -157,6 +164,7 @@ The same explanations open in the app with the “?” buttons.
 - **Free share**: The part of the estate that a will can leave to anyone. Example: with a free share of one third, 100,000 out of 300,000 can go to a friend or a charity.
 - **Advance on the share**: A gift made in life that is counted again when the estate is divided, so that the children end up equal. Example: a son received 50,000 to buy a car. At the division he gets 50,000 less than his sister.
 - **Taking a parent's place**: When a child of the deceased has already died, that child's own children share the part their parent would have had. Example: a son has died and left two daughters. Each of them gets half of his part.
+- **Partner of the deceased**: What matters is the tie between the two people: marriage, civil union, registered partnership, or only living together. Married couples count the same whether or not they are of the same sex. For partnerships it can make a difference. What each one gives depends on the country. Example: two people with a Pacs do not inherit from each other in France without a will, while a married couple does.
 - **Registered or stable partner**: A couple that is not married but is registered, or that the law recognises after some years together. What it gives depends on the country and the region. Example: two people registered as partners at the town hall.
 
 ## Sources
@@ -221,3 +229,5 @@ The same explanations open in the app with the “?” buttons.
 | Draft will: things no longer owned | [Code civil, art. 1038; CA Paris, 26.11.2014](https://www.toutsurmesfinances.com/patrimoine/a/legs-succession-la-vente-d-un-bien-immobilier-annule-sa-transmission) | Secondary source |
 | Draft will: things a couple owns together | [Code civil, art. 1423; Cass. 1re civ., 16.5.2000, 98-11.977 and 97-20.839](https://gdroit.fr/droit-de-la-famille/regime-legal-le-legs-de-biens-communs-1423-c-civ/) | Secondary source |
 | Draft will: value on the day of the death | [Code civil, art. 922; 121e Congrès des notaires](https://www.rapport-congresdesnotaires.fr/2025-rapport-du-121e-congres/masse-de-calcul-de-la-quotite-disponible-et-de-la-reserve) | Secondary source |
+| Couples: same-sex marriage | [Service Public, F930](https://www.service-public.gouv.fr/particuliers/vosdroits/F930?lang=fr) | Official source |
+| Couples: formed in another country | [Assemblée nationale, question n° 53004 (2009); CGI, art. 796-0 bis](https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE53004.pdf) | Official source |

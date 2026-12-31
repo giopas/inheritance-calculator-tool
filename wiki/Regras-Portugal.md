@@ -79,6 +79,12 @@ Imposto se uma só pessoa receber toda a herança, em dinheiro, e não houve doa
 - Duas pessoas não podem fazer um só testamento em conjunto (art. 2181). Cada uma precisa do seu. [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
 - Depois de um divórcio, o que tinha deixado ao ex-cônjuge não tem efeito (art. 2317). [↗](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis)
 
+## Casamento, parceria registada ou vida em comum?
+
+- Escolha «Cônjuge» para qualquer casal casado, do mesmo sexo ou não. O casamento entre pessoas do mesmo sexo existe em Portugal desde 2010.
+- Portugal não tem parcerias registadas. Não encontrámos como trata as estrangeiras, como um Pacs: pergunte a um notário. Um casal em união de facto não herda sem testamento. Nesse caso, escolha a resposta sobre viver em conjunto. Depois de dois anos, o que um testamento deixa ao parceiro está isento de imposto.
+- Um casal pode contar num país e não noutro. Exemplo: na lei inglesa um Pacs francês dá os mesmos direitos que uma civil partnership, e na lei francesa não dá qualquer parte sem testamento. A aplicação usa a sua única resposta com cada lei: se não são casados, pergunte a um notário.
+
 ## O que a aplicação deixa de fora
 
 - Só os bens situados em Portugal são aí tributados. Para casas e terrenos noutro lugar, escolha o país. Deixe de fora contas e ações no estrangeiro para ver o imposto português.
@@ -122,6 +128,7 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 - **Parte livre**: A parte da herança que um testamento pode deixar a qualquer pessoa. Exemplo: com uma parte livre de um terço, 100 000 em 300 000 podem ir para um amigo ou uma associação.
 - **Adiantamento da parte**: Uma doação feita em vida que volta a contar quando a herança é dividida, para que os filhos fiquem em igualdade. Exemplo: um filho recebeu 50 000 para comprar um carro. Na partilha recebe menos 50 000 do que a irmã.
 - **Ocupar o lugar de um progenitor**: Quando um filho do falecido já morreu, os seus filhos dividem a parte que caberia ao progenitor. Exemplo: um filho morreu e deixou duas filhas. Cada uma recebe metade da parte dele.
+- **Parceiro do falecido**: O que conta é o laço entre as duas pessoas: casamento, união civil, parceria registada ou apenas vida em comum. Os casais casados contam da mesma forma, sejam ou não do mesmo sexo. Nas parcerias registadas pode fazer diferença. O que cada um dá depende do país. Exemplo: em França, duas pessoas com um Pacs não herdam uma da outra sem testamento, e um casal casado herda.
 - **Parceiro registado ou estável**: Um casal que não é casado mas está registado, ou que a lei reconhece após alguns anos de vida em comum. Os efeitos dependem do país e da região. Exemplo: duas pessoas registadas como parceiros na câmara municipal.
 
 ## Fontes
@@ -149,3 +156,5 @@ As mesmas explicações abrem-se na aplicação com os botões «?».
 | Estado e autarquias locais: sem imposto | [Código do Imposto do Selo, artigo 6.º](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo6.aspx) | Texto legal |
 | Código Civil: bens concretos, partes, mortes simultâneas | [Código Civil, artigos 68.º, 1403.º, 2030.º, 2174.º, 2254.º, 2316.º](https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis) | Texto legal |
 | Rascunho do testamento: as regras em conjunto | [Código Civil, arts. 1685, 2030, 2039-2041, 2131, 2162-2174, 2181, 2204-2208, 2251-2317](https://pgdlisboa.pt/leis/lei_print_articulado.php?nid=775&tabela=leis) | Texto legal |
+| Casais: casamento entre pessoas do mesmo sexo | [Lei n.º 9/2010](https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1249&so_miolo=&tabela=leis) | Texto legal |
+| Casais: união civil ou parceria registada | [e-Justice; Lei n.º 7/2001](https://e-justice.europa.eu/pdf-export/2691_pt) | Fonte oficial |

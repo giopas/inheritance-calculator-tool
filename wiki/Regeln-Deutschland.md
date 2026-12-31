@@ -92,6 +92,12 @@ Der ganze Betrag nach Abzug des Freibetrags wird mit dem Satz seiner Stufe beste
 - Gehört Ihnen etwas beim Tod nicht mehr, hat die Zeile dazu im Testament in der Regel keine Wirkung (§ 2169 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2169.html)
 - Wer ein Heim mit Hypothek bekommt, übernimmt in der Regel auch sie oder kann nicht verlangen, dass sie vorher abbezahlt wird (§ 2165 BGB). [↗](https://www.gesetze-im-internet.de/bgb/__2165.html)
 
+## Verheiratet, eingetragen oder nur zusammenlebend?
+
+- Wähle „Ehegatte oder eingetragener Lebenspartner“ bei jedem verheirateten Paar und bei zwei Personen gleichen Geschlechts mit eingetragener Lebenspartnerschaft. Beide erben gleich. Seit Oktober 2017 heiraten gleichgeschlechtliche Paare stattdessen.
+- Eine im Ausland eingetragene Partnerschaft, etwa ein Pacs: Der Bundesfinanzhof zählt als Lebenspartner nur Partner nach dem Lebenspartnerschaftsgesetz, das für zwei Personen gleichen Geschlechts galt (BFH, II B 23/15). In dem Fall ging es nicht um eine ausländische Partnerschaft. Ein Mann und eine Frau mit einem Pacs werden daher wahrscheinlich wie Fremde besteuert: Wähle „Unverheirateter Partner“. Zwei Personen gleichen Geschlechts sollten einen Notar fragen.
+- Ein Paar kann in einem Land zählen und in einem anderen nicht. Beispiel: Nach englischem Recht gibt ein französischer Pacs dieselben Rechte wie eine civil partnership, nach französischem Recht gibt er ohne Testament keinen Anteil. Die App nutzt deine eine Antwort bei jedem Recht: Frage einen Notar, wenn ihr nicht verheiratet seid.
+
 ## Was die App nicht berücksichtigt
 
 - Haushaltsgegenstände und Hochzeitsgeschenke, die der Ehegatte zusätzlich bekommt, werden nicht vom Nachlass abgezogen.
@@ -134,6 +140,7 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 - **Freier Teil**: Der Teil des Nachlasses, den ein Testament beliebigen Personen hinterlassen kann. Beispiel: Bei einem freien Teil von einem Drittel können 100.000 von 300.000 an einen Freund oder einen Verein gehen.
 - **Vorschuss auf den Anteil**: Eine Schenkung zu Lebzeiten, die beim Teilen des Nachlasses wieder mitzählt, damit die Kinder am Ende gleich dastehen. Beispiel: Ein Sohn bekam 50.000 für den Start in den Beruf. Beim Teilen erhält er 50.000 weniger als seine Schwester.
 - **An die Stelle eines Elternteils treten**: Ist ein Kind der verstorbenen Person schon gestorben, teilen sich dessen Kinder den Teil, den ihr Elternteil bekommen hätte. Beispiel: Ein Sohn ist gestorben und hinterlässt zwei Töchter. Jede bekommt die Hälfte seines Teils.
+- **Partner der verstorbenen Person**: Es zählt die Verbindung der beiden Personen: Ehe, zivile Union, eingetragene Partnerschaft oder nur Zusammenleben. Verheiratete Paare zählen gleich, gleichen Geschlechts oder nicht. Bei Partnerschaften kann es einen Unterschied machen. Was jede gibt, hängt vom Land ab. Beispiel: Zwei Personen mit einem Pacs erben in Frankreich ohne Testament nicht voneinander, Eheleute schon.
 - **Eingetragener oder dauerhafter Partner**: Ein Paar, das nicht verheiratet, aber registriert ist, oder das das Gesetz nach einigen gemeinsamen Jahren anerkennt. Was daraus folgt, hängt vom Land und von der Region ab. Beispiel: zwei Personen, die sich im Rathaus als Partner eintragen ließen.
 
 ## Quellen
@@ -223,3 +230,5 @@ Dieselben Erklärungen öffnen sich in der App über die Tasten „?“.
 | Testamentsentwurf: Hypothek | [BGB, § 2165](https://www.gesetze-im-internet.de/bgb/__2165.html) | Gesetzestext |
 | Testamentsentwurf: zusätzlich zum Anteil oder Teil davon | [BGB, § 2048](https://www.gesetze-im-internet.de/bgb/__2048.html) | Gesetzestext |
 | Testamentsentwurf: Eine genannte Person stirbt vorher | [BGB, § 2160](https://www.gesetze-im-internet.de/bgb/__2160.html) | Gesetzestext |
+| Paare: gleichgeschlechtliche Ehe | [Bundesportal](https://verwaltung.bund.de/leistungsverzeichnis/de/rechte-und-pflichten/102837942) | Amtliche Quelle |
+| Paare: in einem anderen Land verbunden | [BFH, 1.10.2015, II B 23/15](https://www.bundesfinanzhof.de/en/entscheidungen/entscheidungen-online/decision-detail/STRE201550395/) | Gesetzestext |

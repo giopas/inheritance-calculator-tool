@@ -5,7 +5,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 ## Where we are
 
 - Released: v0.6.0. Every version from v0.1.0 to v0.5.0 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, waiting for giopas to push: v0.6.1, the 2027 budget laws of Italy and France, official pages in place of articles on sites that refuse programs, and the German laws read from a home computer.
+- Ready, waiting for giopas to push: v0.6.1, which couples count in each country, the 2027 budget laws of Italy and France, official pages in place of articles on sites that refuse programs, and the German laws read from a home computer.
 
 ## What is left
 
@@ -47,6 +47,12 @@ Sources with a link that should become legal text (`L`):
 - In France, gifts count at their value when the estate is divided (justice.fr). The app asks for the value on the date of death. Decide whether to say so.
 - Luxembourg art. 1094 was read in the 2018 consolidated code: check the current one.
 - A legal reader for each country, and for the French and English terms. No country has had one so far, and the app says so.
+
+Couples married or registered abroad (v0.6.1), not found and said in the app:
+
+- Italy: a partnership registered abroad by a man and a woman, or by a same-sex couple who are not both Italian or do not live in Italy.
+- Luxembourg: whether the years before the entry in the répertoire civil count towards the three years. Germany: whether a same-sex partnership from abroad has the tax class of a spouse. Portugal: any partnership registered abroad. Spain: only one ruling, on the tax in the Balearics (Audiencia Nacional, 579/2026).
+- One answer for every law: a Pacs is entered as “Pacs partner” in France, and under English law it would count as a civil partnership. Decide whether the app should ask what kind of couple it is and where it was formed, and then choose for each law.
 
 Whose child each one is:
 

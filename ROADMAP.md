@@ -6,7 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
-| **v0.6.1** | **The 2027 budget laws of Italy and France, and official pages in place of articles that a program could not check** |
+| **v0.6.1** | **Which couples inherit like spouses in each country, same-sex couples and couples married or registered abroad included. The 2027 budget laws of Italy and France, and official pages in place of articles that a program could not check** |
 | **v0.6.0** | **A list of what you own, with who receives each thing and a sum for each person next to the protected share, and a first draft of the will, in two languages if you want** |
 | **v0.5.0** | **A check of the sources twice a month: what changed, which links are gone, newer editions and new laws. A two-minute video** |
 | **v0.4.5.1** | **A name for each gift, the way back and the share button next to the result, and a simpler “If the survivor dies later”, which counts only this estate** |
