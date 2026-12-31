@@ -102,7 +102,7 @@ class Page(unittest.TestCase):
 
     def test_the_sources_are_grouped_and_closed_at_first(self):
         pg = self.open("en"); self.new(pg); n = len([x for x in json.loads((pathlib.Path(__file__).resolve().parent.parent / "sources.json").read_text()) if x["J"] in ("IT", "*")])
-        self.assertEqual(pg.locator("#srcs .pv").count(), n); self.assertEqual(pg.locator("#srcs details[open]").count(), 0); self.assertIn("To be confirmed: 1", pg.inner_text("#srcs"))
+        self.assertEqual(pg.locator("#srcs .pv").count(), n); self.assertEqual(pg.locator("#srcs details[open]").count(), 0); self.assertNotIn("To be confirmed", pg.inner_text("#srcs")); pg.select_option("#law", "PT"); self.assertIn("To be confirmed: 1", pg.inner_text("#srcs")); pg.select_option("#law", "IT")
         pg.locator("#srcs summary").first.click(); pg.click("#p-kids"); self.assertEqual(pg.locator("#srcs details[open]").count(), 1); self.assertRegex(pg.inner_text("#about"), r"Version \d+\.\d+\.\d+")
 
     def test_the_text_follows_the_size_chosen_in_the_browser(self):
