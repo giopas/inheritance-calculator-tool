@@ -4,9 +4,8 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released: v0.6.0. Every version from v0.1.0 to v0.5.0 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, not pushed yet: v0.7.0, Switzerland, Liechtenstein, Austria, Belgium and the Netherlands. It comes after v0.6.1.
-- Handed to giopas on 31 December 2026: v0.6.1, which couples count in each country, the 2027 budget laws of Italy and France, official pages in place of articles on sites that refuse programs, and the German laws read from a home computer.
+- Released: v0.6.1. Every version from v0.1.0 to v0.6.1 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, not pushed yet: v0.7.0, Switzerland, Liechtenstein, Austria, Belgium and the Netherlands.
 
 ## What is left
 
