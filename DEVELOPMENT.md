@@ -29,7 +29,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | Path | What it is |
 |---|---|
 | `src/engine.js` | The rules of Italy, Luxembourg, France, England and Wales and Ireland, and what all laws share. Pure functions, no access to the page. |
-| `src/law-de.js`, `src/law-pt.js`, `src/law-es.js` | The rules of Germany, Portugal and Spain. |
+| `src/law-de.js`, `src/law-pt.js`, `src/law-es.js`, `src/law-ch.js`, `src/law-at.js`, `src/law-be.js`, `src/law-nl.js` | The rules of Germany, Portugal, Spain, Switzerland with Liechtenstein, Austria, Belgium and the Netherlands. |
 | `src/abroad.js` | Homes and land in a second country: the tax there and what the country of residence takes off. |
 | `src/will.js` | The list of what a person owns, the draft will, sentence by sentence, and the rules on wills of each country. |
 | `src/law-es-tables.js` | The tax of each Spanish region. |
@@ -37,7 +37,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | `src/pwa.js`, `src/sw.js`, `src/icons/` | Only at the web address: installing the app, the copy kept on the device, new versions. `tools/icons.py` draws the icons. |
 | `src/i18n.json` | English sentence, then Italian, French, German, Spanish and Portuguese, in this order. |
 | `tools/wiki-words.json` | The words only the wiki uses, in the same languages. |
-| `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `by` which countries a general source is for: the printed copy uses them. `w` ties a source to a rule on wills in `NOTES` (`src/will.js`). |
+| `sources.json` | Each rule's source and its state. The page groups them by the words of the title (`TOPICS` in `src/ui.js`): look where a new one lands. `ca` and `cl` say which Spanish regions and rules it is for, `kt` which Swiss cantons, `br` which regions of Belgium, `by` which countries a general source is for: the printed copy uses them. `w` ties a source to a rule on wills in `NOTES` (`src/will.js`). |
 | `build.mjs` | Joins everything. `dist/` is what the web address serves: the page, `sw.js`, the manifest and the icons. `build/inheritance-calculator-tool.html` is the single file in each release, with none of these. |
 | `wiki/` | The wiki. Rule, example and source pages are made by `tools/make-wiki.mjs`; the others are written by hand. |
 | `tools/check_sources.py` | Reads every source again twice a month and says what changed. |
@@ -47,7 +47,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 ## Engineering rules
 
 1. **No rule without a source.** A rule goes into `sources.json`. States: `L` legal text, `U` official source, `S` secondary source, `D` to be confirmed. `D` is shown to the reader; it is never hidden.
-2. **The eight laws stay apart.** No rule of one country is reused for the other because it looks the same. What cannot be found is shown as missing information, never as an invented figure.
+2. **The thirteen laws stay apart.** No rule of one country is reused for the other because it looks the same. What cannot be found is shown as missing information, never as an invented figure.
 3. **Same input, same output.** No dates or network in the engine.
 4. **Nothing leaves the page.** No requests, analytics or remote fonts. Private mode writes nothing about the family. The one exception to "no requests" is `sw.js`, at the web address only: it reads the app's own files from the app's own address, checks each against the fingerprint written by the build, and keeps them. A new version is used only after the person presses the button.
 5. **Loaded data is not trusted.** Every profile goes through `clean()`.

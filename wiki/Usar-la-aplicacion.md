@@ -48,7 +48,7 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - “Inmuebles en otro país” aparece debajo de los impuestos cuando una casa o un terreno está en el extranjero. Verás el impuesto de allí, lo que descuenta el país de residencia y el total de todos los países. Las cuentas y acciones en el extranjero no se incluyen.
 - “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
 
-Más abajo puedes ver “La misma familia con ocho leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
+Más abajo puedes ver “La misma familia con trece leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
 
 “¿Qué ley se aplica?”, al principio del formulario, abre unas preguntas que cambian el resultado. Cuando hayas respondido, pulsa “Seguir con la familia y los importes”. Indica el país de residencia habitual, las nacionalidades y la ley elegida en el testamento, si la hay. Las partes siguen entonces la ley elegida, y los impuestos el país de residencia habitual. Si es la ley de un país que la aplicación no conoce, lo dice y no muestra partes.
 
@@ -64,7 +64,7 @@ Si piensas en tu propio testamento, la persona fallecida del formulario eres tú
 
 “Imprimir el borrador, o guardarlo en PDF” da primero las notas y después el texto del testamento en una página aparte.
 
-**El borrador no es un testamento.** En Italia, Luxemburgo, Francia, Alemania y España, un testamento hecho sin notario solo vale si lo copias todo a mano y lo firmas. Para Galicia no hemos podido confirmar ni siquiera esto. En Portugal hace falta siempre un notario. En Inglaterra y Gales y en Irlanda puedes imprimirlo y firmarlo ante dos testigos. La aplicación dice cuál es tu caso. Antes, haz que lo lea un notario o un abogado.
+**El borrador no es un testamento.** En Italia, Luxemburgo, Francia, Bélgica, Alemania, Austria, Suiza, Liechtenstein y España, un testamento hecho sin notario solo vale si lo copias todo a mano y lo firmas. Para Galicia no hemos podido confirmar ni siquiera esto. En Portugal hace falta siempre un notario. Para Países Bajos la aplicación da las reglas y ningún borrador: allí hace falta un notario, y el neerlandés no está entre los idiomas de la aplicación. En Inglaterra y Gales y en Irlanda puedes imprimirlo y firmarlo ante dos testigos. La aplicación dice cuál es tu caso. Antes, haz que lo lea un notario o un abogado.
 
 El borrador no trata quién cuida de los hijos menores, condiciones, funeral, cuentas digitales ni animales, y es para una sola persona.
 

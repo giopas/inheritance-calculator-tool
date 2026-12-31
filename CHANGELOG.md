@@ -6,6 +6,41 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.7.0] — 2026-12-31 — Switzerland, Liechtenstein, Austria, Belgium and the Netherlands
+
+The app now covers thirteen countries. The five new ones have the same things as the others: who inherits without a will, what a will cannot take away, earlier gifts, the tax, and the source of each rule. **No result of the eight earlier countries changes.** As for the others, no inheritance expert has checked them yet.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### New countries
+
+- **Switzerland.** The shares are the same everywhere, the tax is not. Choose the canton: the app has the tables of all 26. In most cantons the spouse and the children pay nothing. The tables are those of 2026: for several cantons we could not check whether 2027 changes them, and the app says so.
+- **Liechtenstein.** There is no inheritance tax, and no gift tax.
+- **Austria.** There is no inheritance tax, but homes and land pay the land transfer tax. The app works it out.
+- **Belgium.** With children, the spouse can use the whole estate for life and the children own it. Choose the region, because Flanders, Wallonia and Brussels each have their own tax.
+- **Netherlands.** The spouse takes everything, and the children have a claim in money that they can ask for later. The tax uses the amounts of 2027.
+
+### Changes in the app
+
+- **Swiss francs.** For Switzerland and Liechtenstein all amounts are in francs. To compare with a country in euros or pounds, type the exchange rate, as before.
+- **Unmarried couples.** In some cantons and in Belgium the tax depends on how long the couple lived together. The app asks for the years.
+- **Married, registered or living together?** The five countries have their own explanation, also for couples of the same sex and couples married abroad.
+- **A home in one of the new countries.** Someone who lived in Italy and had a house in Austria, for example, can see the tax of both countries.
+- **The draft will** is there for Switzerland, Liechtenstein, Austria and Belgium. In the Netherlands a will needs a notary, so the app gives the rules on wills and no draft.
+
+### What is missing
+
+- **Vaud and Glarus** have no figure for some relatives, because we could not read the table or were not sure which rate applies.
+- **Fribourg, Graubünden and Lucerne** let the commune add its own tax. Type its rate, or the app says what is missing.
+- **Belgium.** Some reductions are explained and not calculated, for example the Flemish one for a bequest to a friend.
+- The full list is in the app under Limits, and in the [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki).
+
+### Checks
+
+- **Security.** The security check passed. The page still contacts no other site and sends nothing you enter.
+- **Not checked by an expert.** No lawyer or notary has checked any country yet. There is no guarantee.
+
+
 ## [0.6.1] — 2026-12-31 — Married, registered or living together, and the 2027 budget laws
 
 It was not clear which answer a couple should choose, above all a same-sex couple or one that married abroad. The app now explains it for each country. Italy and France also published their 2027 budget laws on 30 December: we read what they say about inheritance and gifts. **No result in the app changes.** Some cases in France have new rules, and the app now explains them.

@@ -2,7 +2,7 @@
 
 # Inheritance Calculator Tool
 
-When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for Italy, Luxembourg, France, Germany, Spain, Portugal, England and Wales, and Ireland.
+When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for Italy, Luxembourg, France, Belgium, the Netherlands, Germany, Austria, Switzerland, Liechtenstein, Spain, Portugal, England and Wales, and Ireland.
 
 **Open it: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -30,7 +30,7 @@ You describe the family, the home, the savings and the debts, any large gifts ma
 
 The country where the person who died had their **habitual residence**: where they normally lived, with their home and their daily life. If they are still alive, the country where they normally live now.
 
-The place of death does not count: for someone who lived in Italy and died on holiday in Spain, choose Italy. The country of the heirs, the nationality and the place of the assets do not count either. In Spain, choose the region too, because the rules and the taxes change from one to another.
+The place of death does not count: for someone who lived in Italy and died on holiday in Spain, choose Italy. The country of the heirs, the nationality and the place of the assets do not count either. In Spain, choose the region too, because the rules and the taxes change from one to another. In Belgium the region, and in Switzerland the canton, decide the tax.
 
 There are a few exceptions. A will can choose the law of the person's nationality, and buildings in the United Kingdom or Ireland follow the law of the place. The app has a section on this, "Which law applies?".
 
@@ -51,7 +51,7 @@ It is inspired by [Dove vanno i nostri soldi](https://www.dovevannoinostrisoldi.
 
 - **Nothing you enter leaves your browser.** There is no server, no account and no tracking. The page also tells your browser to refuse any contact with other sites while you use it, and to run only the app's own code.
 - **It looks for a new version, and nothing else.** When you open the app at its web address with a connection, your browser asks that same address whether a new version is out. Nothing you entered goes with that question. The file you can download never asks.
-- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.6.1, found nothing dangerous in the app.
+- **A security check before every release.** Automatic tests look for passwords or personal data left in the code, anything that sends data out, and files made to do harm. A version that fails is not published. The last check, for version 0.7.0, found nothing dangerous in the app.
 - **What it does not promise.** The checks are made by the AI that writes the app. No outside security expert has looked at it.
 - **On a shared computer, use private mode.** Saved families are not encrypted: someone who uses the same browser can read them. So can anyone who has a file you exported, or a code you made without a password.
 
@@ -69,7 +69,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 
 ## What it does
 
-- **Eight countries.** Choose one when you start and switch whenever you like. One view compares the same family under all eight laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region.
+- **Thirteen countries.** Choose one when you start and switch whenever you like. One view compares the same family under all thirteen laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region. For Switzerland it has the tax of all 26 cantons, and for Belgium that of the three regions.
 - **A chart that stays in sight.** It shows what each person receives, also a friend, a charity or the State, and changes as you type.
 - **Example families.** Seventeen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a ready-made will such as "as much as possible to the spouse". Next to each person you see the least the law protects, and a warning if the will goes below.
@@ -94,7 +94,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Share the app.** A button, also next to the result, sends the link and a short description in your language, and nothing you entered.
 - **Report an error.** The app writes the text, you send it.
 
-![The same family under the eight laws](screenshots/03-eight-laws.png)
+![The same family under the thirteen laws](screenshots/03-all-laws.png)
 
 ## How to run it
 
@@ -113,7 +113,7 @@ npm run build      # dist/ is the web page, build/ the single file to download
 
 ## What it leaves out
 
-In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
+No draft will for the Netherlands: a will there needs a notary, and Dutch is not among the languages of the app. In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
 
 ## Licence
 

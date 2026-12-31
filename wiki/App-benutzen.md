@@ -48,7 +48,7 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - “Immobilien in einem anderen Land” erscheint unter den Steuern, wenn ein Haus oder Grundstück im Ausland liegt. Sie sehen die Steuer dort, was das Wohnsitzland dafür abzieht und die Summe aller Länder. Konten und Aktien im Ausland sind nicht erfasst.
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
-Weiter unten finden Sie “Dieselbe Familie nach acht Rechtsordnungen”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
+Weiter unten finden Sie “Dieselbe Familie nach dreizehn Rechtsordnungen”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
 
 “Welches Recht gilt?” oben im Formular öffnet einige Fragen, die das Ergebnis ändern. Drücken Sie danach “Weiter mit Familie und Beträgen”. Geben Sie das Land des gewöhnlichen Aufenthalts, die Staatsangehörigkeiten und das im Testament gewählte Recht ein, falls es eines gibt. Die Anteile folgen dann dem gewählten Recht, die Steuern dem Land des gewöhnlichen Aufenthalts. Kennt die App das Recht eines Landes nicht, sagt sie es und zeigt keine Anteile.
 
@@ -64,7 +64,7 @@ Wenn Sie an Ihr eigenes Testament denken, sind Sie selbst die verstorbene Person
 
 “Entwurf drucken oder als PDF speichern” gibt Ihnen zuerst die Notizen und dann den Text des Testaments auf einer eigenen Seite.
 
-**Der Entwurf ist kein Testament.** In Italien, Luxemburg, Frankreich, Deutschland und Spanien gilt ein Testament ohne Notar nur, wenn Sie es ganz von Hand abschreiben und unterschreiben. Für Galicien konnten wir nicht einmal das bestätigen. In Portugal braucht es immer einen Notar. In England und Wales und in Irland können Sie ihn drucken und vor zwei Zeugen unterschreiben. Die App sagt, was für Sie gilt. Lassen Sie ihn vorher von einem Notar oder einer Anwältin lesen.
+**Der Entwurf ist kein Testament.** In Italien, Luxemburg, Frankreich, Belgien, Deutschland, Österreich, der Schweiz, Liechtenstein und Spanien gilt ein Testament ohne Notar nur, wenn Sie es ganz von Hand abschreiben und unterschreiben. Für Galicien konnten wir nicht einmal das bestätigen. In Portugal braucht es immer einen Notar. Für die Niederlande gibt die App die Regeln und keinen Entwurf: Dort braucht es einen Notar, und Niederländisch gehört nicht zu den Sprachen der App. In England und Wales und in Irland können Sie ihn drucken und vor zwei Zeugen unterschreiben. Die App sagt, was für Sie gilt. Lassen Sie ihn vorher von einem Notar oder einer Anwältin lesen.
 
 Der Entwurf behandelt keine Vormünder für Kinder, Bedingungen, Bestattungswünsche, digitalen Konten und Tiere, und er ist nur für eine Person.
 

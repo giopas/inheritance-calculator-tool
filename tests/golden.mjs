@@ -1,7 +1,7 @@
 // Invented families, each solved under every law. The approved results are in golden/cases.json.
 import {calc,tax,BASE} from './helpers.mjs';
 // the laws, and for Spain each set of civil rules with a region that uses it
-export const LAWS={IT:{},LU:{},FR:{},GB:{},IE:{},DE:{},PT:{},ES:{ca:'MD',cl:'CC'},'ES-CT':{ca:'CT',cl:'CT'},'ES-AR':{ca:'AR',cl:'AR'},'ES-NA':{ca:'NA',cl:'NA'},'ES-PV':{ca:'BI',cl:'PV'},'ES-GA':{ca:'GA',cl:'GA'},'ES-IB':{ca:'IB',cl:'IB'},'ES-EF':{ca:'IB',cl:'EF'}};
+export const LAWS={IT:{},LU:{},FR:{},GB:{},IE:{},DE:{},PT:{},ES:{ca:'MD',cl:'CC'},'ES-CT':{ca:'CT',cl:'CT'},'ES-AR':{ca:'AR',cl:'AR'},'ES-NA':{ca:'NA',cl:'NA'},'ES-PV':{ca:'BI',cl:'PV'},'ES-GA':{ca:'GA',cl:'GA'},'ES-IB':{ca:'IB',cl:'IB'},'ES-EF':{ca:'IB',cl:'EF'},CH:{kt:'ZH'},'CH-GE':{kt:'GE'},'CH-SO':{kt:'SO'},LI:{},AT:{},BE:{br:'VL'},'BE-WA':{br:'WA'},'BE-BR':{br:'BR'},NL:{}};
 const est={home:300000,mov:200000};
 export const CASES={
  'spouse and one child':{...est,part:'spouse',kids:1},

@@ -5,9 +5,24 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 ## Where we are
 
 - Released: v0.6.0. Every version from v0.1.0 to v0.5.0 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, waiting for giopas to push: v0.6.1, which couples count in each country, the 2027 budget laws of Italy and France, official pages in place of articles on sites that refuse programs, and the German laws read from a home computer.
+- Ready, not pushed yet: v0.7.0, Switzerland, Liechtenstein, Austria, Belgium and the Netherlands. It comes after v0.6.1.
+- Handed to giopas on 31 December 2026: v0.6.1, which couples count in each country, the 2027 budget laws of Italy and France, official pages in place of articles on sites that refuse programs, and the German laws read from a home computer.
 
 ## What is left
+
+Switzerland, Liechtenstein, Austria, Belgium and the Netherlands (v0.7.0). Not found or not confirmed, and said in the app:
+
+- The Swiss tables are those of 2026. Not checked for 2027: Zurich, Uri, Schwyz, Obwalden, Schaffhausen, Ticino, Vaud, Neuchâtel, Geneva, Jura. Solothurn announced a change to its tax law for 2027, and its page refuses programs.
+- No figure: Vaud for everyone but the spouse and the children (the table has one row for each CHF 1,000), Glarus for siblings and their children, Ticino for uncles, aunts and step-parents, Lucerne for children unless the rate of the commune is typed.
+- Fribourg and Graubünden: the commune's rate is typed by the person. Neuchâtel: what the smallest tax of CHF 100 applies to.
+- Years a couple must have lived together in Zug, Graubünden, Basel-Stadt and Appenzell Ausserrhoden for the better rate: not on the pages. The app applies it from five.
+- Switzerland: whether two people can write one handwritten will together.
+- Liechtenstein: a share by law for an unmarried partner is hinted at in § 766d(2) ABGB, and named nowhere else.
+- Austria: how a marriage or partnership made abroad is recognised. Most articles were read on Jusline, because the official site asks for a check against robots. The official text is at https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622 for giopas to open.
+- Belgium: the article that opened marriage to couples of the same sex, what a partnership registered abroad counts as, the current text of the Walloon and Brussels tax codes, the Flemish amount for an heir with a disability. The Walloon change of 2028 is not adopted.
+- Belgium: the value of the use for life when the spouse and the children agree on money instead. The official tables were not found.
+- Netherlands: what changes in Book 1 of the Civil Code on 1 January 2027.
+- A draft will in Dutch: later, because the app does not have that language.
 
 The draft will (v0.6.0). Information not found, and said in the app:
 
@@ -132,6 +147,8 @@ Checks waiting for giopas:
 
 | Date | Decision |
 |---|---|
+| 31 Dec 2026 | The other countries of the European Economic Area, with Switzerland, in four releases: 0.7.0 Switzerland, Liechtenstein, Austria, Belgium, Netherlands; 0.8.0 Denmark, Sweden, Finland, Norway, Iceland; 0.9.0 Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia; 0.10.0 Greece, Cyprus, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania. The app keeps its six languages, with the legal names in the language of each country too. The draft will comes later where the app does not have the language. Decided by giopas. |
+| 31 Dec 2026 | v0.7.0: Switzerland and Liechtenstein count in francs, with the typed rate for the comparison. In Belgium the couple is taken as sharing what it bought in the marriage, because the spouse's part depends on it. Where the canton or the commune leaves a gap, no figure. By Claude, giopas to confirm. |
 | 31 Dec 2026 | A two-minute video in English presents the app: linked from the README, played at `.../video/`, attached to each release. Its words and pictures are reread at every version, and the tests stop a release that forgets it. The README shows the logo. Decided by giopas; the page and the tests by Claude, as in his other projects. |
 | 30 Dec 2026 | v0.4.4: all twelve points of the layout and working-method review. The start page follows the look, the menus replace the buttons for country and language at every width, and the chosen look is kept like the language, only next to saved families. The points by giopas, the details by Claude, giopas to confirm. |
 | 30 Dec 2026 | v0.4.5: only homes and land are taxed in a second country, not accounts or shares. The profile code has an optional password. The printed copy has page numbers. People, homes and items can have a name typed by the person: it goes into the printed copy, the file and the code, never into the shared link or a report. No button shares a result: only the PDF, or the family with a password, so “Copy summary” is gone. Private mode is the first choice, and a private family can be saved as a profile. Decided by giopas. |

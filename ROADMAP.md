@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.7.0** | **Five more countries: Switzerland with the tax of its 26 cantons, Liechtenstein, Austria, Belgium with its three regions, and the Netherlands. Amounts in Swiss francs** |
 | **v0.6.1** | **Which couples inherit like spouses in each country, same-sex couples and couples married or registered abroad included. The 2027 budget laws of Italy and France, and official pages in place of articles that a program could not check** |
 | **v0.6.0** | **A list of what you own, with who receives each thing and a sum for each person next to the protected share, and a first draft of the will, in two languages if you want** |
 | **v0.5.0** | **A check of the sources twice a month: what changed, which links are gone, newer editions and new laws. A two-minute video** |
@@ -25,6 +26,15 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 A new 0.x version is for a new country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
+- **The other countries of the European Economic Area.** Three releases, grouped by laws that resemble each other. The app stays in its six languages, and shows the legal names in the language of each country too. The draft will comes later for a country whose language the app does not have.
+
+| Version | Countries |
+|---|---|
+| v0.8.0 | Denmark, Sweden, Finland, Norway, Iceland |
+| v0.9.0 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia |
+| v0.10.0 | Greece, Cyprus, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania |
+
+- **The Swiss tables of 2027.** The figures in the app are those of 2026. Several cantons have not published theirs for 2027.
 - **The last sources.** The Portuguese budget law for 2027 and the 2027 laws of some Spanish regions are read once they can be found, and the legal text or an official page replaces the other sources where one exists. So is the information the app now shows as missing.
 - **Cases and countries from users.** What people send decides what comes first.
 
@@ -44,5 +54,5 @@ Later:
 ## Wish list
 
 - The United States, Argentina and Brazil, if enough can be found to do it well.
-- More countries, each with its own approved results. Scotland and Northern Ireland too.
+- Scotland, Northern Ireland and other countries, each with its own approved results.
 - A password on exported profiles.

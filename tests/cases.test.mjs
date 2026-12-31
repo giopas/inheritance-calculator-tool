@@ -32,7 +32,7 @@ test('the State or a town in a will',()=>{const o={mov:3e5,hasW:true,will:{M:66.
  is(run({mov:1e6,hasW:true,will:{M:50,T:50}},'GB').t.th,175e3*.4);is(run({mov:1e6,hasW:true,will:{E:50,T:50}},'GB').t.th,175e3*.36);
  is(run({home:2e5,hasW:true,aH:'M',will:{T:100}},'IT').t.imm,0)});
 test('life insurance stays outside the estate and is taxed on its own rules',()=>{const p=(to,val,o={})=>({ins:[{to,val,...o}]});
- for(const J of['IT','LU','FR','DE','ES','PT','GB','IE'])assert.deepEqual(run({kids:2,mov:1e5,...p('T',5e5)},J).c.est,run({kids:2,mov:1e5},J).c.est);
+ for(const J of['IT','LU','FR','DE','ES','PT','GB','IE','CH','LI','AT','BE','NL'])assert.deepEqual(run({kids:2,mov:1e5,...p('T',5e5)},J).c.est,run({kids:2,mov:1e5},J).c.est);
  is(run({kids:1,...p('F1',4e5)},'FR').t.tl,49500);is(run({part:'p3',...p('P',4e5)},'FR').t.tl,0);is(run(p('T',152500+7e5+1e5),'FR').t.tl,14e4+31250);
  is(run(p('T',9e4,{o70:true,prem:5e4}),'FR').t.th,(19500-1594)*.6,'premiums after 70');
  is(run({part:'p3',...p('P',3e5)},'IE').t.th,91740);is(run({kids:1,...p('F1',5e5)},'DE').t.th,11000);for(const J of['IT','PT','GB']){const t=run(p('T',5e5),J).t;is(t.th+t.tl+t.td,0,J)}

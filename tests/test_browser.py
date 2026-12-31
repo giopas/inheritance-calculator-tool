@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
 URL = (pathlib.Path(__file__).resolve().parent.parent / "dist/index.html").as_uri()
-LAWS = ("IT", "LU", "FR", "DE", "ES", "PT", "GB", "IE")
+LAWS = ("IT", "LU", "FR", "DE", "ES", "PT", "GB", "IE", "CH", "LI", "AT", "BE", "NL")
 STEPS = ["kids", "dk", "par", "gra", "sib", "half", "ds"]
 
 
@@ -265,7 +265,7 @@ class Page(unittest.TestCase):
             self.assertIn(app, __import__("urllib.parse").parse.unquote(link)); self.assertEqual(self.errors, [])
 
     def test_each_law_opens_with_its_own_currency_and_address(self):
-        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€")):
+        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€"), ("CH", "switzerland", "CHF"), ("LI", "liechtenstein", "CHF"), ("AT", "austria", "€"), ("BE", "belgium", "€"), ("NL", "netherlands", "€")):
             pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
             self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])
@@ -450,7 +450,7 @@ class Page(unittest.TestCase):
         self.assertNotIn("SecretName", pg.evaluate("(()=>{navigator.clipboard.writeText=()=>Promise.reject();document.querySelector('#rcopy').click();return new Promise(r=>setTimeout(()=>r(document.querySelector('#rout').value),200))})()"))
 
     def test_the_paper_copy_holds_the_case_and_nothing_else(self):
-        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£"), ("IE", "Child 1", "€"), ("DE", "Kind 1", "€"), ("ES", "Hijo 1", "€"), ("PT", "Filho 1", "€")):
+        for law, name, sign in (("IT", "Figlio 1", "€"), ("LU", "Enfant 1", "€"), ("FR", "Enfant 1", "€"), ("GB", "Child 1", "£"), ("IE", "Child 1", "€"), ("DE", "Kind 1", "€"), ("ES", "Hijo 1", "€"), ("PT", "Filho 1", "€"), ("CH", "Child 1", "CHF"), ("AT", "Child 1", "€"), ("BE", "Child 1", "€"), ("NL", "Child 1", "€")):
             pg = self.open({"IT": "it", "LU": "fr", "FR": "fr", "DE": "de", "ES": "es", "PT": "pt"}.get(law, "en")); self.new(pg, "SecretName", law); pg.select_option("#cb", "10")
             pg.evaluate("window.print=()=>{window.printed=true}"); pg.click("#print")
             self.assertTrue(pg.evaluate("window.printed")); self.assertFalse(pg.is_visible("#paper"))
@@ -594,6 +594,10 @@ class Page(unittest.TestCase):
             elif random.random() < .2 and pg.locator("[data-ldel]").count(): pg.locator("[data-ldel]").first.click()
             if pg.locator("#px input").count() and random.random() < .3: x = pg.locator("#px input").nth(random.randrange(pg.locator("#px input").count())); x.click() if x.get_attribute("type") == "checkbox" else x.fill("20000")
             if pg.locator("[data-z]").count() and random.random() < .5: pg.locator("[data-z]").nth(random.randrange(pg.locator("[data-z]").count())).fill("40")
+            for x in ("#kt", "#br"):
+                if pg.is_visible(x): pg.select_option(x, index=random.randrange(pg.locator(x + " option").count()))
+            for x in ("#cy", "#cr", "#kc"):
+                if pg.is_visible(x) and random.random() < .5: pg.fill(x, random.choice(["", "0", "1", "6"]))
             if pg.is_visible("#ca"): pg.select_option("#ca", index=random.randrange(20)); pg.select_option("#cl", index=random.randrange(8))
             for x in ("#reg", "#wh", "#wm", "#wd", "#pw0", "#pt0", "#liv", "#aH", "#wuh", "#ik0", "#iw0", "#it0", "#lt0", "#how", "#htp", "#po0", "#px0", "#io0", "#ix0", "#sb-C", "#sb-F1"):
                 if pg.is_visible(x) and random.random() < .5: pg.select_option(x, index=random.randrange(pg.locator(x + " option").count()))
