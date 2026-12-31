@@ -88,6 +88,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 - `npm run build && python3 tests/test_browser.py --parallel` runs the page in Chromium.
 - `tests/golden/cases.json` holds approved results. Change it only on purpose, with `node tools/make-golden.mjs`, and read every changed figure.
 - `python3 tools/check_links.py` opens every source address. Run it before a release; it needs the network, so the tests leave it out. It always ends, also when a site is stuck, with a summary by country and the rules whose page did not open. “No answer” means the site took too long or was busy (502, 503, 504), not that the page is gone: open the page in a browser. `python3 tests/test_links.py` tests the check itself.
+- **Pages that refuse the program.** Before handing over a release, open in a normal browser every page that the link check lists as refused, failed or without an answer. Check two things: the address works, and the page still says what the rule says. Claude does this in the browser that giopas set up for this project, and giopas can watch. A check against robots is never worked around: that page goes on a short list for giopas to open. The pages listed “To open by hand” in the report twice a month are handled in the same way when its issue is gone through.
 - A bug found in use gets a test that reproduces it.
 - The security check is part of `npm test` and of the browser tests: see below.
 - Test families are invented.
@@ -137,7 +138,7 @@ Known and accepted: saved families are not encrypted in the browser, and any oth
 
 - Conventional Commits, one logical change each. Never `git add -A` blindly.
 - Never commit real names, real amounts, exported profiles, transcripts, personal paths or AI working folders.
-- To release: bump the version in `package.json`, move `[Unreleased]` to `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in `ROADMAP.md`, run every test and the security check, retake the pictures with `python3 tools/shots.py`, reread and remake the video (see "The video"), update `WORKPLAN.md`, then:
+- To release: bump the version in `package.json`, move `[Unreleased]` to `[X.Y.Z] — date — a few words` in `CHANGELOG.md`, add the row in `ROADMAP.md`, run every test and the security check, check the links and open in a browser the pages that refuse the program, retake the pictures with `python3 tools/shots.py`, reread and remake the video (see "The video"), update `WORKPLAN.md`, then:
 
   ```
   git status --short
