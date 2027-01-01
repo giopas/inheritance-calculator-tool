@@ -4,10 +4,30 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released: v0.8.0. Every version from v0.1.0 to v0.8.0 was checked after its release (30 December 2026 to 1 January 2027). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Next: v0.9.0, Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, Scotland and Northern Ireland. The video then says "most EU countries" (decided on 1 January 2027); until then it says "many European countries".
+- Released: v0.8.1. Every version from v0.1.0 to v0.8.1 was checked after its release (30 December 2026 to 1 January 2027). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Next: v0.10.0, Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania.
+- The video says "most EU countries" and lists none (decided on 1 January 2027).
 
 ## What is left
+
+Scotland and Northern Ireland (v0.9.0). Not calculated or not read, and said in the app:
+
+- The Acts of 1955, 1964 and 2006 (s. 29) and the Orders of 1979 and 1994 were read on 1 January 2027 from stored copies, because legislation.gov.uk was closed. They are marked "to be confirmed" until read again on the site. Also to open there: 1964 Act, ss. 11 and 13; 1995 Act, s. 4; 2024 Act, s. 78 and the regulations that started it; 1978 Order on court separation.
+- A will that leaves out a part of the estate when there is a spouse: how the fixed sums and the will work together was read only in outline. No figure.
+- A home in one part of the United Kingdom and a life in another: two laws divide the estate. No figure.
+- Scotland: how large gifts count between children who claim legal rights (collation); how legal rights are split when all the children have died; whether an unmarried partner has 12 months also for a death before 14 December 2026.
+- How the choice of "the law of my nationality" by a British citizen picks one of the three laws. The app offers only English law there.
+- Interest on the spouse's fixed sums.
+
+Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia (v0.9.0). Not found or not confirmed, and said in the app:
+
+- The texts of the civil codes were first read on private copies. On 1 January 2027 the main articles were reread in the official texts: Poland (Dziennik Ustaw 2026/795, arts. 931 to 935, 991 to 994), Slovakia (Slov-Lex, Act 260/2026, §§ 1835 to 1841, 1874, 1915 to 1917, and Act 40/1964, §§ 473 to 475a, 479, 484 on zakonypreludi.sk), Hungary (njt.jog.gov.hu, §§ 7:55 to 7:64, 7:67, 7:75 to 7:86). Nothing changed. Slovenia was read on the official site from the start. Still only on private copies: Czechia (businesscenter.podnikatel.cz) and Croatia (zakon.hr).
+- Slovakia: a new Civil Code (Act 260/2026) applies to deaths from 1 July 2027. The app asks when the person died. Once July has passed, decide whether the new law should be the first choice. Not found: whether gifts to other people raise the children's protected share.
+- Poland: what a same-sex marriage made abroad and entered in the register means for inheritance and tax. The value of the use for life.
+- Hungary: the spouse's protected share when it is a use for life. Same-sex marriages made abroad: a law was planned for autumn 2026.
+- Slovenia: the class of uncles, aunts and cousins for the tax, the tax on assets abroad, and how the use for life lowers the owner's tax.
+- Croatia: the tax of an unmarried partner (only an opinion of 2015), assets abroad.
+- Draft wills in Polish, Czech, Slovak, Hungarian, Slovenian and Croatian: later, because the app does not have those languages.
 
 Who lived where, and other wills (v0.8.1). Not calculated or not read, and said in the app:
 
@@ -164,6 +184,7 @@ Checks waiting for giopas:
 | Date | Decision |
 |---|---|
 | 31 Dec 2026 | The other countries of the European Economic Area, with Switzerland, in four releases: 0.7.0 Switzerland, Liechtenstein, Austria, Belgium, Netherlands; 0.8.0 Denmark, Sweden, Finland, Norway, Iceland; 0.9.0 Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia; 0.10.0 Greece, Cyprus, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania. The app keeps its six languages, with the legal names in the language of each country too. The draft will comes later where the app does not have the language. Decided by giopas. |
+| 1 Jan 2027 | Cyprus moves from 0.10.0 to 0.11.0, because its law could not be read. The other seven countries do not wait for it. |
 | 31 Dec 2026 | v0.7.0: Switzerland and Liechtenstein count in francs, with the typed rate for the comparison. In Belgium the couple is taken as sharing what it bought in the marriage, because the spouse's part depends on it. Where the canton or the commune leaves a gap, no figure. By Claude, giopas to confirm. |
 | 31 Dec 2026 | A two-minute video in English presents the app: linked from the README, played at `.../video/`, attached to each release. Its words and pictures are reread at every version, and the tests stop a release that forgets it. The README shows the logo. Decided by giopas; the page and the tests by Claude, as in his other projects. |
 | 30 Dec 2026 | v0.4.4: all twelve points of the layout and working-method review. The start page follows the look, the menus replace the buttons for country and language at every width, and the chosen look is kept like the language, only next to saved families. The points by giopas, the details by Claude, giopas to confirm. |

@@ -8,7 +8,7 @@ Die App ist eine Webseite. Sie müssen nichts installieren und kein Konto anlege
 
 ## 1. Das Land wählen
 
-Wählen Sie das Land, in dem die verstorbene Person ihren gewöhnlichen Aufenthalt hatte, also normalerweise lebte. Lebt die Person noch, wählen Sie das Land, in dem sie jetzt normalerweise lebt.
+Wählen Sie das Land, in dem die verstorbene Person ihren gewöhnlichen Aufenthalt hatte, also normalerweise lebte. Lebt die Person noch, wählen Sie das Land, in dem sie jetzt normalerweise lebt. Die Länder stehen in einer Liste, in alphabetischer Reihenfolge. England und Wales, Schottland und Nordirland sind drei Einträge, weil jedes sein eigenes Recht hat.
 
 - Der Sterbeort zählt nicht. Jemand lebte in Deutschland und starb im Urlaub in Spanien: Wählen Sie Deutschland.
 - Auch das Land der Erben, die Staatsangehörigkeit und der Ort des Vermögens zählen nicht.
@@ -66,7 +66,7 @@ Wenn Sie an Ihr eigenes Testament denken, sind Sie selbst die verstorbene Person
 
 “Entwurf drucken oder als PDF speichern” gibt Ihnen zuerst die Notizen und dann den Text des Testaments auf einer eigenen Seite.
 
-**Der Entwurf ist kein Testament.** In Italien, Luxemburg, Frankreich, Belgien, Deutschland, Österreich, der Schweiz, Liechtenstein und Spanien gilt ein Testament ohne Notar nur, wenn Sie es ganz von Hand abschreiben und unterschreiben. Für Galicien konnten wir nicht einmal das bestätigen. In Portugal braucht es immer einen Notar. Für die Niederlande gibt die App die Regeln und keinen Entwurf: Dort braucht es einen Notar, und Niederländisch gehört nicht zu den Sprachen der App. Auch für Dänemark, Schweden, Finnland, Norwegen und Island gibt sie die Regeln und keinen Entwurf: Dort braucht es zwei Zeugen, in Dänemark und Island alternativ einen Notar, und deren Sprachen gibt es in der App nicht. In England und Wales und in Irland können Sie ihn drucken und vor zwei Zeugen unterschreiben. Die App sagt, was für Sie gilt. Lassen Sie ihn vorher von einem Notar oder einer Anwältin lesen.
+**Der Entwurf ist kein Testament.** In Italien, Luxemburg, Frankreich, Belgien, Deutschland, Österreich, der Schweiz, Liechtenstein und Spanien gilt ein Testament ohne Notar nur, wenn Sie es ganz von Hand abschreiben und unterschreiben. Für Galicien konnten wir nicht einmal das bestätigen. In Portugal braucht es immer einen Notar. Für die Niederlande gibt die App die Regeln und keinen Entwurf: Dort braucht es einen Notar, und Niederländisch gehört nicht zu den Sprachen der App. Auch für Dänemark, Schweden, Finnland, Norwegen, Island, Polen, Tschechien, die Slowakei, Ungarn, Slowenien und Kroatien gibt sie die Regeln und keinen Entwurf, weil es deren Sprachen in der App nicht gibt. In England und Wales, Nordirland und Irland können Sie ihn drucken und vor zwei Zeugen unterschreiben. In Schottland genügt ein Zeuge, und Sie unterschreiben jede Seite. Die App sagt, was für Sie gilt. Lassen Sie ihn vorher von einem Notar oder einer Anwältin lesen.
 
 Der Entwurf behandelt keine Vormünder für Kinder, Bedingungen, Bestattungswünsche, digitalen Konten und Tiere, und er ist nur für eine Person.
 

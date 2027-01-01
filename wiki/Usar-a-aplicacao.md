@@ -8,7 +8,7 @@ A aplicação é uma página web. Não há nada para instalar nem conta para cri
 
 ## 1. Escolha o país
 
-Escolha o país de residência habitual do falecido, ou seja, onde vivia normalmente. Se a pessoa ainda está viva, escolha o país onde vive normalmente agora.
+Escolha o país de residência habitual do falecido, ou seja, onde vivia normalmente. Se a pessoa ainda está viva, escolha o país onde vive normalmente agora. Os países estão numa lista, por ordem alfabética. Inglaterra e País de Gales, Escócia e Irlanda do Norte são três entradas, porque cada uma tem a sua própria lei.
 
 - O lugar da morte não conta. Alguém vivia em Portugal e morreu de férias em Espanha: escolha Portugal.
 - Também não contam o país dos herdeiros, a nacionalidade nem o lugar dos bens.
@@ -66,7 +66,7 @@ Se pensa no seu próprio testamento, o falecido no formulário é você. Introdu
 
 “Imprimir o rascunho, ou guardá-lo em PDF” dá primeiro as notas e depois o texto do testamento numa página à parte.
 
-**O rascunho não é um testamento.** Em Itália, no Luxemburgo, em França, na Bélgica, na Alemanha, na Áustria, na Suíça, no Liechtenstein e em Espanha, um testamento feito sem notário só vale se o copiar todo à mão e o assinar. Para a Galiza nem isto conseguimos confirmar. Em Portugal é sempre preciso um notário. Para os Países Baixos, a aplicação dá as regras e nenhum rascunho: lá é preciso um notário, e o neerlandês não está entre as línguas da aplicação. Também para a Dinamarca, a Suécia, a Finlândia, a Noruega e a Islândia dá as regras e nenhum rascunho: lá são precisas duas testemunhas, ou na Dinamarca e na Islândia um notário, e as suas línguas não estão na aplicação. Em Inglaterra e no País de Gales, e na Irlanda, pode imprimi-lo e assiná-lo perante duas testemunhas. A aplicação diz qual é o seu caso. Antes, peça a um notário ou a um advogado que o leia.
+**O rascunho não é um testamento.** Em Itália, no Luxemburgo, em França, na Bélgica, na Alemanha, na Áustria, na Suíça, no Liechtenstein e em Espanha, um testamento feito sem notário só vale se o copiar todo à mão e o assinar. Para a Galiza nem isto conseguimos confirmar. Em Portugal é sempre preciso um notário. Para os Países Baixos, a aplicação dá as regras e nenhum rascunho: lá é preciso um notário, e o neerlandês não está entre as línguas da aplicação. Também para a Dinamarca, a Suécia, a Finlândia, a Noruega, a Islândia, a Polónia, a Chéquia, a Eslováquia, a Hungria, a Eslovénia e a Croácia dá as regras e nenhum rascunho, porque as suas línguas não estão na aplicação. Em Inglaterra e no País de Gales, na Irlanda do Norte e na Irlanda, pode imprimi-lo e assiná-lo perante duas testemunhas. Na Escócia basta uma testemunha, e assina cada página. A aplicação diz qual é o seu caso. Antes, peça a um notário ou a um advogado que o leia.
 
 O rascunho não trata de quem cuida dos filhos menores, condições, funeral, contas digitais nem animais, e é para uma só pessoa.
 

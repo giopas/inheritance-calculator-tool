@@ -1,6 +1,6 @@
 # Inheritance Calculator Tool
 
-When someone dies, who gets what? The app gives you a first idea in a few minutes, for Italy, Luxembourg, France, Belgium, the Netherlands, Germany, Austria, Switzerland, Liechtenstein, Denmark, Sweden, Finland, Norway, Iceland, Spain, Portugal, England and Wales, and Ireland.
+When someone dies, who gets what? The app gives you a first idea in a few minutes, for 24 European countries: most of the European Union, the United Kingdom, Switzerland, Liechtenstein, Norway and Iceland.
 
 **[Open the app](https://giopas.github.io/inheritance-calculator-tool/)**
 
@@ -11,7 +11,7 @@ When someone dies, who gets what? The app gives you a first idea in a few minute
 ## Use it
 
 - [[How to use the app|How-to-use-the-app]] ([italiano](Come-usare-l-app), [français](Utiliser-l-application), [Deutsch](App-benutzen), [español](Usar-la-aplicacion), [português](Usar-a-aplicacao))
-- [[Example families|Example-families]]: seventeen families under the eighteen laws
+- [[Example families|Example-families]]: seventeen families under the twenty-six laws
 - [[Definitions]]: the legal words, explained simply
 
 ## Which country to choose
@@ -36,9 +36,17 @@ The country where the person who died had their habitual residence, that is wher
 | Finland | [Rules](Rules-Finland) | |
 | Norway | [Rules](Rules-Norway) | |
 | Iceland | [Rules](Rules-Iceland) | |
+| Poland | [Rules](Rules-Poland) | |
+| Czechia | [Rules](Rules-Czechia) | |
+| Slovakia | [Rules](Rules-Slovakia) | |
+| Hungary | [Rules](Rules-Hungary) | |
+| Slovenia | [Rules](Rules-Slovenia) | |
+| Croatia | [Rules](Rules-Croatia) | |
 | Spain, region by region | [Rules](Rules-Spain) | [Reglas](Reglas-Espana) |
 | Portugal | [Rules](Rules-Portugal) | [Regras](Regras-Portugal) |
 | England and Wales | [Rules](Rules-England-and-Wales) | |
+| Scotland | [Rules](Rules-Scotland) | |
+| Northern Ireland | [Rules](Rules-Northern-Ireland) | |
 | Ireland | [Rules](Rules-Ireland) | |
 
 - [[Which law applies|Which-law-applies]], when a family has ties to more than one country

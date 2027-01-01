@@ -2,7 +2,7 @@
 
 # Inheritance Calculator Tool
 
-When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for Italy, Luxembourg, France, Belgium, the Netherlands, Germany, Austria, Switzerland, Liechtenstein, Denmark, Sweden, Finland, Norway, Iceland, Spain, Portugal, England and Wales, and Ireland.
+When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for 24 European countries: Austria, Belgium, Croatia, Czechia, Denmark, Finland, France, Germany, Hungary, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia, Spain, Sweden, Switzerland and the United Kingdom, where England and Wales, Scotland and Northern Ireland each have their own law.
 
 **Open it: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -69,7 +69,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 
 ## What it does
 
-- **Eighteen countries.** Choose one when you start and switch whenever you like. One view compares the same family under all eighteen laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region. For Switzerland it has the tax of all 26 cantons, and for Belgium that of the three regions.
+- **24 countries, 26 laws.** Choose one from the list when you start and switch whenever you like. One view compares the same family under all the laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region. For Switzerland it has the tax of all 26 cantons, and for Belgium that of the three regions.
 - **A chart that stays in sight.** It shows what each person receives, also a friend, a charity or the State, and changes as you type.
 - **Example families.** Seventeen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a ready-made will such as "as much as possible to the spouse". Next to each person you see the least the law protects, and a warning if the will goes below.
@@ -79,7 +79,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **"?" buttons** explain the difficult words, with examples.
 - **Whose child each one is.** Of both, only of the person who died, or only of the surviving spouse or partner, by birth or by adoption.
 - **Single items, company shares and life insurance.** Leave a car or a painting to one person, split a home between several, or name a town or the State in the will.
-- **Other currencies.** Enter any amount in dollars, pounds, old lire or another currency, with the exchange rate and its date. The app shows both amounts. For a country with its own currency, such as Sweden, everything is in that currency. It looks up no rate.
+- **Other currencies.** Enter any amount in dollars, pounds, old lire or another currency, with the exchange rate and its date. The app shows both amounts. For a country with its own currency, such as Sweden or Poland, everything is in that currency. It looks up no rate.
 - **Two deaths in a row.** See where the part of the surviving parent goes next, and what each child has in all.
 - **The use of a home for life (Italy, Luxembourg, France).** Enter the age of the person who uses it, and the app works out what the use and the bare ownership (nuda proprietà) are worth.
 - **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.
@@ -94,7 +94,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Share the app.** A button, also next to the result, sends the link and a short description in your language, and nothing you entered.
 - **Report an error.** The app writes the text, you send it.
 
-![The same family under the eighteen laws](screenshots/03-all-laws.png)
+![The same family under the twenty-six laws](screenshots/03-all-laws.png)
 
 ## How to run it
 
@@ -113,7 +113,7 @@ npm run build      # dist/ is the web page, build/ the single file to download
 
 ## What it leaves out
 
-No draft will for the Netherlands: a will there needs a notary, and Dutch is not among the languages of the app. None for Denmark, Sweden, Finland, Norway and Iceland either: a will there needs two witnesses, or in Denmark and Iceland a notary, and the app does not have their languages. In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. Scotland and Northern Ireland have their own rules and are not covered. The full list is in the app, under Limits.
+No draft will for the Netherlands: a will there needs a notary, and Dutch is not among the languages of the app. None for Denmark, Sweden, Finland, Norway, Iceland, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia either: the app does not have their languages. In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. In the United Kingdom, a home in one part owned by someone who lived in another part: two laws would divide the estate, and the app does not put them together yet. The full list is in the app, under Limits.
 
 ## Licence
 

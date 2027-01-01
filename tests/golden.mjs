@@ -1,7 +1,7 @@
 // Invented families, each solved under every law. The approved results are in golden/cases.json.
 import {calc,tax,BASE} from './helpers.mjs';
 // the laws, and for Spain each set of civil rules with a region that uses it
-export const LAWS={IT:{},LU:{},FR:{},GB:{},IE:{},DE:{},PT:{},ES:{ca:'MD',cl:'CC'},'ES-CT':{ca:'CT',cl:'CT'},'ES-AR':{ca:'AR',cl:'AR'},'ES-NA':{ca:'NA',cl:'NA'},'ES-PV':{ca:'BI',cl:'PV'},'ES-GA':{ca:'GA',cl:'GA'},'ES-IB':{ca:'IB',cl:'IB'},'ES-EF':{ca:'IB',cl:'EF'},CH:{kt:'ZH'},'CH-GE':{kt:'GE'},'CH-SO':{kt:'SO'},LI:{},AT:{},BE:{br:'VL'},'BE-WA':{br:'WA'},'BE-BR':{br:'BR'},NL:{},DK:{},SE:{},FI:{},NO:{},IS:{}};
+export const LAWS={IT:{},LU:{},FR:{},GB:{},IE:{},DE:{},PT:{},ES:{ca:'MD',cl:'CC'},'ES-CT':{ca:'CT',cl:'CT'},'ES-AR':{ca:'AR',cl:'AR'},'ES-NA':{ca:'NA',cl:'NA'},'ES-PV':{ca:'BI',cl:'PV'},'ES-GA':{ca:'GA',cl:'GA'},'ES-IB':{ca:'IB',cl:'IB'},'ES-EF':{ca:'IB',cl:'EF'},CH:{kt:'ZH'},'CH-GE':{kt:'GE'},'CH-SO':{kt:'SO'},LI:{},AT:{},BE:{br:'VL'},'BE-WA':{br:'WA'},'BE-BR':{br:'BR'},NL:{},DK:{},SE:{},FI:{},NO:{},IS:{},PL:{},CZ:{},SK:{},'SK-27':{skn:true},HU:{},SI:{},HR:{},SC:{},NI:{}};
 const est={home:300000,mov:200000};
 export const CASES={
  'spouse and one child':{...est,part:'spouse',kids:1},
@@ -40,6 +40,6 @@ export const CASES={
 };
 const r=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>Math.abs(v)>.005).map(([k,v])=>[k,Math.round(v*100)/100]));
 // amounts in kroner and krónur are larger: the fixed sums of these laws would otherwise swallow every estate
-const UP={DK:10,SE:10,NO:10,IS:100},big=(o,k)=>k===1?o:{...o,...Object.fromEntries(['home','imm','mov','deb','est'].filter(x=>o[x]).map(x=>[x,o[x]*k])),...(o.dons?{dons:o.dons.map(d=>({...d,val:d.val*k}))}:{}),...(o.props?{props:o.props.map(d=>({...d,v:d.v*k}))}:{})};
+const UP={DK:10,SE:10,NO:10,IS:100,PL:4,CZ:25,HU:400},big=(o,k)=>k===1?o:{...o,...Object.fromEntries(['home','imm','mov','deb','est'].filter(x=>o[x]).map(x=>[x,o[x]*k])),...(o.dons?{dons:o.dons.map(d=>({...d,val:d.val*k}))}:{}),...(o.props?{props:o.props.map(d=>({...d,v:d.v*k}))}:{})};
 export function run(k,L){const J=L.slice(0,2),s={...BASE,mov:0,...big(CASES[k],UP[J]||1),...LAWS[L]},c=calc(s,J),t=tax(s,J,c,c.est);
  return{reserved:r(c.R),disposable:Math.round(c.disp*100)/100,receives:r(c.est),short:r(c.les),afterClaim:r(c.fin),tax:Math.round((t.th+t.td+t.imm)*100)/100,...(Object.keys(t.na||{}).length?{taxMissing:Object.keys(t.na)}:{}),...(c.life?{lifeUse:Math.round(c.life.v*100)/100}:{})}}

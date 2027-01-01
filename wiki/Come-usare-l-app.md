@@ -8,7 +8,7 @@ L'app è una pagina web. Non c'è niente da installare e non serve registrarsi. 
 
 ## 1. Scegli il Paese
 
-Scegli il Paese di residenza abituale del defunto, cioè dove viveva di norma. Se la persona è ancora in vita, scegli il Paese in cui vive di norma ora.
+Scegli il Paese di residenza abituale del defunto, cioè dove viveva di norma. Se la persona è ancora in vita, scegli il Paese in cui vive di norma ora. I Paesi sono in un elenco, in ordine alfabetico. Inghilterra e Galles, Scozia e Irlanda del Nord sono tre voci, perché ognuna ha la sua legge.
 
 - Il luogo della morte non conta. Chi viveva in Italia ed è morto in vacanza in Spagna: scegli l'Italia.
 - Non contano nemmeno il Paese degli eredi, la nazionalità o il luogo dei beni.
@@ -66,7 +66,7 @@ Se pensi al tuo testamento, “il defunto” nel modulo sei tu. Inserisci la fam
 
 “Stampa la bozza, o salvala in PDF” dà prima gli appunti, poi il testo del testamento su una pagina a parte.
 
-**La bozza non è un testamento.** In Italia, Lussemburgo, Francia, Belgio, Germania, Austria, Svizzera, Liechtenstein e Spagna un testamento fatto senza notaio vale solo se lo copi tutto a mano e lo firmi. Per la Galizia non abbiamo potuto confermare nemmeno questo. In Portogallo serve sempre un notaio. Per i Paesi Bassi l'app dà le regole e nessuna bozza: lì serve un notaio, e l'olandese non è tra le lingue dell'app. Anche per Danimarca, Svezia, Finlandia, Norvegia e Islanda dà le regole e nessuna bozza: lì servono due testimoni, oppure in Danimarca e Islanda un notaio, e le loro lingue non ci sono nell'app. In Inghilterra e Galles e in Irlanda puoi stamparlo e firmarlo davanti a due testimoni. L'app dice qual è il tuo caso. Prima fallo leggere a un notaio o a un avvocato.
+**La bozza non è un testamento.** In Italia, Lussemburgo, Francia, Belgio, Germania, Austria, Svizzera, Liechtenstein e Spagna un testamento fatto senza notaio vale solo se lo copi tutto a mano e lo firmi. Per la Galizia non abbiamo potuto confermare nemmeno questo. In Portogallo serve sempre un notaio. Per i Paesi Bassi l'app dà le regole e nessuna bozza: lì serve un notaio, e l'olandese non è tra le lingue dell'app. Anche per Danimarca, Svezia, Finlandia, Norvegia, Islanda, Polonia, Cechia, Slovacchia, Ungheria, Slovenia e Croazia dà le regole e nessuna bozza, perché le loro lingue non ci sono nell'app. In Inghilterra e Galles, Irlanda del Nord e Irlanda puoi stamparla e firmarla davanti a due testimoni. In Scozia basta un testimone, e firmi ogni pagina. L'app dice qual è il tuo caso. Prima fallo leggere a un notaio o a un avvocato.
 
 La bozza non comprende chi si occupa dei figli minorenni, condizioni, funerale, account digitali e animali, e vale per una sola persona.
 

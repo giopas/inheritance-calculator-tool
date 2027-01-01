@@ -11,7 +11,7 @@
 # changelog, correct what changed, then write the new version here.
 # npm test fails until it is the version in package.json.
 
-reread_for = "0.8.1"
+reread_for = "0.9.0"
 voice = "en-US-AndrewNeural"      # the voice of the earlier videos
 rate = "+0%"
 
@@ -29,11 +29,11 @@ checks = ["free"]
 
 [[scene]]
 kicker = "1 · THE COUNTRY"
-title = "Many European countries"
+title = "Most EU countries"
 sub = "Choose where the person normally lived."
 pictures = ["countries"]
 points = ["Not where they died, and not where the heirs live", "For Spain and Belgium the region too, for Switzerland the canton"]
-say = "First, choose the country where the person normally lived. The app covers many European countries, each with its own rules."
+say = "First, choose the country where the person normally lived. The app covers most EU countries, and a few more, each with its own rules."
 checks = ["countries"]
 
 [[scene]]
@@ -61,7 +61,7 @@ sub = "One view compares the same family in every country."
 pictures = ["compare"]
 points = ["Shares set by law, when there is no will", "The part you can leave to anyone"]
 say = "The same family, under the law of each country. In Germany and Switzerland the siblings get a quarter. In most countries, the spouse takes everything."
-checks = ["quarter_siblings", "spouse_all"]
+checks = ["quarter_siblings", "spouse_all", "france_germany_differ"]
 
 [[scene]]
 kicker = "5 · THE WILL"

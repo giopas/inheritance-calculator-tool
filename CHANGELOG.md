@@ -4,11 +4,34 @@ All notable changes to this project are documented in this file. Each version's 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). A new 0.x version adds a country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
-## [Unreleased]
+## [0.9.0] — 2027-01-01 — Six more countries, Scotland and Northern Ireland
+
+The app now covers 24 European countries and 26 laws. **No result for the countries already in the app changes.**
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Added
+
+- **Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia.** They have the same things as the others: who inherits without a will, what a will cannot take away, earlier gifts, the tax, and the couples the law recognises. Amounts are in zloty, koruna and forint where that is the money of the country.
+- **Slovakia has two laws.** A new Civil Code applies to deaths from 1 July 2027 and lowers the protected share of the children. The app asks when the person died.
+- **Poland: close family must report.** They pay nothing if they report the inheritance within six months. The app takes it that they did, and you can say they did not.
+- **Hungary: the home of the couple.** When there are children, the home goes to them and the spouse uses it for life. The chart and the tax show both.
+- **Czechia, Slovakia, Slovenia and Croatia: unmarried partners.** In these four a partner can inherit by law after a time together. The app asks how long.
+- **Scotland and Northern Ireland**, each with its own law. In Scotland the spouse first takes the home and some sums, and the spouse and children have legal rights on everything except homes and land. In Northern Ireland nobody has a protected share. Both have a draft will: in Scotland one witness is enough.
 
 ### Changed
 
-- **The video** no longer lists every country.
+- **The first page has one list of countries**, in alphabetical order in your language, in place of the buttons. The other lists of countries follow the same order, and so does the page that compares the laws.
+- **The comparison of the laws** also shows the part of an unmarried partner where the law gives one.
+- **The video** no longer lists every country. It says that the app covers most EU countries.
+
+### Still missing
+
+- **Scotland and Northern Ireland: some laws are marked “to be confirmed”.** The official site was closed on the day of the check, so they were read from copies.
+- In the United Kingdom, a home in one part owned by someone who lived in another follows two laws. The app does not put them together yet, and shows no result.
+- No draft will for the six new countries: the app does not have their languages.
+- Where a rule was not found, such as the tax of some relatives in Slovenia or of an unmarried partner in Croatia, the app says so and shows no figure.
+- As before, no inheritance expert has checked any country.
 
 ## [0.8.1] — 2027-01-01 — Who lived where, and a more careful draft will
 

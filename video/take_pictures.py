@@ -58,19 +58,19 @@ def main():
         def example(n):
             pg.select_option("#cb", str(n)); pg.wait_for_timeout(300); clean()
 
-        pg.goto(PAGE.as_uri()); pg.wait_for_selector("#pIT"); pg.wait_for_timeout(600); clean()
+        pg.goto(PAGE.as_uri()); pg.wait_for_selector("#pJ"); pg.wait_for_timeout(600); clean()
         first = text("#start")
         version = re.search(r"Version (\d+(?:\.\d+)+)", first).group(1)
-        facts["countries"] = [x.strip() for x in pg.eval_on_selector_all(".pay button", "e => e.map(x => x.innerText)")] == [
-            "Italy", "Luxembourg", "France", "Belgium", "Netherlands", "Germany", "Austria", "Switzerland", "Liechtenstein", "Denmark", "Sweden", "Finland", "Norway", "Iceland", "Spain", "Portugal",
-            "England and Wales", "Ireland"]
+        facts["countries"] = [x.strip() for x in pg.eval_on_selector_all("#pJ option", "e => e.slice(1).map(x => x.text)")] == [
+            "Austria", "Belgium", "Croatia", "Czechia", "Denmark", "England and Wales", "Finland", "France", "Germany", "Hungary", "Iceland", "Ireland", "Italy", "Liechtenstein", "Luxembourg",
+            "Netherlands", "Northern Ireland", "Norway", "Poland", "Portugal", "Scotland", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland"]   # 19 of the 27 EU countries
         facts["languages"] = pg.eval_on_selector_all("#langA option", "e => e.length") == 6
-        rows = pg.eval_on_selector_all(".pay button", "e => e[5].getBoundingClientRect().bottom + scrollY") + 12   # three rows: the video does not list every country
-        shot("start", 0, rows)
+        rows = y("#pJ", "bottom") + 14
+        shot("start", 0, y("#ppriv", "bottom") + 14)
         shot("countries", y("#start h2") - 12, rows)
         shot("private", y("#ppriv") - 60, y("#pnew", "bottom") + 54)
 
-        pg.click("#pIT"); pg.click("#ppriv"); pg.wait_for_timeout(400)
+        pg.select_option("#pJ", "IT"); pg.click("#ppriv"); pg.wait_for_timeout(400)
         facts["examples"] = pg.eval_on_selector_all("#cb option", "e => e.filter(o => o.value).length") == 17
         facts["private"] = "Private mode: nothing is saved" in text() and "It is not sent to anyone" in first
 
@@ -83,11 +83,14 @@ def main():
         shot("family", y("#famR") - 4, y("#nmD") - 4)
         shot("estate", y("#estR") - 4, y("#donR") - 4)
         shot("shares", y("#rT") - 16, y("#tax") - 44)
-        laws = re.split(r"\b(Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands|Denmark|Sweden|Finland|Norway|Iceland)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
+        laws = re.split(r"\b(Northern Ireland|Scotland|Poland|Czechia|Slovakia|Hungary|Slovenia|Croatia|Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands|Denmark|Sweden|Finland|Norway|Iceland)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
         laws = dict(zip(laws[1::2], laws[2::2]))
         facts["quarter_siblings"] = all("Siblings 1/4" in laws.get(c, "") for c in ("Germany", "Switzerland"))
-        facts["spouse_all"] = len(laws) == 18 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") > len(laws) / 2
-        shot("compare", y("#cmp") - 16, pg.evaluate("document.querySelector('#cmp').children[5].getBoundingClientRect().bottom + scrollY") + 10)   # Italy to Germany
+        facts["spouse_all"] = len(laws) == 26 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") > len(laws) / 2
+        # France and Germany stand next to each other and differ: the spouse takes all, or three quarters
+        box = pg.evaluate("[...document.querySelectorAll('#cmp > div')].filter(x => /^(France|Germany)$/.test(x.querySelector('h3').textContent)).map(x => [x.getBoundingClientRect().top + scrollY, x.getBoundingClientRect().bottom + scrollY])")
+        facts["france_germany_differ"] = len(box) == 2 and "Spouse all" in laws["France"] and "Spouse 3/4" in laws["Germany"]
+        shot("compare", box[0][0] - 12, box[1][1] + 10)
 
         # A will that leaves out a child, €400,000
         example(10)

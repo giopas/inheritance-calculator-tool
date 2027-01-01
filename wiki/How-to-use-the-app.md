@@ -6,7 +6,7 @@ The app is a web page. There is nothing to install and no account to create. Not
 
 ## 1. Choose the country
 
-Choose the country where the deceased had their habitual residence, that is where they normally lived. If the person is still alive, choose the country where they normally live now.
+Choose the country where the deceased had their habitual residence, that is where they normally lived. If the person is still alive, choose the country where they normally live now. The countries are in a list, in alphabetical order. England and Wales, Scotland and Northern Ireland are three entries, because each has its own law.
 
 - The place of death does not count. Someone who lived in Italy and died on holiday in Spain: choose Italy.
 - The country of the heirs, the nationality and the place of the assets do not count either.
@@ -64,7 +64,7 @@ If you are thinking about your own will, “the deceased” in the form is you. 
 
 “Print the draft, or save it as PDF” gives you the notes first, and then the text of the will on a page of its own.
 
-**The draft is not a will.** In Italy, Luxembourg, France, Belgium, Germany, Austria, Switzerland, Liechtenstein and Spain, a will made without a notary is valid only if you copy all of it by hand and sign it. In Galicia we could not confirm even that. In Portugal a notary is always needed. For the Netherlands the app gives the rules and no draft: a will there needs a notary, and Dutch is not among the languages of the app. For Denmark, Sweden, Finland, Norway and Iceland too it gives the rules and no draft: a will there needs two witnesses, or in Denmark and Iceland a notary, and their languages are not in the app. In England and Wales and in Ireland you can print it, and sign it in front of two witnesses. The app says which case is yours. Ask a notary or a lawyer to read it first.
+**The draft is not a will.** In Italy, Luxembourg, France, Belgium, Germany, Austria, Switzerland, Liechtenstein and Spain, a will made without a notary is valid only if you copy all of it by hand and sign it. In Galicia we could not confirm even that. In Portugal a notary is always needed. For the Netherlands the app gives the rules and no draft: a will there needs a notary, and Dutch is not among the languages of the app. For Denmark, Sweden, Finland, Norway, Iceland, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia too it gives the rules and no draft, because their languages are not in the app. In England and Wales, Northern Ireland and Ireland you can print it, and sign it in front of two witnesses. In Scotland one witness is enough, and you sign every page. The app says which case is yours. Ask a notary or a lawyer to read it first.
 
 The draft does not cover guardians for children, conditions, funeral wishes, digital accounts and animals, and it is for one person only.
 

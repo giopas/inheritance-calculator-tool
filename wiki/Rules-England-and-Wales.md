@@ -90,7 +90,7 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 
 ## What the app leaves out
 
-- This covers England and Wales. Scotland and Northern Ireland have different rules.
+- This covers England and Wales. Scotland and Northern Ireland have their own rules: choose them in the list of countries.
 - If two people own a home as "joint tenants", it passes straight to the other owner: say so under “Who owned it”, and the app leaves it out.
 - Personal belongings go to the spouse on top of the £322,000: here they are part of the total.
 - Exemptions for small gifts, such as the £3,000 a year, are not calculated.
