@@ -1,7 +1,7 @@
 <!-- Made by tools/make-wiki.mjs. Do not edit by hand. -->
 # Which law applies
 
-EU Regulation 650/2012 decides in Italy, Luxembourg, France, Germany, Spain, Portugal, Austria, Belgium, the Netherlands, Sweden, Finland, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia. The United Kingdom, Ireland, Denmark, Norway, Iceland, Switzerland and Liechtenstein do not apply it.
+EU Regulation 650/2012 decides in Italy, Luxembourg, France, Germany, Spain, Portugal, Austria, Belgium, the Netherlands, Sweden, Finland, Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania. The United Kingdom, Ireland, Denmark, Norway, Iceland, Switzerland and Liechtenstein do not apply it.
 
 1. **Normally, the country of habitual residence of the deceased**, that is where they normally lived when they died. The place of death does not count, for example a hospital or a holiday abroad. It covers all the assets, wherever they are.
 2. **A person can choose** the law of a country whose nationality they hold. The choice must be written in the will. The app then divides the estate by the chosen law and works out the tax of the country of habitual residence.
@@ -43,5 +43,12 @@ Source: [EU Regulation 650/2012, articles 20 to 22 and 34](https://www.legislati
 | Hungary | Hungary taxes each person who inherits. Homes and land outside Hungary are never taxed there. |
 | Slovenia | Slovenia taxes each person who inherits. We did not read the rule in force for homes and land abroad. |
 | Croatia | Croatia taxes each person who inherits. We did not read what happens with assets abroad. |
+| Greece | Greece taxes each person who inherits. Homes and land outside Greece are not taxed there. |
+| Malta | Malta has no tax on inheritances, only a duty on homes and land that are in Malta. |
+| Romania | Romania has no tax on inheritances. An estate settled more than two years after the death pays 1% on homes and land in Romania. |
+| Bulgaria | Bulgaria taxes only siblings and other people outside the direct line. We did not read how the tax paid abroad is taken off. |
+| Estonia | Estonia has no tax on inheritances. The country where a home or land is, or where the person who inherits lives, can still ask for its own. |
+| Latvia | Latvia has no tax on inheritances, only a fee to enter homes and land in its land register. |
+| Lithuania | Lithuania taxes only people outside the close family. We did not read how the tax paid abroad is taken off. |
 | Scotland | The United Kingdom taxes assets everywhere if the deceased was resident there for at least 10 of the last 20 years; otherwise only assets located there. Someone who left can still be taxed there on everything for 3 to 10 years. |
 | Northern Ireland | The United Kingdom taxes assets everywhere if the deceased was resident there for at least 10 of the last 20 years; otherwise only assets located there. Someone who left can still be taxed there on everything for 3 to 10 years. |

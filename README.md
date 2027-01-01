@@ -2,7 +2,7 @@
 
 # Inheritance Calculator Tool
 
-When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for 24 European countries: Austria, Belgium, Croatia, Czechia, Denmark, Finland, France, Germany, Hungary, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, the Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia, Spain, Sweden, Switzerland and the United Kingdom, where England and Wales, Scotland and Northern Ireland each have their own law.
+When someone dies, who gets what? This app gives you a first idea in a few minutes, in plain words, for 31 European countries: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, the Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland and the United Kingdom, where England and Wales, Scotland and Northern Ireland each have their own law.
 
 **Open it: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -69,7 +69,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 
 ## What it does
 
-- **24 countries, 26 laws.** Choose one from the list when you start and switch whenever you like. One view compares the same family under all the laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region. For Switzerland it has the tax of all 26 cantons, and for Belgium that of the three regions.
+- **31 countries, 33 laws.** Choose one from the list when you start and switch whenever you like. One view compares the same family under all the laws. For Spain the app covers the Civil Code, the regions with their own inheritance law, and the tax of every region. For Switzerland it has the tax of all 26 cantons, and for Belgium that of the three regions.
 - **A chart that stays in sight.** It shows what each person receives, also a friend, a charity or the State, and changes as you type.
 - **Example families.** Seventeen to start from: a married couple with two children, an unmarried couple, a couple with no children and a father-in-law, and more.
 - **Wills.** Say who gets the home and split the rest by percentage, or pick a ready-made will such as "as much as possible to the spouse". Next to each person you see the least the law protects, and a warning if the will goes below.
@@ -113,7 +113,7 @@ npm run build      # dist/ is the web page, build/ the single file to download
 
 ## What it leaves out
 
-No draft will for the Netherlands: a will there needs a notary, and Dutch is not among the languages of the app. None for Denmark, Sweden, Finland, Norway, Iceland, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia either: the app does not have their languages. In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. In the United Kingdom, a home in one part owned by someone who lived in another part: two laws would divide the estate, and the app does not put them together yet. The full list is in the app, under Limits.
+No draft will for the Netherlands and Malta: a will there needs a notary or, in Malta, a court that keeps it. None for Denmark, Sweden, Finland, Norway, Iceland, Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, Greece, Romania, Bulgaria, Estonia, Latvia and Lithuania either: the app does not have their languages. In the draft will: guardians for children, conditions, funeral wishes, digital accounts, animals, and a will for two people. In the calculation: trusts, the tax reliefs for company shares and businesses (the app explains them and taxes the full value), and the tax a second country can ask for on accounts, shares or anything else that is not a home or land. In the United Kingdom, a home in one part owned by someone who lived in another part: two laws would divide the estate, and the app does not put them together yet. The full list is in the app, under Limits.
 
 ## Licence
 

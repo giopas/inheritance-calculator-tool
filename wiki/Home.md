@@ -1,6 +1,6 @@
 # Inheritance Calculator Tool
 
-When someone dies, who gets what? The app gives you a first idea in a few minutes, for 24 European countries: most of the European Union, the United Kingdom, Switzerland, Liechtenstein, Norway and Iceland.
+When someone dies, who gets what? The app gives you a first idea in a few minutes, for 31 European countries: all of the European Union except Cyprus, the United Kingdom, Switzerland, Liechtenstein, Norway and Iceland.
 
 **[Open the app](https://giopas.github.io/inheritance-calculator-tool/)**
 
@@ -11,7 +11,7 @@ When someone dies, who gets what? The app gives you a first idea in a few minute
 ## Use it
 
 - [[How to use the app|How-to-use-the-app]] ([italiano](Come-usare-l-app), [français](Utiliser-l-application), [Deutsch](App-benutzen), [español](Usar-la-aplicacion), [português](Usar-a-aplicacao))
-- [[Example families|Example-families]]: seventeen families under the twenty-six laws
+- [[Example families|Example-families]]: seventeen families under the thirty-three laws
 - [[Definitions]]: the legal words, explained simply
 
 ## Which country to choose
@@ -42,6 +42,13 @@ The country where the person who died had their habitual residence, that is wher
 | Hungary | [Rules](Rules-Hungary) | |
 | Slovenia | [Rules](Rules-Slovenia) | |
 | Croatia | [Rules](Rules-Croatia) | |
+| Greece | [Rules](Rules-Greece) | |
+| Malta | [Rules](Rules-Malta) | |
+| Romania | [Rules](Rules-Romania) | |
+| Bulgaria | [Rules](Rules-Bulgaria) | |
+| Estonia | [Rules](Rules-Estonia) | |
+| Latvia | [Rules](Rules-Latvia) | |
+| Lithuania | [Rules](Rules-Lithuania) | |
 | Spain, region by region | [Rules](Rules-Spain) | [Reglas](Reglas-Espana) |
 | Portugal | [Rules](Rules-Portugal) | [Regras](Regras-Portugal) |
 | England and Wales | [Rules](Rules-England-and-Wales) | |

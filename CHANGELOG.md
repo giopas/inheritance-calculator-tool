@@ -4,6 +4,36 @@ All notable changes to this project are documented in this file. Each version's 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). A new 0.x version adds a country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
+## [0.10.0] — 2027-01-01 — Seven more countries: Greece, Malta, Romania, Bulgaria and the Baltics
+
+The app now covers 31 European countries and 33 laws: all of the European Union except Cyprus. **For the countries already in the app, no result changes.**
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Added
+
+- **Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania.** They have the same things as the others: who inherits without a will, what a will cannot take away, earlier gifts, the tax, and the couples the law recognises. Romania counts in lei, the other six in euro.
+- **Greece: the new law.** A law of 2026 changed the shares for deaths from 16 September 2026. Most pages on the internet still show the old ones. With a spouse and one child, the spouse now takes a third. The app has only the new law.
+- **Greece and Bulgaria: how long the couple was married.** In Greece it changes the tax of the spouse, in Bulgaria the spouse's share beside siblings. The app asks.
+- **Estonia and Lithuania: who needed support.** There the law protects a child, a spouse or a parent only if the deceased had to support them. You tick who did.
+- **Malta: a duty on homes and land in place of a tax.** The home that goes to the spouse or the children is exempt.
+- **Romania: 1% only when the estate is settled more than two years after the death.** You say if that is the case.
+- **Bulgaria: the rate of your municipality.** Spouse, children and parents pay nothing. For the others each municipality sets its own rate, so you type it.
+- **Latvia: the fee of the land register**, which is lower for those who lived with the deceased.
+
+### Changed
+
+- **The comparison of the laws** now shows 33 of them.
+- **The video and the pictures** were updated for the new countries.
+
+### Still missing
+
+- **Greece: one point is our own reading.** When a parent has died, their part goes to the siblings, or to the spouse if there are none. No court has explained it yet, and the app says so. The relief for a first home is not calculated either, so the tax can be lower. Gifts of money count as sent through a bank: in cash, the tax starts from the first euro.
+- **Romania, Bulgaria, Latvia and Lithuania: couples of the same sex.** They cannot marry there. We did not find whether a spouse married in another country inherits: ask a lawyer.
+- No draft will for the seven new countries. In Malta a will written only by hand is not valid, and for the others the app does not have their languages.
+- Cyprus: its law could not be read yet.
+- As before, no inheritance expert has checked any country.
+
 ## [0.9.0] — 2027-01-01 — Six more countries, Scotland and Northern Ireland
 
 The app now covers 24 European countries and 26 laws. **For the countries already in the app, one result changes:** England and Wales, when a will leaves only a part of the estate to someone and there are a spouse and children (see “Fixed”).

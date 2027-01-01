@@ -48,7 +48,7 @@ Choose a family under “Start from an example” and change it, or fill in the 
 - “Details that change the tax”: in the United Kingdom, say whether the deceased was a long-term UK resident, that is for at least 10 of the last 20 years. If you do not know, the results show the tax in both cases. When a home or land is abroad, the app asks in Spain whether an heir lives elsewhere. In Ireland it first asks whether the deceased was new to the country.
 - “Why this result” names the rule behind it, with a link when there is one.
 
-Lower on the page you can compare “The same family under 26 laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
+Lower on the page you can compare “The same family under 33 laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
 
 “Which law applies?”, at the top of the form, opens a few questions that change the result. When you have answered, press “Continue with the family and the amounts”. Enter the country of habitual residence, the citizenships, and the law chosen in the will if there is one. The shares then follow the chosen law, and the taxes the country of habitual residence. If the law is that of a country the app does not know, it says so and shows no shares.
 
@@ -64,7 +64,7 @@ If you are thinking about your own will, “the deceased” in the form is you. 
 
 “Print the draft, or save it as PDF” gives you the notes first, and then the text of the will on a page of its own.
 
-**The draft is not a will.** In Italy, Luxembourg, France, Belgium, Germany, Austria, Switzerland, Liechtenstein and Spain, a will made without a notary is valid only if you copy all of it by hand and sign it. In Galicia we could not confirm even that. In Portugal a notary is always needed. For the Netherlands the app gives the rules and no draft: a will there needs a notary, and Dutch is not among the languages of the app. For Denmark, Sweden, Finland, Norway, Iceland, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia too it gives the rules and no draft, because their languages are not in the app. In England and Wales, Northern Ireland and Ireland you can print it, and sign it in front of two witnesses. In Scotland one witness is enough, and you sign every page. The app says which case is yours. Ask a notary or a lawyer to read it first.
+**The draft is not a will.** In Italy, Luxembourg, France, Belgium, Germany, Austria, Switzerland, Liechtenstein and Spain, a will made without a notary is valid only if you copy all of it by hand and sign it. In Galicia we could not confirm even that. In Portugal a notary is always needed. For the Netherlands and Malta the app gives the rules and no draft: a will there is made with a notary or, in Malta, also left closed with a court. For Denmark, Sweden, Finland, Norway, Iceland, Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, Greece, Romania, Bulgaria, Estonia, Latvia and Lithuania too it gives the rules and no draft, because their languages are not in the app. In England and Wales, Northern Ireland and Ireland you can print it, and sign it in front of two witnesses. In Scotland one witness is enough, and you sign every page. The app says which case is yours. Ask a notary or a lawyer to read it first.
 
 The draft does not cover guardians for children, conditions, funeral wishes, digital accounts and animals, and it is for one person only.
 

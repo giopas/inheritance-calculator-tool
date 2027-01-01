@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 VERSION = json.loads((pathlib.Path(__file__).resolve().parent.parent / "package.json").read_text())["version"]
 
 URL = (pathlib.Path(__file__).resolve().parent.parent / "dist/index.html").as_uri()
-LAWS = ("IT", "LU", "FR", "DE", "ES", "PT", "GB", "IE", "CH", "LI", "AT", "BE", "NL", "DK", "SE", "FI", "NO", "IS", "PL", "CZ", "SK", "HU", "SI", "HR", "SC", "NI")
+LAWS = ("IT", "LU", "FR", "DE", "ES", "PT", "GB", "IE", "CH", "LI", "AT", "BE", "NL", "DK", "SE", "FI", "NO", "IS", "PL", "CZ", "SK", "HU", "SI", "HR", "GR", "MT", "RO", "BG", "EE", "LV", "LT", "SC", "NI")
 STEPS = ["kids", "dk", "par", "gra", "sib", "half", "ds"]
 
 
@@ -284,7 +284,7 @@ class Page(unittest.TestCase):
             self.assertIn(app, __import__("urllib.parse").parse.unquote(link)); self.assertEqual(self.errors, [])
 
     def test_each_law_opens_with_its_own_currency_and_address(self):
-        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€"), ("CH", "switzerland", "CHF"), ("LI", "liechtenstein", "CHF"), ("AT", "austria", "€"), ("BE", "belgium", "€"), ("NL", "netherlands", "€"), ("DK", "denmark", "DKK"), ("SE", "sweden", "SEK"), ("FI", "finland", "€"), ("NO", "norway", "NOK"), ("IS", "iceland", "ISK"), ("PL", "poland", "PLN"), ("CZ", "czechia", "CZK"), ("SK", "slovakia", "€"), ("HU", "hungary", "HUF"), ("SI", "slovenia", "€"), ("HR", "croatia", "€"), ("SC", "scotland", "£"), ("NI", "northern-ireland", "£")):
+        for law, name, sign in (("IT", "italy", "€"), ("LU", "luxembourg", "€"), ("FR", "france", "€"), ("DE", "germany", "€"), ("ES", "spain", "€"), ("PT", "portugal", "€"), ("GB", "england", "£"), ("IE", "ireland", "€"), ("CH", "switzerland", "CHF"), ("LI", "liechtenstein", "CHF"), ("AT", "austria", "€"), ("BE", "belgium", "€"), ("NL", "netherlands", "€"), ("DK", "denmark", "DKK"), ("SE", "sweden", "SEK"), ("FI", "finland", "€"), ("NO", "norway", "NOK"), ("IS", "iceland", "ISK"), ("PL", "poland", "PLN"), ("CZ", "czechia", "CZK"), ("SK", "slovakia", "€"), ("HU", "hungary", "HUF"), ("SI", "slovenia", "€"), ("HR", "croatia", "€"), ("GR", "greece", "€"), ("MT", "malta", "€"), ("RO", "romania", "RON"), ("BG", "bulgaria", "€"), ("EE", "estonia", "€"), ("LV", "latvia", "€"), ("LT", "lithuania", "€"), ("SC", "scotland", "£"), ("NI", "northern-ireland", "£")):
             pg = self.open(); self.new(pg, law=law); pg.fill("#home", "900000"); pg.click("#p-kids")
             self.assertTrue(pg.url.endswith("#" + name)); self.assertIn(sign, pg.inner_text("#res"))
             self.assertNotIn("€" if sign == "£" else "£", pg.inner_text("#res")); self.assertEqual(self.errors, [])

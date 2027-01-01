@@ -3,7 +3,7 @@
 const MID=['PL','CZ','SK','HU','SI','HR'],MONEYSHARE=['PL','CZ','HU'],
  MLAW={PL:'Kodeks cywilny',CZ:'Občanský zákoník',HU:'Ptk.',SI:'Zakon o dedovanju',HR:'Zakon o nasljeđivanju'},
  // the sentence with its article. SK: the article of the law in force on the day of the death
- mc=(J,t,a,s={})=>{const art=J==='PL'||J==='SI'||J==='HR',many=a.includes(',');return t.replace('{0}',`${art?many?'arts.':'art.':many?'§§':'§'} ${a} ${J==='SK'?s.skn?'zákon 260/2026':'Občiansky zákonník':MLAW[J]}`)},
+ mc=(J,t,a,s={})=>{const art=!['CZ','SK','HU','EE'].includes(J),many=a.includes(',');return t.replace('{0}',`${art?many?'arts.':'art.':many?'§§':'§'} ${a} ${J==='SK'?s.skn?'zákon 260/2026':'Občiansky zákonník':MLAW[J]}`)},
  young=(s,i)=>!!s.px?.[i]?.y,unfit=(s,i)=>!!s.px?.[i]?.u;
 const M_ONLYKIDS='With no spouse, everything goes to the children in equal parts ({0}).',M_NOPAR='When there are children, parents and siblings do not inherit.',M_HALVES='Each parent takes half of that part. The half of a parent who has died goes to that parent\'s descendants, or else to the other parent ({0}).',M_HALF='Half-siblings share only in the half of the parent they have in common with the deceased ({0}).',M_GRAND='With no parents or siblings, the grandparents inherit, or their descendants ({0}).',M_REL='The closest relatives inherit ({0}).',M_STATE='No heir: the estate goes to the State ({0}).',M_HALFSP='With no children, the spouse takes 1/2 and the parents, or their descendants, the other half ({0}).',M_ALLSP='With no children, parents or siblings, everything goes to the spouse. Grandparents do not inherit ({0}).',M_EQ='The spouse and the children take equal parts ({0}).';
 // parents and siblings, then grandparents, then the others
@@ -90,7 +90,7 @@ function taxPL(s,c,amt,o){const cl=k=>['spouse','child','gchild','step','parent'
   h('v','Gifts of the last five years, added',b);say(h,k,amt[i]+b);h('x','Tax already counted on those gifts',-due(k,b));o.heir[i]=due(k,amt[i]+b)-due(k,b)}}
 // Czechia and Slovakia: nothing on what is inherited
 const taxNone=(J,why)=>function(s,c,amt,o){for(const i in amt)if(amt[i]>0){const h=noter(o,i);o.heir[i]=0;h('v','What this person receives',amt[i]);nil(h,why)}
- eachGift(c,(i,k,l)=>{if(J==='CZ'&&!['spouse','child','gchild','step','parent','grand','sib','half','nephew'].includes(k)&&Object.values(byYear(l)).some(y=>sumD(y)>5e4)){o.na['g'+i]=MIDNA.giftCZ;return}const h=noter(o,'g'+i);o.don[i]=0;h('v','Gifts received',sumD(l));nil(h,J==='SK'?why:'Exempt: no tax for this person')});for(const i in c.ins)o.na['l'+i]=MIDNA.ins};
+ eachGift(c,(i,k,l)=>{if(J==='CZ'&&!['spouse','child','gchild','step','parent','grand','sib','half','nephew'].includes(k)&&Object.values(byYear(l)).some(y=>sumD(y)>5e4)){o.na['g'+i]=MIDNA.giftCZ;return}const h=noter(o,'g'+i);o.don[i]=0;h('v','Gifts received',sumD(l));nil(h,J!=='CZ'?why:'Exempt: no tax for this person')});for(const i in c.ins)o.na['l'+i]=MIDNA.ins};
 const taxCZ=taxNone('CZ','Czechia has no inheritance tax. An inheritance is always exempt from income tax'),taxSK=taxNone('SK','Slovakia has had no tax on inheritances and gifts since 2004');
 // Hungary: 18%, 9% on the home, nothing for close family and siblings. Homes and land abroad are never taxed
 function taxHU(s,c,amt,o){const ex=k=>['spouse','child','gchild','parent','grand','sib','half'].includes(k),part=splitOf(s,c,amt,'HU');

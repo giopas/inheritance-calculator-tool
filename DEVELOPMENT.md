@@ -29,7 +29,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 | Path | What it is |
 |---|---|
 | `src/engine.js` | The rules of Italy, Luxembourg, France, England and Wales and Ireland, and what all laws share. Pure functions, no access to the page. |
-| `src/law-de.js`, `src/law-pt.js`, `src/law-es.js`, `src/law-ch.js`, `src/law-at.js`, `src/law-be.js`, `src/law-nl.js`, `src/law-nordic.js`, `src/law-central.js`, `src/law-uk.js` | The rules of Germany, Portugal, Spain, Switzerland with Liechtenstein, Austria, Belgium, the Netherlands, Denmark, Sweden, Finland, Norway and Iceland, then Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia, and last Scotland and Northern Ireland. |
+| `src/law-de.js`, `src/law-pt.js`, `src/law-es.js`, `src/law-ch.js`, `src/law-at.js`, `src/law-be.js`, `src/law-nl.js`, `src/law-nordic.js`, `src/law-central.js`, `src/law-east.js`, `src/law-uk.js` | The rules of Germany, Portugal, Spain, Switzerland with Liechtenstein, Austria, Belgium, the Netherlands, Denmark, Sweden, Finland, Norway and Iceland, then Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia, then Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania, and last Scotland and Northern Ireland. |
 | `src/abroad.js` | Homes and land in a second country: the tax there and what the country of residence takes off. |
 | `src/will.js` | The list of what a person owns, the draft will, sentence by sentence, and the rules on wills of each country. |
 | `src/law-es-tables.js` | The tax of each Spanish region. |

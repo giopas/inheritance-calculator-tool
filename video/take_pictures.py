@@ -62,8 +62,8 @@ def main():
         first = text("#start")
         version = re.search(r"Version (\d+(?:\.\d+)+)", first).group(1)
         facts["countries"] = [x.strip() for x in pg.eval_on_selector_all("#pJ option", "e => e.slice(1).map(x => x.text)")] == [
-            "Austria", "Belgium", "Croatia", "Czechia", "Denmark", "England and Wales", "Finland", "France", "Germany", "Hungary", "Iceland", "Ireland", "Italy", "Liechtenstein", "Luxembourg",
-            "Netherlands", "Northern Ireland", "Norway", "Poland", "Portugal", "Scotland", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland"]   # 19 of the 27 EU countries
+            "Austria", "Belgium", "Bulgaria", "Croatia", "Czechia", "Denmark", "England and Wales", "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland", "Ireland", "Italy", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Malta",
+            "Netherlands", "Northern Ireland", "Norway", "Poland", "Portugal", "Romania", "Scotland", "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland"]   # 26 of the 27 EU countries
         facts["languages"] = pg.eval_on_selector_all("#langA option", "e => e.length") == 6
         rows = y("#pJ", "bottom") + 14
         shot("start", 0, y("#ppriv", "bottom") + 14)
@@ -83,10 +83,10 @@ def main():
         shot("family", y("#famR") - 4, y("#nmD") - 4)
         shot("estate", y("#estR") - 4, y("#donR") - 4)
         shot("shares", y("#rT") - 16, y("#tax") - 44)
-        laws = re.split(r"\b(Northern Ireland|Scotland|Poland|Czechia|Slovakia|Hungary|Slovenia|Croatia|Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands|Denmark|Sweden|Finland|Norway|Iceland)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
+        laws = re.split(r"\b(Northern Ireland|Scotland|Poland|Czechia|Slovakia|Hungary|Slovenia|Croatia|Greece|Malta|Romania|Bulgaria|Estonia|Latvia|Lithuania|Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands|Denmark|Sweden|Finland|Norway|Iceland)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
         laws = dict(zip(laws[1::2], laws[2::2]))
         facts["quarter_siblings"] = all("Siblings 1/4" in laws.get(c, "") for c in ("Germany", "Switzerland"))
-        facts["spouse_all"] = len(laws) == 26 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") > len(laws) / 2
+        facts["spouse_all"] = len(laws) == 33 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") > len(laws) / 2
         # France and Germany stand next to each other and differ: the spouse takes all, or three quarters
         box = pg.evaluate("[...document.querySelectorAll('#cmp > div')].filter(x => /^(France|Germany)$/.test(x.querySelector('h3').textContent)).map(x => [x.getBoundingClientRect().top + scrollY, x.getBoundingClientRect().bottom + scrollY])")
         facts["france_germany_differ"] = len(box) == 2 and "Spouse all" in laws["France"] and "Spouse 3/4" in laws["Germany"]

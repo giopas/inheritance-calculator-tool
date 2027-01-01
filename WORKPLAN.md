@@ -5,10 +5,23 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 ## Where we are
 
 - Released: v0.8.1. Every version from v0.1.0 to v0.8.1 was checked after its release (30 December 2026 to 1 January 2027). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Next: v0.10.0, Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania.
+- v0.9.0 was pushed on 1 January 2027, but the browser tests stopped it: a sentence on Scotland had no translation. Only the wiki went out. Corrected the same day.
+- Next: v0.11.0, Cyprus, once its law can be read. cylaw.org refuses every browser we tried.
 - The video says "most EU countries" and lists none (decided on 1 January 2027).
 
 ## What is left
+
+Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania (v0.10.0). Not found or not confirmed, and said in the app:
+
+- Greece: Law 5303/2026 replaced the inheritance law for deaths from 16 September 2026. How the part of a dead parent moves to the siblings or to the spouse (art. 1809) is our reading: no court has explained it yet. Not calculated: the relief for a first home, the official value of homes and land, earlier gifts in the tax, and the class of an unmarried partner.
+- Malta: the 5% duty looks at homes and land before debts. Not read: how a gift of a home or land is taxed.
+- Romania: whether debts are taken off before the 1% on estates settled after two years. The limit on what a second spouse can receive (art. 1090) is said and not checked.
+- Bulgaria: each municipality sets the rate, so the person types it. The tax authority's page was not read in euro: the threshold is the old 250,000 leva converted, €127,822.97.
+- Estonia and Lithuania: the protected share is only for someone who needed support. The app asks. What counts as needing support is decided by a court.
+- Latvia: the fee of the land register when a will covers only a part of the estate. Whether gifts to people outside the family count for the protected share.
+- Lithuania: the code was read in the official Word file from e-seimas.lrs.lt, version of 1 January 2027. A new version starts on 1 July 2027: read it again then. How tax paid abroad is taken off. Whether the partnerships that courts began to recognise in 2025 inherit.
+- Romania, Bulgaria, Latvia and Lithuania: after the ruling of the Court of Justice of the European Union on same-sex marriages made in another member state (C-713/23), whether such a spouse inherits. Nothing found.
+- Draft wills in Greek, Romanian, Bulgarian, Estonian, Latvian and Lithuanian: later, because the app does not have those languages.
 
 Scotland and Northern Ireland (v0.9.0). Not calculated or not read, and said in the app:
 
@@ -188,6 +201,7 @@ Checks waiting for giopas:
 | Date | Decision |
 |---|---|
 | 31 Dec 2026 | The other countries of the European Economic Area, with Switzerland, in four releases: 0.7.0 Switzerland, Liechtenstein, Austria, Belgium, Netherlands; 0.8.0 Denmark, Sweden, Finland, Norway, Iceland; 0.9.0 Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia; 0.10.0 Greece, Cyprus, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania. The app keeps its six languages, with the legal names in the language of each country too. The draft will comes later where the app does not have the language. Decided by giopas. |
+| 1 Jan 2027 | v0.10.0: in Greece and Bulgaria the app asks for the years of marriage, in Romania whether the estate is settled within two years, in Bulgaria the rate of the municipality, in Latvia who lived with the deceased, in Estonia and Lithuania who needed support. By Claude, giopas to confirm. |
 | 1 Jan 2027 | Cyprus moves from 0.10.0 to 0.11.0, because its law could not be read. The other seven countries do not wait for it. |
 | 31 Dec 2026 | v0.7.0: Switzerland and Liechtenstein count in francs, with the typed rate for the comparison. In Belgium the couple is taken as sharing what it bought in the marriage, because the spouse's part depends on it. Where the canton or the commune leaves a gap, no figure. By Claude, giopas to confirm. |
 | 31 Dec 2026 | A two-minute video in English presents the app: linked from the README, played at `.../video/`, attached to each release. Its words and pictures are reread at every version, and the tests stop a release that forgets it. The README shows the logo. Decided by giopas; the page and the tests by Claude, as in his other projects. |

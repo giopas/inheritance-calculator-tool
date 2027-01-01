@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.10.0** | **Seven more countries: Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania. All of the European Union except Cyprus** |
 | **v0.9.0** | **Six more countries: Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia. Scotland and Northern Ireland with their own laws. The countries in one list, in alphabetical order** |
 | **v0.8.1** | **Corrections after an outside review: who lived where and the tax on homes abroad (United Kingdom, Spain, Ireland), equal parts in the draft will, and a question on earlier wills** |
 | **v0.8.0** | **Five more countries: Denmark, Sweden, Finland, Norway and Iceland. Amounts in their currencies** |
@@ -29,11 +30,11 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 A new 0.x version is for a new country or a major change to how results are worked out. Everything else is a 0.x.y version.
 
-- **The other countries of the European Economic Area.** One more release. The app stays in its six languages, and shows the legal names in the language of each country too. The draft will comes later for a country whose language the app does not have.
+- **The last country of the European Economic Area.** One more release. The app stays in its six languages, and shows the legal names in the language of each country too. The draft will comes later for a country whose language the app does not have.
 
 | Version | Countries |
 |---|---|
-| v0.10.0 | Greece, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania |
+| **v0.10.0** | **Seven more countries: Greece, Malta, Romania, Bulgaria, Estonia, Latvia and Lithuania. All of the European Union except Cyprus** |
 | v0.11.0 | Cyprus, once its law can be read |
 
 - **The Swiss tables of 2027.** The figures in the app are those of 2026. Several cantons have not published theirs for 2027.
