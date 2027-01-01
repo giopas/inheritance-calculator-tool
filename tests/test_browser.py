@@ -183,6 +183,25 @@ class Page(unittest.TestCase):
         pg.select_option("#law", "IT"); self.assertEqual(pg.locator("#away").count(), 0)
         pg.select_option("#law", "LU"); self.assertIn("Luxembourg does not tax homes and land abroad", pg.inner_text("#away")); pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#pl0"), "IT"); self.assertEqual(self.errors, [])
 
+    def test_who_lived_where_changes_the_tax(self):
+        pg = self.open("en"); self.new(pg, law="GB"); pg.click("#p-kids"); pg.fill("#mov", "100000"); self.assertEqual(pg.locator("#tax #unsure").count(), 0)
+        pg.click("#addP"); pg.fill("#pv0", "425000"); pg.select_option("#pl0", "PT"); text = pg.inner_text("#tax #unsure"); self.assertIn("not a long-term UK resident, the tax in the United Kingdom is 0 £, not 80,000 £", text.replace("\u00a0", " "))
+        pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertIn("0 £, not 80,000 £", pg.text_content("#paper").replace("\u00a0", " ")); pg.evaluate("dispatchEvent(new Event('afterprint'))")
+        pg.select_option("#ltr", "no"); self.assertEqual(pg.locator("#tax #unsure").count(), 0); self.assertIn("already left out", pg.inner_text("#tax #away")); self.assertEqual(pg.locator("#sltr").count(), 0)
+        pg.reload(); self.again(pg); self.assertEqual(pg.input_value("#ltr"), "no")
+        pg.select_option("#ltr", "yes"); pg.fill("#mov", "900000"); pg.select_option("#part", "spouse"); pg.click("#hasW"); pg.click("[data-w=C]"); pg.select_option("#sltr", "dk"); self.assertIn("spouse or civil partner is not", pg.inner_text("#tax #unsure")); pg.select_option("#sltr", "no"); self.assertIn("up to £325,000 in all", pg.text_content("#tax"))
+        pg.select_option("#ltr", ""); self.assertIn("count the deceased as a long-term UK resident", pg.inner_text("#tax #unsure")); pg.select_option("#ltr", "yes")
+        # Spain and Ireland ask about each heir only when something is abroad
+        pg.select_option("#part", "none"); pg.click("#hasW"); pg.select_option("#law", "ES"); self.assertIn("counted as living in Spain", pg.inner_text("#mis")); pg.click("#xn-F1"); self.assertIn("left out", pg.text_content("#tax .how"))
+        pg.select_option("#law", "IE"); self.assertEqual(pg.locator("#xn-F1").count(), 0); pg.click("#nir"); self.assertTrue(pg.is_checked("#xn-F1")); self.assertIn("left out", pg.text_content("#tax .how"))
+        pg.select_option("#pl0", ""); pg.click("#nir"); self.assertEqual(pg.locator("#nir").count(), 0); self.assertEqual(self.errors, [])
+
+    def test_a_draft_in_equal_parts_and_the_other_wills(self):
+        pg = self.open("en"); self.new(pg, law="GB"); [pg.click("#p-kids") for _ in range(3)]; pg.fill("#mov", "300000"); pg.click("#hasW"); self.assertEqual(pg.input_value("#w-F1"), "33.33")
+        t = pg.inner_text("#draft .dw"); self.assertIn("in equal parts", t); self.assertNotIn("%", t); self.assertNotIn("I cancel every will", t); self.assertIn("whether you have made other wills", pg.inner_text("#draft"))
+        pg.select_option("#pw", "all"); self.assertIn("I cancel every will", pg.inner_text("#draft .dw")); pg.select_option("#pw", "some"); self.assertNotIn("I cancel every will", pg.inner_text("#draft .dw")); self.assertIn("read the two wills together", pg.inner_text("#draft"))
+        pg.fill("#w-F1", "33.33"); self.assertIn("33.33%", pg.inner_text("#draft .dw")); self.assertEqual(self.errors, [])
+
     def test_a_profile_travels_as_a_code(self):
         import gzip
         def until(js):
@@ -276,8 +295,9 @@ class Page(unittest.TestCase):
         pg.select_option("#law", "FI"); self.assertEqual(pg.input_value("#home"), "300,000"); pg.select_option("#law", "IS"); self.assertEqual(pg.input_value("#home"), "30,000,000")
         pg.fill("#home", "1234567"); pg.select_option("#law", "DK"); self.assertEqual(pg.input_value("#home"), "1,234,567")
         pg.select_option("#law", "IT"); pg.select_option("#cb", "0"); pg.evaluate("document.getElementById('which').open=true"); pg.select_option("#resi", "NO"); self.assertEqual(pg.input_value("#home"), "3,000,000"); pg.select_option("#law", "DK")
-        # Denmark, small estate with shared property: the amount of 2027 is missing, so no figures
-        pg.fill("#home", "300000"); pg.fill("#mov", "200000"); pg.select_option("#reg", "com"); self.assertIn("DKK 950,000 in 2026", pg.inner_text("#alerts")); self.assertEqual(pg.inner_text("#res").strip(), "")
+        # Denmark, small estate with shared property: the spouse reaches a fixed amount. With a will on top, no figures
+        pg.fill("#home", "300000"); pg.fill("#mov", "200000"); pg.select_option("#reg", "com"); self.assertIn("It is DKK 980,000 in 2027", pg.inner_text("#res")); self.assertEqual(pg.inner_text("#alerts").strip(), "")
+        pg.check("#hasW"); self.assertIn("reach DKK 980,000", pg.inner_text("#alerts")); self.assertEqual(pg.inner_text("#res").strip(), ""); pg.uncheck("#hasW")
         # Norwegian law chosen by someone who lived in Italy: the fixed sums need the exchange rate
         pg.select_option("#law", "IT"); pg.select_option("#cb", "0"); pg.evaluate("document.getElementById('which').open=true"); pg.check("#nNO"); pg.select_option("#sc", "NO")
         self.assertIn("type the exchange rate", pg.inner_text("#alerts")); pg.click("#gbB"); pg.fill("#nop", "11.5"); self.assertNotIn("exchange rate", pg.inner_text("#alerts")); self.assertIn("37.5%", pg.inner_text("#res"))
@@ -574,7 +594,7 @@ class Page(unittest.TestCase):
 
     def test_the_draft_in_two_languages_and_on_paper(self):
         pg = self.will("DE", "fr"); head = pg.inner_text("#draft .hd"); self.assertIn("Deutsch", head); self.assertIn("Français", head); t = pg.inner_text("#draft .x2"); self.assertIn("Als Erben für alles Übrige", t); self.assertIn("Je lègue à", t)
-        pg.click("[data-dp=draft]"); self.assertIn("Cette page ne fait pas partie du testament", pg.text_content("#paper")); last = pg.text_content("#paper .pg"); self.assertIn("Ich widerrufe", last); self.assertNotIn("Je ", last); self.assertNotIn("Inheritance", last)
+        pg.select_option("#pw", "all"); pg.click("[data-dp=draft]"); self.assertIn("Cette page ne fait pas partie du testament", pg.text_content("#paper")); last = pg.text_content("#paper .pg"); self.assertIn("Ich widerrufe", last); self.assertNotIn("Je ", last); self.assertNotIn("Inheritance", last)
         pg.evaluate("dispatchEvent(new Event('afterprint'))"); pg.evaluate("dispatchEvent(new Event('beforeprint'))"); self.assertEqual(pg.locator("#paper .pg").count(), 0)  # the ordinary copy comes back
         pg.evaluate("dispatchEvent(new Event('afterprint'))"); pg.click("[data-dp=list]"); self.assertIn("Vaso", pg.text_content("#paper")); self.assertEqual(pg.locator("#paper .dw").count(), 0); self.assertEqual(self.errors, [])
 
@@ -621,14 +641,14 @@ class Page(unittest.TestCase):
             for x in ("#cy", "#cr", "#kc"):
                 if pg.is_visible(x) and random.random() < .5: pg.fill(x, random.choice(["", "0", "1", "6"]))
             if pg.is_visible("#ca"): pg.select_option("#ca", index=random.randrange(20)); pg.select_option("#cl", index=random.randrange(8))
-            for x in ("#reg", "#wh", "#wm", "#wd", "#pw0", "#pt0", "#liv", "#aH", "#wuh", "#ik0", "#iw0", "#it0", "#lt0", "#how", "#htp", "#po0", "#px0", "#io0", "#ix0", "#sb-C", "#sb-F1"):
+            for x in ("#reg", "#wh", "#wm", "#wd", "#pl0", "#ltr", "#sltr", "#pw", "#pw0", "#pt0", "#liv", "#aH", "#wuh", "#ik0", "#iw0", "#it0", "#lt0", "#how", "#htp", "#po0", "#px0", "#io0", "#ix0", "#sb-C", "#sb-F1"):
                 if pg.is_visible(x) and random.random() < .5: pg.select_option(x, index=random.randrange(pg.locator(x + " option:not([disabled])").count()))
             if random.random() < .3: pg.locator(".tip:visible").nth(random.randrange(pg.locator(".tip:visible").count())).click()
             if pg.locator("#draft [data-mv]").count() and random.random() < .3: pg.locator("#draft [data-mv]").first.click()
             if random.random() < .2 and pg.locator("#draft [data-dp]").count(): pg.evaluate("window.print=()=>0"); pg.locator("#draft [data-dp]").last.click(); pg.evaluate("dispatchEvent(new Event('afterprint'))")
             if random.random() < .2 and pg.locator("#dm0").count(): pg.select_option("#dm0", index=random.randrange(pg.locator("#dm0 option").count()))
             if random.random() < .3: pg.evaluate("dispatchEvent(new Event('beforeprint'))")
-            for x in ("#act", "#tnrb", "#wusu", "#two", "#lo0", "#dc0"):
+            for x in ("#nir", "#act", "#tnrb", "#wusu", "#two", "#lo0", "#dc0"):
                 if pg.is_visible(x) and random.random() < .5: pg.click(x)
         for law in LAWS if part == 1 else ():
             pg.select_option("#law", law); pg.select_option("#langB", lang); pg.evaluate("document.getElementById('which').open=true"); pg.select_option("#resi", law)

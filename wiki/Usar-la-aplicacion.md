@@ -47,6 +47,7 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - Cada **barra** muestra lo que recibe una persona. La muesca marca la parte que la ley protege.
 - “Impuestos estimados” da una idea del impuesto de cada uno. Si lees “sin calcular: falta información”, no encontramos una regla o un tipo fiable, y la aplicación no lo inventa. Abre “Cómo se calcula este impuesto” debajo de un nombre para ver cada paso: el valor que paga impuesto, la parte libre, los tipos y la página de donde salen.
 - “Inmuebles en otro país” aparece debajo de los impuestos cuando una casa o un terreno está en el extranjero. Verás el impuesto de allí, lo que descuenta el país de residencia y el total de todos los países. Las cuentas y acciones en el extranjero no se incluyen.
+- “Detalles que cambian el impuesto”: en el Reino Unido, indica si la persona fallecida era residente de larga duración, es decir, al menos 10 de los últimos 20 años. Si no lo sabes, los resultados muestran el impuesto en los dos casos. Cuando una casa o un terreno está en el extranjero, en España la aplicación pregunta si un heredero vive en otro lugar. En Irlanda pregunta primero si la persona fallecida llevaba poco tiempo allí.
 - “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
 
 Más abajo puedes ver “La misma familia con dieciocho leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
@@ -60,7 +61,7 @@ Si piensas en tu propio testamento, la persona fallecida del formulario eres tú
 1. “Lo que hay” es la lista de lo que tienes, con quién recibe cada cosa. “Imprimir la lista” la imprime sola.
 2. “Lo que recibe cada persona” suma para cada persona las cosas concretas y todo lo demás, junto a la parte que protege la ley. Si alguien recibe demasiado poco, la aplicación dice cuánto falta. Si basta con dar una cosa a otra persona, un botón lo hace.
 3. “Lo que hay que resolver antes” enumera lo que no está claro o falta.
-4. “El borrador del testamento” está escrito en el idioma oficial del país cuya ley reparte la herencia. Si usas la aplicación en otro idioma, ves los dos, uno al lado del otro. Una línea indica lo que la aplicación no sabe, como una fecha de nacimiento. Si has rellenado “Nombres de las personas (opcional)”, el borrador usa esos nombres.
+4. “El borrador del testamento” está escrito en el idioma oficial del país cuya ley reparte la herencia. Si usas la aplicación en otro idioma, ves los dos, uno al lado del otro. Una línea indica lo que la aplicación no sabe, como una fecha de nacimiento. Si has rellenado “Nombres de las personas (opcional)”, el borrador usa esos nombres. Si las partes son iguales, lo dice en lugar de dar porcentajes. Solo revoca los testamentos anteriores si lo eliges en “¿Hay otros testamentos, hechos antes?”: quizá uno hecho en el extranjero deba seguir siendo válido.
 5. “Lo que conviene saber sobre los testamentos” reúne las reglas de ese país, cada una con su fuente.
 
 “Imprimir el borrador, o guardarlo en PDF” da primero las notas y después el texto del testamento en una página aparte.

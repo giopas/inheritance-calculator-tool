@@ -80,13 +80,13 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 ## Married, registered or living together?
 
 - Choose “Spouse or registered partner” for a marriage. It is open to every couple, of the same sex or not. Partnerships registered in the past give the same rights.
-- We did not find how a marriage or a partnership made abroad is recognised: this information is missing.
+- A marriage made abroad counts if it is valid where it was made, with some exceptions. A partnership registered abroad counts too, if its effects are like those of the Danish one (§§ 22 b, 22 c ægteskabsloven).
 - A couple who only live together do not inherit from each other without a will. Two people who live together with a child in common, or have done so for two years, can make a will that treats them almost like spouses (§§ 87, 88 Arveloven). The app does not calculate it: the protected share of the spouse does not apply to them.
 - A couple can count in one country and not in another. Example: under English law a French Pacs gives the same rights as a civil partnership, while under French law it gives no share without a will. The app uses your one answer under every law, so ask a notary if you are not married.
 
 ## What the app leaves out
 
-- The amounts are for a death in 2027, except two that we did not find: the fixed amount the spouse can always reach (DKK 950,000 in 2026) and the most a will can leave as the protected share of a child (DKK 1,580,000 in 2026).
+- The amounts are for a death in 2027. In a small estate the spouse can take enough to reach DKK 980,000: the app takes it that they do. Where there is also a will or an advance, it gives no figure.
 - The couple's shared property is divided first. The app counts half of everything as belonging to the deceased. Something the giver or a will made separate, pensions and personal things are not told apart.
 - If an advance is worth more than that person's share, the app counts it only up to the share, and nobody pays back.
 - The tax on the gain of very large estates (above DKK 3,666,900 in 2027) and the income tax on gifts to people outside the close family are not calculated.
@@ -138,9 +138,10 @@ The same explanations open in the app with the “?” buttons.
 | Advances and gifts | [Arveloven (LBK 1347 of 15 June 2021), §§ 43, 44, 45, 46, 47, 93](https://www.retsinformation.dk/api/pdf/186580) | Legal text |
 | Making a will | [Arveloven (LBK 1347 of 15 June 2021), §§ 49, 62, 63, 64, 65, 66, 67, 69](https://www.retsinformation.dk/api/pdf/186580) | Legal text |
 | Couples living together: their wills | [Arveloven (LBK 1347 of 15 June 2021), §§ 87, 88, 89](https://www.retsinformation.dk/api/pdf/186580) | Legal text |
-| Amounts for 2026 (spouse's minimum, cap per child) | [BEK 1416 of 24 November 2025, §§ 2, 3](https://www.retsinformation.dk/eli/lta/2025/1416/pdf) | Legal text |
+| Amounts for 2027 (spouse's minimum, cap per child) | [BEK 1238 of 2 December 2026, §§ 2, 3](https://www.retsinformation.dk/eli/lta/2026/1238) | Legal text |
 | Property of the couple | [Ægtefælleloven (LBK 774 of 7 August 2019), §§ 5, 12, 23, 24, 51, 52, 62 to 65](https://www.retsinformation.dk/api/pdf/209786) | Legal text |
 | Couples: same-sex marriage, end of registered partnerships | [Act 532 of 12 June 2012, §§ 4, 5](https://www.retsinformation.dk/eli/lta/2012/532/pdf) | Legal text |
+| Marriages and partnerships made abroad | [Ægteskabsloven (LBK 663 of 1 July 2026), §§ 1, 22 b, 22 c](https://www.retsinformation.dk/eli/lta/2026/663) | Legal text |
 | Rights of registered partners | [borger.dk](https://www.borger.dk/familie-og-boern/Aegteskab-og-parforhold/Registreret-partnerskab) | Official source |
 | Estate duty | [Boafgiftsloven (LBK 11 of 6 January 2023), §§ 1, 3, 6, 7, 8, 9, 12, 13, 14, 18](https://www.retsinformation.dk/api/pdf/233640) | Legal text |
 | Gift duty | [Boafgiftsloven (LBK 11 of 6 January 2023), §§ 22, 23, 24, 25, 26, 27, 30](https://www.retsinformation.dk/api/pdf/233640) | Legal text |
@@ -148,5 +149,5 @@ The same explanations open in the app with the “?” buttons.
 | Siblings in the gift duty from 2027, lower rates for businesses | [Bill L 123 as adopted, 2024 (Act 482 of 22 May 2024 according to S)](https://www.retsinformation.dk/api/pdf/249087) | Legal text |
 | Allowances for 2026 and 2027 | [Danish tax ministry, amounts adjusted under § 20 of the personal tax act](https://svmn.dk/tal-og-metode/satser/regulering-af-beloebsgraenser/beloebsgraenser-i-skattelovgivningen-der-reguleres-efter-personskattelovens-20-2026-2027) | Official source |
 | Gifts to siblings in 2027 | [Redmark, 3 December 2026](https://redmark.dk/nyheder/skat/aarets-sidste-pengegaver-nye-muligheder-for-gaver-til-soeskende-fra-2027/) | Secondary source |
-| Which law applies | [Swiss Federal Office of Justice, memo on Denmark](https://www.ejpd.admin.ch/dam/bj/fr/data/wirtschaft/grundbuch/erbfolgezeugnisse/daenemark-f.pdf.download.pdf/daenemark-f.pdf) | Secondary source |
+| Which law applies | [Swiss Federal Office of Justice, report on Denmark, revised in 2021](https://www.bj.admin.ch/dam/fr/sd-web/XWj4GC6bcq4z/daenemark-f.pdf) | Secondary source |
 | Nordic convention on inheritance, revised | [BEK 976 of 26 August 2015, arts. 1, 2, 3, 8, 19](https://www.retsinformation.dk/eli/lta/2015/976/pdf) | Legal text |

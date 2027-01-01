@@ -47,6 +47,7 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - Jeder **Balken** zeigt, was eine Person bekommt. Die Kerbe markiert den Pflichtteil.
 - “Geschätzte Steuern” gibt eine ungefähre Vorstellung der Steuer für jede Person. Steht dort “nicht berechnet: Information fehlt”, haben wir keine verlässliche Regel oder keinen Steuersatz gefunden, und die App erfindet nichts. Öffnen Sie “Wie diese Steuer berechnet wird” unter einem Namen, um jeden Schritt zu sehen: den besteuerten Wert, den Freibetrag, die Sätze und die Seite, von der sie stammen.
 - “Immobilien in einem anderen Land” erscheint unter den Steuern, wenn ein Haus oder Grundstück im Ausland liegt. Sie sehen die Steuer dort, was das Wohnsitzland dafür abzieht und die Summe aller Länder. Konten und Aktien im Ausland sind nicht erfasst.
+- “Angaben, die die Steuer ändern”: Geben Sie für das Vereinigte Königreich an, ob die verstorbene Person dort langfristig ansässig war, also in mindestens 10 der letzten 20 Jahre. Wissen Sie es nicht, zeigen die Ergebnisse die Steuer in beiden Fällen. Liegt ein Haus oder Grundstück im Ausland, fragt die App in Spanien, ob ein Erbe anderswo lebt. In Irland fragt sie zuerst, ob die verstorbene Person erst kurz dort lebte.
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
 Weiter unten finden Sie “Dieselbe Familie nach achtzehn Rechtsordnungen”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
@@ -60,7 +61,7 @@ Wenn Sie an Ihr eigenes Testament denken, sind Sie selbst die verstorbene Person
 1. “Was da ist” ist die Liste dessen, was Ihnen gehört, und wer es bekommt. “Liste drucken” druckt sie allein.
 2. “Was jeder bekommt” zählt für jede Person die einzelnen Dinge und alles Übrige zusammen, neben dem Pflichtteil. Bekommt jemand zu wenig, sagt die App, wie viel fehlt. Reicht es, einen Gegenstand jemand anderem zu geben, macht das eine Schaltfläche.
 3. “Zuerst zu klären” nennt, was unklar ist oder fehlt.
-4. “Der Entwurf des Testaments” ist in der Amtssprache des Landes geschrieben, dessen Recht den Nachlass verteilt. Benutzen Sie die App in einer anderen Sprache, sehen Sie beide nebeneinander. Ein Strich steht für das, was die App nicht weiß, etwa ein Geburtsdatum. Haben Sie “Namen der Personen (optional)” ausgefüllt, verwendet der Entwurf diese Namen.
+4. “Der Entwurf des Testaments” ist in der Amtssprache des Landes geschrieben, dessen Recht den Nachlass verteilt. Benutzen Sie die App in einer anderen Sprache, sehen Sie beide nebeneinander. Ein Strich steht für das, was die App nicht weiß, etwa ein Geburtsdatum. Haben Sie “Namen der Personen (optional)” ausgefüllt, verwendet der Entwurf diese Namen. Sind die Teile gleich, schreibt er das statt der Prozentsätze. Frühere Testamente widerruft er nur, wenn Sie das unter “Gibt es andere, frühere Testamente?” wählen: Ein Testament aus dem Ausland soll vielleicht gültig bleiben.
 5. “Gut zu wissen über Testamente” enthält die Regeln dieses Landes, jede mit ihrer Quelle.
 
 “Entwurf drucken oder als PDF speichern” gibt Ihnen zuerst die Notizen und dann den Text des Testaments auf einer eigenen Seite.

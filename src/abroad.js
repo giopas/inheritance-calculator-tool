@@ -11,7 +11,7 @@ const AB={partner:'A partner who is not married: each country decides whether to
  debts:'The debts use up everything that the will does not leave to someone by name, or the whole estate. The app cannot say who receives the property abroad, and that country can still ask for its tax.',
  regionB2:'Belgium: property in more than one region is not calculated.',zz:'The app does not know the taxes of that country.',foralJ:'Navarre and the Basque provinces: we did not read how they take off the tax paid abroad.',lost:'The tax in the other country is missing, so what is taken off is missing too.'};
 // these countries do not tax homes and land abroad at all
-const HOMEONLY=['LU','PT','AT','LI'],FORALS=['NA','BI','GI','AL'],isOut=(x,J)=>!!x.at&&x.at!==J;
+const HOMEONLY=['LU','PT','AT','LI'],homeOnly=s=>HOMEONLY.includes(s.J)||s.J==='GB'&&s.ltr==='no',FORALS=['NA','BI','GI','AL'],isOut=(x,J)=>!!x.at&&x.at!==J;
 // how much of each asset goes to each person, before debts. val(x): the value to use, '' for the home
 function goes(s,c,val,home,mov){const as=c.home*c.hf+[...c.pr,...c.it].reduce((a,x)=>a+(x.to&&s.hasW?x.v:0),0),any=Object.values(c.parts).reduce((a,x)=>a+x.a,0),af=as?any/as:1,o={};
  for(const i in c.est){const rs=c.restN?Math.max(0,c.est[i]-(c.parts[i]?.a||0))/c.restN:0,h=c.home&&af?(c.parts[i]?.h||0)/(c.home*af):0;
@@ -31,7 +31,7 @@ function abroad(s,S,H,c,A,t){const J=s.J,out=c.pr.filter(x=>isOut(x,J));if(!out.
   let ca='';if(F==='ES'){const by={};for(const x of l){const q=has(ES_REGION,x.ca)?x.ca:'';by[q]=(by[q]||0)+x.v}ca=Object.keys(by).sort((a,b)=>by[b]-by[a])[0];if(''in by){none(AB.region);continue}if(FORALS.some(x=>x in by)){none(AB.foral);continue}r.ca=ca}
   if(F==='BE'){const by={};for(const x of l){const q=has(BEREG,x.ca)?x.ca:'';by[q]=(by[q]||0)+x.v}ca=Object.keys(by).sort((a,b)=>by[b]-by[a])[0];if(''in by){none(AB.regionB);continue}if(Object.keys(by).length>1){none(AB.regionB2);continue}r.ca=ca}
   const cad=share(l,x=>x.cf),val=Object.fromEntries(ids.map(i=>[i,got[i]*k])),px={};for(const i in s.px||{})if(s.px[i].d)px[i]={d:true};
-  const s2={...s,J:F,res:'',sc:'',nat:[],frz:true,part:asPart(s.part,F,J),home:0,chome:0,imm:0,cimm:0,mov:0,deb:0,est:0,items:[],props:[{v:B*k,cad:0,w:'',to:''}],dons:[],ins:[],px,hx:false,pc:false,tnrb:false,two:false,aH:'',wuh:'',wusu:false,ca:ca||s.ca,br:ca,dh:false,cl:'CC'};
+  const s2={...s,J:F,res:'',sc:'',nat:[],frz:true,part:asPart(s.part,F,J),home:0,chome:0,imm:0,cimm:0,mov:0,deb:0,est:0,items:[],props:[{v:B*k,cad:0,w:'',to:''}],dons:[],ins:[],px,hx:false,pc:false,tnrb:false,two:false,aH:'',wuh:'',wusu:false,ca:ca||s.ca,br:ca,ltr:'',sltr:'',nir:false,dh:false,cl:'CC'};
   const c2=calc(s2,F),K={...c2,pr:ids.filter(i=>got[i]>0).map(i=>({v:val[i],cad:cad[i]*k,to:i})),est:val,parts:Object.fromEntries(ids.map(i=>[i,{h:0,i:val[i],c:cad[i]*k,m:0,x:0,a:val[i]}])),restN:0,hf:0,net:B*k,usu:0,hu:0,nlc:0,life:null,use:null,by:c.by};
   // Germany: the tax-free amount shrinks with what Germany does not tax (§ 16(2) ErbStG). Gifts of the last ten years count in what was received
   const recent=i=>c.dons.reduce((a,d)=>a+(d.to===i&&(d.y||0)<10?d.val:0),0),lim=Object.fromEntries(ids.map(i=>[i,Math.min(1,got[i]/((all[i]+recent(i))||1))])),run=(o={},q=K)=>tax({...s2,hasW:['IT','AT','BE'].includes(F)||s.hasW,lim,...o},F,q,val),z=run(),same=(a,b,m)=>{for(const i of ids)if(got[i]>.5&&Math.abs((a.heir[i]||0)-(b.heir[i]||0))>1)r.na[i]=m};
@@ -45,8 +45,8 @@ function abroad(s,S,H,c,A,t){const J=s.J,out=c.pr.filter(x=>isOut(x,J));if(!out.
  if(!places.length)return null;
  // what the country of residence takes off. Luxembourg and Portugal do not tax property abroad at all
  const off={},naOff={},after=J==='FR'?lateFR(c):null,LV=lives(s),occ=LV==='both'&&(s.part==='spouse'||s.part==='p3')||(LV==='both'||LV==='alone')&&s.minor&&s.kids>0;
- if(!HOMEONLY.includes(J)){const V=x=>J==='IT'?(UNTAXED.includes(x.k)?0:x.cad??x.v):x.v,g=move(goes(S,c,V,J==='IT'?(S.chome||S.home)*c.k:c.home*(J==='FR'&&occ?.8:1),c.mov-items)),gx=move(goes(S,c,V,0,c.mov-items));
-  for(const i of ids){const T=t.heir[i];if(!(T>.005)||!places.some(r=>r.got[i]>.5||r.why===AB.debts))continue;const free=J==='DE'&&s.hx&&/^(spouse|child|gchild)$/.test(c.by[i].kind)||J==='IE'&&s.px?.[i]?.h,U=J==='IT'&&H===J?c.use:null,G=(free?gx:g)[i]+(J==='DE'||J==='IE'?c.ins[i]?.v||0:J==='FR'?after(i)/(1-c.usu||1):0)+(U?(U.who===i?(S.chome||S.home)*c.k*U.u:0)-U.u*(g[i]-gx[i]):0);
+ if(!homeOnly(s)){const V=x=>J==='IT'?(UNTAXED.includes(x.k)?0:x.cad??x.v):x.v,g=move(goes(S,c,V,J==='IT'?(S.chome||S.home)*c.k:c.home*(J==='FR'&&occ?.8:1),c.mov-items)),gx=move(goes(S,c,V,0,c.mov-items));
+  for(const i of ids){const T=t.heir[i];if(spared(s,i)||!(T>.005)||!places.some(r=>r.got[i]>.5||r.why===AB.debts))continue;const free=J==='DE'&&s.hx&&/^(spouse|child|gchild)$/.test(c.by[i].kind)||J==='IE'&&s.px?.[i]?.h,U=J==='IT'&&H===J?c.use:null,G=(free?gx:g)[i]+(J==='DE'||J==='IE'?c.ins[i]?.v||0:J==='FR'?after(i)/(1-c.usu||1):0)+(U?(U.who===i?(S.chome||S.home)*c.k*U.u:0)-U.u*(g[i]-gx[i]):0);
    if(['CH','NL','DK','FI','IS'].includes(J)){naOff[i]=AB[J.toLowerCase()+'J'];continue}if(J==='ES'&&FORALS.includes(s.ca)){naOff[i]=AB.foralJ;continue}if(J==='BE'&&s.br!=='VL'){naOff[i]=AB.beJ;continue}
    // Spain: the tax paid abroad comes off before the discount of the region (Law 29/1987, art. 23)
    const cut=J==='ES'?-(t.how[i]||[]).filter(x=>x[1]==='Discount set by the region: {0}').reduce((a,x)=>a+x[2],0):0,full=T+cut,keep=T/full;let o=0;

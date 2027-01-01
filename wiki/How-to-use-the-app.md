@@ -45,6 +45,7 @@ Choose a family under “Start from an example” and change it, or fill in the 
 - Each **bar** shows what a person receives. The notch marks the part the law protects.
 - “Estimated taxes” gives a rough idea of the tax for each person. If you read “not calculated: information missing”, we did not find a reliable rule or rate, and the app does not invent one. Open “How this tax is worked out” under a name to see every step: the taxed value, the tax-free amount, the rates and the page they come from.
 - “Property in another country” appears under the taxes when a home or land is abroad. You read the tax there, what the country of residence takes off for it, and the total of all the countries. Accounts and shares abroad are not covered.
+- “Details that change the tax”: in the United Kingdom, say whether the deceased was a long-term UK resident, that is for at least 10 of the last 20 years. If you do not know, the results show the tax in both cases. When a home or land is abroad, the app asks in Spain whether an heir lives elsewhere. In Ireland it first asks whether the deceased was new to the country.
 - “Why this result” names the rule behind it, with a link when there is one.
 
 Lower on the page you can compare “The same family under eighteen laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
@@ -58,7 +59,7 @@ If you are thinking about your own will, “the deceased” in the form is you. 
 1. “What there is” is the list of what you own, with who receives each thing. “Print the list” prints it on its own.
 2. “What each person receives” adds up single things and everything else for each person, next to the share the law protects. If someone gets too little, the app says how much is missing. Where giving one thing to someone else is enough to put it right, a button does it.
 3. “To settle first” lists what is unclear or missing.
-4. “The draft will” is written in the official language of the country whose law divides the estate. If you use the app in another language, you see both, side by side. A line stands for what the app does not know, such as a date of birth. If you typed “Names of the people (optional)”, the draft uses those names.
+4. “The draft will” is written in the official language of the country whose law divides the estate. If you use the app in another language, you see both, side by side. A line stands for what the app does not know, such as a date of birth. If you typed “Names of the people (optional)”, the draft uses those names. If the parts are equal, it says so instead of giving percentages. It cancels earlier wills only if you choose it under “Are there other wills, made before?”: a will made abroad may have to stay valid.
 5. “Good to know about wills” has the rules of that country, each with its source.
 
 “Print the draft, or save it as PDF” gives you the notes first, and then the text of the will on a page of its own.

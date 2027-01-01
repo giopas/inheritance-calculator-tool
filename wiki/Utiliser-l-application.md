@@ -47,6 +47,7 @@ Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplis
 - Chaque **barre** montre ce qu'une personne reçoit. Le repère marque la part que la loi protège.
 - “Impôts estimés” donne une idée de l'impôt de chacun. Si vous lisez “non calculé : information manquante”, nous n'avons pas trouvé de règle ou de taux fiable, et l'application n'en invente pas. Ouvrez “Comment cet impôt est calculé” sous un nom pour voir chaque étape : la valeur taxée, l'abattement, les taux et la page d'où ils viennent.
 - “Biens immobiliers dans un autre pays” s'affiche sous les impôts quand une maison ou un terrain est à l'étranger. Vous lisez l'impôt dans ce pays, ce que déduit le pays de résidence et le total de tous les pays. Les comptes et les actions à l'étranger ne sont pas couverts.
+- “Détails qui changent l'impôt” : au Royaume-Uni, indiquez si le défunt y était résident de longue durée, c'est-à-dire pendant au moins 10 des 20 dernières années. Si vous ne le savez pas, les résultats montrent l'impôt dans les deux cas. Quand une maison ou un terrain est à l'étranger, l'application demande en Espagne si un héritier vit ailleurs. En Irlande, elle demande d'abord si le défunt y vivait depuis peu.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
 Plus bas, vous trouvez “La même famille selon dix-huit lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
@@ -60,7 +61,7 @@ Si vous pensez à votre propre testament, le défunt dans le formulaire, c'est v
 1. “Ce qu'il y a” est la liste de ce que vous possédez, avec la personne qui reçoit chaque bien. “Imprimer la liste” l'imprime seule.
 2. “Ce que chacun reçoit” additionne pour chaque personne les biens particuliers et tout le reste, à côté de la part que la loi protège. Si quelqu'un reçoit trop peu, l'application dit combien il manque. S'il suffit d'attribuer un bien à une autre personne, un bouton le fait.
 3. “À régler d'abord” énumère ce qui n'est pas clair ou manque.
-4. “Le brouillon du testament” est écrit dans la langue officielle du pays dont la loi partage la succession. Si vous utilisez l'application dans une autre langue, vous voyez les deux côte à côte. Un trait indique ce que l'application ne sait pas, comme une date de naissance. Si vous avez rempli “Noms des personnes (facultatif)”, le brouillon utilise ces noms.
+4. “Le brouillon du testament” est écrit dans la langue officielle du pays dont la loi partage la succession. Si vous utilisez l'application dans une autre langue, vous voyez les deux côte à côte. Un trait indique ce que l'application ne sait pas, comme une date de naissance. Si vous avez rempli “Noms des personnes (facultatif)”, le brouillon utilise ces noms. Si les parts sont égales, il l'écrit à la place des pourcentages. Il ne révoque les testaments antérieurs que si vous le choisissez sous “Y a-t-il d'autres testaments, faits avant ?” : un testament fait à l'étranger doit peut-être rester valable.
 5. “Bon à savoir sur les testaments” réunit les règles de ce pays, chacune avec sa source.
 
 “Imprimer le brouillon, ou l'enregistrer en PDF” donne d'abord les notes, puis le texte du testament sur une page à part.

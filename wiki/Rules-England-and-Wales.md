@@ -80,6 +80,7 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 - If you marry later, the will is cancelled, unless it was made with that marriage in mind (Wills Act 1837, s. 18). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18)
 - After a divorce, what you left to your former spouse has no effect (Wills Act 1837, s. 18A). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18A)
 - A change made by hand after signing counts only if it is signed and witnessed again (Wills Act 1837, s. 21). [↗](https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21)
+- A sentence that cancels every earlier will also cancels a will made for what you own in another country, unless it is clear that you wanted to keep it (Sangha v Sangha [2023] EWCA Civ 660). [↗](https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/660)
 
 ## Married, registered or living together?
 
@@ -94,7 +95,7 @@ Zero if you live 7 more years. Before that it uses up the £325,000 threshold; a
 - Personal belongings go to the spouse on top of the £322,000: here they are part of the total.
 - Exemptions for small gifts, such as the £3,000 a year, are not calculated.
 - Businesses, farmland, trusts and pensions have their own rules, not calculated here. Pensions become taxable from April 2027.
-- The spouse exemption is limited if the one receiving is not a long-term UK resident.
+- If the spouse or civil partner is not a long-term UK resident and the deceased was, only £325,000 goes to them free of tax. The app asks under “Details that change the tax”.
 
 ## What the words mean
 
@@ -105,6 +106,7 @@ The same explanations open in the app with the “?” buttons.
 - **Before or after the wedding**: Where the couple shares what they buy during the marriage, the date makes a difference. Example: a flat the deceased bought when single belongs only to them. A flat bought after the wedding is shared. One inherited from a parent belongs only to the person who inherited it, whatever the date.
 - **Home of the couple or of the deceased**: The home that belonged to the deceased, in full or in part, and where the couple lived. It is still this one if only the deceased lived there, or only the spouse or partner. If the home belongs only to the survivor or to someone else, leave the box empty. Example: the flat in town where the couple lived, not the house used in summer.
 - **Who lived in the home**: What counts is the day of the death. Some rights and tax reliefs depend on it. Examples: the wife lived there alone because her husband had moved to a care home; the couple had separated and only he stayed in the home.
+- **Long-term UK resident**: Someone who was resident in the United Kingdom for at least 10 of the 20 tax years before the year of the death. After leaving, the status lasts for 3 to 10 more years. It decides whether the United Kingdom taxes assets everywhere or only those there. If the spouse or civil partner is not one and the deceased was, only £325,000 goes to them free of tax, earlier gifts included. Example: someone who moved to London six years before they died was not a long-term resident, so the United Kingdom does not tax their flat in Lisbon.
 - **Where it is**: Homes and land are taxed by the country where they are. The country where the deceased lived normally taxes them too, and then takes off all or part of the tax paid there. Choose the country of this property, and the results show both taxes. If you leave the first choice, the property is in the country where the deceased lived.
 - **Property**: Any other building or land. Add one line for each, so that you can say when it was bought and who gets it. Examples: a house by the sea, a house in the mountains, a flat that is rented out, a garage, a field.
 - **Cash, investments, other**: Everything that is not a building or land. Examples: bank accounts, shares, funds, a car, jewellery, a share in a company.
@@ -168,3 +170,9 @@ The same explanations open in the app with the “?” buttons.
 | Draft will: what to write | [GOV.UK, Making a will](https://www.gov.uk/make-will/writing-your-will) | Official source |
 | Couples: same-sex marriage | [Marriage (Same Sex Couples) Act 2013, s. 10](https://legislation.gov.uk/ukpga/2013/30/section/10) | Legal text |
 | Couples: formed in another country | [Civil Partnership Act 2004, s. 214, sch. 20](https://www.legislation.gov.uk/ukpga/2004/33/schedule/20) | Legal text |
+| Residence and assets abroad | [HMRC, IHTM47001](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47001) | Official source |
+| Long-term UK residence after leaving | [HMRC, IHTM47020](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47020) | Official source |
+| Spouse who is not a long-term UK resident | [Inheritance Tax Act 1984, s. 18](https://www.legislation.gov.uk/ukpga/1984/51/section/18) | Legal text |
+| Spouse who is not a long-term UK resident | [HMRC, IHTM47030](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47030) | Official source |
+| Spouse who chooses to be treated as a long-term UK resident | [HMRC, IHTM47031](https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47031) | Official source |
+| Draft will: other wills | [Sangha v Sangha [2023] EWCA Civ 660](https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/660) | Legal text |

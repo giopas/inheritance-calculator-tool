@@ -25,7 +25,7 @@ Source: [EU Regulation 650/2012, articles 20 to 22 and 34](https://www.legislati
 | Germany | Germany taxes assets everywhere if the deceased or the person who inherits is resident there. Otherwise it taxes only certain assets located there, such as property (§ 2 ErbStG). |
 | Spain | Someone resident in Spain who inherits is taxed there on assets everywhere. Those who live abroad pay on assets located in Spain. As a rule, the region where the deceased lived sets the reliefs. |
 | Portugal | Portugal taxes only assets located in Portugal, wherever the people live. |
-| England and Wales | The United Kingdom taxes assets everywhere if the deceased was resident there for at least 10 of the last 20 years; otherwise only assets located there. |
+| England and Wales | The United Kingdom taxes assets everywhere if the deceased was resident there for at least 10 of the last 20 years; otherwise only assets located there. Someone who left can still be taxed there on everything for 3 to 10 years. |
 | Ireland | Ireland taxes everything if the deceased or the person who inherits is resident or ordinarily resident there. Otherwise it taxes only assets located in Ireland. Someone whose permanent home is abroad counts as resident only after five tax years in a row. |
 | Switzerland | Switzerland has no federal tax on inheritances. Homes and land are taxed by the canton where they are, everything else by the canton where the deceased lived. |
 | Liechtenstein | Liechtenstein has no tax on inheritances and gifts. Other countries still tax at least the property located there. |

@@ -2,8 +2,8 @@
 // In all five the couple's shared property is split first; only gifts made as an advance on the inheritance count.
 const NORD=['DK','SE','FI','NO','IS'],
  // Sweden: the spouse can always reach four price base amounts. Norway: the basic amount G, valid until 30 April 2027.
- // Denmark: the amount the spouse can always reach is 950,000 for 2026; the one for 2027 was not found
- SEMIN=4*59600,NOG=136549,DKMIN=950000,
+ // Denmark: the amount the spouse can always reach in 2027 (BEK 1238 of 2 December 2026, § 3)
+ SEMIN=4*59600,NOG=136549,DKMIN=980000,
  kx=s=>s.kx>0?s.kx:1,NLAW={DK:'Arveloven',SE:'Ärvdabalken',FI:'Perintökaari',IS:'erfðalög',NO:'arveloven'};
 // a child of both: whatever the spouse inherits in Sweden comes before them. id: F1, F2... or N0.1 (child of a deceased child)
 const ofBoth=(s,p)=>p.kind==='child'?whose(s,+p.id.slice(1)-1)==='b':(s.dko?.[+p.st.slice(2)]||'b')==='b';
@@ -15,13 +15,16 @@ function nordLines(sh,P,g,w,J,t,arts){const L=NLAW[J],q=a=>`(${a.includes(',')?'
  else if(g.re.length){sh.R=t;w.push(J==='NO'?`The descendants of the grandparents inherit: uncles, aunts and cousins. More distant relatives do not ${q(arts[1])}.`:`The children of the grandparents inherit: uncles and aunts. Cousins and more distant relatives do not ${q(arts[1])}.`)}
  else w.push(J==='SE'?`No heir: the estate goes to the General Inheritance Fund (Allmänna arvsfonden) ${q(arts[2])}.`:J==='NO'?`No heir: the estate goes to charities for children and young people ${q(arts[2])}.`:`No heir: the estate goes to the State ${q(arts[2])}.`);
  if(!g.gr.length&&!g.re.length||J==='NO'||g.pa.length||g.si.length);else if(g.gr.length)w.push(`Cousins and more distant relatives do not inherit ${q(arts[1])}.`)}
-function legalDK(P){const g=groups(P),sh={},n=stirps(g.ch),w=[],sp=g.sp.length;
- if(n){if(sp)sh.C=1/2;spread(sh,g.ch,sp?1/2:1);w.push(sp?'The spouse takes 1/2, the children share the other half equally (§§ 1, 9 Arveloven).':'With no spouse, everything goes to the children in equal parts (§ 1 Arveloven).','When there are children, parents and siblings do not inherit.')}
+// Denmark: the spouse can take enough to reach a fixed amount, counting their own half and life insurance paid to them (§ 11, 2 and 3).
+// The law does not say how this works together with a will or an advance: there calc marks the estate (dkm) and the page shows no figure
+const dkNeed=(s,net)=>s.ohk&&!s.nofix&&net>0?Math.min(net,Math.max(0,DKMIN*kx(s)-net-(s.ins||[]).reduce((a,x)=>a+(x.to==='C'?x.val||0:0),0))):0,dkOpen=s=>s.hasW||(s.dons||[]).some(d=>d.mode==='ord'&&d.val>0);
+function legalDK(P,s={},small,net=0){const g=groups(P),sh={},n=stirps(g.ch),w=[],sp=g.sp.length;
+ if(n){const c=sp?Math.max(1/2,dkOpen(s)?0:dkNeed(s,net)/net||0):0;if(sp)sh.C=c;if(c<1)spread(sh,g.ch,1-c);w.push(sp?c>1/2+1e-9?'The spouse takes more than 1/2: enough to reach DKK 980,000, counting their own half. The children share what is left (§§ 1, 9, 11 Arveloven).':'The spouse takes 1/2, the children share the other half equally (§§ 1, 9 Arveloven).':'With no spouse, everything goes to the children in equal parts (§ 1 Arveloven).','When there are children, parents and siblings do not inherit.')}
  else if(sp){sh.C=1;w.push('With no children, everything goes to the spouse, ahead of parents and siblings (§ 9 Arveloven).')}
  else nordLines(sh,P,g,w,'DK',1,['2','3','95']);
  return{sh,w}}
-function reserveDK(P){const l=legalDK(P).sh,r={};for(const p of P)if(['spouse','child','gchild'].includes(p.kind)&&l[p.id])r[p.id]=l[p.id]/4;
- return{r,why:Object.keys(r).length?'Protected share (tvangsarv): the children and the spouse have a right to a quarter of their share by law. Parents and siblings have none (§§ 5, 10 Arveloven).':'Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§§ 5, 10 Arveloven).'}}
+function reserveDK(P,s={},small,net=0,M=net){const l=legalDK(P,s,small,net).sh,r={},k=M>0&&l.C?dkNeed(s,net)/M:0;q=k>0&&l.C<1?Math.min(1/4,Math.max(0,net/M-k)/(1-l.C)):1/4;for(const p of P)if(['spouse','child','gchild'].includes(p.kind)&&l[p.id])r[p.id]=l[p.id]*(p.id==='C'?1/4:q);if(k>r.C)r.C=k;
+ return{r,why:Object.keys(r).length?k>1e-9?'Protected share (tvangsarv): the children and the spouse have a right to a quarter of their share by law. The spouse can also always take enough to reach DKK 980,000, counting their own half. Parents and siblings have none (§§ 5, 10, 11 Arveloven).':'Protected share (tvangsarv): the children and the spouse have a right to a quarter of their share by law. Parents and siblings have none (§§ 5, 10 Arveloven).':'Nobody has a protected share here: a will can leave everything to anyone. Parents and siblings are not protected (§§ 5, 10 Arveloven).'}}
 // Sweden. The spouse comes before the children they had together, who inherit when the spouse dies too. base: the shares of the children as if there were
 // no spouse, toC: whose part goes to the spouse for now. own: what the survivor already has counts towards the four price base amounts, when it is known
 // nofix: only for comparing countries when no exchange rate was typed. The fixed sums are left out, and the page says so
@@ -116,9 +119,9 @@ function taxIS(s,c,amt,o){const kind=i=>c.by[i].kind,ex=i=>['spouse','p3','coh']
   o.heir[i]=lo;h('v','What this person receives',amt[i]);const z=allow(h,'Part of the tax-free amount of the estate: {0}',amt[i],f,EU(f));taxed(h,z);line(h,z,.1)}}
 // what the law gives on top of the shares
 function rightsNord(s,J,{LV,home,net,est,n,P,ins}){const r=[],sp=s.part==='spouse',in2=home>0&&(LV==='both'||LV==='sp');if(!(net>0))return r;
- if(J==='DK'&&sp){r.push('The spouse can always take enough to reach a fixed amount, counting their own half, their own separate property, and insurance or pensions paid because of the death (§ 11 Arveloven). It was DKK 950,000 in 2026; the amount for 2027 was not found, and the app does not add it.');
+ if(J==='DK'&&sp){r.push(s.ohk?'The spouse can always take enough to reach a fixed amount, counting their own half, their own separate property, and insurance or pensions paid because of the death (§ 11 Arveloven). It is DKK 980,000 in 2027. The app counts their own half and life insurance paid to them, and nothing else they own.':'The spouse can always take enough to reach a fixed amount, counting their own half, their own separate property, and insurance or pensions paid because of the death (§ 11 Arveloven). It is DKK 980,000 in 2027. The app does not know what they own, so it does not add this.');
   if(n)r.push('The spouse can keep the shared property undivided with the children they had together. The other children of the deceased must agree. The duty is then paid only when the estate is divided (§§ 17, 18 Arveloven).')}
- if(J==='DK'&&s.hasW&&n)r.push('A will can limit the protected share of each child to a fixed amount (§ 5 Arveloven). It was DKK 1,580,000 in 2026; the amount for 2027 was not found.');
+ if(J==='DK'&&s.hasW&&n)r.push('A will can limit the protected share of each child to a fixed amount (§ 5 Arveloven). It is DKK 1,630,000 in 2027. The app does not calculate it.');
  if(J==='SE'&&sp&&(n||s.hasW)){if(!s.ohk)r.push('The spouse can always keep four price base amounts, SEK 238,400 in 2027, counting what they already own (§ 3:1 Ärvdabalken). The app does not know what they own, so it does not add this.');
   if(n)r.push('When the spouse dies too, the children they had together take the same proportion of what is left as they were owed from the property of the two, normally half (§ 3:2 Ärvdabalken).')}
  if(J==='SE'&&s.hasW&&n)r.push('A child left with less than the protected share must ask for it within six months of being told of the will (§ 7:3 Ärvdabalken).');

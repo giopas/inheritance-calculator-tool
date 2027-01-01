@@ -47,6 +47,7 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - Ogni **barra** mostra quanto riceve una persona. La tacca segna la parte che la legge protegge.
 - “Imposte stimate” dà un'idea delle imposte di ciascuno. Se leggi “non calcolata: mancano informazioni”, non abbiamo trovato una regola o un'aliquota affidabile, e l'app non la inventa. Apri “Come si calcola questa imposta” sotto un nome per vedere ogni passaggio: il valore tassato, la franchigia, le aliquote e la pagina da cui vengono.
 - “Immobili in un altro Paese” compare sotto le imposte quando una casa o un terreno è all'estero. Leggi l'imposta in quel Paese, quanto toglie il Paese di residenza e il totale di tutti i Paesi. Conti e azioni all'estero non sono compresi.
+- “Dettagli che cambiano l'imposta”: nel Regno Unito indica se il defunto era residente di lungo periodo, cioè per almeno 10 degli ultimi 20 anni. Se non lo sai, i risultati mostrano l'imposta nei due casi. Quando una casa o un terreno è all'estero, in Spagna l'app chiede se un erede vive altrove. In Irlanda chiede prima se il defunto viveva lì da poco.
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
 Più in basso trovi “La stessa famiglia con diciotto leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
@@ -60,7 +61,7 @@ Se pensi al tuo testamento, “il defunto” nel modulo sei tu. Inserisci la fam
 1. “Che cosa c'è” è l'elenco di ciò che possiedi, con chi riceve ogni cosa. “Stampa l'elenco” lo stampa da solo.
 2. “Che cosa riceve ciascuno” somma per ogni persona i singoli beni e tutto il resto, accanto alla quota che la legge protegge. Se qualcuno riceve troppo poco, l'app dice quanto manca. Se basta dare una cosa a un'altra persona per rimediare, un pulsante lo fa.
 3. “Da sistemare prima” elenca ciò che non è chiaro o che manca.
-4. “La bozza del testamento” è scritta nella lingua ufficiale del Paese la cui legge divide l'eredità. Se usi l'app in un'altra lingua, le vedi tutte e due, una accanto all'altra. Una riga vuota indica ciò che l'app non sa, come una data di nascita. Se hai scritto i “Nomi delle persone (facoltativo)”, la bozza usa quei nomi.
+4. “La bozza del testamento” è scritta nella lingua ufficiale del Paese la cui legge divide l'eredità. Se usi l'app in un'altra lingua, le vedi tutte e due, una accanto all'altra. Una riga vuota indica ciò che l'app non sa, come una data di nascita. Se hai scritto i “Nomi delle persone (facoltativo)”, la bozza usa quei nomi. Se le parti sono uguali, lo scrive al posto delle percentuali. Revoca i testamenti precedenti solo se lo scegli in “Ci sono altri testamenti, fatti prima?”: un testamento fatto all'estero può dover restare valido.
 5. “Che cosa sapere sui testamenti” raccoglie le regole di quel Paese, ognuna con la sua fonte.
 
 “Stampa la bozza, o salvala in PDF” dà prima gli appunti, poi il testo del testamento su una pagina a parte.

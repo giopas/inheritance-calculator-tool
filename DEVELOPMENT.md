@@ -67,7 +67,8 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 2. **On top, or part of a share.** `tp: 'in'` counts only where `PARTIN()` says that the rule was read. If the thing is worth more than the share it counts in, `calc()` puts it back on top and names the person in `over`.
 3. **The suggestions** (`moves()`) are tried with `calc()` itself, one change at a time. Only a change that leaves nobody short is shown.
 4. **A rule about wills** goes into `NOTES` with its article and the `w` mark of its source. Where no rule was found, the sentence says so and has no article. The wiki shows the same list.
-5. **The words of the draft** come from what the research read in each law and are not a notary's formula. Change them only in all six languages, and read them in the official one.
+5. **Equal parts and fractions.** `asWill()` turns the shares set by law into percentages without rounding them, and the draft writes “in equal parts” or a fraction such as 2/9 where two decimals are not enough. What a person types stays as typed.
+6. **The words of the draft** come from what the research read in each law and are not a notary's formula. Change them only in all six languages, and read them in the official one.
 
 ## Property in a second country
 
@@ -76,6 +77,7 @@ Before the steps below, look at the branch and at any uncommitted work in the wo
 1. **The tax there.** Each person's part of the property, before debts, goes through the tax of that country as if it were the whole estate. Germany reduces the tax-free amount in proportion (§ 16(2) ErbStG). France uses the average rate of the whole estate when the deceased lived in Spain (treaty of 1963).
 2. **What the country of residence takes off.** For each person: the smaller of the tax paid there and its own tax multiplied by the part of the property in what the person receives, both before debts. This is the calculation of the French form 2740, and the principle is the same in Italy, Germany, Spain, the United Kingdom and Ireland. Spain takes it off before the discount of the region. Between France and Spain the property is left out instead. Luxembourg and Portugal never tax it.
 3. **What is missing is not a figure.** If the tax there is unknown for a person, so is what comes off.
+4. **Who is not taxed on what is abroad.** `spared()` in `src/engine.js`: in the United Kingdom everybody, if the deceased was not a long-term resident (`ltr`); in Spain an heir who lives elsewhere (`px[i].n`); in Ireland the same, if the deceased does not count as resident either (`nir`). `farOf()` gives the part of each person that is left out, debts spread over everything. Where `ltr` or `sltr` (the spouse) is not known, `unsure()` in `src/ui.js` writes the other result next to the one shown.
 
 ## The code of a profile
 

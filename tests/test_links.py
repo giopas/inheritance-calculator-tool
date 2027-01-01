@@ -31,7 +31,7 @@ class Links(unittest.TestCase):
         state = {r[0]["t"]: r[1] for r in rows}; self.assertEqual(len(rows), len(src)); self.assertFalse(stopped); self.assertLess(took, 10)
         self.assertEqual([state[k] for k in ("/ok", "/no", "/gone", "/busy", "/down", "/silent", "none")], ["ok", "refused", "failed", "ok", "no answer", "no answer", "no link"]); self.assertEqual({state[f"/drip{i}"] for i in range(10)}, {"no answer"})
         # the answers of the good site do not wait for the other
-        self.assertLess([r[0]["t"] for r in rows].index("/ok"), 3); self.assertIn("skipped", " ".join(r[2] for r in rows)); self.assertIn("/drip3", c.summary(rows))
+        order = [r[0]["t"] for r in rows]; self.assertLess(order.index("/ok"), min(i for i, x in enumerate(order) if x.startswith("/drip"))); self.assertIn("skipped", " ".join(r[2] for r in rows)); self.assertIn("/drip3", c.summary(rows))
 
 
 if __name__ == "__main__":

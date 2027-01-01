@@ -83,7 +83,7 @@ The [wiki](https://github.com/giopas/inheritance-calculator-tool/wiki) has a gui
 - **Two deaths in a row.** See where the part of the surviving parent goes next, and what each child has in all.
 - **The use of a home for life (Italy, Luxembourg, France).** Enter the age of the person who uses it, and the app works out what the use and the bare ownership (nuda proprietà) are worth.
 - **Ties to more than one country.** Enter the habitual residence, the citizenships and the law chosen in the will. The shares follow the chosen law, the taxes the country of residence. If the law is that of a country the app does not know, it says so and shows no shares.
-- **A home or land in another country.** Say where each property is. You see the tax there, what the country of residence takes off for it, and the total. Accounts and shares abroad are not covered.
+- **A home or land in another country.** Say where each property is. You see the tax there, what the country of residence takes off for it, and the total. Accounts and shares abroad are not covered. In the United Kingdom, Spain and Ireland the app also asks who lived where, because some people are not taxed on what is abroad.
 - **How each tax is worked out**, step by step, under each person.
 - **Six languages.** The first page starts in the language of your browser. It can be Italian, French, German, Spanish, Portuguese or English, and it stays the same when you choose a country. You can switch at any time. The legal name of a rule stays next to the plain words, so you can look it up.
 - **A form in parts.** Open only what you need. A closed part says in a few words what it holds.

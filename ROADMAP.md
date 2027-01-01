@@ -6,6 +6,7 @@ A wish list, not a commitment. The goal that orders it: a person who is not a la
 
 | Version | Highlights |
 |---|---|
+| **v0.8.1** | **Corrections after an outside review: who lived where and the tax on homes abroad (United Kingdom, Spain, Ireland), equal parts in the draft will, and a question on earlier wills** |
 | **v0.8.0** | **Five more countries: Denmark, Sweden, Finland, Norway and Iceland. Amounts in their currencies** |
 | **v0.7.0** | **Five more countries: Switzerland with the tax of its 26 cantons, Liechtenstein, Austria, Belgium with its three regions, and the Netherlands. Amounts in Swiss francs** |
 | **v0.6.1** | **Which couples inherit like spouses in each country, same-sex couples and couples married or registered abroad included. The 2027 budget laws of Italy and France, and official pages in place of articles that a program could not check** |

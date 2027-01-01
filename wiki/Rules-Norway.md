@@ -139,10 +139,11 @@ The same explanations open in the app with the “?” buttons.
 | Gifts to children | [Arveloven (2019-06-14-21), text voted by parliament (Lovvedtak 55, 2018-2019), § 75](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2018-2019/vedtak-201819-055/) | Legal text |
 | Which law applies | [Arveloven (2019-06-14-21), text voted by parliament (Lovvedtak 55, 2018-2019), §§ 78 to 82](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2018-2019/vedtak-201819-055/) | Legal text |
 | Later changes to the inheritance act | [Lovvedtak 35 (2020-2021)](https://stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2020-2021/vedtak-202021-035/?m=0) | Legal text |
+| The inheritance act in force | [Arveloven on Lovdata, with the changes up to 1 January 2027](https://lovdata.no/dokument/NL/lov/2019-06-14-21) | Legal text |
 | In force since 1 January 2021 | [Norwegian government](https://www.regjeringen.no/no/tema/lov-og-rett/innsikt/lover-og-lovarbeid/arv/id2006122/) | Official source |
 | Who inherits, minimum for the spouse | [Courts of Norway](https://www.domstol.no/no/dodsfall-arv-og-skifte/hva-arver-du) | Official source |
 | Basic amount G | [NAV](https://www.nav.no/grunnbelopet) | Official source |
-| Property of the couple, partners, marriages abroad | [Marriage Act, official English translation of February 2018, ss. 1, 18 a, 42, 58, 59, 76, 77, 78, 95](https://cms12.regjeringen.no/contentassets/165b14b004784e9c86944f2e2301ce85/helt-endelig-versjon-ekteskapsloven-engelsk-oppdat.-februar-2018-revidert-mht-kommentarer-fra-bld-og-jd-innarbeidet.pdf) | Legal text |
+| Property of the couple, partners, marriages abroad | [Marriage Act, English translation on Lovdata, with the changes up to 1 January 2026, ss. 1, 18 a, 42, 58, 59, 76, 77, 78, 95](https://lovdata.no/dokument/NLE/lov/1991-07-04-47) | Legal text |
 | Marriage for all, partnerships from abroad | [Odelstinget, decision 91 (2007-2008)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Odelstinget/2007-2008/beso-200708-091) | Legal text |
 | Inheritance tax abolished from 2014 | [Norwegian Tax Administration](https://www.skatteetaten.no/satser/arveavgift/) | Official source |
 | No inheritance tax in the 2027 budget | [Selmer](https://selmer.no/aktuelt/statsbudsjettet-2027) | Secondary source |

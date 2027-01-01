@@ -6,6 +6,34 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.8.1] — 2027-01-01 — Who lived where, and a more careful draft will
+
+Corrections after an outside review of the app. No new country. **The example results we keep for comparison do not change.** What can change is the tax in the United Kingdom, Spain and Ireland, once you answer the new questions, small estates in Denmark, and some parts written in the draft will.
+
+**Open the app: https://giopas.github.io/inheritance-calculator-tool/**
+
+### Corrected
+
+- **United Kingdom: homes and land abroad.** They are taxed there only if the deceased was a long-term UK resident, that is for at least 10 of the last 20 years. The app always counted them. Now it asks. If you do not know, it shows the tax in both cases, also on paper. Example: one child, £100,000 in the bank and a home in Portugal worth £425,000. The tax in the United Kingdom is £80,000 if the deceased was a long-term resident, and nothing if not.
+- **United Kingdom: the spouse.** If the deceased was a long-term UK resident and the spouse or civil partner is not, only £325,000 goes to them free of tax. Before, this was only a note.
+- **Spain and Ireland: heirs who live elsewhere.** When a home or land is abroad, the app now asks. In Spain an heir who lives elsewhere pays only on what is in Spain. In Ireland the same is true if the deceased was new to the country, so the app asks that first.
+- **The draft will and earlier wills.** The draft always cancelled every earlier will, also one made for a home in another country. Now the app asks first, and writes that sentence only if you want it.
+- **Equal parts.** With three, six or seven equal heirs the percentages were rounded, so the draft gave away a little less or a little more than everything. It now says “in equal parts”, or writes a fraction such as 2/9. If you saved a will like this, press “As the law provides” again. Percentages you type stay as you typed them.
+
+- **Denmark: small estates.** The amounts for 2027 came out in December: the surviving spouse can always take enough to reach DKK 980,000, counting their own half. The app now works this out, where before it showed no shares. Example: a couple with one child shared DKK 1,000,000. The spouse keeps their half and gets 480,000 of the other half, the child 20,000. With a will or an advance on the share there is still no figure, because we did not find how the rules work together.
+- **Denmark: marriages made abroad.** The app now says when they count.
+- **Two links** to sources, for Denmark and Norway, no longer worked and have new addresses.
+
+### Changed
+
+- **The first page** explains which country to choose before the list of countries, not after it.
+
+### Still missing
+
+- Money and shares abroad have no place of their own in the form: for the cases above they are still counted in the tax, and the app says so.
+- Someone who left the United Kingdom a few years ago can still be taxed there on everything. The app says so when the deceased had British nationality or a property there, and under “Which law applies?”. It does not calculate it.
+- As before, no inheritance expert has checked any country.
+
 ## [0.8.0] — 2026-12-31 — Denmark, Sweden, Finland, Norway and Iceland
 
 The app now covers eighteen countries. The five new ones have the same things as the others: who inherits without a will, what a will cannot take away, earlier gifts, the tax, and the source of each rule. **No result of the thirteen earlier countries changes.** As for the others, no inheritance expert has checked them yet.

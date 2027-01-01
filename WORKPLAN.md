@@ -4,16 +4,22 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 ## Where we are
 
-- Released: v0.7.0. Every version from v0.1.0 to v0.7.0 was checked after its release (30 and 31 December 2026). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, not pushed yet: v0.8.0, Denmark, Sweden, Finland, Norway and Iceland.
+- Released: v0.8.0. Every version from v0.1.0 to v0.8.0 was checked after its release (30 December 2026 to 1 January 2027). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
+- Ready, not pushed yet: v0.8.1, corrections after an outside review. Next: v0.9.0, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia.
 
 ## What is left
 
+Who lived where, and other wills (v0.8.1). Not calculated or not read, and said in the app:
+
+- United Kingdom: money and shares abroad have no place of their own in the form, so they stay taxed for someone who was not a long-term resident. Also not calculated: someone who left the country less than 3 to 10 years before, treaties that use the domicile, property abroad whose value comes from homes in the United Kingdom, and the spouse's choice to be treated as a long-term resident.
+- Spain and Ireland: the same for money and shares abroad. An heir in Spain or Ireland of someone who lived in another country is explained, not calculated.
+- Earlier wills: the effect of a sentence that cancels them all on a will made abroad was read only for England and Wales (Sangha v Sangha). Look for the rule in the other countries.
+
 Denmark, Sweden, Finland, Norway and Iceland (v0.8.0). Not found or not confirmed, and said in the app:
 
-- Denmark: the order with the amounts of the inheritance act for 2027 (§ 11, spouse, DKK 950,000 in 2026, and § 5, cap for a child, DKK 1,580,000 in 2026). Until it is found, small estates have no figures. Recognition of marriages and partnerships made abroad. An official text on the law of an estate with a link abroad.
-- Finland: the Inheritance Code and the Marriage Act were read in the ministry's translation of 2001, with later changes read apart. Read the version in force on Finlex, and the official text of Act 1349/2025 on the tax.
-- Norway: the Inheritance Act was read as voted in 2019. Lovdata refuses programs. The basic amount G (NOK 136,549) changes on 1 May 2027.
+- Denmark: how the amount the spouse can always reach (§ 11, DKK 980,000 in 2027, BEK 1238/2026) works together with a will or an advance: in small estates with one of these the app gives no figure. The order for 2028 comes out in December 2027. An official text on the law of an estate with a link abroad.
+- Finland: the Marriage Act was read in the ministry's translation of 2001. On 1 January 2027 chapters 2 and 7 of the Inheritance Code in force and Act 1349/2025 on the tax were read on Finlex: nothing changes.
+- Norway: the Inheritance Act was read as voted in 2019. On 1 January 2027 the version in force on Lovdata was compared for §§ 2, 8 to 13, 42, 44, 50, 51 and 79: nothing changes. Lovdata refuses programs. The basic amount G (NOK 136,549) changes on 1 May 2027.
 - Iceland: whether the spouse's part of the tax-free amount is lost for the others. The app gives no figure where it matters. Which law applies to an estate, and partnerships registered abroad.
 - Sweden: partnerships registered abroad. The price base amount changes every January.
 - Life insurance in Denmark, Finland and Iceland: the tax was not read, and no figure is shown.

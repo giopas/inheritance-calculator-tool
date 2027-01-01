@@ -47,6 +47,7 @@ Escolha uma família em “Começar com um exemplo” e altere-a, ou preencha o 
 - Cada **barra** mostra o que uma pessoa recebe. O entalhe marca a parte que a lei protege.
 - “Impostos estimados” dá uma ideia do imposto de cada um. Se ler “não calculado: falta informação”, não encontrámos uma regra ou uma taxa fiável, e a aplicação não a inventa. Abra “Como se calcula este imposto” por baixo de um nome para ver cada passo: o valor sujeito a imposto, a parte isenta, as taxas e a página de onde vêm.
 - “Imóveis noutro país” aparece por baixo dos impostos quando uma casa ou um terreno fica no estrangeiro. Lê o imposto nesse país, o que o país de residência deduz e o total de todos os países. As contas e ações no estrangeiro não estão incluídas.
+- “Pormenores que mudam o imposto”: no Reino Unido, indique se o falecido era residente de longa duração, ou seja, pelo menos 10 dos últimos 20 anos. Se não souber, os resultados mostram o imposto nos dois casos. Quando uma casa ou um terreno fica no estrangeiro, em Espanha a aplicação pergunta se um herdeiro vive noutro lugar. Na Irlanda pergunta primeiro se o falecido vivia lá há pouco tempo.
 - “Porquê este resultado” indica a regra, com uma ligação quando existe.
 
 Mais abaixo pode comparar “A mesma família segundo dezoito leis”. No telefone, “Voltar ao formulário”, no fundo do ecrã, leva-o ao último campo que usou.
@@ -60,7 +61,7 @@ Se pensa no seu próprio testamento, o falecido no formulário é você. Introdu
 1. “O que existe” é a lista do que tem, com quem recebe cada coisa. “Imprimir a lista” imprime-a sozinha.
 2. “O que cada um recebe” soma para cada pessoa as coisas concretas e tudo o resto, ao lado da parte que a lei protege. Se alguém recebe de menos, a aplicação diz quanto falta. Se bastar dar uma coisa a outra pessoa, um botão fá-lo.
 3. “A resolver primeiro” enumera o que não está claro ou falta.
-4. “O rascunho do testamento” está escrito na língua oficial do país cuja lei divide a herança. Se usar a aplicação noutra língua, vê as duas, lado a lado. Uma linha indica o que a aplicação não sabe, como uma data de nascimento. Se preencheu “Nomes das pessoas (opcional)”, o rascunho usa esses nomes.
+4. “O rascunho do testamento” está escrito na língua oficial do país cuja lei divide a herança. Se usar a aplicação noutra língua, vê as duas, lado a lado. Uma linha indica o que a aplicação não sabe, como uma data de nascimento. Se preencheu “Nomes das pessoas (opcional)”, o rascunho usa esses nomes. Se as partes forem iguais, di-lo em vez de dar percentagens. Só revoga os testamentos anteriores se o escolher em “Há outros testamentos, feitos antes?”: um testamento feito no estrangeiro pode ter de continuar válido.
 5. “O que convém saber sobre testamentos” reúne as regras desse país, cada uma com a sua fonte.
 
 “Imprimir o rascunho, ou guardá-lo em PDF” dá primeiro as notas e depois o texto do testamento numa página à parte.

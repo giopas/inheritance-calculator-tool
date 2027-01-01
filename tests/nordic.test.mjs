@@ -5,7 +5,15 @@ const T=(J,o)=>{const s={...BASE,...o,J},c=calc(s,J);return[tax(s,J,c,c.est),c]}
 test('Denmark: shares by law',()=>{is(run('DK',{part:'spouse',kids:2}).est,{C:5e5,F1:25e4,F2:25e4});is(run('DK',{part:'spouse',par:2,sib:1}).est,{C:1e6,G1:0});is(run('DK',{par:1,sib:1}).est,{G1:5e5,S1:5e5});is(run('DK',{gra:3}).est,{A1:25e4,A2:25e4,A3:5e5});is(run('DK',{kids:1,dk:[2]}).est,{F1:5e5,'N0.1':25e4})});
 test('Denmark: protected share is a quarter of the share by law',()=>{is(run('DK',{part:'spouse',kids:2}).R,{C:125e3,F1:62500,F2:62500});const c=run('DK',{part:'spouse',kids:1,hasW:true,will:{E:100}});is(c.les,{C:125e3,F1:125e3});is(c.fin,{E:75e4})});
 test('Denmark: only an advance counts, and it changes the spouse\'s share too',()=>{is(run('DK',{part:'spouse',kids:2,dons:[{to:'F1',val:2e5,mode:'ord'}]}).est,{C:6e5,F1:1e5,F2:3e5});is(run('DK',{part:'spouse',kids:2,dons:[{to:'F1',val:2e5,mode:'pre'}]}).est,{C:5e5,F1:25e4,F2:25e4})});
-test('Denmark: small estates, where the spouse\'s fixed amount matters, are marked',()=>{const o={part:'spouse',kids:1,reg:'com'};assert.equal(run('DK',{...o,mov:1e6}).dkm,true);assert.equal(run('DK',{...o,mov:2e6}).dkm,false);assert.equal(run('DK',{...o,mov:1e6,reg:'own'}).dkm,false)});
+test('Denmark: in a small estate the spouse reaches DKK 980,000, counting their own half',()=>{const o={part:'spouse',kids:1,reg:'com'};
+ // the couple has 1,000,000: own half 500,000, so 480,000 of the estate of 500,000
+ const c=run('DK',{...o,mov:1e6});is(c.est,{C:48e4,F1:2e4});is(c.R,{C:48e4,F1:5e3});assert.equal(c.dkm,false);
+ is(run('DK',{...o,kids:2,mov:13e5}).est,{C:33e4,F1:16e4,F2:16e4});is(run('DK',{...o,mov:8e5}).est,{C:4e5,F1:0});
+ // from 1,306,667 half of the estate is enough; insurance paid to the spouse counts too; the app does not know what they own under "own"
+ is(run('DK',{...o,mov:14e5}).est,{C:35e4,F1:35e4});is(run('DK',{...o,mov:1e6,ins:[{to:'C',val:1e5}]}).est,{C:38e4,F1:12e4});is(run('DK',{...o,mov:5e5,reg:'own'}).est,{C:25e4,F1:25e4})});
+test('Denmark: with a will or an advance the fixed amount gives no figure where it matters',()=>{const o={part:'spouse',kids:1,reg:'com',mov:1e6},m=x=>run('DK',{...o,...x}).dkm;
+ assert.equal(m({hasW:true,will:{F1:100}}),true);assert.equal(m({hasW:true,will:{C:100}}),true);assert.equal(m({dons:[{to:'F1',val:1e5,mode:'ord'}]}),true);assert.equal(m({dons:[{to:'F1',val:1e5,mode:'pre'}]}),false);
+ assert.equal(m({mov:3e6,hasW:true,will:{F1:100}}),false);assert.equal(m({mov:12e5,hasW:true,will:{C:100}}),false);assert.equal(m({kids:0,hasW:true,will:{T:100}}),true);assert.equal(m({kids:0,hasW:true,will:{C:100}}),false)});
 test('Denmark: estate duty',()=>{ // 1,403,700 to one child: 15% of 1,000,000
  near(T('DK',{mov:1403700,kids:1})[0].heir.F1,15e4);
  // spouse exempt; the children share one tax-free amount: 15% of 1,000,000 - 403,700 = 89,445
