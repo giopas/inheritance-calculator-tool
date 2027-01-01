@@ -65,8 +65,9 @@ def main():
             "Italy", "Luxembourg", "France", "Belgium", "Netherlands", "Germany", "Austria", "Switzerland", "Liechtenstein", "Denmark", "Sweden", "Finland", "Norway", "Iceland", "Spain", "Portugal",
             "England and Wales", "Ireland"]
         facts["languages"] = pg.eval_on_selector_all("#langA option", "e => e.length") == 6
-        shot("start", 0, y("#ppriv") - 60)
-        shot("countries", y("#start h2") - 12, y("#ppriv") - 60)
+        rows = pg.eval_on_selector_all(".pay button", "e => e[5].getBoundingClientRect().bottom + scrollY") + 12   # three rows: the video does not list every country
+        shot("start", 0, rows)
+        shot("countries", y("#start h2") - 12, rows)
         shot("private", y("#ppriv") - 60, y("#pnew", "bottom") + 54)
 
         pg.click("#pIT"); pg.click("#ppriv"); pg.wait_for_timeout(400)
@@ -85,8 +86,8 @@ def main():
         laws = re.split(r"\b(Italy|Luxembourg|France|Germany|Spain|Portugal|England and Wales|Ireland|Switzerland|Liechtenstein|Austria|Belgium|Netherlands|Denmark|Sweden|Finland|Norway|Iceland)(?= (?:Civil Code \(most of Spain\) )?Shares set by law)", text("#cmp"))
         laws = dict(zip(laws[1::2], laws[2::2]))
         facts["quarter_siblings"] = all("Siblings 1/4" in laws.get(c, "") for c in ("Germany", "Switzerland"))
-        facts["spouse_all"] = len(laws) == 18 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") == 12
-        shot("compare", y("#cmp") - 176, y("#cmp", "bottom") + 10)
+        facts["spouse_all"] = len(laws) == 18 and sum("Spouse all" in laws[c] for c in laws if c != "Belgium") > len(laws) / 2
+        shot("compare", y("#cmp") - 16, pg.evaluate("document.querySelector('#cmp').children[5].getBoundingClientRect().bottom + scrollY") + 10)   # Italy to Germany
 
         # A will that leaves out a child, €400,000
         example(10)

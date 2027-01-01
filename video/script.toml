@@ -29,11 +29,11 @@ checks = ["free"]
 
 [[scene]]
 kicker = "1 · THE COUNTRY"
-title = "Eighteen countries"
+title = "Many European countries"
 sub = "Choose where the person normally lived."
 pictures = ["countries"]
 points = ["Not where they died, and not where the heirs live", "For Spain and Belgium the region too, for Switzerland the canton"]
-say = "First, choose the country where the person normally lived: Italy, Luxembourg, France, Belgium, the Netherlands, Germany, Austria, Switzerland, Liechtenstein, Denmark, Sweden, Finland, Norway, Iceland, Spain, Portugal, England and Wales, or Ireland."
+say = "First, choose the country where the person normally lived. The app covers many European countries, each with its own rules."
 checks = ["countries"]
 
 [[scene]]
@@ -55,12 +55,12 @@ say = "Take a married person with no children, in Italy. Many people think the s
 checks = ["italy_siblings"]
 
 [[scene]]
-kicker = "4 · THE SAME FAMILY, EIGHTEEN LAWS"
+kicker = "4 · THE SAME FAMILY, MANY LAWS"
 title = "Cross a border and it changes"
 sub = "One view compares the same family in every country."
 pictures = ["compare"]
 points = ["Shares set by law, when there is no will", "The part you can leave to anyone"]
-say = "The same family, under eighteen laws. In Germany and Switzerland the siblings get a quarter. In twelve countries, the spouse takes everything."
+say = "The same family, under the law of each country. In Germany and Switzerland the siblings get a quarter. In most countries, the spouse takes everything."
 checks = ["quarter_siblings", "spouse_all"]
 
 [[scene]]

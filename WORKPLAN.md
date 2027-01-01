@@ -5,7 +5,7 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 ## Where we are
 
 - Released: v0.8.0. Every version from v0.1.0 to v0.8.0 was checked after its release (30 December 2026 to 1 January 2027). Each time the workflows passed, the file in the release was the one the code builds, the app opened at its address, and the wiki matched `wiki/`.
-- Ready, not pushed yet: v0.8.1, corrections after an outside review. Next: v0.9.0, Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia.
+- Next: v0.9.0, Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, Scotland and Northern Ireland. The video then says "most EU countries" (decided on 1 January 2027); until then it says "many European countries".
 
 ## What is left
 

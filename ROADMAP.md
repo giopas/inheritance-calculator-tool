@@ -32,7 +32,7 @@ A new 0.x version is for a new country or a major change to how results are work
 
 | Version | Countries |
 |---|---|
-| v0.9.0 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia |
+| v0.9.0 | Poland, Czechia, Slovakia, Hungary, Slovenia, Croatia, and Scotland and Northern Ireland |
 | v0.10.0 | Greece, Cyprus, Malta, Romania, Bulgaria, Estonia, Latvia, Lithuania |
 
 - **The Swiss tables of 2027.** The figures in the app are those of 2026. Several cantons have not published theirs for 2027.

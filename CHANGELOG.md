@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **The video** no longer lists every country.
+
 ## [0.8.1] — 2027-01-01 — Who lived where, and a more careful draft will
 
 Corrections after an outside review of the app. No new country. **The example results we keep for comparison do not change.** What can change is the tax in the United Kingdom, Spain and Ireland, once you answer the new questions, small estates in Denmark, and some parts written in the draft will.
