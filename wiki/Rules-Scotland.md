@@ -142,6 +142,8 @@ The same explanations open in the app with the “?” buttons.
 | Ireland: buildings, land and everything else | [Law Society of Scotland Journal, 59/4](https://lawscot.org.uk/members/journal/issues/vol-59-issue-04/estate-handling-irish-style/) | Secondary source |
 | Order of heirs | [Succession (Scotland) Act 1964, ss. 2, 3, 5, 6, 7, 36](https://www.legislation.gov.uk/ukpga/1964/41) | To be confirmed |
 | Spouse before parents and siblings | [Trusts and Succession (Scotland) Act 2024, s. 77](https://www.legislation.gov.uk/asp/2024/2/section/77) | Legal text |
+| Legal rights: how grandchildren share | [Succession (Scotland) Act 1964, s. 11](https://www.legislation.gov.uk/ukpga/1964/41) | To be confirmed |
+| Legal rights: the will or the legal right, not both | [Succession (Scotland) Act 1964, s. 13](https://www.legislation.gov.uk/ukpga/1964/41) | To be confirmed |
 | Spouse: the home and the furniture | [Succession (Scotland) Act 1964, s. 8](https://www.legislation.gov.uk/ukpga/1964/41/section/8) | To be confirmed |
 | Spouse: the sum of money | [Succession (Scotland) Act 1964, s. 9](https://legislation.gov.uk/ukpga/1964/41/section/9/data.pdf) | To be confirmed |
 | Amounts for the spouse since 1 February 2012 | [Prior Rights of Surviving Spouse and Civil Partner (Scotland) Order 2011 (SSI 2011/436)](https://www.legislation.gov.uk/ssi/2011/436/made/data.html) | Legal text |

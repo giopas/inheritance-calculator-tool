@@ -12,10 +12,10 @@ The living plan: where we are, what is left, the decisions in force. A new sessi
 
 Scotland and Northern Ireland (v0.9.0). Not calculated or not read, and said in the app:
 
-- The Acts of 1955, 1964 and 2006 (s. 29) and the Orders of 1979 and 1994 were read on 1 January 2027 from stored copies, because legislation.gov.uk was closed. They are marked "to be confirmed" until read again on the site. Also to open there: 1964 Act, ss. 11 and 13; 1995 Act, s. 4; 2024 Act, s. 78 and the regulations that started it; 1978 Order on court separation.
+- The Acts of 1955, 1964 and 2006 (s. 29) and the Orders of 1979 and 1994 were read on 1 January 2027 from stored copies, because legislation.gov.uk was closed. They are marked "to be confirmed" until read again on the site. Also to open there: 1964 Act, ss. 11 and 13 (read from a copy); 1995 Act, s. 4; 2024 Act, s. 78 and the regulations that started it; 1978 Order on court separation.
 - A will that leaves out a part of the estate when there is a spouse: how the fixed sums and the will work together was read only in outline. No figure.
 - A home in one part of the United Kingdom and a life in another: two laws divide the estate. No figure.
-- Scotland: how large gifts count between children who claim legal rights (collation); how legal rights are split when all the children have died; whether an unmarried partner has 12 months also for a death before 14 December 2026.
+- Scotland: how large gifts count between children who claim legal rights (collation); whether an unmarried partner has 12 months also for a death before 14 December 2026.
 - How the choice of "the law of my nationality" by a British citizen picks one of the three laws. The app offers only English law there.
 - Interest on the spouse's fixed sums.
 - The European e-Justice portal says it keeps its pages on the United Kingdom only until the end of 2026. Look for another source for Scotland before they go.
