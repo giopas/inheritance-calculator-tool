@@ -134,7 +134,7 @@ The same explanations open in the app with the “?” buttons.
 | Protected share, gifts, disinheritance | [Ptk. (Act V of 2013), §§ 7:75 to 7:86](https://ptk2013.hu/uj-ptk-normaszoveg/uj-ptk-vii-konyv-oroklesi-jog/736) | Legal text |
 | Making a will, joint wills, inheritance contract | [Ptk. (Act V of 2013), §§ 7:10 to 7:24, 7:43 to 7:50](https://ptk2013.hu/uj-ptk-normaszoveg/uj-ptk-vii-konyv-oroklesi-jog/736) | Legal text |
 | Inheritance in Hungary, overview | [European e-Justice portal, 1 August 2025](https://e-justice.europa.eu/pdf-export/2451_hu) | Official source |
-| Property of the couple, and of an unmarried couple | [Ptk. (Act V of 2013), §§ 4:37, 4:38, 6:516 (Barzó, 2018)](https://www.mjsz.uni-miskolc.hu/files/egyeb/mjsz/201801/4_barzokriston.pdf) | Secondary source |
+| Property of the couple, and of an unmarried couple | [Ptk. (Act V of 2013), §§ 4:37, 4:38, 6:516 (National Legislation Database, official text)](https://njt.jog.gov.hu/jogszabaly/2013-5-00-00) | Legal text |
 | Couples: registered partnerships | [Act XXIX of 2009, § 3](https://njt.jog.gov.hu/jogszabaly/2009-29-00-00) | Legal text |
 | Same-sex marriages made abroad: court decision of June 2025 | [444.hu, 4 June 2025](https://444.hu/2025/06/04/alkotmanybirosag-bejegyzett-elettarsi-kapcsolatkent-kell-elismerni-a-kulfoldon-kotott-meleghazassagot) | Secondary source |
 | Same-sex marriages made abroad: planned law | [vasarnap.hu, 3 September 2026](https://vasarnap.hu/2026/09/03/a-tisza-torvenymodositast-tervez-az-azonos-nemu-parok-kulfoldon-kotott-hazassaganak-ugyeben/) | Secondary source |

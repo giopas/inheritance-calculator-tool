@@ -140,5 +140,5 @@ The same explanations open in the app with the “?” buttons.
 | Inheritance and gift tax, the law | [ZDDD (Uradni list 117/2006), arts. 2 to 8](https://www.racunovodstvo.net/zakonodaja/zddd) | Legal text |
 | Inheritance and gift tax, all bands | [etocka.si, updated 27 December 2026](https://www.etocka.si/dohodnina/davek-na-dediscine-in-darila/) | Secondary source |
 | Who is in which order | [Slovenian tax office, chart](https://www.fu.gov.si/fileadmin/Internet/Davki_in_druge_dajatve/Podrocja/Davek_na_dediscine_in_darila/Opis/Graficna_shema_dednih_redov_po_ZDDD.pdf) | Official source |
-| Exemptions | [Uradni list, 3 February 2016 (ZDDD arts. 9 to 11)](https://www.uradni-list.si/novice/pogled/kdaj-in-v-katerih-primerih-ste-kot-dedic-upraviceni-do-davcne-oprostitve) | Secondary source |
+| Exemptions | [ZDDD, text of 2006, arts. 9 to 11](https://www.racunovodja.com/clanki.asp?clanek=2391) | Legal text |
 | Inheritance and gift tax, bands, exemptions, assets abroad | [ZDDD, text of 2006, arts. 7 to 11](https://www.racunovodja.com/clanki.asp?clanek=2391) | Legal text |

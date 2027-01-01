@@ -18,6 +18,8 @@ Scotland and Northern Ireland (v0.9.0). Not calculated or not read, and said in 
 - Scotland: how large gifts count between children who claim legal rights (collation); how legal rights are split when all the children have died; whether an unmarried partner has 12 months also for a death before 14 December 2026.
 - How the choice of "the law of my nationality" by a British citizen picks one of the three laws. The app offers only English law there.
 - Interest on the spouse's fixed sums.
+- The European e-Justice portal says it keeps its pages on the United Kingdom only until the end of 2026. Look for another source for Scotland before they go.
+- The pages of gov.scot and mygov.scot refused both the program and the browser on 1 January 2027. Open them again.
 
 Poland, Czechia, Slovakia, Hungary, Slovenia and Croatia (v0.9.0). Not found or not confirmed, and said in the app:
 
