@@ -50,7 +50,7 @@ Wählen Sie eine Familie unter “Mit einem Beispiel beginnen” und ändern Sie
 - “Angaben, die die Steuer ändern”: Geben Sie für das Vereinigte Königreich an, ob die verstorbene Person dort langfristig ansässig war, also in mindestens 10 der letzten 20 Jahre. Wissen Sie es nicht, zeigen die Ergebnisse die Steuer in beiden Fällen. Liegt ein Haus oder Grundstück im Ausland, fragt die App in Spanien, ob ein Erbe anderswo lebt. In Irland fragt sie zuerst, ob die verstorbene Person erst kurz dort lebte.
 - “Warum dieses Ergebnis” nennt die Regel, mit einem Link, wenn es einen gibt.
 
-Weiter unten finden Sie “Dieselbe Familie nach achtzehn Rechtsordnungen”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
+Weiter unten finden Sie “Dieselbe Familie nach 26 Rechten”. Auf dem Handy bringt Sie “Zurück zum Formular” unten am Bildschirm zu dem Feld, das Sie zuletzt benutzt haben.
 
 “Welches Recht gilt?” oben im Formular öffnet einige Fragen, die das Ergebnis ändern. Drücken Sie danach “Weiter mit Familie und Beträgen”. Geben Sie das Land des gewöhnlichen Aufenthalts, die Staatsangehörigkeiten und das im Testament gewählte Recht ein, falls es eines gibt. Die Anteile folgen dann dem gewählten Recht, die Steuern dem Land des gewöhnlichen Aufenthalts. Kennt die App das Recht eines Landes nicht, sagt sie es und zeigt keine Anteile.
 

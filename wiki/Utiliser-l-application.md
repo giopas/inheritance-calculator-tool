@@ -50,7 +50,7 @@ Choisissez une famille sous “Partir d'un exemple” et modifiez-la, ou remplis
 - “Détails qui changent l'impôt” : au Royaume-Uni, indiquez si le défunt y était résident de longue durée, c'est-à-dire pendant au moins 10 des 20 dernières années. Si vous ne le savez pas, les résultats montrent l'impôt dans les deux cas. Quand une maison ou un terrain est à l'étranger, l'application demande en Espagne si un héritier vit ailleurs. En Irlande, elle demande d'abord si le défunt y vivait depuis peu.
 - “Pourquoi ce résultat” indique la règle, avec un lien quand il existe.
 
-Plus bas, vous trouvez “La même famille selon dix-huit lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
+Plus bas, vous trouvez “La même famille selon 26 lois”. Sur un téléphone, “Revenir au formulaire” en bas de l'écran vous ramène au dernier champ utilisé.
 
 “Quelle loi s'applique ?”, en haut du formulaire, ouvre quelques questions qui changent le résultat. Une fois les réponses données, appuyez sur “Continuer avec la famille et les montants”. Indiquez le pays de résidence habituelle, les nationalités et la loi choisie dans le testament, s'il y en a une. Les parts suivent alors la loi choisie, et les impôts le pays de résidence habituelle. Si c'est la loi d'un pays que l'application ne connaît pas, elle le dit et n'affiche pas de parts.
 

@@ -63,7 +63,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 | --- | --- | --- |
 | When it takes effect | Only on death. It can always be changed or cancelled. | Straight away, and as a rule it cannot be undone. |
 | Form | Written by hand, dated and signed, or signed in front of two witnesses, or with a notary (§§ 476a, 476b, 476d Občiansky zákonník). [↗](https://www.lewik.org/term/24421/tretia-hlava-dedenie-zo-zavetu/) | We did not read the rules on the form of a gift: ask a notary. |
-| Protected share (povinný diel) | Only for children: half of their share by law, or all of it under 18. From 1 July 2027 a quarter, or three quarters under 18. | With no will, what an heir received counts as an advance. We did not find the whole rule on gifts and the protected share. |
+| Protected share (povinný diel) | Only for children: half of their share by law, or all of it under 18. From 1 July 2027 a quarter, or three quarters under 18. | With no will, what an heir received counts as an advance. With a will it counts only if the will says so or, until 30 June 2027, if leaving it out would be unfair to someone with a protected share. |
 | Tax | None since 2004. | None since 2004. |
 | Gifts just before death | A will can still be made: it changes nothing until death. | We did not find whether a gift to someone else raises the protected share of the children. |
 
@@ -88,7 +88,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 - The couple's shared property is divided first: the app counts half of what was bought during the marriage. A different split, by contract or by a court, is not calculated.
 - The law changes on 1 July 2027: the app asks when the person died.
 - The fee of the notary who handles the estate is not calculated.
-- With a will, earlier gifts to the children are not taken off their protected share: we did not find the whole rule.
+- With a will, earlier gifts count only if the will says so or, until 30 June 2027, if leaving them out would be unfair to someone with a protected share. For a grandchild, gifts to the parent who died count too. The app calculates neither.
 - The new Civil Code also allows contracts about an inheritance. The app does not cover them.
 
 ## What the words mean

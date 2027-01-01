@@ -50,7 +50,7 @@ Scegli una famiglia sotto “Parti da un esempio” e modificala, oppure compila
 - “Dettagli che cambiano l'imposta”: nel Regno Unito indica se il defunto era residente di lungo periodo, cioè per almeno 10 degli ultimi 20 anni. Se non lo sai, i risultati mostrano l'imposta nei due casi. Quando una casa o un terreno è all'estero, in Spagna l'app chiede se un erede vive altrove. In Irlanda chiede prima se il defunto viveva lì da poco.
 - “Perché questo risultato” indica la regola, con un link quando c'è.
 
-Più in basso trovi “La stessa famiglia con diciotto leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
+Più in basso trovi “La stessa famiglia con 26 leggi”. Sul telefono, “Torna al modulo” in fondo allo schermo ti riporta al campo che hai usato per ultimo.
 
 “Quale legge si applica?”, all'inizio del modulo, apre alcune domande che cambiano il risultato. Quando hai risposto, premi “Continua con la famiglia e gli importi”. Inserisci il Paese di residenza abituale, le cittadinanze e la legge scelta nel testamento, se c'è. Le quote seguono allora la legge scelta, le imposte il Paese di residenza abituale. Se la legge è quella di un Paese che l'app non conosce, l'app lo dice e non mostra quote.
 

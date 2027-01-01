@@ -90,6 +90,7 @@ Tax if one person receives the whole estate, in cash, and there were no gifts be
 - Gifts count at the value they had when they were given.
 - The home where the couple lived means also what is inside it: the app has no separate place for the furniture.
 - Homes and land outside Hungary are not taxed there.
+- Some inherited things are free of tax and the app does not take them off: small movable things up to 300,000 forint for each heir, and bonds issued in a country of the European Economic Area. For a friend or a nephew the real tax can be lower.
 
 ## What the words mean
 

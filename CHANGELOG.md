@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [0.9.0] — 2027-01-01 — Six more countries, Scotland and Northern Ireland
 
-The app now covers 24 European countries and 26 laws. **No result for the countries already in the app changes.**
+The app now covers 24 European countries and 26 laws. **For the countries already in the app, one result changes:** England and Wales, when a will leaves only a part of the estate to someone and there are a spouse and children (see “Fixed”).
 
 **Open the app: https://giopas.github.io/inheritance-calculator-tool/**
 
@@ -24,6 +24,10 @@ The app now covers 24 European countries and 26 laws. **No result for the countr
 - **The first page has one list of countries**, in alphabetical order in your language, in place of the buttons. The other lists of countries follow the same order, and so does the page that compares the laws.
 - **The comparison of the laws** also shows the part of an unmarried partner where the law gives one.
 - **The video** no longer lists every country. It says that the app covers most EU countries.
+
+### Fixed
+
+- **England and Wales: a will for only a part of the estate.** The spouse takes the first £322,000 of the part the will does not mention. The app counted this sum on the whole estate, and gave the spouse too little. Example: £600,000, half of it left to a friend, a spouse and two children. The spouse takes the other £300,000, where the app said £230,500.
 
 ### Still missing
 

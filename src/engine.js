@@ -176,7 +176,8 @@ function calc(s,J){
   // worth more than the share they count in: the will has to be changed. Until then they are counted on top, for that person only, and the page says so
   for(let go=1;go;){go=0;pool=restN+Object.values(inn).reduce((a,b)=>a+b,0);for(const i in inn){const d=inn[i]-pool*W[i]*f;if(d>1){over[i]=d;go=1}}for(const i in over)delete inn[i]}
   for(const i in W)est[i]+=Math.max(0,pool*W[i]*f-(inn[i]||0));
-  const rest=1-Math.min(1,sumW);if(rest>1e-6)for(const i in lg.sh)est[i]+=pool*rest*lg.sh[i];
+  const rest=1-Math.min(1,sumW);if(rest>1e-6){// England: the first £322,000 comes out of the part the will leaves out, not out of the whole estate (AEA 1925, s. 49)
+   const ls=J==='GB'?legal(P,J,s.opt,pool*rest,mix,S).sh:lg.sh;for(const i in ls)est[i]+=pool*rest*ls[i]}
   if(rest<=1e-4||!restN)why.length=0;if(as)why.unshift('What is left to one person is taken out first; the percentages apply to what remains.');why.unshift(rest>1e-4&&restN?'The will covers only part of the estate: the rest follows the law.':'The will decides who gets what.');
  }else{
   // collation / rapport: only when the law divides the estate
@@ -214,7 +215,7 @@ function calc(s,J){
  else if(J==='NO'&&!s.hasW&&est.P>0&&net>0){const t=g.ch.reduce((x,p)=>x+(R[p.id]||0),0);if(t>net-est.P)for(const p of g.ch)R[p.id]*=(net-est.P)/t}
  // what counts towards the reserved share
  const imp={};for(const i in R)imp[i]=est[i];if(grp)for(const p of g.ch)imp[p.id]=est[p.id];let q=disp;
- dons.forEach(d=>{const r=(isRes(d.to)||grp&&desc(d.to))&&J!=='IE'&&J!=='DE';if(!d.on||J==='DE'){d.q=0;return}if(!r){d.q=d.val;q-=d.val}else if(free(d)){d.q=Math.min(d.val,Math.max(0,q));q-=d.q;imp[d.to]=(imp[d.to]||0)+d.val-d.q}else{d.q=0;imp[d.to]=(imp[d.to]||0)+d.val}});
+ dons.forEach(d=>{const r=(isRes(d.to)||grp&&desc(d.to))&&J!=='IE'&&J!=='DE';if(!d.on||J==='DE'||J==='SC'){d.q=0;return}if(!r){d.q=d.val;q-=d.val}else if(free(d)){d.q=Math.min(d.val,Math.max(0,q));q-=d.q;imp[d.to]=(imp[d.to]||0)+d.val-d.q}else{d.q=0;imp[d.to]=(imp[d.to]||0)+d.val}});
  // Sweden: the children the couple had together wait behind the spouse, so what the spouse receives covers their protected shares
  const via={};if(lg.toC){const w=lg.toC.map(i=>[i,Math.max(0,R[i]-(imp[i]||0))]),t=w.reduce((a,x)=>a+x[1],0),h=Math.max(est.C,R.C||0);if(t>0&&h>0)for(const[i,x]of w){via[i]=Math.min(x,h*x/t);imp[i]+=via[i]}}
  // Norway: the protected shares can use up the whole estate, and percentages of a will have two decimals
@@ -223,10 +224,12 @@ function calc(s,J){
  const miss={...les};let short=0;if(grp){const has=g.ch.reduce((a,p)=>a+Math.max(imp[p.id]||0,R[p.id]||0),0);short=grp*M-has;if(short>tol){const add={};spread(add,g.ch,short);for(const i in add)les[i]=(les[i]||0)+add[i];need+=short}else short=0}
  // reduction: first the estate pro rata, then the gifts from the most recent
  const fin={...est},cut=dons.map(()=>0),need0=need;
- if(need){const take=(who,most=Infinity)=>{const red={};let T=0;for(const i in est)if(who(i)){const x=isRes(i)?Math.min(fin[i],Math.max(0,imp[i]-R[i])):fin[i];if(x>0){red[i]=J==='SC'?Math.max(0,x-(parts[i]?.h||0)-(parts[i]?.i||0)):x;T+=red[i]}}
+ if(need){const take=(who,most=Infinity,land=false)=>{const red={};let T=0;for(const i in est)if(who(i)){const x=isRes(i)?Math.min(fin[i],Math.max(0,imp[i]-R[i])):fin[i];if(x>0){red[i]=J==='SC'&&!land?Math.max(0,x-(parts[i]?.h||0)-(parts[i]?.i||0)):x;T+=red[i]}}
   const a=Math.min(T,need,most);if(a>0)for(const i in red){const x=red[i]/T*a;fin[i]-=x;if(isRes(i))imp[i]-=x}need-=Math.max(0,a)};
   // where a part is kept for the descendants together, outsiders give back first, down to the free part
-  if(grp){const out=i=>!desc(i);take(out,Math.max(short,Object.keys(est).filter(out).reduce((a,i)=>a+est[i],0)-disp));if(need>1e-6&&!short)take(i=>i in R||out(i))}else{if(lg.toC)take(i=>i!=='C');take(()=>true)}
+  if(grp){const out=i=>!desc(i);take(out,Math.max(short,Object.keys(est).filter(out).reduce((a,i)=>a+est[i],0)-disp));if(need>1e-6&&!short)take(i=>i in R||out(i))}else{if(lg.toC)take(i=>i!=='C');take(()=>true);
+   // Scotland: the legal rights never come out of homes and land, but the mortgage does: whoever receives the home also carries its debt
+   if(J==='SC'&&need>1e-6)take(()=>true,Math.min(s.mor||0,deb),true)}
   // Hungary: everyone who received a gift gives back in proportion, whatever the order of the gifts
   const pro=J==='HU'&&need>1e-6?(()=>{const l=dons.map(d=>d.on?isRes(d.to)?Math.min(d.val,Math.max(0,imp[d.to]-R[d.to])):d.val:0),t=l.reduce((a,b)=>a+b,0);return l.map(x=>t?x*Math.min(1,need/t):0)})():null;
   for(let j=dons.length-1;j>=0&&need>1e-6;j--){if(pro){cut[j]=pro[j];need-=pro[j];if(isRes(dons[j].to))imp[dons[j].to]-=pro[j];continue}const d=dons[j],e=isRes(d.to)?Math.max(0,imp[d.to]-R[d.to]):0,x=!d.on||NORD.includes(J)||['CZ','SK'].includes(J)?0:J==='DE'?Math.max(0,Math.min(need,d.val*FADE(d)-(les[d.to]||0))):Math.min(need,isRes(d.to)?d.q+Math.min(d.val-d.q,e):grp&&desc(d.to)?0:d.val);cut[j]=x;need-=x;if(isRes(d.to))imp[d.to]-=Math.max(0,x-d.q)}

@@ -48,7 +48,7 @@ Choose a family under “Start from an example” and change it, or fill in the 
 - “Details that change the tax”: in the United Kingdom, say whether the deceased was a long-term UK resident, that is for at least 10 of the last 20 years. If you do not know, the results show the tax in both cases. When a home or land is abroad, the app asks in Spain whether an heir lives elsewhere. In Ireland it first asks whether the deceased was new to the country.
 - “Why this result” names the rule behind it, with a link when there is one.
 
-Lower on the page you can compare “The same family under eighteen laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
+Lower on the page you can compare “The same family under 26 laws”. On a phone, “Back to the form” at the bottom of the screen takes you back to the field you used last.
 
 “Which law applies?”, at the top of the form, opens a few questions that change the result. When you have answered, press “Continue with the family and the amounts”. Enter the country of habitual residence, the citizenships, and the law chosen in the will if there is one. The shares then follow the chosen law, and the taxes the country of habitual residence. If the law is that of a country the app does not know, it says so and shows no shares.
 

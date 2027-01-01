@@ -50,7 +50,7 @@ Elige una familia en “Empezar con un ejemplo” y cámbiala, o rellena el form
 - “Detalles que cambian el impuesto”: en el Reino Unido, indica si la persona fallecida era residente de larga duración, es decir, al menos 10 de los últimos 20 años. Si no lo sabes, los resultados muestran el impuesto en los dos casos. Cuando una casa o un terreno está en el extranjero, en España la aplicación pregunta si un heredero vive en otro lugar. En Irlanda pregunta primero si la persona fallecida llevaba poco tiempo allí.
 - “Por qué este resultado” indica la regla, con un enlace cuando lo hay.
 
-Más abajo puedes ver “La misma familia con dieciocho leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
+Más abajo puedes ver “La misma familia según 26 leyes”. En el teléfono, “Volver al formulario”, en la parte inferior de la pantalla, te lleva al último campo que usaste.
 
 “¿Qué ley se aplica?”, al principio del formulario, abre unas preguntas que cambian el resultado. Cuando hayas respondido, pulsa “Seguir con la familia y los importes”. Indica el país de residencia habitual, las nacionalidades y la ley elegida en el testamento, si la hay. Las partes siguen entonces la ley elegida, y los impuestos el país de residencia habitual. Si es la ley de un país que la aplicación no conoce, lo dice y no muestra partes.
 
